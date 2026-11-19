@@ -22,7 +22,7 @@ SCREENSHOT = "https://raw.githubusercontent.com/alparslandev/baresudoku/main/scr
 LICENSE_URL = WEB_REPO + "/blob/main/LICENSE"
 ANDROID_LICENSE_URL = ANDROID_REPO + "/blob/main/LICENSE"
 APK_FALLBACK = ("1.7", 53644)
-APP_STORE_URL = ""
+APP_STORE_URL = "https://apps.apple.com/app/id6817510508"
 BOTS = [
     "Googlebot", "Bingbot", "Applebot", "DuckDuckBot", "YandexBot", "Google-Extended", "GoogleOther", "GPTBot", "OAI-SearchBot",
     "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Perplexity-User",
