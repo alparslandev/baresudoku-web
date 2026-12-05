@@ -45,4 +45,4 @@ To run your own copy: `wrangler d1 create baresudoku`, put the id in `wrangler.j
 
 ## License
 
-MIT
+GPL-3.0, see LICENSE. Releases published before 2026-12-05 were licensed under MIT.
