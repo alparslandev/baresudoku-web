@@ -9,7 +9,7 @@ const S_STATS = S_MASTER + 5, S_PLAYED = S_MASTER + 6, S_BEST = S_MASTER + 7, S_
 const S_EXPLAIN = S_MASTER + 10, S_SHARE_PUZZLE = S_MASTER + 11;
 const S_TIMER = S_MASTER + 12, S_SHORTCUTS = S_MASTER + 13, S_ENTER = S_MASTER + 14, S_MOVE = S_MASTER + 15, S_MENU = S_MASTER + 16;
 const S_ARCHIVE = S_MASTER + 17, S_SOLVERS = S_MASTER + 18, S_FASTER = S_MASTER + 19, S_WEEKLY = S_MASTER + 20;
-const S_COLOR = S_MASTER + 21, S_CORNER = S_MASTER + 22, S_SHARED = S_MASTER + 23;
+const S_COLOR = S_MASTER + 21, S_CORNER = S_MASTER + 22, S_SHARED = S_MASTER + 23, S_SUPPORT = S_MASTER + 24;
 const SHORTCUTS = [['1-9', S_ENTER], ['\u2190 \u2191 \u2192 \u2193', S_MOVE], ['Backspace, 0', S_UNDO + 1], ['N', S_UNDO + 2], ['F', S_UNDO + 3], ['U, Ctrl+Z', S_UNDO], ['H', S_UNDO + 4], ['C', S_COLOR], ['Esc', S_MENU], ['?', S_SHORTCUTS]];
 const KEY = 'baresudoku';
 const $ = id => document.getElementById(id);
@@ -228,6 +228,8 @@ function renderLabels() {
   weekly.hidden = !DAILY || !!WEEK || !weeklyAvailable();
   $('keys-btn').textContent = strings[S_SHORTCUTS];
   $('keys-btn').hidden = matchMedia('(pointer: coarse)').matches;
+  $('support-btn').textContent = strings[S_SUPPORT];
+  $('support-btn').hidden = !/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
   $('shared-text').textContent = strings[S_SHARED];
   $('shared-play').textContent = strings[S_PLAY];
   $('shared-back').textContent = strings[S_CANCEL];
