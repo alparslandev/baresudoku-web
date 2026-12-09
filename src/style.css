@@ -1,5 +1,7 @@
 :root{--k1:#fff1a8;--k2:#c8efc4;--k3:#c4e0ff;--k4:#ffd0e6;--k5:#ffd6ac;--k6:#ddd0ff;--corner:#c2410c;--bg:#fff;--fg:#202124;--muted:#5f6368;--accent:#1a73e8;--card:#f1f3f4;--line:#d4d4d4;--thick:#303030;--unit:#eef3fc;--same:#d2e3fc;--sel:#aecbfa;--wrong:#d93025;--note:#5f6368;--panel:#fff;--dim:rgba(0,0,0,.45);--placed:#0b57d0;--elim:#b3261e}
 @media(prefers-color-scheme:dark){:root{--k1:#4d4418;--k2:#1f4526;--k3:#1d3a59;--k4:#55223d;--k5:#573616;--k6:#3a2c59;--corner:#ffab70;--bg:#121212;--fg:#f0f0f0;--muted:#a0a0a0;--accent:#8ab4f8;--card:#1f1f1f;--line:#3a3a3a;--thick:#b0b0b0;--unit:#1e2430;--same:#2b3a55;--sel:#3b5a8a;--wrong:#f28b82;--note:#a0a0a0;--panel:#1f1f1f;--dim:rgba(0,0,0,.6);--placed:#8ab4f8;--elim:#f28b82}}
+@media(prefers-contrast:more){:root{--corner:#8a2e09;--fg:#000;--muted:#5b5e62;--accent:#1353a7;--line:#929292;--thick:#000;--wrong:#942119;--note:#4b4e52;--placed:#1353a7;--elim:#942119}.c.sel{box-shadow:inset 0 0 0 calc(var(--cell)*.08) var(--accent)}#time{color:var(--fg)}#time.paused{opacity:1;color:var(--muted)}}
+@media(prefers-contrast:more) and (prefers-color-scheme:dark){:root{--corner:#ffc49b;--fg:#fff;--muted:#b2b2b2;--accent:#b9d2fb;--line:#636363;--thick:#e0e0e0;--wrong:#f8c4bf;--note:#d0d0d0;--placed:#b9d2fb;--elim:#f8c4bf}}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--bg);color:var(--fg);font:16px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;touch-action:manipulation}
@@ -30,6 +32,7 @@ button:disabled{color:var(--muted);cursor:default}
 .c.given .v{color:var(--fg);font-weight:700}
 .c.wrong .v{color:var(--wrong)}
 .c.sel.wrong .v{color:var(--elim)}
+.c.wrong::after{content:"";position:absolute;left:30%;right:30%;bottom:10%;height:6%;border-radius:2px;background:var(--wrong)}.c.sel.wrong::after{background:var(--elim)}
 .n{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);font-size:calc(var(--cell)*.27);color:var(--note)}
 .n span{display:flex;align-items:center;justify-content:center}
 .n span.same{color:var(--accent);font-weight:700}
