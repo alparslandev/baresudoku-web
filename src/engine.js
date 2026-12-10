@@ -2325,6 +2325,7 @@ class Game {
     this.rating = 0;
     this.selected = NONE;
     this.sticky = 0;
+    this.brush = NONE;
     this.elapsed = 0;
     this.running = false;
     this.runningSince = 0;
@@ -2362,6 +2363,7 @@ class Game {
     this.cornerMode = false;
     this.selected = NONE;
     this.sticky = 0;
+    this.brush = NONE;
     this.elapsed = 0;
     this.running = false;
     this.hintKind = HINT_NONE;
@@ -2373,7 +2375,7 @@ class Game {
   }
 
   select(cell) {
-    if (!this.sticky) this.selected = cell;
+    if (!this.sticky && this.brush === NONE) this.selected = cell;
   }
 
   enter(d) {
@@ -2417,6 +2419,10 @@ class Game {
 
   tap(cell) {
     if (!this.active || this.solved) return false;
+    if (this.brush !== NONE) {
+      this.color[cell] = this.color[cell] === this.brush ? 0 : this.brush;
+      return true;
+    }
     if (!this.sticky) {
       this.selected = cell === this.selected ? NONE : cell;
       return false;
@@ -2446,7 +2452,11 @@ class Game {
   }
 
   paint(k) {
-    if (!this.active || this.solved || this.selected < 0) return false;
+    if (!this.active || this.solved) return false;
+    if (this.selected < 0) {
+      this.brush = this.brush === k ? NONE : k;
+      return false;
+    }
     const c = this.selected;
     this.color[c] = this.color[c] === k ? 0 : k;
     return true;
@@ -2513,7 +2523,7 @@ class Game {
       this.notes[r[i]] = r[i + 2];
       this.corner[r[i]] = r[i + 3];
     }
-    if (!this.sticky) this.selected = r[0];
+    if (!this.sticky && this.brush === NONE) this.selected = r[0];
     return true;
   }
 
@@ -2544,6 +2554,7 @@ class Game {
   hint(engine) {
     if (!this.active || this.solved) return false;
     this.sticky = 0;
+    this.brush = NONE;
     if (this.hintActive() && this.hintKind === HINT_PLACE && !this.value[this.hintCell]) {
       this.noteMode = false;
       this.cornerMode = false;
@@ -2633,6 +2644,7 @@ class Game {
       this.noteMode = !!s.noteMode;
       this.cornerMode = this.noteMode && !!s.cornerMode;
       this.selected = selected;
+      this.brush = NONE;
       this.elapsed = elapsed;
       this.running = false;
       this.hintKind = HINT_NONE;

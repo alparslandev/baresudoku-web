@@ -455,9 +455,10 @@ function render() {
     const left = game.active && !generating ? Math.max(0, game.remaining(i + 1)) : 9;
     const swatch = colorMode && i < 6;
     b.className = swatch ? 'swatch k' + (i + 1) : colorMode && i === 6 ? 'clear' : '';
-    b.disabled = !playable || (colorMode ? i > 6 || game.selected < 0 : left === 0);
-    b.classList.toggle('on', !colorMode && i + 1 === game.sticky);
-    b.setAttribute('aria-pressed', !colorMode && i + 1 === game.sticky ? 'true' : 'false');
+    const on = colorMode ? i <= 6 && game.brush === (i < 6 ? i + 1 : 0) : i + 1 === game.sticky;
+    b.disabled = !playable || (colorMode ? i > 6 : left === 0);
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
     b.setAttribute('aria-label', swatch ? strings[S_COLOR] + ' ' + (i + 1) : colorMode && i === 6 ? strings[S_UNDO + 1] : String(i + 1));
     b.firstChild.textContent = colorMode && i === 6 ? '\u00d7' : String(i + 1);
     b.lastChild.textContent = !colorMode && left > 0 ? left : '';
@@ -937,6 +938,7 @@ function act(kind, d) {
   else if (kind === 'color') {
     colorMode = !colorMode;
     game.sticky = 0;
+    game.brush = NONE;
     changed = true;
   }
   else if (kind === 'fill') changed = game.fillNotes();
