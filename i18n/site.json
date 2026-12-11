@@ -411,10 +411,10 @@
       "intro": "Bare Sudoku brauzerdə işləyən pulsuz sudoku oyunudur. Reklam yox, hesab yox, izləmə yox, quraşdırma yox: səhifəni aç, səviyyə seç, oyna. Hər tapmacanın tam bir həlli var və yalnız məntiqlə həll olunur; hər ipucu səbəbini izah edir. Oyun oflayn işləyir və GPL-3.0 lisenziyası ilə açıq mənbəlidir.",
       "featuresHeading": "Nə var",
       "features": [
-        "Beş səviyyə: asan, orta, çətin, ekspert və sərdar",
+        "Beş səviyyə: Asan, Orta, Çətin, Ekspert və Usta",
         "Hər tapmacanın bir həlli var, təxmin etmək lazım deyil",
         "Qeydlər, geri al, sil və bir toxunuşla bütün qeydləri doldur",
-        "Texnikasını izah edən ipuçları, tuntiklər və cütlükdən X-Wing, Skyscraper və Unique Rectangle-ə və Sərdar səviyyəsində zəncir və məcburi şəbəkələr",
+        "Texnikasını izah edən ipuçları, tuntiklər və cütlükdən X-Wing, Skyscraper və Unique Rectangle-ə və Usta səviyyəsində zəncir və məcburi şəbəkələr",
         "Sətir, sütun, blok və eyni rəqəm vurğusu; söndürülə bilən səhv işarəsi",
         "Avtomatik yadda saxlama, qaranlıq rejim, klaviatura və üfüqi düzülüş",
         "İlk ziyarətdən sonra oflayn işləyir, tətbiq mağazası lazım deyil",
@@ -457,7 +457,7 @@
         ],
         [
           "Nə vaxtsa təxmin etmək lazım gəlirmi?",
-          "Yox. Hər bir tapmacasının dəqiq bir həlli var və yalnız məntiqlə həll edilə bilər. Əgər siz sıxışıbsa, ipucu sonrakı xananı göstərir və lazım olan texnikasını adlandırır, məsələn bir tuntik, qilitli namizədlər, cütlük və ya üçlük, X-Wing, Y-Wing, Skyscraper və ya Unique Rectangle, Sərdar səviyyəsində zəncir, demək olar qilitli dəst və ya məcburi şəbəkə. Rəqəmi yerləşdirmək üçün ipucuna yenidən toxunun."
+          "Yox. Hər bir tapmacasının dəqiq bir həlli var və yalnız məntiqlə həll edilə bilər. Əgər siz sıxışıbsa, ipucu sonrakı xananı göstərir və lazım olan texnikasını adlandırır, məsələn bir tuntik, qilitli namizədlər, cütlük və ya üçlük, X-Wing, Y-Wing, Skyscraper və ya Unique Rectangle, Usta səviyyəsində zəncir, demək olar qilitli dəst və ya məcburi şəbəkə. Rəqəmi yerləşdirmək üçün ipucuna yenidən toxunun."
         ],
         [
           "Kompüterdə klaviatura ilə oynaya bilərəmmi?",
@@ -704,15 +704,15 @@
     },
     "fr": {
       "title": "Bare Sudoku : Sudoku gratuit en ligne, sans pub, sans inscription",
-      "description": "Sudoku gratuit dans le navigateur : sans publicité, sans compte, sans pistage. Quatre niveaux, notes, annulation et indices qui expliquent la logique. Fonctionne hors ligne. Aussi en appli Android de {size} Ko.",
+      "description": "Sudoku gratuit dans le navigateur : sans publicité, sans compte, sans pistage. Cinq niveaux, notes, annulation et indices qui expliquent la logique. Fonctionne hors ligne. Aussi en appli Android de {size} Ko.",
       "h1": "Bare Sudoku : sudoku gratuit en ligne, sans pub, sans inscription",
       "intro": "Bare Sudoku est un jeu de sudoku gratuit qui tourne dans votre navigateur. Pas de publicité, pas de compte, pas de pistage et rien à installer : ouvrez la page, choisissez un niveau et jouez. Chaque grille a exactement une solution et se résout par la logique seule, et chaque indice explique son raisonnement. Le jeu fonctionne hors ligne et son code est libre sous licence GPL-3.0.",
       "featuresHeading": "Ce que vous avez",
       "features": [
-        "Quatre niveaux : Facile, Moyen, Difficile et Expert",
+        "Cinq niveaux : Facile, Moyen, Difficile, Expert et Maître",
         "Chaque grille a une seule solution et ne demande jamais de deviner",
         "Notes, annulation, effacement et remplissage de toutes les notes en un geste",
-        "Des indices qui expliquent la technique, des singletons et des paires jusqu'aux X-Wing, Y-Wing, Skyscraper et Unique Rectangle",
+        "Des indices qui expliquent la technique, des singletons et des paires jusqu'aux X-Wing, Y-Wing, Skyscraper et Unique Rectangle, et au niveau Maître des chaînes et des réseaux de forçage",
         "Mise en évidence de la ligne, de la colonne, du bloc et du même chiffre ; marquage des erreurs désactivable",
         "Sauvegarde automatique, mode sombre, clavier et affichage paysage",
         "Fonctionne hors ligne après la première visite, sans boutique d'applis",
@@ -755,7 +755,7 @@
         ],
         [
           "Faut-il parfois deviner ?",
-          "Non. Chaque grille a exactement une solution et se résout par la seule logique. Si vous bloquez, un indice montre la prochaine case et nomme la technique nécessaire, par exemple un singleton, des candidats verrouillés, une paire ou un triplet, X-Wing, Y-Wing, Skyscraper ou Unique Rectangle. Touchez l'indice à nouveau pour placer le chiffre."
+          "Non. Chaque grille a exactement une solution et se résout par la seule logique. Si vous bloquez, un indice montre la prochaine case et nomme la technique nécessaire, par exemple un singleton, des candidats verrouillés, une paire ou un triplet, X-Wing, Y-Wing, Skyscraper ou Unique Rectangle, et au niveau Maître des chaînes, des ensembles presque verrouillés ou des réseaux de forçage. Touchez l'indice à nouveau pour placer le chiffre."
         ],
         [
           "Peut-on jouer sur ordinateur avec le clavier ?",
@@ -853,15 +853,15 @@
     },
     "es": {
       "title": "Bare Sudoku: Sudoku gratis online, sin anuncios, sin registro",
-      "description": "Sudoku gratis en el navegador: sin anuncios, sin cuenta, sin rastreo. Cuatro niveles, notas, deshacer y pistas que explican la lógica. Funciona sin conexión. También como app Android de {size} KB.",
+      "description": "Sudoku gratis en el navegador: sin anuncios, sin cuenta, sin rastreo. Cinco niveles, notas, deshacer y pistas que explican la lógica. Funciona sin conexión. También como app Android de {size} KB.",
       "h1": "Bare Sudoku: sudoku gratis online, sin anuncios, sin registro",
       "intro": "Bare Sudoku es un juego de sudoku gratuito que funciona en tu navegador. Sin anuncios, sin cuenta, sin rastreo y sin instalar nada: abre la página, elige un nivel y juega. Cada puzle tiene exactamente una solución y se resuelve solo con lógica, y cada pista explica su razonamiento. El juego funciona sin conexión y es de código abierto con licencia GPL-3.0.",
       "featuresHeading": "Qué incluye",
       "features": [
-        "Cuatro niveles: Fácil, Medio, Difícil y Experto",
+        "Cinco niveles: Fácil, Medio, Difícil, Experto y Maestro",
         "Cada puzle tiene una sola solución y nunca exige adivinar",
         "Notas, deshacer, borrar y rellenar todas las notas con un toque",
-        "Pistas que explican la técnica, desde singles y pares hasta X-Wing, Y-Wing, Skyscraper y Unique Rectangle",
+        "Pistas que explican la técnica, desde singles y pares hasta X-Wing, Y-Wing, Skyscraper y Unique Rectangle, y en el nivel Maestro cadenas y redes de forzado",
         "Resaltado de fila, columna, caja y mismo dígito; marcado de errores desactivable",
         "Guardado automático, modo oscuro, teclado y diseño horizontal",
         "Funciona sin conexión tras la primera visita, sin tienda de apps",
@@ -904,7 +904,7 @@
         ],
         [
           "¿Alguna vez hay que adivinar?",
-          "No. Cada sudoku tiene exactamente una solución y se resuelve solo con lógica. Si te atascas, una pista muestra la siguiente casilla y nombra la técnica que necesitó, por ejemplo un single, candidatos bloqueados, un par o trío, X-Wing, Y-Wing, Skyscraper o Unique Rectangle. Toca la pista otra vez para colocar el dígito."
+          "No. Cada sudoku tiene exactamente una solución y se resuelve solo con lógica. Si te atascas, una pista muestra la siguiente casilla y nombra la técnica que necesitó, por ejemplo un single, candidatos bloqueados, un par o trío, X-Wing, Y-Wing, Skyscraper o Unique Rectangle, y en el nivel Maestro cadenas, conjuntos casi bloqueados o redes de forzado. Toca la pista otra vez para colocar el dígito."
         ],
         [
           "¿Puedo jugar en el ordenador con el teclado?",
@@ -1002,15 +1002,15 @@
     },
     "pt": {
       "title": "Bare Sudoku: Sudoku grátis online, sem anúncios, sem cadastro",
-      "description": "Sudoku grátis no navegador: sem anúncios, sem conta, sem rastreamento. Quatro níveis, anotações, desfazer e dicas que explicam a lógica. Funciona offline. Também como app Android de {size} KB.",
+      "description": "Sudoku grátis no navegador: sem anúncios, sem conta, sem rastreamento. Cinco níveis, anotações, desfazer e dicas que explicam a lógica. Funciona offline. Também como app Android de {size} KB.",
       "h1": "Bare Sudoku: sudoku grátis online, sem anúncios, sem cadastro",
       "intro": "Bare Sudoku é um jogo de sudoku gratuito que roda no seu navegador. Sem anúncios, sem conta, sem rastreamento e nada para instalar: abra a página, escolha um nível e jogue. Cada puzzle tem exatamente uma solução e pode ser resolvido só com lógica, e cada dica explica o raciocínio. O jogo funciona offline e é código aberto sob a licença GPL-3.0.",
       "featuresHeading": "O que você tem",
       "features": [
-        "Quatro níveis: Fácil, Médio, Difícil e Especialista",
+        "Cinco níveis: Fácil, Médio, Difícil, Especialista e Mestre",
         "Cada puzzle tem uma única solução e nunca exige chute",
         "Anotações, desfazer, apagar e preencher todas as anotações com um toque",
-        "Dicas que explicam a técnica, dos singles e pares ao X-Wing, Y-Wing, Skyscraper e Unique Rectangle",
+        "Dicas que explicam a técnica, dos singles e pares ao X-Wing, Y-Wing, Skyscraper e Unique Rectangle, e no nível Mestre cadeias e redes de forçamento",
         "Destaque de linha, coluna, bloco e mesmo dígito; marcação de erros que pode ser desligada",
         "Salvamento automático, modo escuro, teclado e layout horizontal",
         "Funciona offline após a primeira visita, sem loja de apps",
@@ -1053,7 +1053,7 @@
         ],
         [
           "Alguma vez é preciso adivinhar?",
-          "Não. Cada puzzle tem exatamente uma solução e resolve-se só com lógica. Se ficar preso, uma dica mostra a próxima célula e nomeia a técnica de que precisou, por exemplo um single, candidatos bloqueados, um par ou trio, X-Wing, Y-Wing, Skyscraper ou Unique Rectangle. Toque na dica outra vez para colocar o algarismo."
+          "Não. Cada puzzle tem exatamente uma solução e resolve-se só com lógica. Se ficar preso, uma dica mostra a próxima célula e nomeia a técnica de que precisou, por exemplo um single, candidatos bloqueados, um par ou trio, X-Wing, Y-Wing, Skyscraper ou Unique Rectangle, e no nível Mestre cadeias, conjuntos quase bloqueados ou redes de forçamento. Toque na dica outra vez para colocar o algarismo."
         ],
         [
           "Posso jogar no computador com o teclado?",
@@ -1151,15 +1151,15 @@
     },
     "it": {
       "title": "Bare Sudoku: Sudoku gratis online, senza pubblicità, senza registrazione",
-      "description": "Sudoku gratis nel browser: niente pubblicità, niente account, niente tracciamento. Quattro livelli, note, annulla e suggerimenti che spiegano la logica. Funziona offline. Anche come app Android da {size} KB.",
+      "description": "Sudoku gratis nel browser: niente pubblicità, niente account, niente tracciamento. Cinque livelli, note, annulla e suggerimenti che spiegano la logica. Funziona offline. Anche come app Android da {size} KB.",
       "h1": "Bare Sudoku: sudoku gratis online, senza pubblicità, senza registrazione",
       "intro": "Bare Sudoku è un gioco di sudoku gratuito che funziona nel browser. Niente pubblicità, niente account, niente tracciamento e niente da installare: apri la pagina, scegli un livello e gioca. Ogni schema ha esattamente una soluzione e si risolve solo con la logica, e ogni suggerimento spiega il ragionamento. Il gioco funziona offline ed è open source con licenza GPL-3.0.",
       "featuresHeading": "Cosa trovi",
       "features": [
-        "Quattro livelli: Facile, Medio, Difficile ed Esperto",
+        "Cinque livelli: Facile, Medio, Difficile, Esperto e Maestro",
         "Ogni schema ha una sola soluzione e non richiede mai di tirare a indovinare",
         "Note, annulla, cancella e riempi tutte le note con un tocco",
-        "Suggerimenti che spiegano la tecnica, dai singoli e dalle coppie fino a X-Wing, Y-Wing, Skyscraper e Unique Rectangle",
+        "Suggerimenti che spiegano la tecnica, dai singoli e dalle coppie fino a X-Wing, Y-Wing, Skyscraper e Unique Rectangle, e al livello Maestro catene e reti di forzatura",
         "Evidenziazione di riga, colonna, riquadro e stessa cifra; segnalazione errori disattivabile",
         "Salvataggio automatico, tema scuro, tastiera e layout orizzontale",
         "Funziona offline dopo la prima visita, senza store",
@@ -1202,7 +1202,7 @@
         ],
         [
           "Devo mai tirare a indovinare?",
-          "No. Ogni schema ha esattamente una soluzione e si risolve con la sola logica. Se ti blocchi, un suggerimento mostra la prossima casella e indica la tecnica che è servita, per esempio un single, candidati bloccati, una coppia o terzina, X-Wing, Y-Wing, Skyscraper o Unique Rectangle. Tocca di nuovo il suggerimento per inserire la cifra."
+          "No. Ogni schema ha esattamente una soluzione e si risolve con la sola logica. Se ti blocchi, un suggerimento mostra la prossima casella e indica la tecnica che è servita, per esempio un single, candidati bloccati, una coppia o terzina, X-Wing, Y-Wing, Skyscraper o Unique Rectangle, e al livello Maestro catene, insiemi quasi bloccati o reti di forzatura. Tocca di nuovo il suggerimento per inserire la cifra."
         ],
         [
           "Posso giocare al computer con la tastiera?",
@@ -1300,15 +1300,15 @@
     },
     "nl": {
       "title": "Bare Sudoku: gratis sudoku online, zonder reclame, zonder account",
-      "description": "Gratis sudoku in je browser: geen reclame, geen account, geen tracking. Vier niveaus, notities, ongedaan maken en hints die de logica uitleggen. Werkt offline. Ook als Android-app van {size} KB.",
+      "description": "Gratis sudoku in je browser: geen reclame, geen account, geen tracking. Vijf niveaus, notities, ongedaan maken en hints die de logica uitleggen. Werkt offline. Ook als Android-app van {size} KB.",
       "h1": "Bare Sudoku: gratis sudoku online, zonder reclame, zonder account",
       "intro": "Bare Sudoku is een gratis sudokuspel dat in je browser draait. Geen reclame, geen account, geen tracking en niets te installeren: open de pagina, kies een niveau en speel. Elke puzzel heeft precies één oplossing en is met alleen logica op te lossen, en elke hint legt de redenering uit. Het spel werkt offline en is open source onder de GPL-3.0-licentie.",
       "featuresHeading": "Wat je krijgt",
       "features": [
-        "Vier niveaus: Makkelijk, Gemiddeld, Moeilijk en Expert",
+        "Vijf niveaus: Makkelijk, Gemiddeld, Moeilijk, Expert en Meester",
         "Elke puzzel heeft één oplossing en vraagt nooit om gokken",
         "Notities, ongedaan maken, wissen en alle notities met één tik invullen",
-        "Hints die de techniek uitleggen, van singles en paren tot X-Wing, Y-Wing, Skyscraper en Unique Rectangle",
+        "Hints die de techniek uitleggen, van singles en paren tot X-Wing, Y-Wing, Skyscraper en Unique Rectangle, en op Meester-niveau ketens en dwangnetwerken",
         "Markering van rij, kolom, blok en hetzelfde cijfer; foutmarkering die je kunt uitzetten",
         "Automatisch opslaan, donkere modus, toetsenbord en liggende weergave",
         "Werkt offline na het eerste bezoek, geen app store nodig",
@@ -1351,7 +1351,7 @@
         ],
         [
           "Moet ik ooit gokken?",
-          "Nee. Elke puzzel heeft precies één oplossing en is met logica alleen op te lossen. Zit je vast, dan toont een hint het volgende vakje en noemt de techniek die nodig was, bijvoorbeeld een single, locked candidates, een paar of tripel, X-Wing, Y-Wing, Skyscraper of Unique Rectangle. Tik nogmaals op de hint om het cijfer te plaatsen."
+          "Nee. Elke puzzel heeft precies één oplossing en is met logica alleen op te lossen. Zit je vast, dan toont een hint het volgende vakje en noemt de techniek die nodig was, bijvoorbeeld een single, locked candidates, een paar of tripel, X-Wing, Y-Wing, Skyscraper of Unique Rectangle, en op Meester-niveau ketens, bijna geblokkeerde verzamelingen of dwangnetwerken. Tik nogmaals op de hint om het cijfer te plaatsen."
         ],
         [
           "Kan ik op de computer met het toetsenbord spelen?",
@@ -1454,7 +1454,7 @@
       "intro": "Bare Sudoku to darmowa gra sudoku działająca w przeglądarce. Bez reklam, bez konta, bez śledzenia i bez instalacji: otwórz stronę, wybierz poziom i graj. Każda plansza ma dokładnie jedno rozwiązanie i daje się rozwiązać samą logiką, a każda podpowiedź wyjaśnia swoje uzasadnienie. Gra działa offline i jest otwartym oprogramowaniem na licencji GPL-3.0.",
       "featuresHeading": "Co dostajesz",
       "features": [
-        "Pięć poziomów: łatwy, średni, trudny, ekspert i mistrz",
+        "Pięć poziomów: Łatwy, Średni, Trudny, Ekspert i Mistrz",
         "Każda plansza ma jedno rozwiązanie i nigdy nie wymaga zgadywania",
         "Notatki, cofanie, wymazywanie i wypełnianie wszystkich notatek jednym dotknięciem",
         "Podpowiedzi tłumaczące technikę, od singli i par po X-Wing, Skyscraper i Unique Rectangle, a na poziomie Mistrz łańcuchy i sieci wymuszające",
@@ -1598,15 +1598,15 @@
     },
     "cs": {
       "title": "Bare Sudoku: sudoku online zdarma, bez reklam, bez registrace",
-      "description": "Sudoku zdarma v prohlížeči: bez reklam, bez účtu, bez sledování. Čtyři úrovně, poznámky, zpět a nápovědy, které vysvětlují logiku. Funguje offline. Také jako aplikace pro Android o velikosti {size} KB.",
+      "description": "Sudoku zdarma v prohlížeči: bez reklam, bez účtu, bez sledování. Pět úrovní, poznámky, zpět a nápovědy, které vysvětlují logiku. Funguje offline. Také jako aplikace pro Android o velikosti {size} KB.",
       "h1": "Bare Sudoku: sudoku online zdarma, bez reklam, bez registrace",
       "intro": "Bare Sudoku je bezplatná hra sudoku, která běží v prohlížeči. Žádné reklamy, žádný účet, žádné sledování a nic k instalaci: otevřete stránku, zvolte úroveň a hrajte. Každé zadání má přesně jedno řešení a dá se vyřešit čistě logikou a každá nápověda vysvětlí své zdůvodnění. Hra funguje offline a je open source pod licencí GPL-3.0.",
       "featuresHeading": "Co dostanete",
       "features": [
-        "Čtyři úrovně: lehká, střední, těžká a expert",
+        "Pět úrovní: Lehká, Střední, Těžká, Expert a Mistr",
         "Každé zadání má jedno řešení a nikdy nevyžaduje hádání",
         "Poznámky, zpět, mazání a vyplnění všech poznámek jedním klepnutím",
-        "Nápovědy vysvětlující techniku, od singlů a dvojic po X-Wing, Y-Wing, Skyscraper a Unique Rectangle",
+        "Nápovědy vysvětlující techniku, od singlů a dvojic po X-Wing, Y-Wing, Skyscraper a Unique Rectangle, a na úrovni Mistr řetězce a vynucovací sítě",
         "Zvýraznění řádku, sloupce, bloku a stejné číslice; označování chyb lze vypnout",
         "Automatické ukládání, tmavý režim, klávesnice a rozložení na šířku",
         "Po první návštěvě funguje offline, bez obchodu s aplikacemi",
@@ -1649,7 +1649,7 @@
         ],
         [
           "Musím někdy hádat?",
-          "Ne. Každé sudoku má právě jedno řešení a dá se vyřešit čistě logicky. Když se zaseknete, nápověda ukáže další políčko a pojmenuje techniku, kterou potřebovala, například single, uzamčené kandidáty, dvojici nebo trojici, X-Wing, Y-Wing, Skyscraper nebo Unique Rectangle. Klepněte na nápovědu znovu a číslice se doplní."
+          "Ne. Každé sudoku má právě jedno řešení a dá se vyřešit čistě logicky. Když se zaseknete, nápověda ukáže další políčko a pojmenuje techniku, kterou potřebovala, například single, uzamčené kandidáty, dvojici nebo trojici, X-Wing, Y-Wing, Skyscraper nebo Unique Rectangle, a na úrovni Mistr řetězec, téměř uzamčenou množinu nebo vynucovací síť. Klepněte na nápovědu znovu a číslice se doplní."
         ],
         [
           "Můžu hrát na počítači klávesnicí?",
@@ -1747,15 +1747,15 @@
     },
     "sk": {
       "title": "Bare Sudoku: sudoku online zadarmo, bez reklám, bez registrácie",
-      "description": "Sudoku zadarmo v prehliadači: bez reklám, bez účtu, bez sledovania. Štyri úrovne, poznámky, späť a nápovedy, ktoré vysvetľujú logiku. Funguje offline. Aj ako aplikácia pre Android s veľkosťou {size} KB.",
+      "description": "Sudoku zadarmo v prehliadači: bez reklám, bez účtu, bez sledovania. Päť úrovní, poznámky, späť a nápovedy, ktoré vysvetľujú logiku. Funguje offline. Aj ako aplikácia pre Android s veľkosťou {size} KB.",
       "h1": "Bare Sudoku: sudoku online zadarmo, bez reklám, bez registrácie",
       "intro": "Bare Sudoku je bezplatná hra sudoku, ktorá beží v prehliadači. Žiadne reklamy, žiadny účet, žiadne sledovanie a nič na inštaláciu: otvorte stránku, vyberte úroveň a hrajte. Každé zadanie má presne jedno riešenie a dá sa vyriešiť čisto logikou a každá nápoveda vysvetlí svoje zdôvodnenie. Hra funguje offline a je open source pod licenciou GPL-3.0.",
       "featuresHeading": "Čo dostanete",
       "features": [
-        "Štyri úrovne: ľahká, stredná, ťažká a expert",
+        "Päť úrovní: Ľahká, Stredná, Ťažká, Expert a Majster",
         "Každé zadanie má jedno riešenie a nikdy nevyžaduje hádanie",
         "Poznámky, späť, mazanie a vyplnenie všetkých poznámok jedným ťuknutím",
-        "Nápovedy vysvetľujúce techniku, od singlov a dvojíc po X-Wing, Y-Wing, Skyscraper a Unique Rectangle",
+        "Nápovedy vysvetľujúce techniku, od singlov a dvojíc po X-Wing, Y-Wing, Skyscraper a Unique Rectangle, a na úrovni Majster reťazce a vynucovacie siete",
         "Zvýraznenie riadka, stĺpca, bloku a rovnakej číslice; označovanie chýb sa dá vypnúť",
         "Automatické ukladanie, tmavý režim, klávesnica a rozloženie na šírku",
         "Po prvej návšteve funguje offline, bez obchodu s aplikáciami",
@@ -1798,7 +1798,7 @@
         ],
         [
           "Musím niekedy hádať?",
-          "Nie. Každé sudoku má práve jedno riešenie a dá sa vyriešiť čisto logicky. Keď sa zaseknete, nápoveda ukáže ďalšie políčko a pomenuje techniku, ktorú potrebovala, napríklad single, uzamknutých kandidátov, dvojicu alebo trojicu, X-Wing, Y-Wing, Skyscraper alebo Unique Rectangle. Ťuknite na nápovedu znova a číslica sa doplní."
+          "Nie. Každé sudoku má práve jedno riešenie a dá sa vyriešiť čisto logicky. Keď sa zaseknete, nápoveda ukáže ďalšie políčko a pomenuje techniku, ktorú potrebovala, napríklad single, uzamknutých kandidátov, dvojicu alebo trojicu, X-Wing, Y-Wing, Skyscraper alebo Unique Rectangle, a na úrovni Majster reťazec, takmer uzamknutú množinu alebo vynucovaciu sieť. Ťuknite na nápovedu znova a číslica sa doplní."
         ],
         [
           "Môžem hrať na počítači klávesnicou?",
@@ -1896,15 +1896,15 @@
     },
     "hu": {
       "title": "Bare Sudoku: ingyenes online sudoku, reklám és regisztráció nélkül",
-      "description": "Ingyenes sudoku a böngészőben: nincs reklám, nincs fiók, nincs követés. Négy szint, jegyzetek, visszavonás és a logikát elmagyarázó tippek. Offline is működik. {size} KB-os Android-alkalmazásként is.",
+      "description": "Ingyenes sudoku a böngészőben: nincs reklám, nincs fiók, nincs követés. Öt szint, jegyzetek, visszavonás és a logikát elmagyarázó tippek. Offline is működik. {size} KB-os Android-alkalmazásként is.",
       "h1": "Bare Sudoku: ingyenes online sudoku, reklám és regisztráció nélkül",
       "intro": "A Bare Sudoku egy ingyenes sudoku-játék, amely a böngészőben fut. Nincs reklám, nincs fiók, nincs követés és nincs mit telepíteni: nyisd meg az oldalt, válassz szintet és játssz. Minden feladványnak pontosan egy megoldása van, és tisztán logikával megoldható; minden tipp elmagyarázza az indoklását. A játék offline is működik, és GPL-3.0 licenc alatt nyílt forráskódú.",
       "featuresHeading": "Amit kapsz",
       "features": [
-        "Négy szint: könnyű, közepes, nehéz és szakértő",
+        "Öt szint: Könnyű, Közepes, Nehéz, Szakértő és Mester",
         "Minden feladványnak egy megoldása van, és sosem kell találgatni",
         "Jegyzetek, visszavonás, törlés és az összes jegyzet kitöltése egy érintéssel",
-        "A technikát elmagyarázó tippek, a single-öktől és pároktól az X-Wingig, az Y-Wingig, a Skyscraperig és a Unique Rectangle-ig",
+        "A technikát elmagyarázó tippek, a single-öktől és pároktól az X-Wingig, az Y-Wingig, a Skyscraperig és a Unique Rectangle-ig, a Mester szinten pedig a láncokig és a kényszerítő hálókig",
         "Sor, oszlop, blokk és azonos számjegy kiemelése; kikapcsolható hibajelölés",
         "Automatikus mentés, sötét mód, billentyűzet és fekvő elrendezés",
         "Az első látogatás után offline is működik, nem kell alkalmazásbolt",
@@ -1947,7 +1947,7 @@
         ],
         [
           "Kell valaha találgatni?",
-          "Nem. Minden feladványnak pontosan egy megoldása van, és tisztán logikával megoldható. Ha elakadsz, a tipp megmutatja a következő cellát, és megnevezi a technikát, amelyre szüksége volt, például single, zárt jelöltek, pár vagy hármas, X-Wing, Y-Wing, Skyscraper vagy Unique Rectangle. Koppints újra a tippre, és a számjegy bekerül."
+          "Nem. Minden feladványnak pontosan egy megoldása van, és tisztán logikával megoldható. Ha elakadsz, a tipp megmutatja a következő cellát, és megnevezi a technikát, amelyre szüksége volt, például single, zárt jelöltek, pár vagy hármas, X-Wing, Y-Wing, Skyscraper vagy Unique Rectangle, a Mester szinten pedig lánc, majdnem zárt halmaz vagy kényszerítő háló. Koppints újra a tippre, és a számjegy bekerül."
         ],
         [
           "Játszhatok számítógépen billentyűzettel?",
@@ -2045,15 +2045,15 @@
     },
     "ro": {
       "title": "Bare Sudoku: sudoku gratuit online, fără reclame, fără cont",
-      "description": "Sudoku gratuit în browser: fără reclame, fără cont, fără urmărire. Patru niveluri, notițe, anulare și indicii care explică logica. Funcționează offline. Și ca aplicație Android de {size} KB.",
+      "description": "Sudoku gratuit în browser: fără reclame, fără cont, fără urmărire. Cinci niveluri, notițe, anulare și indicii care explică logica. Funcționează offline. Și ca aplicație Android de {size} KB.",
       "h1": "Bare Sudoku: sudoku gratuit online, fără reclame, fără cont",
       "intro": "Bare Sudoku este un joc de sudoku gratuit care rulează în browser. Fără reclame, fără cont, fără urmărire și fără instalare: deschizi pagina, alegi un nivel și joci. Fiecare grilă are exact o soluție și se rezolvă doar prin logică, iar fiecare indiciu își explică raționamentul. Jocul funcționează offline și este open source sub licența GPL-3.0.",
       "featuresHeading": "Ce primești",
       "features": [
-        "Patru niveluri: ușor, mediu, greu și expert",
+        "Cinci niveluri: Ușor, Mediu, Greu, Expert și Maestru",
         "Fiecare grilă are o singură soluție și nu cere niciodată ghicit",
         "Notițe, anulare, ștergere și completarea tuturor notițelor cu o atingere",
-        "Indicii care explică tehnica, de la single-uri și perechi la X-Wing, Y-Wing, Skyscraper și Unique Rectangle",
+        "Indicii care explică tehnica, de la single-uri și perechi la X-Wing, Y-Wing, Skyscraper și Unique Rectangle, iar la nivelul Maestru lanțuri și rețele de forțare",
         "Evidențierea rândului, coloanei, blocului și a aceleiași cifre; marcarea greșelilor se poate opri",
         "Salvare automată, mod întunecat, tastatură și așezare pe orizontală",
         "Funcționează offline după prima vizită, fără magazin de aplicații",
@@ -2096,7 +2096,7 @@
         ],
         [
           "Trebuie să ghicesc vreodată?",
-          "Nu. Fiecare puzzle are exact o soluție și se rezolvă doar prin logică. Dacă te blochezi, un indiciu arată următoarea celulă și numește tehnica de care a avut nevoie, de exemplu un single, candidați blocați, o pereche sau un triplet, X-Wing, Y-Wing, Skyscraper sau Unique Rectangle. Atinge indiciul din nou pentru a plasa cifra."
+          "Nu. Fiecare puzzle are exact o soluție și se rezolvă doar prin logică. Dacă te blochezi, un indiciu arată următoarea celulă și numește tehnica de care a avut nevoie, de exemplu un single, candidați blocați, o pereche sau un triplet, X-Wing, Y-Wing, Skyscraper sau Unique Rectangle, iar la nivelul Maestru un lanț, un set aproape blocat sau o rețea de forțare. Atinge indiciul din nou pentru a plasa cifra."
         ],
         [
           "Pot juca pe calculator cu tastatura?",
@@ -2199,7 +2199,7 @@
       "intro": "Το Bare Sudoku είναι ένα δωρεάν παιχνίδι sudoku που τρέχει στον browser. Χωρίς διαφημίσεις, χωρίς λογαριασμό, χωρίς παρακολούθηση και χωρίς εγκατάσταση: ανοίγεις τη σελίδα, διαλέγεις επίπεδο και παίζεις. Κάθε γρίφος έχει ακριβώς μία λύση και λύνεται μόνο με λογική, και κάθε βοήθεια εξηγεί το σκεπτικό της. Το παιχνίδι λειτουργεί offline και είναι ανοιχτού κώδικα με άδεια GPL-3.0.",
       "featuresHeading": "Τι περιλαμβάνει",
       "features": [
-        "Πέντε επίπεδα: εύκολο, μεσαίο, δύσκολο, expert και master",
+        "Πέντε επίπεδα: Εύκολο, Μέτριο, Δύσκολο, Ειδικός και Μάστερ",
         "Κάθε γρίφος έχει μία λύση και δεν χρειάζεται ποτέ μάντεμα",
         "Σημειώσεις, αναίρεση, σβήσιμο και συμπλήρωση όλων των σημειώσεων με ένα άγγιγμα",
         "Βοήθειες που εξηγούν την τεχνική, από singles και ζεύγη ως X-Wing, Skyscraper και Unique Rectangle, και στο επίπεδο Master ζυγούς και δίκτυα αναγκασμού",
@@ -2343,15 +2343,15 @@
     },
     "sv": {
       "title": "Bare Sudoku: gratis sudoku online, utan reklam, utan konto",
-      "description": "Gratis sudoku i webbläsaren: ingen reklam, inget konto, ingen spårning. Fyra nivåer, anteckningar, ångra och ledtrådar som förklarar logiken. Fungerar offline. Även som Android-app på {size} KB.",
+      "description": "Gratis sudoku i webbläsaren: ingen reklam, inget konto, ingen spårning. Fem nivåer, anteckningar, ångra och ledtrådar som förklarar logiken. Fungerar offline. Även som Android-app på {size} KB.",
       "h1": "Bare Sudoku: gratis sudoku online, utan reklam, utan konto",
       "intro": "Bare Sudoku är ett gratis sudokuspel som körs i webbläsaren. Ingen reklam, inget konto, ingen spårning och inget att installera: öppna sidan, välj nivå och spela. Varje pussel har exakt en lösning och kan lösas med enbart logik, och varje ledtråd förklarar sitt resonemang. Spelet fungerar offline och är öppen källkod under GPL-3.0-licensen.",
       "featuresHeading": "Det här får du",
       "features": [
-        "Fyra nivåer: lätt, medel, svår och expert",
+        "Fem nivåer: Lätt, Medel, Svår, Expert och Mästare",
         "Varje pussel har en lösning och kräver aldrig gissning",
         "Anteckningar, ångra, radera och fyll i alla anteckningar med ett tryck",
-        "Ledtrådar som förklarar tekniken, från singlar och par till X-Wing, Y-Wing, Skyscraper och Unique Rectangle",
+        "Ledtrådar som förklarar tekniken, från singlar och par till X-Wing, Y-Wing, Skyscraper och Unique Rectangle, och på nivån Mästare kedjor och tvingande nät",
         "Markering av rad, kolumn, ruta och samma siffra; felmarkering som kan stängas av",
         "Automatisk sparning, mörkt läge, tangentbord och liggande läge",
         "Fungerar offline efter första besöket, ingen appbutik behövs",
@@ -2394,7 +2394,7 @@
         ],
         [
           "Måste jag någonsin gissa?",
-          "Nej. Varje pussel har exakt en lösning och kan lösas med enbart logik. Om du fastnar visar en ledtråd nästa ruta och namnger tekniken som behövdes, till exempel en single, låsta kandidater, ett par eller en trippel, X-Wing, Y-Wing, Skyscraper eller Unique Rectangle. Tryck på ledtråden igen för att placera siffran."
+          "Nej. Varje pussel har exakt en lösning och kan lösas med enbart logik. Om du fastnar visar en ledtråd nästa ruta och namnger tekniken som behövdes, till exempel en single, låsta kandidater, ett par eller en trippel, X-Wing, Y-Wing, Skyscraper eller Unique Rectangle, och på nivån Mästare kedjor, nästan låsta mängder eller tvingande nät. Tryck på ledtråden igen för att placera siffran."
         ],
         [
           "Kan jag spela på datorn med tangentbordet?",
@@ -2492,15 +2492,15 @@
     },
     "da": {
       "title": "Bare Sudoku: gratis sudoku online, uden reklamer, uden konto",
-      "description": "Gratis sudoku i browseren: ingen reklamer, ingen konto, ingen sporing. Fire niveauer, noter, fortryd og hints, der forklarer logikken. Virker offline. Også som Android-app på {size} KB.",
+      "description": "Gratis sudoku i browseren: ingen reklamer, ingen konto, ingen sporing. Fem niveauer, noter, fortryd og hints, der forklarer logikken. Virker offline. Også som Android-app på {size} KB.",
       "h1": "Bare Sudoku: gratis sudoku online, uden reklamer, uden konto",
       "intro": "Bare Sudoku er et gratis sudokuspil, der kører i browseren. Ingen reklamer, ingen konto, ingen sporing og intet at installere: åbn siden, vælg et niveau og spil. Hver opgave har præcis én løsning og kan løses med logik alene, og hvert hint forklarer sin begrundelse. Spillet virker offline og er open source under GPL-3.0-licensen.",
       "featuresHeading": "Det får du",
       "features": [
-        "Fire niveauer: let, mellem, svær og ekspert",
+        "Fem niveauer: Let, Mellem, Svær, Ekspert og Mester",
         "Hver opgave har én løsning og kræver aldrig gætteri",
         "Noter, fortryd, slet og udfyld alle noter med ét tryk",
-        "Hints, der forklarer teknikken, fra singles og par til X-Wing, Y-Wing, Skyscraper og Unique Rectangle",
+        "Hints, der forklarer teknikken, fra singles og par til X-Wing, Y-Wing, Skyscraper og Unique Rectangle, og på niveauet Mester kæder og tvangsnet",
         "Fremhævning af række, kolonne, boks og samme ciffer; fejlmarkering, der kan slås fra",
         "Automatisk gem, mørk tilstand, tastatur og liggende layout",
         "Virker offline efter første besøg, ingen app store nødvendig",
@@ -2543,7 +2543,7 @@
         ],
         [
           "Skal jeg nogensinde gætte?",
-          "Nej. Hver opgave har præcis én løsning og kan løses med logik alene. Hvis du sidder fast, viser et hint det næste felt og nævner den teknik, der skulle til, for eksempel en single, låste kandidater, et par eller en tripel, X-Wing, Y-Wing, Skyscraper eller Unique Rectangle. Tryk på hintet igen for at placere tallet."
+          "Nej. Hver opgave har præcis én løsning og kan løses med logik alene. Hvis du sidder fast, viser et hint det næste felt og nævner den teknik, der skulle til, for eksempel en single, låste kandidater, et par eller en tripel, X-Wing, Y-Wing, Skyscraper eller Unique Rectangle, og på niveauet Mester kæder, næsten låste mængder eller tvangsnet. Tryk på hintet igen for at placere tallet."
         ],
         [
           "Kan jeg spille på computeren med tastaturet?",
@@ -2641,15 +2641,15 @@
     },
     "nb": {
       "title": "Bare Sudoku: gratis sudoku på nett, uten reklame, uten konto",
-      "description": "Gratis sudoku i nettleseren: ingen reklame, ingen konto, ingen sporing. Fire nivåer, notater, angre og hint som forklarer logikken. Fungerer frakoblet. Også som Android-app på {size} KB.",
+      "description": "Gratis sudoku i nettleseren: ingen reklame, ingen konto, ingen sporing. Fem nivåer, notater, angre og hint som forklarer logikken. Fungerer frakoblet. Også som Android-app på {size} KB.",
       "h1": "Bare Sudoku: gratis sudoku på nett, uten reklame, uten konto",
       "intro": "Bare Sudoku er et gratis sudokuspill som kjører i nettleseren. Ingen reklame, ingen konto, ingen sporing og ingenting å installere: åpne siden, velg nivå og spill. Hvert brett har nøyaktig én løsning og kan løses med logikk alene, og hvert hint forklarer begrunnelsen. Spillet fungerer frakoblet og er åpen kildekode under GPL-3.0-lisensen.",
       "featuresHeading": "Dette får du",
       "features": [
-        "Fire nivåer: lett, middels, vanskelig og ekspert",
+        "Fem nivåer: Lett, Middels, Vanskelig, Ekspert og Mester",
         "Hvert brett har én løsning og krever aldri gjetting",
         "Notater, angre, slett og fyll inn alle notater med ett trykk",
-        "Hint som forklarer teknikken, fra singler og par til X-Wing, Y-Wing, Skyscraper og Unique Rectangle",
+        "Hint som forklarer teknikken, fra singler og par til X-Wing, Y-Wing, Skyscraper og Unique Rectangle, og på nivået Mester kjeder og tvangsnett",
         "Utheving av rad, kolonne, boks og samme siffer; feilmarkering som kan slås av",
         "Automatisk lagring, mørk modus, tastatur og liggende visning",
         "Fungerer frakoblet etter første besøk, ingen appbutikk nødvendig",
@@ -2692,7 +2692,7 @@
         ],
         [
           "Må jeg noen gang gjette?",
-          "Nei. Hvert puslespill har nøyaktig én løsning og kan løses med logikk alene. Står du fast, viser et hint neste rute og navngir teknikken som trengtes, for eksempel en single, låste kandidater, et par eller en trippel, X-Wing, Y-Wing, Skyscraper eller Unique Rectangle. Trykk på hintet igjen for å plassere sifferet."
+          "Nei. Hvert puslespill har nøyaktig én løsning og kan løses med logikk alene. Står du fast, viser et hint neste rute og navngir teknikken som trengtes, for eksempel en single, låste kandidater, et par eller en trippel, X-Wing, Y-Wing, Skyscraper eller Unique Rectangle, og på nivået Mester kjeder, nesten låste mengder eller tvangsnett. Trykk på hintet igjen for å plassere sifferet."
         ],
         [
           "Kan jeg spille på datamaskinen med tastaturet?",
@@ -2790,15 +2790,15 @@
     },
     "fi": {
       "title": "Bare Sudoku: ilmainen sudoku netissä, ei mainoksia, ei tiliä",
-      "description": "Ilmainen sudoku selaimessa: ei mainoksia, ei tiliä, ei seurantaa. Neljä tasoa, muistiinpanot, kumoa ja vihjeet, jotka selittävät logiikan. Toimii offline. Myös {size} KB:n Android-sovelluksena.",
+      "description": "Ilmainen sudoku selaimessa: ei mainoksia, ei tiliä, ei seurantaa. Viisi tasoa, muistiinpanot, kumoa ja vihjeet, jotka selittävät logiikan. Toimii offline. Myös {size} KB:n Android-sovelluksena.",
       "h1": "Bare Sudoku: ilmainen sudoku netissä, ei mainoksia, ei tiliä",
       "intro": "Bare Sudoku on ilmainen sudokupeli, joka toimii selaimessa. Ei mainoksia, ei tiliä, ei seurantaa eikä mitään asennettavaa: avaa sivu, valitse taso ja pelaa. Jokaisella ruudukolla on tasan yksi ratkaisu ja se ratkeaa pelkällä logiikalla, ja jokainen vihje selittää perustelunsa. Peli toimii offline ja on avointa lähdekoodia GPL-3.0-lisenssillä.",
       "featuresHeading": "Mitä saat",
       "features": [
-        "Neljä tasoa: helppo, keskitaso, vaikea ja ekspertti",
+        "Viisi tasoa: Helppo, Keskitaso, Vaikea, Asiantuntija ja Mestari",
         "Jokaisella ruudukolla on yksi ratkaisu eikä arvaamista tarvita koskaan",
         "Muistiinpanot, kumoa, pyyhi ja täytä kaikki muistiinpanot yhdellä napautuksella",
-        "Vihjeet, jotka selittävät tekniikan, singleistä ja pareista X-Wingiin, Y-Wingiin, Skyscraperiin ja Unique Rectangleen",
+        "Vihjeet, jotka selittävät tekniikan, singleistä ja pareista X-Wingiin, Y-Wingiin, Skyscraperiin ja Unique Rectangleen, ja Mestari-tasolla ketjuihin ja pakotusverkkoihin",
         "Rivin, sarakkeen, ruudun ja saman numeron korostus; virhemerkintä, jonka voi kytkeä pois",
         "Automaattinen tallennus, tumma tila, näppäimistö ja vaaka-asettelu",
         "Toimii offline ensimmäisen käynnin jälkeen, ei sovelluskauppaa",
@@ -2841,7 +2841,7 @@
         ],
         [
           "Pitääkö koskaan arvata?",
-          "Ei. Jokaisella tehtävällä on täsmälleen yksi ratkaisu, ja se ratkeaa pelkällä logiikalla. Jos jäät jumiin, vihje näyttää seuraavan ruudun ja nimeää tekniikan, jota se tarvitsi, esimerkiksi singlen, lukitut ehdokkaat, parin tai kolmikon, X-Wingin, Y-Wingin, Skyscraperin tai Unique Rectanglen. Napauta vihjettä uudelleen, niin numero asetetaan."
+          "Ei. Jokaisella tehtävällä on täsmälleen yksi ratkaisu, ja se ratkeaa pelkällä logiikalla. Jos jäät jumiin, vihje näyttää seuraavan ruudun ja nimeää tekniikan, jota se tarvitsi, esimerkiksi singlen, lukitut ehdokkaat, parin tai kolmikon, X-Wingin, Y-Wingin, Skyscraperin tai Unique Rectanglen, ja Mestari-tasolla ketjun, lähes lukitun joukon tai pakotusverkon. Napauta vihjettä uudelleen, niin numero asetetaan."
         ],
         [
           "Voinko pelata tietokoneella näppäimistöllä?",
@@ -2939,15 +2939,15 @@
     },
     "ru": {
       "title": "Bare Sudoku: бесплатное судоку онлайн, без рекламы, без регистрации",
-      "description": "Бесплатное судоку в браузере: без рекламы, без аккаунта, без слежки. Четыре уровня, заметки, отмена и подсказки, объясняющие логику. Работает офлайн. Есть и Android-приложение на {size} КБ.",
+      "description": "Бесплатное судоку в браузере: без рекламы, без аккаунта, без слежки. Пять уровней, заметки, отмена и подсказки, объясняющие логику. Работает офлайн. Есть и Android-приложение на {size} КБ.",
       "h1": "Bare Sudoku: бесплатное судоку онлайн, без рекламы, без регистрации",
       "intro": "Bare Sudoku: бесплатная игра судоку, которая работает в браузере. Без рекламы, без аккаунта, без слежки и без установки: открой страницу, выбери уровень и играй. У каждой головоломки ровно одно решение, и она решается только логикой, а каждая подсказка объясняет ход рассуждений. Игра работает офлайн и открыта под лицензией GPL-3.0.",
       "featuresHeading": "Что есть",
       "features": [
-        "Четыре уровня: лёгкий, средний, сложный и эксперт",
+        "Пять уровней: Легко, Средне, Сложно, Эксперт и Мастер",
         "У каждой головоломки одно решение, угадывать не нужно никогда",
         "Заметки, отмена, стирание и заполнение всех заметок одним касанием",
-        "Подсказки объясняют технику, от одиночек и пар до X-Wing, Y-Wing, Skyscraper и Unique Rectangle",
+        "Подсказки объясняют технику, от одиночек и пар до X-Wing, Y-Wing, Skyscraper и Unique Rectangle, а на уровне Мастер цепочки и сети принуждения",
         "Подсветка строки, столбца, блока и одинаковых цифр; отключаемая отметка ошибок",
         "Автосохранение, тёмная тема, клавиатура и горизонтальная раскладка",
         "После первого визита работает офлайн, магазин приложений не нужен",
@@ -2990,7 +2990,7 @@
         ],
         [
           "Приходится ли угадывать?",
-          "Нет. У каждой головоломки ровно одно решение, и она решается только логикой. Если вы застряли, подсказка покажет следующую клетку и назовёт приём, который понадобился, например одиночку, запертых кандидатов, пару или тройку, X-Wing, Y-Wing, Skyscraper или Unique Rectangle. Нажмите подсказку ещё раз, чтобы поставить цифру."
+          "Нет. У каждой головоломки ровно одно решение, и она решается только логикой. Если вы застряли, подсказка покажет следующую клетку и назовёт приём, который понадобился, например одиночку, запертых кандидатов, пару или тройку, X-Wing, Y-Wing, Skyscraper или Unique Rectangle, а на уровне Мастер цепочки, почти заблокированные множества или сети принуждения. Нажмите подсказку ещё раз, чтобы поставить цифру."
         ],
         [
           "Можно ли играть на компьютере с клавиатуры?",
@@ -3012,7 +3012,7 @@
       "languagesLabel": "Языки",
       "ogAlt": "Логотип Bare Sudoku и надпись Бесплатное судоку онлайн, без рекламы",
       "dailyTitle": "Судоку дня: новый пазл каждый день, бесплатно",
-      "dailyDescription": "Новое судоку каждый день на пяти уровнях, один пазл для всех. Решите сегодняшний пазл от лёгкого до Мастера и поделитесь временем. Без рекламы, без регистрации.",
+      "dailyDescription": "Новое судоку каждый день на пяти уровнях, один пазл для всех. Решите сегодняшний пазл от Легко до Мастера и поделитесь временем. Без рекламы, без регистрации.",
       "dailyH1": "Судоку дня",
       "dailyIntro": "Каждый день приходит один новый пазл на каждый уровень, один для всех игроков мира. Решите его, потом поделитесь временем с друзьями. Судоку дня генерируется на вашем устройстве из даты, поэтому работает оффлайн, и вчерашний пазл исчезает в полночь.",
       "solver": {
@@ -3053,7 +3053,7 @@
       },
       "print": {
         "title": "Печатное судоку: бесплатные головоломки всех уровней",
-        "description": "Печатайте бесплатное судоку: выберите уровень от лёгкого до мастера и одну-шесть головоломок на страницу с решениями отдельно. Без рекламы и регистрации.",
+        "description": "Печатайте бесплатное судоку: выберите уровень от Легко до Мастера и одну-шесть головоломок на страницу с решениями отдельно. Без рекламы и регистрации.",
         "h1": "Печатное судоку",
         "intro": "Выберите уровень и количество головоломок на странице, затем печатайте. Головоломки создаются тем же генератором, что и в игре, поэтому у каждой ровно одно решение, она не требует угадывания и показывает свой уровень и сложность. Решения печатаются на отдельной странице, вы можете их исключить, а ссылка внизу страницы воспроизводит те же головоломки с их решениями.",
         "link": "Печать судоку",
@@ -3088,15 +3088,15 @@
     },
     "uk": {
       "title": "Bare Sudoku: безкоштовне судоку онлайн, без реклами, без реєстрації",
-      "description": "Безкоштовне судоку в браузері: без реклами, без облікового запису, без стеження. Чотири рівні, нотатки, скасування та підказки, що пояснюють логіку. Працює офлайн. Є й Android-застосунок на {size} КБ.",
+      "description": "Безкоштовне судоку в браузері: без реклами, без облікового запису, без стеження. П'ять рівнів, нотатки, скасування та підказки, що пояснюють логіку. Працює офлайн. Є й Android-застосунок на {size} КБ.",
       "h1": "Bare Sudoku: безкоштовне судоку онлайн, без реклами, без реєстрації",
       "intro": "Bare Sudoku: безкоштовна гра судоку, що працює в браузері. Без реклами, без облікового запису, без стеження й без установлення: відкрий сторінку, обери рівень і грай. Кожна головоломка має рівно один розв'язок і розв'язується лише логікою, а кожна підказка пояснює хід міркувань. Гра працює офлайн і має відкритий код за ліцензією GPL-3.0.",
       "featuresHeading": "Що є",
       "features": [
-        "Чотири рівні: легкий, середній, складний і експерт",
+        "П'ять рівнів: Легко, Середньо, Складно, Експерт і Майстер",
         "Кожна головоломка має один розв'язок, вгадувати не потрібно ніколи",
         "Нотатки, скасування, стирання та заповнення всіх нотаток одним дотиком",
-        "Підказки пояснюють техніку, від одинаків і пар до X-Wing, Y-Wing, Skyscraper і Unique Rectangle",
+        "Підказки пояснюють техніку, від одинаків і пар до X-Wing, Y-Wing, Skyscraper і Unique Rectangle, а на рівні Майстер ланцюги та примусові мережі",
         "Підсвічування рядка, стовпця, блоку та однакових цифр; позначення помилок можна вимкнути",
         "Автозбереження, темна тема, клавіатура та горизонтальна розкладка",
         "Після першого візиту працює офлайн, магазин застосунків не потрібен",
@@ -3139,7 +3139,7 @@
         ],
         [
           "Чи доводиться вгадувати?",
-          "Ні. Кожна головоломка має рівно один розв'язок і розв'язується лише логікою. Якщо ви застрягли, підказка покаже наступну клітинку й назве прийом, який знадобився, наприклад одинака, замкнених кандидатів, пару чи трійку, X-Wing, Y-Wing, Skyscraper або Unique Rectangle. Торкніться підказки ще раз, щоб поставити цифру."
+          "Ні. Кожна головоломка має рівно один розв'язок і розв'язується лише логікою. Якщо ви застрягли, підказка покаже наступну клітинку й назве прийом, який знадобився, наприклад одинака, замкнених кандидатів, пару чи трійку, X-Wing, Y-Wing, Skyscraper або Unique Rectangle, а на рівні Майстер ланцюги, майже заблоковані множини чи примусові мережі. Торкніться підказки ще раз, щоб поставити цифру."
         ],
         [
           "Чи можна грати на комп'ютері з клавіатури?",
@@ -3161,7 +3161,7 @@
       "languagesLabel": "Мови",
       "ogAlt": "Логотип Bare Sudoku і напис Безкоштовне судоку онлайн, без реклами",
       "dailyTitle": "Судоку дня: нова головоломка щодня, безкоштовно",
-      "dailyDescription": "Нове судоку кожного дня на п'яти рівнях, одна для всіх. Розв'яжіть від легкої до Майстра й поділіться часом. Без реклами, без реєстрації.",
+      "dailyDescription": "Нове судоку кожного дня на п'яти рівнях, одна для всіх. Розв'яжіть від Легко до Майстер і поділіться часом. Без реклами, без реєстрації.",
       "dailyH1": "Судоку дня",
       "dailyIntro": "Щодня приходить одна нова головоломка на кожен рівень, одна для всіх гравців світу. Розв'яжіть її, потім поділіться часом із друзями. Судоку дня генерується на вашому пристрої з дати, тому працює офлайн, і вчорашня головоломка зникає опівночі.",
       "solver": {
@@ -3202,7 +3202,7 @@
       },
       "print": {
         "title": "Друковане судоку: безплатні головоломки всіх рівнів",
-        "description": "Друкуйте безплатне судоку: обирайте рівень від легкого до майстра та одну-шість головоломок на сторінку з розв'язками окремо. Без реклами й реєстрації.",
+        "description": "Друкуйте безплатне судоку: обирайте рівень від Легко до Майстер та одну-шість головоломок на сторінку з розв'язками окремо. Без реклами й реєстрації.",
         "h1": "Друковане судоку",
         "intro": "Оберіть рівень і кількість головоломок на сторінці, потім друкуйте. Головоломки генеруються тим самим генератором, що й у грі, тому кожна має рівно один розв'язок, не потребує угадування й показує свій рівень і складність. Розв'язки друкуються на окремій сторінці, їх можна пропустити, а посилання внизу сторінки відкриває ті самі головоломки з їхніми розв'язками.",
         "link": "Друкувати судоку",
@@ -3242,7 +3242,7 @@
       "intro": "Bare Sudoku е безплатна игра судоку, която работи в браузъра. Без реклами, без акаунт, без проследяване и без инсталиране: отвори страницата, избери ниво и играй. Всяка задача има точно едно решение и се решава само с логика, а всяка подсказка обяснява разсъждението си. Играта работи офлайн и е с отворен код под лиценз GPL-3.0.",
       "featuresHeading": "Какво получаваш",
       "features": [
-        "Пет нива: лесно, средно, трудно, експерт и майстор",
+        "Пет нива: Лесно, Средно, Трудно, Експерт и Майстор",
         "Всяка задача има едно решение и никога не изисква гадаене",
         "Бележки, отмяна, изтриване и попълване на всички бележки с едно докосване",
         "Подсказки, които обясняват техниката, от единични кандидати и двойки до X-Wing, Skyscraper и Unique Rectangle, и на ниво Майстор вериги и принудни мрежи",
@@ -3391,10 +3391,10 @@
       "intro": "Bare Sudoku je besplatna sudoku igra koja radi u pregledaču. Bez reklama, bez naloga, bez praćenja i bez instalacije: otvori stranicu, izaberi nivo i igraj. Svaka zagonetka ima tačno jedno rešenje i rešava se samo logikom, a svaki nagoveštaj objašnjava svoje obrazloženje. Igra radi oflajn i otvorenog je koda pod GPL-3.0 licencom.",
       "featuresHeading": "Šta dobijaš",
       "features": [
-        "Pet nivoa: jednostavna, srednja, teška, stručnjak i glavan",
+        "Pet nivoa: Lako, Srednje, Teško, Ekspert i Majstor",
         "Svaka zagonetka ima jedno rešenje i nikada ne traži pogađanje",
         "Beleške, opozivanje, brisanje i popunjavanje svih beleški jednim dodirom",
-        "Saveti koji objašnjavaju tehniku, od pojedinaca i parova do X-Wing, Skyscraper i Unique Rectangle, i na Glavnom nivou lance i prisilne mreže",
+        "Saveti koji objašnjavaju tehniku, od pojedinaca i parova do X-Wing, Skyscraper i Unique Rectangle, i na nivou Majstor lance i prisilne mreže",
         "Isticanje reda, kolone, bloka i iste cifre; označavanje grešaka koje se može isključiti",
         "Automatsko čuvanje, tamni režim, tastatura i horizontalni raspored",
         "Radi oflajn posle prve posete, bez prodavnice aplikacija",
@@ -3437,7 +3437,7 @@
         ],
         [
           "Da li ikada moram da pogađam?",
-          "Ne. Svaka zagonetka ima tačno jedno rešenje i može se rešiti samo logikom. Ako ste zapeli, savet pokazuje sledeću ćeliju i naziva tehniku koja je trebala, na primer jedan kandidat, zakljucani kandidati, par ili trojka, X-Wing, Y-Wing, Skyscraper ili Unique Rectangle, i na Glavnom nivou lanac, skoro zakljucan skup ili prisilna mreža. Ponovo dodirnite savet da postavite cifru."
+          "Ne. Svaka zagonetka ima tačno jedno rešenje i može se rešiti samo logikom. Ako ste zapeli, savet pokazuje sledeću ćeliju i naziva tehniku koja je trebala, na primer jedan kandidat, zakljucani kandidati, par ili trojka, X-Wing, Y-Wing, Skyscraper ili Unique Rectangle, i na nivou Majstor lanac, skoro zakljucan skup ili prisilna mreža. Ponovo dodirnite savet da postavite cifru."
         ],
         [
           "Da li mogu da igram na računaru tastaturom?",
@@ -3500,7 +3500,7 @@
       },
       "print": {
         "title": "Štampljiva Sudoku: Besplatne zagonetke na svakom nivou",
-        "description": "Štampaj besplatne sudoku zagonetke na nivou od Lakog do Glavnog, 1-6 po stranici, sa rešenjima na zasebnoj stranici. Bez reklama, bez registracije.",
+        "description": "Štampaj besplatne sudoku zagonetke na nivou od Lakog do Majstora, 1-6 po stranici, sa rešenjima na zasebnoj stranici. Bez reklama, bez registracije.",
         "h1": "Štampljive sudoku zagonetke",
         "intro": "Odaberi nivo i koliko zagonetki želiš na stranici, pa štampaj. Zagonetke dolaze iz istog generatora kao igra, tako da svaka ima tačno jedno rešenje, ne traži pogađanje i prikazuje svoj nivo i ocenu. Rešenja se štampaju na zasebnoj stranici, pa ih možeš izostaviti, a veza na dnu stranice vraća iste zagonetke sa njihovim rešenjima.",
         "link": "Štampaj Sudoku",
@@ -3540,10 +3540,10 @@
       "intro": "Bare Sudoku je besplatna sudoku igra koja radi u pregledniku. Bez reklama, bez računa, bez praćenja i bez instalacije: otvori stranicu, odaberi razinu i igraj. Svaka zagonetka ima točno jedno rješenje i rješava se samo logikom, a svaki savjet objašnjava svoje obrazloženje. Igra radi offline i otvorenog je koda pod GPL-3.0 licencom.",
       "featuresHeading": "Što dobivaš",
       "features": [
-        "Pet razina: lagana, srednja, teška, stručnjak i glavan",
+        "Pet razina: Lako, Srednje, Teško, Ekspert i Majstor",
         "Svaka zagonetka ima jedno rješenje i nikada ne traži pogađanje",
         "Bilješke, poništavanje, brisanje i popunjavanje svih bilješki jednim dodirom",
-        "Savjeti koji objašnjavaju tehniku, od pojedinaca i parova do X-Wing, Skyscraper i Unique Rectangle, i na Glavnoj razini lance i prisilne mreže",
+        "Savjeti koji objašnjavaju tehniku, od pojedinaca i parova do X-Wing, Skyscraper i Unique Rectangle, i na razini Majstor lance i prisilne mreže",
         "Isticanje retka, stupca, bloka i iste znamenke; označavanje pogrešaka koje se može isključiti",
         "Automatsko spremanje, tamni način, tipkovnica i vodoravni raspored",
         "Radi offline nakon prvog posjeta, bez trgovine aplikacija",
@@ -3586,7 +3586,7 @@
         ],
         [
           "Moram li ikada pogađati?",
-          "Ne. Svaka zagonetka ima točno jedno rješenje i može se riješiti samo logikom. Ako ste zapeli, savjet pokazuje sljeću ćeliju i naziva tehniku koja je trebala, na primjer jedan kandidat, zaključalni kandidati, par ili trojka, X-Wing, Y-Wing, Skyscraper ili Unique Rectangle, i na Glavnoj razini lanac, gotovo zaključan skup ili prisilna mreža. Ponovno dodirnite savjet da postavite znamenku."
+          "Ne. Svaka zagonetka ima točno jedno rješenje i može se riješiti samo logikom. Ako ste zapeli, savjet pokazuje sljeću ćeliju i naziva tehniku koja je trebala, na primjer jedan kandidat, zaključalni kandidati, par ili trojka, X-Wing, Y-Wing, Skyscraper ili Unique Rectangle, i na razini Majstor lanac, gotovo zaključan skup ili prisilna mreža. Ponovno dodirnite savjet da postavite znamenku."
         ],
         [
           "Mogu li igrati na računalu tipkovnicom?",
@@ -3684,15 +3684,15 @@
     },
     "ar": {
       "title": "Bare Sudoku: سودوكو مجاني أونلاين، بلا إعلانات، بلا تسجيل",
-      "description": "سودوكو مجاني في المتصفح: بلا إعلانات، بلا حساب، بلا تتبع. أربعة مستويات، ملاحظات، تراجع وتلميحات تشرح المنطق. يعمل دون اتصال. ومتوفر أيضًا كتطبيق أندرويد بحجم {size} كيلوبايت.",
+      "description": "سودوكو مجاني في المتصفح: بلا إعلانات، بلا حساب، بلا تتبع. خمسة مستويات، ملاحظات، تراجع وتلميحات تشرح المنطق. يعمل دون اتصال. ومتوفر أيضًا كتطبيق أندرويد بحجم {size} كيلوبايت.",
       "h1": "Bare Sudoku: سودوكو مجاني أونلاين، بلا إعلانات، بلا تسجيل",
       "intro": "Bare Sudoku لعبة سودوكو مجانية تعمل في المتصفح. لا إعلانات ولا حساب ولا تتبع ولا شيء يُثبَّت: افتح الصفحة واختر مستوى والعب. لكل لغز حل واحد بالضبط ويمكن حله بالمنطق وحده، وكل تلميح يشرح سببه. تعمل اللعبة دون اتصال وهي مفتوحة المصدر برخصة GPL-3.0.",
       "featuresHeading": "ماذا تحصل عليه",
       "features": [
-        "أربعة مستويات: سهل ومتوسط وصعب وخبير",
+        "خمسة مستويات: سهل ومتوسط وصعب وخبير والأستاذ",
         "لكل لغز حل واحد ولا يحتاج إلى التخمين أبدًا",
         "ملاحظات وتراجع ومسح وتعبئة كل الملاحظات بلمسة واحدة",
-        "تلميحات تشرح التقنية، من المرشح الوحيد والأزواج إلى X-Wing وY-Wing وSkyscraper وUnique Rectangle",
+        "تلميحات تشرح التقنية، من المرشح الوحيد والأزواج إلى X-Wing وY-Wing وSkyscraper وUnique Rectangle، وفي مستوى الأستاذ السلاسل وForcing Nets",
         "إبراز الصف والعمود والمربع والرقم نفسه؛ تعليم الأخطاء قابل للإيقاف",
         "حفظ تلقائي ووضع داكن ودعم لوحة المفاتيح وتخطيط أفقي",
         "يعمل دون اتصال بعد الزيارة الأولى، دون متجر تطبيقات",
@@ -3735,7 +3735,7 @@
         ],
         [
           "هل أحتاج إلى التخمين أحيانًا؟",
-          "لا. لكل لغز حل واحد بالضبط ويمكن حله بالمنطق وحده. إذا توقفت، يُظهر التلميح الخلية التالية ويسمّي التقنية التي احتاج إليها، مثل مفرد، أو مرشحين محصورين، أو زوج أو ثلاثي، أو X-Wing أو Y-Wing أو Skyscraper أو Unique Rectangle. المس التلميح مرة أخرى لوضع الرقم."
+          "لا. لكل لغز حل واحد بالضبط ويمكن حله بالمنطق وحده. إذا توقفت، يُظهر التلميح الخلية التالية ويسمّي التقنية التي احتاج إليها، مثل مفرد، أو مرشحين محصورين، أو زوج أو ثلاثي، أو X-Wing أو Y-Wing أو Skyscraper أو Unique Rectangle، وفي مستوى الأستاذ السلاسل أو المجموعات شبه المقفلة أو Forcing Nets. المس التلميح مرة أخرى لوضع الرقم."
         ],
         [
           "هل يمكنني اللعب على الحاسوب بلوحة المفاتيح؟",
@@ -3798,7 +3798,7 @@
       },
       "print": {
         "title": "سودوكو قابل للطباعة: ألغاز مجانية للطباعة في كل مستوى",
-        "description": "اطبع ألغاز سودوكو مجانية: اختر مستوى من السهل إلى الخبير وواحد إلى ستة ألغاز في الصفحة، مع الحلول على صفحة منفصلة. بلا إعلانات، بلا تسجيل.",
+        "description": "اطبع ألغاز سودوكو مجانية: اختر مستوى من السهل إلى الأستاذ وواحد إلى ستة ألغاز في الصفحة، مع الحلول على صفحة منفصلة. بلا إعلانات، بلا تسجيل.",
         "h1": "ألغاز سودوكو قابلة للطباعة",
         "intro": "اختر مستوى وعدد الألغاز التي تريدها على الصفحة، ثم اطبع. تأتي الألغاز من نفس مولد اللعبة، لذا لكل منها حل واحد بالضبط، ولا تحتاج إلى التخمين وتعرض مستواك والتقييم. تطبع الحلول على صفحة منفصلة، لذا يمكنك تركها، والرابط أسفل الورقة يعيد نفس الألغاز مع حلولها.",
         "link": "اطبع سودوكو",
@@ -3833,15 +3833,15 @@
     },
     "fa": {
       "title": "Bare Sudoku: سودوکوی رایگان آنلاین، بدون تبلیغ، بدون ثبت‌نام",
-      "description": "سودوکوی رایگان در مرورگر: بدون تبلیغ، بدون حساب، بدون ردیابی. چهار سطح، یادداشت، بازگشت و راهنمایی‌هایی که منطق را توضیح می‌دهند. آفلاین کار می‌کند. برنامهٔ اندروید {size} کیلوبایتی هم دارد.",
+      "description": "سودوکوی رایگان در مرورگر: بدون تبلیغ، بدون حساب، بدون ردیابی. پنج سطح، یادداشت، بازگشت و راهنمایی‌هایی که منطق را توضیح می‌دهند. آفلاین کار می‌کند. برنامهٔ اندروید {size} کیلوبایتی هم دارد.",
       "h1": "Bare Sudoku: سودوکوی رایگان آنلاین، بدون تبلیغ، بدون ثبت‌نام",
       "intro": "Bare Sudoku یک بازی سودوکوی رایگان است که در مرورگر اجرا می‌شود. بدون تبلیغ، بدون حساب، بدون ردیابی و بدون نصب: صفحه را باز کن، سطح را انتخاب کن و بازی کن. هر جدول دقیقاً یک جواب دارد و فقط با منطق حل می‌شود و هر راهنمایی دلیلش را توضیح می‌دهد. بازی آفلاین کار می‌کند و متن‌باز با مجوز GPL-3.0 است.",
       "featuresHeading": "چه چیزی دارید",
       "features": [
-        "چهار سطح: آسان، متوسط، سخت و حرفه‌ای",
+        "پنج سطح: آسان، متوسط، سخت، حرفه‌ای و استاد",
         "هر جدول یک جواب دارد و هرگز به حدس نیاز نیست",
         "یادداشت، بازگشت، پاک کردن و پر کردن همهٔ یادداشت‌ها با یک لمس",
-        "راهنمایی‌هایی که تکنیک را توضیح می‌دهند، از تک‌گزینه و جفت تا X-Wing، Y-Wing، Skyscraper و Unique Rectangle",
+        "راهنمایی‌هایی که تکنیک را توضیح می‌دهند، از تک‌گزینه و جفت تا X-Wing، Y-Wing، Skyscraper و Unique Rectangle، و در سطح استاد زنجیره‌ها و Forcing Nets",
         "برجسته‌سازی سطر، ستون، جعبه و رقم یکسان؛ علامت‌گذاری خطا که می‌توان خاموشش کرد",
         "ذخیرهٔ خودکار، حالت تاریک، صفحه‌کلید و چیدمان افقی",
         "پس از اولین بازدید آفلاین کار می‌کند، بدون نیاز به فروشگاه برنامه",
@@ -3884,7 +3884,7 @@
         ],
         [
           "آیا گاهی باید حدس زد؟",
-          "نه. هر جدول دقیقاً یک جواب دارد و فقط با منطق حل می‌شود. اگر گیر کردید، راهنما خانهٔ بعدی را نشان می‌دهد و نام تکنیکی را که لازم داشت می‌گوید، مثلاً تک‌گزینه، نامزدهای قفل‌شده، جفت یا سه‌تایی، X-Wing، Y-Wing، Skyscraper یا Unique Rectangle. برای گذاشتن رقم، دوباره راهنما را لمس کنید."
+          "نه. هر جدول دقیقاً یک جواب دارد و فقط با منطق حل می‌شود. اگر گیر کردید، راهنما خانهٔ بعدی را نشان می‌دهد و نام تکنیکی را که لازم داشت می‌گوید، مثلاً تک‌گزینه، نامزدهای قفل‌شده، جفت یا سه‌تایی، X-Wing، Y-Wing، Skyscraper یا Unique Rectangle، و در سطح استاد زنجیره‌ها، مجموعه‌های تقریباً قفل‌شده یا Forcing Nets. برای گذاشتن رقم، دوباره راهنما را لمس کنید."
         ],
         [
           "می‌توانم روی رایانه با صفحه‌کلید بازی کنم؟",
@@ -3982,15 +3982,15 @@
     },
     "he": {
       "title": "Bare Sudoku: סודוקו חינם אונליין, בלי פרסומות, בלי הרשמה",
-      "description": "סודוקו חינם בדפדפן: בלי פרסומות, בלי חשבון, בלי מעקב. ארבע רמות, הערות, ביטול ורמזים שמסבירים את ההיגיון. עובד גם בלי אינטרנט. קיים גם כאפליקציית אנדרואיד של {size} KB.",
+      "description": "סודוקו חינם בדפדפן: בלי פרסומות, בלי חשבון, בלי מעקב. חמש רמות, הערות, ביטול ורמזים שמסבירים את ההיגיון. עובד גם בלי אינטרנט. קיים גם כאפליקציית אנדרואיד של {size} KB.",
       "h1": "Bare Sudoku: סודוקו חינם אונליין, בלי פרסומות, בלי הרשמה",
       "intro": "Bare Sudoku הוא משחק סודוקו חינמי שרץ בדפדפן. בלי פרסומות, בלי חשבון, בלי מעקב ובלי התקנה: פותחים את הדף, בוחרים רמה ומשחקים. לכל חידה יש פתרון אחד בדיוק והיא נפתרת בהיגיון בלבד, וכל רמז מסביר את הנימוק שלו. המשחק עובד בלי אינטרנט והוא בקוד פתוח תחת רישיון GPL-3.0.",
       "featuresHeading": "מה מקבלים",
       "features": [
-        "ארבע רמות: קל, בינוני, קשה ומומחה",
+        "חמש רמות: קל, בינוני, קשה, מומחה ומורה",
         "לכל חידה פתרון אחד ואף פעם לא צריך לנחש",
         "הערות, ביטול, מחיקה ומילוי כל ההערות בנגיעה אחת",
-        "רמזים שמסבירים את הטכניקה, מיחידים וזוגות ועד X-Wing, Y-Wing, Skyscraper ו-Unique Rectangle",
+        "רמזים שמסבירים את הטכניקה, מיחידים וזוגות ועד X-Wing, Y-Wing, Skyscraper ו-Unique Rectangle, וברמת מורה שרשראות ו-Forcing Nets",
         "הדגשת שורה, עמודה, תיבה ואותה ספרה; סימון טעויות שאפשר לכבות",
         "שמירה אוטומטית, מצב כהה, תמיכה במקלדת ופריסה לרוחב",
         "עובד בלי אינטרנט אחרי הביקור הראשון, בלי חנות אפליקציות",
@@ -4033,7 +4033,7 @@
         ],
         [
           "האם צריך לנחש לפעמים?",
-          "לא. לכל חידה יש פתרון אחד בדיוק, והיא נפתרת בהיגיון בלבד. אם נתקעתם, רמז מציג את התא הבא ומציין את הטכניקה שהייתה נחוצה, למשל יחיד, מועמדים נעולים, זוג או שלשה, X-Wing, Y-Wing, Skyscraper או Unique Rectangle. הקישו שוב על הרמז כדי להציב את הספרה."
+          "לא. לכל חידה יש פתרון אחד בדיוק, והיא נפתרת בהיגיון בלבד. אם נתקעתם, רמז מציג את התא הבא ומציין את הטכניקה שהייתה נחוצה, למשל יחיד, מועמדים נעולים, זוג או שלשה, X-Wing, Y-Wing, Skyscraper או Unique Rectangle, וברמת מורה שרשראות, קבוצות כמעט נעולות או Forcing Nets. הקישו שוב על הרמז כדי להציב את הספרה."
         ],
         [
           "אפשר לשחק במחשב עם המקלדת?",
@@ -4131,15 +4131,15 @@
     },
     "hi": {
       "title": "Bare Sudoku: मुफ़्त ऑनलाइन सुडोकू, बिना विज्ञापन, बिना साइन-अप",
-      "description": "ब्राउज़र में मुफ़्त सुडोकू: कोई विज्ञापन नहीं, कोई खाता नहीं, कोई ट्रैकिंग नहीं। चार स्तर, नोट्स, अनडू और तर्क समझाने वाले संकेत। ऑफ़लाइन चलता है। {size} KB का Android ऐप भी।",
+      "description": "ब्राउज़र में मुफ़्त सुडोकू: कोई विज्ञापन नहीं, कोई खाता नहीं, कोई ट्रैकिंग नहीं। पाँच स्तर, नोट्स, अनडू और तर्क समझाने वाले संकेत। ऑफ़लाइन चलता है। {size} KB का Android ऐप भी।",
       "h1": "Bare Sudoku: मुफ़्त ऑनलाइन सुडोकू, बिना विज्ञापन, बिना साइन-अप",
       "intro": "Bare Sudoku एक मुफ़्त सुडोकू गेम है जो आपके ब्राउज़र में चलता है। न विज्ञापन, न खाता, न ट्रैकिंग और न कुछ इंस्टॉल करना: पेज खोलें, स्तर चुनें और खेलें। हर पहेली का ठीक एक हल है और वह सिर्फ़ तर्क से हल होती है, और हर संकेत अपना कारण बताता है। गेम ऑफ़लाइन चलता है और GPL-3.0 लाइसेंस के तहत ओपन सोर्स है।",
       "featuresHeading": "क्या मिलता है",
       "features": [
-        "चार स्तर: आसान, मध्यम, कठिन और विशेषज्ञ",
+        "पाँच स्तर: आसान, मध्यम, कठिन, विशेषज्ञ और महारत",
         "हर पहेली का एक ही हल है और कभी अनुमान की ज़रूरत नहीं",
         "नोट्स, अनडू, मिटाना और एक टैप में सभी नोट्स भरना",
-        "तकनीक समझाने वाले संकेत, सिंगल और जोड़ों से लेकर X-Wing, Y-Wing, Skyscraper और Unique Rectangle तक",
+        "तकनीक समझाने वाले संकेत, सिंगल और जोड़ों से लेकर X-Wing, Y-Wing, Skyscraper और Unique Rectangle तक, और महारत स्तर पर चेन और Forcing Nets",
         "पंक्ति, स्तंभ, बॉक्स और समान अंक की हाइलाइट; गलती का निशान जिसे बंद किया जा सकता है",
         "स्वतः सेव, डार्क मोड, कीबोर्ड समर्थन और लैंडस्केप लेआउट",
         "पहली बार खोलने के बाद ऑफ़लाइन चलता है, किसी ऐप स्टोर की ज़रूरत नहीं",
@@ -4182,7 +4182,7 @@
         ],
         [
           "क्या कभी अनुमान लगाना पड़ता है?",
-          "नहीं। हर पहेली का ठीक एक हल है और वह सिर्फ़ तर्क से हल होती है। अटक जाएँ तो इशारा अगला सेल दिखाता है और बताता है कि किस तकनीक की ज़रूरत पड़ी, जैसे सिंगल, लॉक्ड कैंडिडेट्स, जोड़ा या तिकड़ी, X-Wing, Y-Wing, Skyscraper या Unique Rectangle। अंक रखने के लिए इशारे को फिर छुएँ।"
+          "नहीं। हर पहेली का ठीक एक हल है और वह सिर्फ़ तर्क से हल होती है। अटक जाएँ तो इशारा अगला सेल दिखाता है और बताता है कि किस तकनीक की ज़रूरत पड़ी, जैसे सिंगल, लॉक्ड कैंडिडेट्स, जोड़ा या तिकड़ी, X-Wing, Y-Wing, Skyscraper या Unique Rectangle, और महारत स्तर पर चेन, ऑलमोस्ट लॉक्ड सेट या Forcing Nets। अंक रखने के लिए इशारे को फिर छुएँ।"
         ],
         [
           "क्या कंप्यूटर पर कीबोर्ड से खेल सकते हैं?",
@@ -4280,15 +4280,15 @@
     },
     "bn": {
       "title": "Bare Sudoku: বিনামূল্যে অনলাইন সুডোকু, বিজ্ঞাপন ছাড়া, সাইন-আপ ছাড়া",
-      "description": "ব্রাউজারে বিনামূল্যে সুডোকু: বিজ্ঞাপন নেই, অ্যাকাউন্ট নেই, ট্র্যাকিং নেই। চারটি স্তর, নোট, আনডু এবং যুক্তি ব্যাখ্যা করা ইঙ্গিত। অফলাইনে চলে। {size} KB-এর Android অ্যাপও আছে।",
+      "description": "ব্রাউজারে বিনামূল্যে সুডোকু: বিজ্ঞাপন নেই, অ্যাকাউন্ট নেই, ট্র্যাকিং নেই। পাঁচটি স্তর, নোট, আনডু এবং যুক্তি ব্যাখ্যা করা ইঙ্গিত। অফলাইনে চলে। {size} KB-এর Android অ্যাপও আছে।",
       "h1": "Bare Sudoku: বিনামূল্যে অনলাইন সুডোকু, বিজ্ঞাপন ছাড়া, সাইন-আপ ছাড়া",
       "intro": "Bare Sudoku একটি বিনামূল্যের সুডোকু গেম যা আপনার ব্রাউজারে চলে। বিজ্ঞাপন নেই, অ্যাকাউন্ট নেই, ট্র্যাকিং নেই, ইনস্টল করার কিছু নেই: পেজটি খুলুন, স্তর বেছে নিন আর খেলুন। প্রতিটি ধাঁধার ঠিক একটি সমাধান আছে এবং শুধু যুক্তি দিয়েই সমাধান করা যায়, আর প্রতিটি ইঙ্গিত তার কারণ ব্যাখ্যা করে। গেমটি অফলাইনে চলে এবং GPL-3.0 লাইসেন্সে ওপেন সোর্স।",
       "featuresHeading": "যা পাবেন",
       "features": [
-        "চারটি স্তর: সহজ, মাঝারি, কঠিন ও বিশেষজ্ঞ",
+        "পাঁচটি স্তর: সহজ, মাঝারি, কঠিন, বিশেষজ্ঞ ও দক্ষ",
         "প্রতিটি ধাঁধার একটিই সমাধান, অনুমানের দরকার হয় না কখনও",
         "নোট, আনডু, মোছা এবং এক ট্যাপে সব নোট পূরণ",
-        "কৌশল ব্যাখ্যা করা ইঙ্গিত, সিঙ্গেল আর জোড়া থেকে X-Wing, Y-Wing, Skyscraper ও Unique Rectangle পর্যন্ত",
+        "কৌশল ব্যাখ্যা করা ইঙ্গিত, সিঙ্গেল আর জোড়া থেকে X-Wing, Y-Wing, Skyscraper ও Unique Rectangle পর্যন্ত, আর দক্ষ স্তরে চেইন ও Forcing Nets",
         "সারি, কলাম, বাক্স ও একই সংখ্যার হাইলাইট; ভুলের চিহ্ন বন্ধ করা যায়",
         "স্বয়ংক্রিয় সেভ, ডার্ক মোড, কীবোর্ড সমর্থন ও ল্যান্ডস্কেপ লেআউট",
         "প্রথমবার খোলার পর অফলাইনে চলে, অ্যাপ স্টোর লাগে না",
@@ -4331,7 +4331,7 @@
         ],
         [
           "কখনো কি অনুমান করতে হয়?",
-          "না। প্রতিটি ধাঁধার ঠিক একটি সমাধান আছে এবং শুধু যুক্তিতেই মেলে। আটকে গেলে ইঙ্গিত পরের ঘর দেখায় ও যে কৌশল লেগেছে তার নাম বলে, যেমন সিঙ্গল, লকড ক্যান্ডিডেট, জোড়া বা ত্রয়ী, X-Wing, Y-Wing, Skyscraper বা Unique Rectangle। অঙ্ক বসাতে ইঙ্গিতে আবার ছুঁন।"
+          "না। প্রতিটি ধাঁধার ঠিক একটি সমাধান আছে এবং শুধু যুক্তিতেই মেলে। আটকে গেলে ইঙ্গিত পরের ঘর দেখায় ও যে কৌশল লেগেছে তার নাম বলে, যেমন সিঙ্গল, লকড ক্যান্ডিডেট, জোড়া বা ত্রয়ী, X-Wing, Y-Wing, Skyscraper বা Unique Rectangle, আর দক্ষ স্তরে চেইন, প্রায়-আবদ্ধ সেট বা Forcing Nets। অঙ্ক বসাতে ইঙ্গিতে আবার ছুঁন।"
         ],
         [
           "কম্পিউটারে কিবোর্ড দিয়ে খেলা যায়?",
@@ -4429,15 +4429,15 @@
     },
     "id": {
       "title": "Bare Sudoku: Sudoku online gratis, tanpa iklan, tanpa daftar",
-      "description": "Sudoku gratis di browser: tanpa iklan, tanpa akun, tanpa pelacakan. Empat level, catatan, urungkan, dan petunjuk yang menjelaskan logikanya. Bisa offline. Ada juga aplikasi Android {size} KB.",
+      "description": "Sudoku gratis di browser: tanpa iklan, tanpa akun, tanpa pelacakan. Lima level, catatan, urungkan, dan petunjuk yang menjelaskan logikanya. Bisa offline. Ada juga aplikasi Android {size} KB.",
       "h1": "Bare Sudoku: sudoku online gratis, tanpa iklan, tanpa daftar",
       "intro": "Bare Sudoku adalah gim sudoku gratis yang berjalan di browser. Tanpa iklan, tanpa akun, tanpa pelacakan, dan tanpa instalasi: buka halamannya, pilih level, dan mainkan. Setiap teka-teki punya tepat satu solusi dan bisa dipecahkan hanya dengan logika, dan setiap petunjuk menjelaskan alasannya. Gim ini bisa dimainkan offline dan bersumber terbuka di bawah lisensi GPL-3.0.",
       "featuresHeading": "Yang kamu dapat",
       "features": [
-        "Empat level: Mudah, Sedang, Sulit, dan Ahli",
+        "Lima level: Mudah, Sedang, Sulit, Ahli, dan Ahli Besar",
         "Setiap teka-teki punya satu solusi dan tak pernah perlu menebak",
         "Catatan, urungkan, hapus, dan isi semua catatan dengan sekali ketuk",
-        "Petunjuk yang menjelaskan tekniknya, dari single dan pasangan hingga X-Wing, Y-Wing, Skyscraper, dan Unique Rectangle",
+        "Petunjuk yang menjelaskan tekniknya, dari single dan pasangan hingga X-Wing, Y-Wing, Skyscraper, dan Unique Rectangle, dan di level Ahli Besar chain dan forcing net",
         "Sorotan baris, kolom, kotak, dan angka yang sama; penanda kesalahan bisa dimatikan",
         "Simpan otomatis, mode gelap, dukungan keyboard, dan tata letak lanskap",
         "Bisa offline setelah kunjungan pertama, tanpa toko aplikasi",
@@ -4480,7 +4480,7 @@
         ],
         [
           "Apakah pernah harus menebak?",
-          "Tidak. Setiap teka-teki punya tepat satu solusi dan bisa dipecahkan dengan logika saja. Jika buntu, petunjuk menunjukkan sel berikutnya dan menyebutkan teknik yang dibutuhkan, misalnya single, kandidat terkunci, pasangan atau triple, X-Wing, Y-Wing, Skyscraper, atau Unique Rectangle. Ketuk petunjuk lagi untuk menempatkan angka."
+          "Tidak. Setiap teka-teki punya tepat satu solusi dan bisa dipecahkan dengan logika saja. Jika buntu, petunjuk menunjukkan sel berikutnya dan menyebutkan teknik yang dibutuhkan, misalnya single, kandidat terkunci, pasangan atau triple, X-Wing, Y-Wing, Skyscraper, atau Unique Rectangle, dan di level Ahli Besar chain, almost locked set, atau forcing net. Ketuk petunjuk lagi untuk menempatkan angka."
         ],
         [
           "Bisakah bermain di komputer dengan keyboard?",
@@ -4543,7 +4543,7 @@
       },
       "print": {
         "title": "Sudoku yang Dapat Dicetak: Teka-Teki Gratis",
-        "description": "Cetak teka-teki sudoku gratis: pilih tingkat Mudah hingga Ahli, satu hingga enam per halaman, solusi di halaman terpisah. Tanpa iklan, tanpa daftar.",
+        "description": "Cetak teka-teki sudoku gratis: pilih tingkat Mudah hingga Ahli Besar, satu hingga enam per halaman, solusi di halaman terpisah. Tanpa iklan, tanpa daftar.",
         "h1": "Teka-teki sudoku yang dapat dicetak",
         "intro": "Pilih tingkat dan berapa banyak teka-teki yang ingin Anda cetak, lalu cetak. Teka-teki berasal dari pembuat yang sama dengan permainan, jadi masing-masing memiliki tepat satu solusi, tidak perlu menebak, dan menunjukkan tingkat dan nilainya. Solusi dicetak di halaman terpisah, sehingga Anda dapat menghilangkannya, dan tautan di bagian bawah halaman membawa kembali teka-teki yang sama dengan solusinya.",
         "link": "Cetak Sudoku",
@@ -4578,15 +4578,15 @@
     },
     "ms": {
       "title": "Bare Sudoku: Sudoku dalam talian percuma, tanpa iklan, tanpa daftar",
-      "description": "Sudoku percuma dalam pelayar: tiada iklan, tiada akaun, tiada penjejakan. Empat tahap, nota, buat asal dan petunjuk yang menerangkan logik. Berfungsi luar talian. Ada juga aplikasi Android {size} KB.",
+      "description": "Sudoku percuma dalam pelayar: tiada iklan, tiada akaun, tiada penjejakan. Lima tahap, nota, buat asal dan petunjuk yang menerangkan logik. Berfungsi luar talian. Ada juga aplikasi Android {size} KB.",
       "h1": "Bare Sudoku: sudoku dalam talian percuma, tanpa iklan, tanpa daftar",
       "intro": "Bare Sudoku ialah permainan sudoku percuma yang berjalan dalam pelayar. Tiada iklan, tiada akaun, tiada penjejakan dan tiada pemasangan: buka halaman, pilih tahap dan main. Setiap teka-teki mempunyai tepat satu penyelesaian dan boleh diselesaikan dengan logik sahaja, dan setiap petunjuk menerangkan sebabnya. Permainan ini berfungsi luar talian dan bersumber terbuka di bawah lesen GPL-3.0.",
       "featuresHeading": "Apa yang anda dapat",
       "features": [
-        "Empat tahap: Mudah, Sederhana, Sukar dan Pakar",
+        "Lima tahap: Mudah, Sederhana, Sukar, Pakar dan Guru",
         "Setiap teka-teki ada satu penyelesaian dan tidak pernah perlu meneka",
         "Nota, buat asal, padam dan isi semua nota dengan satu ketikan",
-        "Petunjuk yang menerangkan teknik, daripada single dan pasangan hingga X-Wing, Y-Wing, Skyscraper dan Unique Rectangle",
+        "Petunjuk yang menerangkan teknik, daripada single dan pasangan hingga X-Wing, Y-Wing, Skyscraper dan Unique Rectangle, dan pada tahap Guru chain serta forcing net",
         "Sorotan baris, lajur, kotak dan digit yang sama; penanda kesilapan boleh dimatikan",
         "Simpan automatik, mod gelap, sokongan papan kekunci dan susun atur landskap",
         "Berfungsi luar talian selepas lawatan pertama, tanpa gedung aplikasi",
@@ -4629,7 +4629,7 @@
         ],
         [
           "Adakah saya perlu meneka?",
-          "Tidak. Setiap teka-teki mempunyai tepat satu penyelesaian dan boleh diselesaikan dengan logik sahaja. Jika buntu, petunjuk menunjukkan sel seterusnya dan menamakan teknik yang diperlukannya, contohnya single, calon terkunci, pasangan atau tiga, X-Wing, Y-Wing, Skyscraper atau Unique Rectangle. Ketik petunjuk sekali lagi untuk meletakkan digit."
+          "Tidak. Setiap teka-teki mempunyai tepat satu penyelesaian dan boleh diselesaikan dengan logik sahaja. Jika buntu, petunjuk menunjukkan sel seterusnya dan menamakan teknik yang diperlukannya, contohnya single, calon terkunci, pasangan atau tiga, X-Wing, Y-Wing, Skyscraper atau Unique Rectangle, dan pada tahap Guru chain, almost locked set atau forcing net. Ketik petunjuk sekali lagi untuk meletakkan digit."
         ],
         [
           "Bolehkah bermain di komputer dengan papan kekunci?",
@@ -4727,15 +4727,15 @@
     },
     "vi": {
       "title": "Bare Sudoku: Sudoku online miễn phí, không quảng cáo, không đăng ký",
-      "description": "Sudoku miễn phí trên trình duyệt: không quảng cáo, không tài khoản, không theo dõi. Bốn cấp độ, ghi chú, hoàn tác và gợi ý giải thích logic. Chơi được offline. Có cả ứng dụng Android {size} KB.",
+      "description": "Sudoku miễn phí trên trình duyệt: không quảng cáo, không tài khoản, không theo dõi. Năm cấp độ, ghi chú, hoàn tác và gợi ý giải thích logic. Chơi được offline. Có cả ứng dụng Android {size} KB.",
       "h1": "Bare Sudoku: sudoku online miễn phí, không quảng cáo, không đăng ký",
       "intro": "Bare Sudoku là trò chơi sudoku miễn phí chạy ngay trên trình duyệt. Không quảng cáo, không tài khoản, không theo dõi và không cần cài đặt: mở trang, chọn cấp độ và chơi. Mỗi câu đố có đúng một lời giải và giải được chỉ bằng suy luận, và mỗi gợi ý đều giải thích lý do. Trò chơi hoạt động offline và là mã nguồn mở theo giấy phép GPL-3.0.",
       "featuresHeading": "Bạn nhận được gì",
       "features": [
-        "Bốn cấp độ: Dễ, Vừa, Khó và Chuyên gia",
+        "Năm cấp độ: Dễ, Trung bình, Khó, Chuyên gia và Đại sư",
         "Mỗi câu đố có một lời giải duy nhất và không bao giờ cần đoán",
         "Ghi chú, hoàn tác, xóa và điền tất cả ghi chú chỉ bằng một chạm",
-        "Gợi ý giải thích kỹ thuật, từ single và cặp đến X-Wing, Y-Wing, Skyscraper và Unique Rectangle",
+        "Gợi ý giải thích kỹ thuật, từ single và cặp đến X-Wing, Y-Wing, Skyscraper và Unique Rectangle, và ở cấp Đại sư là chain và forcing net",
         "Tô sáng hàng, cột, ô vuông và cùng chữ số; đánh dấu lỗi có thể tắt",
         "Tự động lưu, chế độ tối, hỗ trợ bàn phím và bố cục ngang",
         "Hoạt động offline sau lần truy cập đầu tiên, không cần cửa hàng ứng dụng",
@@ -4778,7 +4778,7 @@
         ],
         [
           "Có bao giờ phải đoán không?",
-          "Không. Mỗi câu đố có đúng một lời giải và có thể giải chỉ bằng logic. Nếu bí, gợi ý sẽ chỉ ô tiếp theo và nêu tên kỹ thuật cần dùng, ví dụ single, ứng viên bị khóa, cặp hoặc bộ ba, X-Wing, Y-Wing, Skyscraper hoặc Unique Rectangle. Chạm gợi ý lần nữa để đặt chữ số."
+          "Không. Mỗi câu đố có đúng một lời giải và có thể giải chỉ bằng logic. Nếu bí, gợi ý sẽ chỉ ô tiếp theo và nêu tên kỹ thuật cần dùng, ví dụ single, ứng viên bị khóa, cặp hoặc bộ ba, X-Wing, Y-Wing, Skyscraper hoặc Unique Rectangle, và ở cấp Đại sư là chain, almost locked set hoặc forcing net. Chạm gợi ý lần nữa để đặt chữ số."
         ],
         [
           "Có thể chơi trên máy tính bằng bàn phím không?",
@@ -4876,15 +4876,15 @@
     },
     "th": {
       "title": "Bare Sudoku: ซูโดกุออนไลน์ฟรี ไม่มีโฆษณา ไม่ต้องสมัคร",
-      "description": "ซูโดกุฟรีในเบราว์เซอร์: ไม่มีโฆษณา ไม่มีบัญชี ไม่มีการติดตาม สี่ระดับ โน้ต เลิกทำ และคำใบ้ที่อธิบายตรรกะ เล่นออฟไลน์ได้ มีแอป Android ขนาด {size} KB ด้วย",
+      "description": "ซูโดกุฟรีในเบราว์เซอร์: ไม่มีโฆษณา ไม่มีบัญชี ไม่มีการติดตาม ห้าระดับ โน้ต เลิกทำ และคำใบ้ที่อธิบายตรรกะ เล่นออฟไลน์ได้ มีแอป Android ขนาด {size} KB ด้วย",
       "h1": "Bare Sudoku: ซูโดกุออนไลน์ฟรี ไม่มีโฆษณา ไม่ต้องสมัคร",
       "intro": "Bare Sudoku คือเกมซูโดกุฟรีที่เล่นได้ในเบราว์เซอร์ ไม่มีโฆษณา ไม่มีบัญชี ไม่มีการติดตาม และไม่ต้องติดตั้งอะไร: เปิดหน้า เลือกระดับ แล้วเล่นได้เลย ทุกโจทย์มีคำตอบเดียวและแก้ได้ด้วยตรรกะล้วน ๆ และคำใบ้ทุกข้ออธิบายเหตุผล เกมเล่นออฟไลน์ได้และเป็นโอเพนซอร์สภายใต้สัญญาอนุญาต GPL-3.0",
       "featuresHeading": "สิ่งที่คุณได้",
       "features": [
-        "สี่ระดับ: ง่าย ปานกลาง ยาก และผู้เชี่ยวชาญ",
+        "ห้าระดับ: ง่าย ปานกลาง ยาก ผู้เชี่ยวชาญ และอาจารย์",
         "ทุกโจทย์มีคำตอบเดียวและไม่ต้องเดาเลย",
         "โน้ต เลิกทำ ลบ และเติมโน้ตทั้งหมดด้วยการแตะครั้งเดียว",
-        "คำใบ้ที่อธิบายเทคนิค ตั้งแต่ซิงเกิลและคู่ไปจนถึง X-Wing, Y-Wing, Skyscraper และ Unique Rectangle",
+        "คำใบ้ที่อธิบายเทคนิค ตั้งแต่ซิงเกิลและคู่ไปจนถึง X-Wing, Y-Wing, Skyscraper และ Unique Rectangle และในระดับอาจารย์ยังมี chain กับ forcing net",
         "ไฮไลต์แถว คอลัมน์ กล่อง และตัวเลขเดียวกัน; เครื่องหมายผิดพลาดปิดได้",
         "บันทึกอัตโนมัติ โหมดมืด รองรับคีย์บอร์ด และเลย์เอาต์แนวนอน",
         "เล่นออฟไลน์ได้หลังเปิดครั้งแรก ไม่ต้องใช้แอปสโตร์",
@@ -4927,7 +4927,7 @@
         ],
         [
           "ต้องเดาบ้างไหม?",
-          "ไม่ต้อง ทุกปริศนามีคำตอบเดียวและแก้ได้ด้วยตรรกะล้วน ๆ ถ้าติด คำใบ้จะชี้ช่องถัดไปและบอกชื่อเทคนิคที่ต้องใช้ เช่น ซิงเกิล ตัวเลือกที่ถูกล็อก คู่หรือสาม X-Wing, Y-Wing, Skyscraper หรือ Unique Rectangle แตะคำใบ้อีกครั้งเพื่อใส่ตัวเลข"
+          "ไม่ต้อง ทุกปริศนามีคำตอบเดียวและแก้ได้ด้วยตรรกะล้วน ๆ ถ้าติด คำใบ้จะชี้ช่องถัดไปและบอกชื่อเทคนิคที่ต้องใช้ เช่น ซิงเกิล ตัวเลือกที่ถูกล็อก คู่หรือสาม X-Wing, Y-Wing, Skyscraper หรือ Unique Rectangle และในระดับอาจารย์คือ chain, almost locked set หรือ forcing net แตะคำใบ้อีกครั้งเพื่อใส่ตัวเลข"
         ],
         [
           "เล่นบนคอมพิวเตอร์ด้วยคีย์บอร์ดได้ไหม?",
@@ -5025,15 +5025,15 @@
     },
     "ja": {
       "title": "Bare Sudoku: 無料ナンプレ オンライン、広告なし、登録不要",
-      "description": "ブラウザで遊べる無料ナンプレ。広告なし、アカウント不要、トラッキングなし。4段階の難易度、メモ、元に戻す、理由を説明するヒント。オフラインでも遊べます。{size} KBのAndroidアプリもあります。",
+      "description": "ブラウザで遊べる無料ナンプレ。広告なし、アカウント不要、トラッキングなし。5段階の難易度、メモ、元に戻す、理由を説明するヒント。オフラインでも遊べます。{size} KBのAndroidアプリもあります。",
       "h1": "Bare Sudoku: 無料ナンプレ オンライン、広告なし、登録不要",
       "intro": "Bare Sudokuはブラウザで動く無料のナンプレ（数独）ゲームです。広告なし、アカウント不要、トラッキングなし、インストール不要。ページを開いて難易度を選ぶだけで遊べます。すべての問題は解が一つだけで、論理だけで解けます。ヒントは毎回その理由を説明します。オフラインでも動き、GPL-3.0ライセンスのオープンソースです。",
       "featuresHeading": "できること",
       "features": [
-        "4段階の難易度: かんたん、ふつう、むずかしい、エキスパート",
+        "5段階の難易度: 簡単、普通、難しい、上級、達人",
         "すべての問題は解が一つだけで、当て推量は不要",
         "メモ、元に戻す、消す、全メモを一度に入力",
-        "テクニックを説明するヒント: シングルやペアからX-Wing、Y-Wing、Skyscraper、Unique Rectangleまで",
+        "テクニックを説明するヒント: シングルやペアからX-Wing、Y-Wing、Skyscraper、Unique Rectangleまで、達人レベルではチェーンとフォーシングネットも",
         "行・列・ブロック・同じ数字のハイライト、オフにできる誤りの表示",
         "自動保存、ダークモード、キーボード操作、横向きレイアウト",
         "初回アクセス後はオフラインでも動作、アプリストア不要",
@@ -5076,7 +5076,7 @@
         ],
         [
           "当てずっぽうが必要になることはありますか？",
-          "ありません。どの問題も解はただ一つで、論理だけで解けます。行き詰まったらヒントが次のマスを示し、必要だった手法の名前を教えます。たとえばシングル、ロックされた候補、ペアやトリプル、X-Wing、Y-Wing、Skyscraper、Unique Rectangleなどです。もう一度ヒントをタップすると数字が入ります。"
+          "ありません。どの問題も解はただ一つで、論理だけで解けます。行き詰まったらヒントが次のマスを示し、必要だった手法の名前を教えます。たとえばシングル、ロックされた候補、ペアやトリプル、X-Wing、Y-Wing、Skyscraper、Unique Rectangleのほか、達人レベルではチェーン、Almost Locked Set、フォーシングネットなどです。もう一度ヒントをタップすると数字が入ります。"
         ],
         [
           "パソコンでキーボード操作はできますか？",
@@ -5174,15 +5174,15 @@
     },
     "ko": {
       "title": "Bare Sudoku: 무료 온라인 스도쿠, 광고 없음, 가입 없음",
-      "description": "브라우저에서 즐기는 무료 스도쿠: 광고 없음, 계정 없음, 추적 없음. 네 가지 난이도, 메모, 실행 취소, 논리를 설명하는 힌트. 오프라인에서도 작동. {size} KB Android 앱도 있습니다.",
+      "description": "브라우저에서 즐기는 무료 스도쿠: 광고 없음, 계정 없음, 추적 없음. 다섯 가지 난이도, 메모, 실행 취소, 논리를 설명하는 힌트. 오프라인에서도 작동. {size} KB Android 앱도 있습니다.",
       "h1": "Bare Sudoku: 무료 온라인 스도쿠, 광고 없음, 가입 없음",
       "intro": "Bare Sudoku는 브라우저에서 실행되는 무료 스도쿠 게임입니다. 광고도, 계정도, 추적도, 설치도 없습니다. 페이지를 열고 난이도를 고른 뒤 바로 플레이하세요. 모든 퍼즐은 정답이 하나뿐이고 논리만으로 풀 수 있으며, 모든 힌트는 그 이유를 설명합니다. 오프라인에서도 작동하고 GPL-3.0 라이선스의 오픈 소스입니다.",
       "featuresHeading": "제공 기능",
       "features": [
-        "네 가지 난이도: 쉬움, 보통, 어려움, 전문가",
+        "다섯 가지 난이도: 쉬움, 보통, 어려움, 전문가, 달인",
         "모든 퍼즐은 정답이 하나뿐이며 추측이 필요 없음",
         "메모, 실행 취소, 지우기, 한 번의 탭으로 모든 메모 채우기",
-        "기법을 설명하는 힌트: 싱글과 페어부터 X-Wing, Y-Wing, Skyscraper, Unique Rectangle까지",
+        "기법을 설명하는 힌트: 싱글과 페어부터 X-Wing, Y-Wing, Skyscraper, Unique Rectangle까지, 달인 난이도에서는 체인과 포싱 넷까지",
         "행, 열, 박스, 같은 숫자 강조; 끌 수 있는 오류 표시",
         "자동 저장, 다크 모드, 키보드 지원, 가로 레이아웃",
         "첫 방문 후 오프라인 작동, 앱 스토어 불필요",
@@ -5225,7 +5225,7 @@
         ],
         [
           "찍어야 할 때가 있나요?",
-          "없습니다. 모든 퍼즐은 정답이 하나뿐이며 논리만으로 풀 수 있습니다. 막히면 힌트가 다음 칸을 보여 주고 필요했던 기법의 이름을 알려 줍니다. 예를 들면 싱글, 잠긴 후보, 페어나 트리플, X-Wing, Y-Wing, Skyscraper, Unique Rectangle 등입니다. 힌트를 한 번 더 누르면 숫자가 입력됩니다."
+          "없습니다. 모든 퍼즐은 정답이 하나뿐이며 논리만으로 풀 수 있습니다. 막히면 힌트가 다음 칸을 보여 주고 필요했던 기법의 이름을 알려 줍니다. 예를 들면 싱글, 잠긴 후보, 페어나 트리플, X-Wing, Y-Wing, Skyscraper, Unique Rectangle, 그리고 달인 난이도에서는 체인, Almost Locked Set, 포싱 넷 등입니다. 힌트를 한 번 더 누르면 숫자가 입력됩니다."
         ],
         [
           "컴퓨터에서 키보드로 할 수 있나요?",
@@ -5323,15 +5323,15 @@
     },
     "zh-Hans": {
       "title": "Bare Sudoku：免费在线数独，无广告，无需注册",
-      "description": "在浏览器里玩免费数独：没有广告、没有账号、没有跟踪。四个难度、笔记、撤销，以及会解释逻辑的提示。可离线游玩。另有 {size} KB 的 Android 应用。",
+      "description": "在浏览器里玩免费数独：没有广告、没有账号、没有跟踪。五个难度、笔记、撤销，以及会解释逻辑的提示。可离线游玩。另有 {size} KB 的 Android 应用。",
       "h1": "Bare Sudoku：免费在线数独，无广告，无需注册",
       "intro": "Bare Sudoku 是一款在浏览器中运行的免费数独游戏。没有广告、没有账号、没有跟踪，也无需安装：打开页面，选择难度，开始游戏。每道题都只有一个解，仅靠逻辑即可完成，每条提示都会说明理由。游戏可离线运行，并以 GPL-3.0 许可证开源。",
       "featuresHeading": "功能一览",
       "features": [
-        "四个难度：简单、中等、困难、专家",
+        "五个难度：简单、中等、困难、专家、大师",
         "每道题只有一个解，永远不需要猜",
         "笔记、撤销、擦除，一键填入全部笔记",
-        "解释技巧的提示：从唯一候选数和数对到 X-Wing、Y-Wing、Skyscraper 和 Unique Rectangle",
+        "解释技巧的提示：从唯一候选数和数对到 X-Wing、Y-Wing、Skyscraper 和 Unique Rectangle，大师难度还包括链和强制网",
         "行、列、宫及相同数字高亮；可关闭的错误标记",
         "自动保存、深色模式、键盘操作、横屏布局",
         "首次访问后可离线使用，无需应用商店",
@@ -5374,7 +5374,7 @@
         ],
         [
           "需要猜吗？",
-          "不需要。每道题都只有一个解，仅靠逻辑就能解出。卡住时，提示会指出下一个格子并说明所需的技巧，例如唯一数、区块摒除、数对或三链数、X-Wing、Y-Wing、Skyscraper 或 Unique Rectangle。再点一次提示即可填入数字。"
+          "不需要。每道题都只有一个解，仅靠逻辑就能解出。卡住时，提示会指出下一个格子并说明所需的技巧，例如唯一数、区块摒除、数对或三链数、X-Wing、Y-Wing、Skyscraper 或 Unique Rectangle，大师难度还有链、几乎锁定集或强制网。再点一次提示即可填入数字。"
         ],
         [
           "能在电脑上用键盘玩吗？",
@@ -5472,15 +5472,15 @@
     },
     "zh-Hant": {
       "title": "Bare Sudoku：免費線上數獨，無廣告，免註冊",
-      "description": "在瀏覽器玩免費數獨：沒有廣告、沒有帳號、沒有追蹤。四種難度、筆記、復原，以及會解釋邏輯的提示。可離線遊玩。另有 {size} KB 的 Android 應用程式。",
+      "description": "在瀏覽器玩免費數獨：沒有廣告、沒有帳號、沒有追蹤。五種難度、筆記、復原，以及會解釋邏輯的提示。可離線遊玩。另有 {size} KB 的 Android 應用程式。",
       "h1": "Bare Sudoku：免費線上數獨，無廣告，免註冊",
       "intro": "Bare Sudoku 是一款在瀏覽器中執行的免費數獨遊戲。沒有廣告、沒有帳號、沒有追蹤，也不必安裝：打開頁面，選擇難度，開始遊戲。每道題都只有一個解，僅靠邏輯即可完成，每則提示都會說明理由。遊戲可離線執行，並以 GPL-3.0 授權開源。",
       "featuresHeading": "功能一覽",
       "features": [
-        "四種難度：簡單、中等、困難、專家",
+        "五種難度：簡單、中等、困難、專家、大師",
         "每道題只有一個解，永遠不需要猜",
         "筆記、復原、清除，一鍵填入全部筆記",
-        "解釋技巧的提示：從唯一候選數和數對到 X-Wing、Y-Wing、Skyscraper 和 Unique Rectangle",
+        "解釋技巧的提示：從唯一候選數和數對到 X-Wing、Y-Wing、Skyscraper 和 Unique Rectangle，大師難度還包括鏈和強制網",
         "列、欄、宮及相同數字醒目提示；可關閉的錯誤標記",
         "自動儲存、深色模式、鍵盤操作、橫向版面",
         "首次造訪後可離線使用，不需要應用程式商店",
@@ -5523,7 +5523,7 @@
         ],
         [
           "需要用猜的嗎？",
-          "不需要。每道題都只有一個解，只靠邏輯就能解出。卡住時，提示會指出下一個格子並說明所需的技巧，例如唯一數、區塊摒除、數對或三鏈數、X-Wing、Y-Wing、Skyscraper 或 Unique Rectangle。再點一次提示即可填入數字。"
+          "不需要。每道題都只有一個解，只靠邏輯就能解出。卡住時，提示會指出下一個格子並說明所需的技巧，例如唯一數、區塊摒除、數對或三鏈數、X-Wing、Y-Wing、Skyscraper 或 Unique Rectangle，大師難度還有鏈、幾乎鎖定集或強制網。再點一次提示即可填入數字。"
         ],
         [
           "能在電腦上用鍵盤玩嗎？",
@@ -5621,15 +5621,15 @@
     },
     "ur": {
       "title": "Bare Sudoku: مفت آن لائن سوڈوکو، بغیر اشتہار، بغیر رجسٹریشن",
-      "description": "براؤزر میں مفت سوڈوکو: نہ اشتہار، نہ اکاؤنٹ، نہ ٹریکنگ۔ چار درجے، نوٹس، واپس اور منطق سمجھانے والے اشارے۔ آف لائن چلتا ہے۔ {size} KB کی اینڈرائیڈ ایپ بھی۔",
+      "description": "براؤزر میں مفت سوڈوکو: نہ اشتہار، نہ اکاؤنٹ، نہ ٹریکنگ۔ پانچ درجے، نوٹس، واپس اور منطق سمجھانے والے اشارے۔ آف لائن چلتا ہے۔ {size} KB کی اینڈرائیڈ ایپ بھی۔",
       "h1": "Bare Sudoku: مفت آن لائن سوڈوکو، بغیر اشتہار، بغیر رجسٹریشن",
       "intro": "Bare Sudoku ایک مفت سوڈوکو کھیل ہے جو آپ کے براؤزر میں چلتا ہے۔ نہ اشتہار، نہ اکاؤنٹ، نہ ٹریکنگ اور نہ کچھ انسٹال کرنا: صفحہ کھولیں، درجہ چنیں اور کھیلیں۔ ہر پہیلی کا بالکل ایک حل ہے اور وہ صرف منطق سے حل ہوتی ہے، اور ہر اشارہ اپنی وجہ بتاتا ہے۔ کھیل آف لائن چلتا ہے اور GPL-3.0 لائسنس کے تحت اوپن سورس ہے۔",
       "featuresHeading": "کیا ملتا ہے",
       "features": [
-        "چار درجے: آسان، درمیانہ، مشکل اور ماہر",
+        "پانچ درجے: آسان، درمیانہ، مشکل، ماہر اور استاد",
         "ہر پہیلی کا ایک ہی حل ہے اور کبھی اندازہ نہیں لگانا پڑتا",
         "نوٹس، واپس، مٹانا اور ایک ٹچ میں سارے نوٹس بھرنا",
-        "تکنیک سمجھانے والے اشارے، سنگل اور جوڑوں سے لے کر X-Wing، Y-Wing، Skyscraper اور Unique Rectangle تک",
+        "تکنیک سمجھانے والے اشارے، سنگل اور جوڑوں سے لے کر X-Wing، Y-Wing، Skyscraper اور Unique Rectangle تک، اور استاد درجے میں زنجیریں اور Forcing Nets",
         "خودکار محفوظ، ڈارک موڈ، کی بورڈ اور افقی ترتیب",
         "پہلی بار کھولنے کے بعد آف لائن چلتا ہے، ایپ اسٹور کی ضرورت نہیں"
       ],
@@ -5670,7 +5670,7 @@
         ],
         [
           "کیا کبھی اندازہ لگانا پڑتا ہے؟",
-          "نہیں۔ ہر پزل کا بالکل ایک حل ہے اور وہ صرف منطق سے حل ہوتا ہے۔ اگر پھنس جائیں تو اشارہ اگلا خانہ دکھاتا ہے اور اس تکنیک کا نام بتاتا ہے جو درکار تھی، مثلاً سنگل، مقفل امیدوار، جوڑا یا تین، X-Wing، Y-Wing، Skyscraper یا Unique Rectangle۔ ہندسہ رکھنے کے لیے اشارہ دوبارہ چھوئیں۔"
+          "نہیں۔ ہر پزل کا بالکل ایک حل ہے اور وہ صرف منطق سے حل ہوتا ہے۔ اگر پھنس جائیں تو اشارہ اگلا خانہ دکھاتا ہے اور اس تکنیک کا نام بتاتا ہے جو درکار تھی، مثلاً سنگل، مقفل امیدوار، جوڑا یا تین، X-Wing، Y-Wing، Skyscraper یا Unique Rectangle، اور استاد درجے میں زنجیریں، تقریباً مقفل سیٹ یا Forcing Nets۔ ہندسہ رکھنے کے لیے اشارہ دوبارہ چھوئیں۔"
         ],
         [
           "کیا کمپیوٹر پر کی بورڈ سے کھیل سکتے ہیں؟",
@@ -5768,15 +5768,15 @@
     },
     "ta": {
       "title": "Bare Sudoku: இலவச ஆன்லைன் சுடோகு, விளம்பரம் இல்லை, பதிவு தேவையில்லை",
-      "description": "உலாவியில் இலவச சுடோகு: விளம்பரம் இல்லை, கணக்கு இல்லை, கண்காணிப்பு இல்லை. நான்கு நிலைகள், குறிப்புகள், செயல்தவிர் மற்றும் தர்க்கத்தை விளக்கும் துப்புகள். ஆஃப்லைனில் இயங்கும். {size} KB Android செயலியும் உண்டு.",
+      "description": "உலாவியில் இலவச சுடோகு: விளம்பரம் இல்லை, கணக்கு இல்லை, கண்காணிப்பு இல்லை. ஐந்து நிலைகள், குறிப்புகள், செயல்தவிர் மற்றும் தர்க்கத்தை விளக்கும் துப்புகள். ஆஃப்லைனில் இயங்கும். {size} KB Android செயலியும் உண்டு.",
       "h1": "Bare Sudoku: இலவச ஆன்லைன் சுடோகு, விளம்பரம் இல்லை, பதிவு தேவையில்லை",
       "intro": "Bare Sudoku என்பது உங்கள் உலாவியில் இயங்கும் இலவச சுடோகு விளையாட்டு. விளம்பரம் இல்லை, கணக்கு இல்லை, கண்காணிப்பு இல்லை, நிறுவ எதுவும் இல்லை: பக்கத்தைத் திறந்து, நிலையைத் தேர்ந்தெடுத்து, விளையாடுங்கள். ஒவ்வொரு புதிருக்கும் ஒரே ஒரு தீர்வு உண்டு, தர்க்கத்தால் மட்டுமே தீர்க்கலாம்; ஒவ்வொரு துப்பும் அதன் காரணத்தை விளக்குகிறது. விளையாட்டு ஆஃப்லைனில் இயங்கும், GPL-3.0 உரிமத்தில் திறந்த மூலம்.",
       "featuresHeading": "என்ன கிடைக்கும்",
       "features": [
-        "நான்கு நிலைகள்: எளிது, நடுத்தரம், கடினம், நிபுணர்",
+        "ஐந்து நிலைகள்: எளிது, நடுத்தரம், கடினம், நிபுணர், வல்லுனர்",
         "ஒவ்வொரு புதிருக்கும் ஒரே தீர்வு, யூகிக்கத் தேவையில்லை",
         "குறிப்புகள், செயல்தவிர், அழித்தல், ஒரே தட்டலில் எல்லாக் குறிப்புகளையும் நிரப்புதல்",
-        "நுட்பத்தை விளக்கும் துப்புகள், சிங்கிள், ஜோடிகள் முதல் X-Wing, Y-Wing, Skyscraper, Unique Rectangle வரை",
+        "நுட்பத்தை விளக்கும் துப்புகள், சிங்கிள், ஜோடிகள் முதல் X-Wing, Y-Wing, Skyscraper, Unique Rectangle வரை, வல்லுனர் நிலையில் சங்கிலிகள் மற்றும் Forcing Nets",
         "தானியங்கி சேமிப்பு, இருண்ட பயன்முறை, விசைப்பலகை, கிடைமட்ட அமைப்பு",
         "முதல் வருகைக்குப் பிறகு ஆஃப்லைனில் இயங்கும், ஆப் ஸ்டோர் தேவையில்லை"
       ],
@@ -5817,7 +5817,7 @@
         ],
         [
           "எப்போதாவது யூகிக்க வேண்டுமா?",
-          "இல்லை. ஒவ்வொரு புதிருக்கும் சரியாக ஒரே ஒரு தீர்வு உண்டு, தர்க்கத்தால் மட்டுமே தீர்க்கலாம். சிக்கினால் குறிப்பு அடுத்த கட்டத்தைக் காட்டி, தேவைப்பட்ட நுட்பத்தின் பெயரைச் சொல்லும், உதாரணமாக single, பூட்டப்பட்ட வேட்பாளர்கள், இணை அல்லது மும்மை, X-Wing, Y-Wing, Skyscraper அல்லது Unique Rectangle. இலக்கத்தை வைக்க குறிப்பை மீண்டும் தொடுங்கள்."
+          "இல்லை. ஒவ்வொரு புதிருக்கும் சரியாக ஒரே ஒரு தீர்வு உண்டு, தர்க்கத்தால் மட்டுமே தீர்க்கலாம். சிக்கினால் குறிப்பு அடுத்த கட்டத்தைக் காட்டி, தேவைப்பட்ட நுட்பத்தின் பெயரைச் சொல்லும், உதாரணமாக single, பூட்டப்பட்ட வேட்பாளர்கள், இணை அல்லது மும்மை, X-Wing, Y-Wing, Skyscraper அல்லது Unique Rectangle, வல்லுனர் நிலையில் சங்கிலிகள், கிட்டத்தட்ட பூட்டப்பட்ட தொகுப்புகள் அல்லது Forcing Nets. இலக்கத்தை வைக்க குறிப்பை மீண்டும் தொடுங்கள்."
         ],
         [
           "கணினியில் விசைப்பலகையால் விளையாடலாமா?",
@@ -5915,15 +5915,15 @@
     },
     "te": {
       "title": "Bare Sudoku: ఉచిత ఆన్‌లైన్ సుడోకు, ప్రకటనలు లేవు, నమోదు అవసరం లేదు",
-      "description": "బ్రౌజర్‌లో ఉచిత సుడోకు: ప్రకటనలు లేవు, ఖాతా లేదు, ట్రాకింగ్ లేదు. నాలుగు స్థాయిలు, నోట్స్, వెనక్కి మరియు తర్కాన్ని వివరించే సూచనలు. ఆఫ్‌లైన్‌లో పనిచేస్తుంది. {size} KB Android యాప్ కూడా ఉంది.",
+      "description": "బ్రౌజర్‌లో ఉచిత సుడోకు: ప్రకటనలు లేవు, ఖాతా లేదు, ట్రాకింగ్ లేదు. ఐదు స్థాయిలు, నోట్స్, వెనక్కి మరియు తర్కాన్ని వివరించే సూచనలు. ఆఫ్‌లైన్‌లో పనిచేస్తుంది. {size} KB Android యాప్ కూడా ఉంది.",
       "h1": "Bare Sudoku: ఉచిత ఆన్‌లైన్ సుడోకు, ప్రకటనలు లేవు, నమోదు అవసరం లేదు",
       "intro": "Bare Sudoku మీ బ్రౌజర్‌లో నడిచే ఉచిత సుడోకు ఆట. ప్రకటనలు లేవు, ఖాతా లేదు, ట్రాకింగ్ లేదు, ఇన్‌స్టాల్ చేయాల్సింది ఏమీ లేదు: పేజీ తెరిచి, స్థాయి ఎంచుకుని, ఆడండి. ప్రతి పజిల్‌కు సరిగ్గా ఒకే పరిష్కారం ఉంటుంది, తర్కంతోనే పరిష్కరించవచ్చు; ప్రతి సూచన తన కారణాన్ని వివరిస్తుంది. ఆట ఆఫ్‌లైన్‌లో పనిచేస్తుంది, GPL-3.0 లైసెన్స్ కింద ఓపెన్ సోర్స్.",
       "featuresHeading": "ఏమి లభిస్తుంది",
       "features": [
-        "నాలుగు స్థాయిలు: సులభం, మధ్యస్థం, కఠినం, నిపుణుడు",
+        "ఐదు స్థాయిలు: సులభం, మధ్యస్థం, కఠినం, నిపుణుడు, ఆచార్య",
         "ప్రతి పజిల్‌కు ఒకే పరిష్కారం, ఊహించాల్సిన అవసరం లేదు",
         "నోట్స్, వెనక్కి, చెరిపివేత, ఒక్క ట్యాప్‌తో అన్ని నోట్స్ నింపడం",
-        "పద్ధతిని వివరించే సూచనలు, సింగిల్, జంటల నుండి X-Wing, Y-Wing, Skyscraper, Unique Rectangle వరకు",
+        "పద్ధతిని వివరించే సూచనలు, సింగిల్, జంటల నుండి X-Wing, Y-Wing, Skyscraper, Unique Rectangle వరకు, ఆచార్య స్థాయిలో చైన్లు, Forcing Nets",
         "ఆటో సేవ్, డార్క్ మోడ్, కీబోర్డ్, ల్యాండ్‌స్కేప్ లేఅవుట్",
         "మొదటి సందర్శన తర్వాత ఆఫ్‌లైన్‌లో పనిచేస్తుంది, యాప్ స్టోర్ అవసరం లేదు"
       ],
@@ -5964,7 +5964,7 @@
         ],
         [
           "ఎప్పుడైనా ఊహించాల్సి వస్తుందా?",
-          "లేదు. ప్రతి పజిల్‌కు సరిగ్గా ఒకే పరిష్కారం ఉంటుంది, తర్కంతోనే పరిష్కరించవచ్చు. ఇరుక్కుపోతే సూచన తదుపరి గడిని చూపి, అవసరమైన పద్ధతి పేరు చెబుతుంది, ఉదాహరణకు single, లాక్ చేసిన అభ్యర్థులు, జంట లేదా త్రయం, X-Wing, Y-Wing, Skyscraper లేదా Unique Rectangle. అంకెను ఉంచడానికి సూచనను మళ్లీ తాకండి."
+          "లేదు. ప్రతి పజిల్‌కు సరిగ్గా ఒకే పరిష్కారం ఉంటుంది, తర్కంతోనే పరిష్కరించవచ్చు. ఇరుక్కుపోతే సూచన తదుపరి గడిని చూపి, అవసరమైన పద్ధతి పేరు చెబుతుంది, ఉదాహరణకు single, లాక్ చేసిన అభ్యర్థులు, జంట లేదా త్రయం, X-Wing, Y-Wing, Skyscraper లేదా Unique Rectangle, ఆచార్య స్థాయిలో చైన్లు, దాదాపు లాక్ చేసిన సెట్లు లేదా Forcing Nets. అంకెను ఉంచడానికి సూచనను మళ్లీ తాకండి."
         ],
         [
           "కంప్యూటర్‌లో కీబోర్డ్‌తో ఆడవచ్చా?",
@@ -6062,15 +6062,15 @@
     },
     "tl": {
       "title": "Bare Sudoku: Libreng Sudoku online, walang ads, walang sign-up",
-      "description": "Libreng Sudoku sa browser: walang ads, walang account, walang tracking. Apat na antas, mga tala, ibalik, at mga pahiwatig na nagpapaliwanag ng lohika. Gumagana offline. May {size} KB Android app din.",
+      "description": "Libreng Sudoku sa browser: walang ads, walang account, walang tracking. Limang antas, mga tala, ibalik, at mga pahiwatig na nagpapaliwanag ng lohika. Gumagana offline. May {size} KB Android app din.",
       "h1": "Bare Sudoku: libreng Sudoku online, walang ads, walang sign-up",
       "intro": "Ang Bare Sudoku ay isang libreng larong Sudoku na tumatakbo sa iyong browser. Walang ads, walang account, walang tracking, at walang kailangang i-install: buksan ang pahina, pumili ng antas, at maglaro. Bawat puzzle ay may eksaktong isang solusyon at nalulutas sa lohika lamang, at bawat pahiwatig ay nagpapaliwanag ng dahilan nito. Gumagana ang laro offline at open source ito sa ilalim ng GPL-3.0 license.",
       "featuresHeading": "Ano ang makukuha mo",
       "features": [
-        "Apat na antas: Madali, Katamtaman, Mahirap, at Eksperto",
+        "Limang antas: Madali, Katamtaman, Mahirap, Eksperto, at Dalubhasa",
         "Bawat puzzle ay may isang solusyon at hindi kailanman nangangailangan ng hula",
         "Mga tala, ibalik, burahin, at punan ang lahat ng tala sa isang tap",
-        "Mga pahiwatig na nagpapaliwanag ng teknik, mula singles at pares hanggang X-Wing, Y-Wing, Skyscraper at Unique Rectangle",
+        "Mga pahiwatig na nagpapaliwanag ng teknik, mula singles at pares hanggang X-Wing, Y-Wing, Skyscraper at Unique Rectangle, at sa antas na Dalubhasa ay chain at forcing net",
         "Awtomatikong save, dark mode, keyboard, at landscape layout",
         "Gumagana offline pagkatapos ng unang pagbisita, walang app store na kailangan"
       ],
@@ -6111,7 +6111,7 @@
         ],
         [
           "Kailangan bang manghula minsan?",
-          "Hindi. Bawat puzzle ay may eksaktong isang sagot at nalulutas sa lohika lang. Kapag natigil ka, ipinapakita ng pahiwatig ang susunod na selda at pinapangalanan ang teknik na kinailangan nito, halimbawa single, naka-lock na kandidato, pares o tatluhan, X-Wing, Y-Wing, Skyscraper o Unique Rectangle. Pindutin muli ang pahiwatig para ilagay ang bilang."
+          "Hindi. Bawat puzzle ay may eksaktong isang sagot at nalulutas sa lohika lang. Kapag natigil ka, ipinapakita ng pahiwatig ang susunod na selda at pinapangalanan ang teknik na kinailangan nito, halimbawa single, naka-lock na kandidato, pares o tatluhan, X-Wing, Y-Wing, Skyscraper o Unique Rectangle, at sa antas na Dalubhasa ay chain, almost locked set o forcing net. Pindutin muli ang pahiwatig para ilagay ang bilang."
         ],
         [
           "Puwede bang maglaro sa computer gamit ang keyboard?",
@@ -6214,10 +6214,10 @@
       "intro": "Bare Sudoku és un joc de sudoku gratuït que funciona al teu navegador. Sense anuncis, sense compte, sense seguiment i sense instal·lar res: obre la pàgina, tria un nivell i juga. Cada trencaclosques té exactament una solució i es resol només amb lògica, i cada pista explica el seu raonament. El joc funciona sense connexió i és de codi obert amb llicència GPL-3.0.",
       "featuresHeading": "Què inclou",
       "features": [
-        "Cinc nivells: fàcil, mitjà, difícil, expert i màster",
+        "Cinc nivells: Fàcil, Mitjà, Difícil, Expert i Mestre",
         "Cada trencaclosques té una sola solució i mai cal endevinar",
         "Notes, desfer, esborrar i omplir totes les notes amb un toc",
-        "Pistes que expliquen la tècnica, de individuals i parells a X-Wing, Skyscraper i Unique Rectangle, i al nivell Màster cadenes i xarxes forçades",
+        "Pistes que expliquen la tècnica, de individuals i parells a X-Wing, Skyscraper i Unique Rectangle, i al nivell Mestre cadenes i xarxes forçades",
         "Desament automàtic, mode fosc, teclat i disposició horitzontal",
         "Funciona sense connexió després de la primera visita, sense botiga d'apps"
       ],
@@ -6258,7 +6258,7 @@
         ],
         [
           "Cal endevinar alguna vegada?",
-          "No. Cada trencaclosques té exactament una solució i es pot resoldre només amb lògica. Si vostè esta atrapada, la pista mostra la següent cel·la i anomena la tècnica que va necessitar, per exemple un individual, candidats bloquejats, un parell o un trio, X-Wing, Y-Wing, Skyscraper o Unique Rectangle, i al nivell Màster una cadena, un conjunt gairebé bloquejat o una xarxa forçada. Toqui la pista de nou per col·locar el dígit."
+          "No. Cada trencaclosques té exactament una solució i es pot resoldre només amb lògica. Si vostè esta atrapada, la pista mostra la següent cel·la i anomena la tècnica que va necessitar, per exemple un individual, candidats bloquejats, un parell o un trio, X-Wing, Y-Wing, Skyscraper o Unique Rectangle, i al nivell Mestre una cadena, un conjunt gairebé bloquejat o una xarxa forçada. Toqui la pista de nou per col·locar el dígit."
         ],
         [
           "Puc jugar a l'ordinador amb el teclat?",
@@ -6361,10 +6361,10 @@
       "intro": "Bare Sudoku je brezplačna igra sudoku, ki teče v brskalniku. Brez oglasov, brez računa, brez sledenja in brez namestitve: odpri stran, izberi težavnost in igraj. Vsaka uganka ima natanko eno rešitev in jo je mogoče rešiti zgolj z logiko, vsak namig pa razloži svojo utemeljitev. Igra deluje brez povezave in je odprtokodna pod licenco GPL-3.0.",
       "featuresHeading": "Kaj dobiš",
       "features": [
-        "Pet ravni: lahka, srednja, težka, strokovnjak in glavna",
+        "Pet ravni: Lahko, Srednje, Težko, Strokovnjak in Mojster",
         "Vsaka uganka ima eno rešitev in nikoli ne zahteva ugibanja",
         "Zapiski, razveljavi, izbriši in izpolni vse zapiske z enim dotikom",
-        "Nasveti, ki pojasnjujejo tehniko, od enojcev in parov do X-Wing, Skyscraper in Unique Rectangle, ter na Glavni ravni verige in prisiljene mreže",
+        "Nasveti, ki pojasnjujejo tehniko, od enojcev in parov do X-Wing, Skyscraper in Unique Rectangle, ter na ravni Mojster verige in prisiljene mreže",
         "Samodejno shranjevanje, temni način, tipkovnica in ležeča postavitev",
         "Po prvem obisku deluje brez povezave, trgovina z aplikacijami ni potrebna"
       ],
@@ -6405,7 +6405,7 @@
         ],
         [
           "Ali moram kdaj ugibati?",
-          "Ne. Vsaka uganka ima natanko eno rešitev in jo je mogoče rešiti samo z logiko. Če si zaglavljen, namig pokaže naslednjo celico in poimenuje tehniko, ki je bila potrebna, na primer enojec, zaklenjeni kandidati, par ali trojka, X-Wing, Y-Wing, Skyscraper ali Unique Rectangle, in na Glavni ravni verigo, skoraj zaklenjeno množico ali prisiljeno mrežo. Ponovno dotakni namig, da postaviš številko."
+          "Ne. Vsaka uganka ima natanko eno rešitev in jo je mogoče rešiti samo z logiko. Če si zaglavljen, namig pokaže naslednjo celico in poimenuje tehniko, ki je bila potrebna, na primer enojec, zaklenjeni kandidati, par ali trojka, X-Wing, Y-Wing, Skyscraper ali Unique Rectangle, in na ravni Mojster verigo, skoraj zaklenjeno množico ali prisiljeno mrežo. Ponovno dotakni namig, da postaviš številko."
         ],
         [
           "Ali lahko igram na računalniku s tipkovnico?",
@@ -6508,10 +6508,10 @@
       "intro": "Bare Sudoku yra nemokamas sudoku žaidimas, veikiantis naršyklėje. Jokių reklamų, paskyros, sekimo ir nieko nereikia diegti: atidaryk puslapį, pasirink lygį ir žaisk. Kiekvienas galvosūkis turi lygiai vieną sprendimą ir išsprendžiamas vien logika, o kiekviena užuomina paaiškina savo pagrindimą. Žaidimas veikia neprisijungus ir yra atviro kodo pagal GPL-3.0 licenciją.",
       "featuresHeading": "Ką gauni",
       "features": [
-        "Penki lygiai: lengva, vidutina, sunki, ekspertinė ir pagrindinė",
+        "Penki lygiai: Lengva, Vidutinė, Sunku, Ekspertas ir Meistras",
         "Kiekvienas galvosūkis turi vieną sprendimą ir niekada nereikia spėlioti",
         "Užrašai, atšaukimas, trynimas ir visų užrašų užpildymas vienu palietimu",
-        "Patarimai, kurie paaiškina techniką, nuo vienetų ir porų iki X-Wing, Skyscraper ir Unique Rectangle, o pagrindiniam lygiui - grandinės ir priverstiniai tinklai",
+        "Patarimai, kurie paaiškina techniką, nuo vienetų ir porų iki X-Wing, Skyscraper ir Unique Rectangle, o Meistro lygyje grandinės ir priverstiniai tinklai",
         "Automatinis išsaugojimas, tamsus režimas, klaviatūra ir gulsčias išdėstymas",
         "Po pirmo apsilankymo veikia neprisijungus, programėlių parduotuvės nereikia"
       ],
@@ -6552,7 +6552,7 @@
         ],
         [
           "Ar kada nors reikia spėlioti?",
-          "Ne. Kiekvienas galvosūkis turi tiksliai vieną sprendimą ir gali būti išspręstas tik logika. Jei užstrigos, patarimas rodo kitą ląstelę ir pavadina techniką, kuri buvo reikalinga, pavyzdžiui vienetas, užrakinti kandidatai, pora ar triada, X-Wing, Y-Wing, Skyscraper ar Unique Rectangle, o pagrindiniam lygiui - grandinė, beveik užrakinti rinkinys ar priverstiniu tinklas. Dar kartą palieskite patarimą, kad padėtumėte skaitmenį."
+          "Ne. Kiekvienas galvosūkis turi tiksliai vieną sprendimą ir gali būti išspręstas tik logika. Jei užstrigos, patarimas rodo kitą ląstelę ir pavadina techniką, kuri buvo reikalinga, pavyzdžiui vienetas, užrakinti kandidatai, pora ar triada, X-Wing, Y-Wing, Skyscraper ar Unique Rectangle, o Meistro lygyje grandinė, beveik užrakintas rinkinys ar priverstinis tinklas. Dar kartą palieskite patarimą, kad padėtumėte skaitmenį."
         ],
         [
           "Ar galiu žaisti kompiuteriu klaviatūra?",
@@ -6574,7 +6574,7 @@
       "languagesLabel": "Kalbos",
       "ogAlt": "Bare Sudoku logotipas su žodžiais Nemokamas sudoku internete, be reklamų",
       "dailyTitle": "Kasdieninis Sudoku: Naujas Galvosūkis Nemokamai, Be Reklam",
-      "dailyDescription": "Naujas sudoku penkiais lygiais, tas pats visiems. Išspęsk nuo Lengvo iki Meistro ir dalinkis laiku. Be reklam, be registracijos.",
+      "dailyDescription": "Naujas sudoku penkiais lygiais, tas pats visiems. Išspęsk nuo Lengva iki Meistras ir dalinkis laiku. Be reklam, be registracijos.",
       "dailyH1": "Kasdieninis Sudoku",
       "dailyIntro": "Kiekvieną dieną atsiranda naujas galvosūkis pagal lygį, tas pats visiems žaidėjams pasaulyje. Išspęsk jį, tada dalinkis laiku su draugais. Kasdieninis galvosūkis generuojamas tavo įrenginyje pagal datą; todėl veikia ir neprisijungus, o vakar galvosūkis išnyksta vidurnaktį.",
       "solver": {
@@ -6655,10 +6655,10 @@
       "intro": "Bare Sudoku ir bezmaksas sudoku spēle, kas darbojas pārlūkā. Bez reklāmām, bez konta, bez izsekošanas un bez instalēšanas: atver lapu, izvēlies līmeni un spēlē. Katrai mīklai ir tieši viens atrisinājums, un to var atrisināt tikai ar loģiku, un katrs mājiens paskaidro savu pamatojumu. Spēle darbojas bezsaistē un ir atvērtā pirmkoda ar GPL-3.0 licenci.",
       "featuresHeading": "Ko tu iegūsti",
       "features": [
-        "Pieci līmeņi: vienkāršs, vidējs, grūts, eksperts un galvenais",
+        "Pieci līmeņi: Viegli, Vidēji, Grūti, Eksperts un Meistars",
         "Katrai mīklai ir viens atrisinājums, un nekad nav jāmin",
         "Piezīmes, atsaukšana, dzēšana un visu piezīmju aizpildīšana ar vienu pieskārienu",
-        "Padomu, kas izskaidro paņēmienu, no atsevišķiem un pāriem līdz X-Wing, Skyscraper un Unique Rectangle, un galvenajā līmenī ķēdes un piespiedu tīkli",
+        "Padomu, kas izskaidro paņēmienu, no atsevišķiem un pāriem līdz X-Wing, Skyscraper un Unique Rectangle, un Meistara līmenī ķēdes un piespiedu tīkli",
         "Automātiska saglabāšana, tumšais režīms, tastatūra un ainavas izkārtojums",
         "Pēc pirmā apmeklējuma darbojas bezsaistē, lietotņu veikals nav vajadzīgs"
       ],
@@ -6699,7 +6699,7 @@
         ],
         [
           "Vai kādreiz jāmin?",
-          "Nē. Katra mīkla ir tieši viens risinājums un to var atrisināt tikai ar loģiku. Ja esat iesprūduši, padoms parāda nākamo šūnu un nosauc nepieciešamo paņēmienu, piemēram vienu, bloķētus kandidātus, pāri vai trīskāršu, X-Wing, Y-Wing, Skyscraper vai Unique Rectangle, un galvenajā līmenī ķēdi, gandrīz bloķētu kopu vai piespiedu tīklu. Vēlreiz pieskarieties padomam, lai ievietotu ciparu."
+          "Nē. Katra mīkla ir tieši viens risinājums un to var atrisināt tikai ar loģiku. Ja esat iesprūduši, padoms parāda nākamo šūnu un nosauc nepieciešamo paņēmienu, piemēram vienu, bloķētus kandidātus, pāri vai trīskāršu, X-Wing, Y-Wing, Skyscraper vai Unique Rectangle, un Meistara līmenī ķēdi, gandrīz bloķētu kopu vai piespiedu tīklu. Vēlreiz pieskarieties padomam, lai ievietotu ciparu."
         ],
         [
           "Vai varu spēlēt datorā ar tastatūru?",
@@ -6721,7 +6721,7 @@
       "languagesLabel": "Valodas",
       "ogAlt": "Bare Sudoku logotips ar vārdiem Bezmaksas sudoku tiešsaistē, bez reklāmām",
       "dailyTitle": "Ikdienas Sudoku: Jauna Mīkla Bezmaksas, Bez Reklāmām",
-      "dailyDescription": "Jauna sudoku katru dienu piecus līmeņus, vienāda ikvienam. Atrisini mīklu no Vienkāršs līdz Meistars un koplietojies ar laiku. Bez reklāmām, bez reģistrācijas.",
+      "dailyDescription": "Jauna sudoku katru dienu piecus līmeņus, vienāda ikvienam. Atrisini mīklu no Viegli līdz Meistars un koplietojies ar laiku. Bez reklāmām, bez reģistrācijas.",
       "dailyH1": "Ikdienas Sudoku",
       "dailyIntro": "Katru dienu parādās jauna mīkla līmenim, vienāda visiem spēlētājiem pasaulē. Atrisini to, tad koplietojies laiku ar draugiem. Ikdienas mīkla tiek ģenerēta tavā ierīcē pēc datuma; tāpēc darbojas arī bezsaistē, un vakardienas mīkla pazūd pusnaktī.",
       "solver": {
@@ -6762,7 +6762,7 @@
       },
       "print": {
         "title": "Drukājams Sudoku: Bezmaksas mīklas drukāšanai visos līmeņos",
-        "description": "Drukā bezmaksas sudoku: izvēlies līmeni no Vienkārša līdz Meistars un 1-6 mīklas uz lapas, ar risinājumiem atsevišķā lapā. Bez reklāmām, bez reģistrācijas.",
+        "description": "Drukā bezmaksas sudoku: izvēlies līmeni no Viegli līdz Meistars un 1-6 mīklas uz lapas, ar risinājumiem atsevišķā lapā. Bez reklāmām, bez reģistrācijas.",
         "h1": "Drukājamas sudoku mīklas",
         "intro": "Izvēlies līmeni un cik mīklu vēlies uz lapas, pēc tam drukā. Mīklas nāk no tā paša ģeneratora kā spēle, tāpēc katrai ir tieši viens risinājums, nav jāmin un tā rāda savu līmeni un novērtējumu. Risinājumi tiek drukāti atsevišķā lapā, tāpēc tos vari izlaist, un saite lapas apakšā atgriež tās pašas mīklas ar to risinājumiem.",
         "link": "Drukā Sudoku",
@@ -6797,15 +6797,15 @@
     },
     "ky": {
       "title": "Bare Sudoku: акысыз онлайн судоку, жарнамасыз, катталуусуз",
-      "description": "Браузерде акысыз судоку: жарнама жок, аккаунт жок, көзөмөл жок. Төрт деңгээл, белгилер, артка кайтаруу жана логиканы түшүндүргөн кеңештер. Оффлайн иштейт. {size} KB Android колдонмосу да бар.",
+      "description": "Браузерде акысыз судоку: жарнама жок, аккаунт жок, көзөмөл жок. Беш деңгээл, белгилер, артка кайтаруу жана логиканы түшүндүргөн кеңештер. Оффлайн иштейт. {size} KB Android колдонмосу да бар.",
       "h1": "Bare Sudoku: акысыз онлайн судоку, жарнамасыз, катталуусуз",
       "intro": "Bare Sudoku: браузерде иштеген акысыз судоку оюну. Жарнама жок, аккаунт жок, көзөмөл жок жана эч нерсе орнотуунун кереги жок: баракты ачып, деңгээлди тандап, ойноңуз. Ар бир табышмактын так бир чечими бар жана ал логика менен гана чечилет, ар бир кеңеш өз себебин түшүндүрөт. Оюн оффлайн иштейт жана GPL-3.0 лицензиясы менен ачык булактуу.",
       "featuresHeading": "Эмне аласыз",
       "features": [
-        "Төрт деңгээл: жеңил, орточо, кыйын жана эксперт",
+        "Беш деңгээл: жеңил, орточо, кыйын, эксперт жана мастер",
         "Ар бир табышмактын бир чечими бар, эч качан божомолдоонун кереги жок",
         "Белгилер, артка кайтаруу, өчүрүү жана бир басуу менен бардык белгилерди толтуруу",
-        "Ыкманы түшүндүргөн кеңештер, жалгыз талапкерден жана жуптардан X-Wing, Y-Wing, Skyscraper жана Unique Rectangle ыкмаларына чейин",
+        "Ыкманы түшүндүргөн кеңештер, жалгыз талапкерден жана жуптардан X-Wing, Y-Wing, Skyscraper жана Unique Rectangle ыкмаларына чейин, ал Мастер деңгээлинде чынжырлар жана Forcing Net",
         "Автоматтык сактоо, караңгы режим, клавиатура жана туурасынан жайгашуу",
         "Биринчи кирүүдөн кийин оффлайн иштейт, колдонмо дүкөнү керек эмес"
       ],
@@ -6846,7 +6846,7 @@
         ],
         [
           "Болжолдоо керекпи?",
-          "Жок. Ар бир табышмактын так бир чечими бар жана логика менен гана чечилет. Тыгылып калсаңыз, кеңеш кийинки уячаны көрсөтүп, ага керек болгон ыкманын атын айтат, мисалы, жалгыз талапкер, бекитилген талапкерлер, жуп же үчтүк, X-Wing, Y-Wing, Skyscraper же Unique Rectangle. Цифраны коюу үчүн кеңешти кайра басыңыз."
+          "Жок. Ар бир табышмактын так бир чечими бар жана логика менен гана чечилет. Тыгылып калсаңыз, кеңеш кийинки уячаны көрсөтүп, ага керек болгон ыкманын атын айтат, мисалы, жалгыз талапкер, бекитилген талапкерлер, жуп же үчтүк, X-Wing, Y-Wing, Skyscraper же Unique Rectangle, ал Мастер деңгээлинде чынжырлар, ALS-XZ же Forcing Net. Цифраны коюу үчүн кеңешти кайра басыңыз."
         ],
         [
           "Компьютерде клавиатура менен ойносо болобу?",
@@ -6868,7 +6868,7 @@
       "languagesLabel": "Тилдер",
       "ogAlt": "Bare Sudoku логотиби жана Акысыз онлайн судоку, жарнамасыз деген сөздөр",
       "dailyTitle": "Күндүк судоку: Ар күнү жаңы табышмак, акысыз жана жарнамасыз",
-      "dailyDescription": "Ар күнү беш деңгээлде жаңа судоку, ар кимге бирдей табышмак. Бүгүнкү табышмакты Жеңилдүүдөн Мастерге чейин чечип, убактыңды бөлүшүү. Жарнама жок, катталоо жок.",
+      "dailyDescription": "Ар күнү беш деңгээлде жаңа судоку, ар кимге бирдей табышмак. Бүгүнкү табышмакты Жеңилден Мастерге чейин чечип, убактыңды бөлүшүү. Жарнама жок, катталоо жок.",
       "dailyH1": "Күндүк судоку",
       "dailyIntro": "Ар күнү деңгээл сайын бир жаңы табышмак келет, дүнийөнүн ар бир ойнучусу үчүн бирдей. Чечип, анан убактыңды достоо менен бөлүшүү. Күндүк табышмак түзмөгүңүздө датадан жасалат; ошондуктан интернетсиз да иштейт жана кечээнки табышмак түнү жарымында кетет.",
       "solver": {
@@ -6944,15 +6944,15 @@
     },
     "kk": {
       "title": "Bare Sudoku: тегін онлайн судоку, жарнамасыз, тіркелусіз",
-      "description": "Браузерде тегін судоку: жарнама жоқ, аккаунт жоқ, бақылау жоқ. Төрт деңгей, белгілер, артқа қайтару және логиканы түсіндіретін кеңестер. Офлайн жұмыс істейді. {size} KB Android қолданбасы да бар.",
+      "description": "Браузерде тегін судоку: жарнама жоқ, аккаунт жоқ, бақылау жоқ. Бес деңгей, белгілер, артқа қайтару және логиканы түсіндіретін кеңестер. Офлайн жұмыс істейді. {size} KB Android қолданбасы да бар.",
       "h1": "Bare Sudoku: тегін онлайн судоку, жарнамасыз, тіркелусіз",
       "intro": "Bare Sudoku: браузерде жұмыс істейтін тегін судоку ойыны. Жарнама жоқ, аккаунт жоқ, бақылау жоқ және ештеңе орнатудың қажеті жоқ: бетті ашып, деңгейді таңдап, ойнаңыз. Әр жұмбақтың дәл бір шешімі бар және ол тек логикамен шешіледі, әр кеңес өз себебін түсіндіреді. Ойын офлайн жұмыс істейді және GPL-3.0 лицензиясымен ашық бастапқы кодты.",
       "featuresHeading": "Не аласыз",
       "features": [
-        "Төрт деңгей: оңай, орташа, қиын және сарапшы",
+        "Бес деңгей: оңай, орташа, қиын, сарапшы және ұста",
         "Әр жұмбақтың бір шешімі бар, ешқашан болжаудың қажеті жоқ",
         "Белгілер, артқа қайтару, өшіру және бір басумен барлық белгілерді толтыру",
-        "Тәсілді түсіндіретін кеңестер: жалғыздар мен жұптардан X-Wing, Y-Wing, Skyscraper және Unique Rectangle тәсілдеріне дейін",
+        "Тәсілді түсіндіретін кеңестер: жалғыздар мен жұптардан X-Wing, Y-Wing, Skyscraper және Unique Rectangle тәсілдеріне дейін, ал Ұста деңгейінде тізбектер мен Forcing Net",
         "Автоматты сақтау, қараңғы режим, пернетақта және көлденең орналасу",
         "Бірінші кіруден кейін офлайн жұмыс істейді, қолданба дүкені қажет емес"
       ],
@@ -6993,7 +6993,7 @@
         ],
         [
           "Болжау керек пе?",
-          "Жоқ. Әр жұмбақтың дәл бір шешімі бар және тек логикамен шешіледі. Тығырыққа тірелсеңіз, кеңес келесі ұяшықты көрсетіп, қажет болған тәсілдің атын айтады, мысалы жалғыз үміткер, бекітілген үміткерлер, жұп немесе үштік, X-Wing, Y-Wing, Skyscraper немесе Unique Rectangle. Цифрды қою үшін кеңесті қайта түртіңіз."
+          "Жоқ. Әр жұмбақтың дәл бір шешімі бар және тек логикамен шешіледі. Тығырыққа тірелсеңіз, кеңес келесі ұяшықты көрсетіп, қажет болған тәсілдің атын айтады, мысалы жалғыз үміткер, бекітілген үміткерлер, жұп немесе үштік, X-Wing, Y-Wing, Skyscraper немесе Unique Rectangle, ал Ұста деңгейінде тізбектер, ALS-XZ немесе Forcing Net. Цифрды қою үшін кеңесті қайта түртіңіз."
         ],
         [
           "Компьютерде пернетақтамен ойнауға бола ма?",
@@ -7015,7 +7015,7 @@
       "languagesLabel": "Тілдер",
       "ogAlt": "Bare Sudoku логотипі және Тегін онлайн судоку, жарнамасыз деген сөздер",
       "dailyTitle": "Күнделік судоку: әр күні жаңа жұмбақ, тегін және жарнамасыз",
-      "dailyDescription": "Әр күні беш деңгейде жаңа судоку, барлығына бірдей жұмбақ. Бүгінгі жұмбақты Оңайдан Ұстаға дейін шешіп, уақытыңызды бөлісіңіз. Жарнама жоқ, тіркелу жоқ.",
+      "dailyDescription": "Әр күні бес деңгейде жаңа судоку, барлығына бірдей жұмбақ. Бүгінгі жұмбақты Оңайдан Ұстаға дейін шешіп, уақытыңызды бөлісіңіз. Жарнама жоқ, тіркелу жоқ.",
       "dailyH1": "Күнделік судоку",
       "dailyIntro": "Әр күні әрбір деңгей үшін жаңа жұмбақ, әлем бойындағы әр ойыншы үшін бірдей. Шешіңіз, сосын уақытыңызды достарыңызпен бөлісіңіз. Күнделік жұмбақ сіздің құрылғысында күннен генерацияланады; сондықтан офлайнда да жұмыс істейді және өндігінің жұмбағы түске жасады.",
       "solver": {
@@ -7096,10 +7096,10 @@
       "intro": "Bare Sudoku: brauzerda ishlaydigan bepul sudoku oʻyini. Reklama yoʻq, hisob yoʻq, kuzatuv yoʻq va hech narsa oʻrnatish shart emas: sahifani oching, darajani tanlang va oʻynang. Har bir boshqotirmaning aynan bitta yechimi bor va u faqat mantiq bilan yechiladi, har bir maslahat oʻz sababini tushuntiradi. Oʻyin oflayn ishlaydi va GPL-3.0 litsenziyasi ostida ochiq manbali.",
       "featuresHeading": "Nima olasiz",
       "features": [
-        "Besh daraja: oson, o'rta, qiyin, mutaxassis va asosiy",
+        "Besh daraja: Oson, Oʻrtacha, Qiyin, Ekspert va Usta",
         "Har bir boshqotirmaning bitta yechimi bor, hech qachon taxmin qilish shart emas",
         "Belgilar, orqaga qaytarish, oʻchirish va bir bosishda barcha belgilarni toʻldirish",
-        "Usulni tushuntiradigan maslahatlar, individual va juftlikdan X-Wing, Skyscraper va Unique Rectangle gacha va Asosiy darajada zanjirlar va majburiy tarmoqlar",
+        "Usulni tushuntiradigan maslahatlar, individual va juftlikdan X-Wing, Skyscraper va Unique Rectangle gacha va Usta darajasida zanjirlar va majburiy tarmoqlar",
         "Avtomatik saqlash, qorongʻu rejim, klaviatura va yotiq joylashuv",
         "Birinchi tashrifdan keyin oflayn ishlaydi, ilova doʻkoni kerak emas"
       ],
@@ -7140,7 +7140,7 @@
         ],
         [
           "Taxmin qilish kerak bo'ladimi?",
-          "Yo'q. Har bir jumboqning aynan bitta yechimi bor va faqat mantiq yordamida hal qilinishi mumkin. Agar siz qolimsiz, maslahat keyingi katakni ko'rsatadi va kerak bo'lgan usulni nomini beradi, masalan bitta, qulflangan nomzodlar, juftlik yoki uchlika, X-Wing, Y-Wing, Skyscraper yoki Unique Rectangle, Asosiy darajada zanjir, deyarli qulflangan to'plam yoki majburiy tarmoq. Raqamni o'rniga qo'yish uchun maslahatga yana bir marta teging."
+          "Yo'q. Har bir jumboqning aynan bitta yechimi bor va faqat mantiq yordamida hal qilinishi mumkin. Agar siz qolimsiz, maslahat keyingi katakni ko'rsatadi va kerak bo'lgan usulni nomini beradi, masalan bitta, qulflangan nomzodlar, juftlik yoki uchlika, X-Wing, Y-Wing, Skyscraper yoki Unique Rectangle, Usta darajasida zanjir, deyarli qulflangan to'plam yoki majburiy tarmoq. Raqamni o'rniga qo'yish uchun maslahatga yana bir marta teging."
         ],
         [
           "Kompyuterda klaviatura bilan o'ynasa bo'ladimi?",
@@ -7238,15 +7238,15 @@
     },
     "tk": {
       "title": "Bare Sudoku: mugt onlaýn sudoku, mahabatsyz, hasaba alynmazdan",
-      "description": "Brauzerde mugt sudoku: mahabat ýok, hasap ýok, yzarlama ýok. Dört dereje, bellikler, yza gaýtarmak we logikany düşündirýän maslahatlar. Oflaýn işleýär. {size} KB Android programmasy hem bar.",
+      "description": "Brauzerde mugt sudoku: mahabat ýok, hasap ýok, yzarlama ýok. Bäş dereje, bellikler, yza gaýtarmak we logikany düşündirýän maslahatlar. Oflaýn işleýär. {size} KB Android programmasy hem bar.",
       "h1": "Bare Sudoku: mugt onlaýn sudoku, mahabatsyz, hasaba alynmazdan",
       "intro": "Bare Sudoku brauzerde işleýän mugt sudoku oýnudyr. Mahabat ýok, hasap ýok, yzarlama ýok we hiç zat gurmak gerek däl: sahypany aç, derejäni saýla we oýna. Her tapmaçanyň takyk bir çözgüdi bar we ol diňe logika bilen çözülýär, her maslahat öz sebäbini düşündirýär. Oýun oflaýn işleýär we GPL-3.0 ygtyýarnamasy bilen açyk çeşmelidir.",
       "featuresHeading": "Näme alarsyňyz",
       "features": [
-        "Dört dereje: aňsat, orta, kyn we ekspert",
+        "Bäş dereje: Aňsat, Orta, Kyn, Ekspert we Usta",
         "Her tapmaçanyň bir çözgüdi bar, hiç haçan çaklamak gerek däl",
         "Bellikler, yza gaýtarmak, pozmak we bir basyşda ähli bellikleri doldurmak",
-        "Usuly düşündirýän maslahatlar: ýekelerden we jübütlerden X-Wing, Y-Wing, Skyscraper we Unique Rectangle usullaryna çenli",
+        "Usuly düşündirýän maslahatlar: ýekelerden we jübütlerden X-Wing, Y-Wing, Skyscraper we Unique Rectangle usullaryna çenli, Usta derejesinde bolsa zynjyrlar we mejbury torlar",
         "Awtomatik ýatda saklamak, garaňky režim, klawiatura we keseligine ýerleşiş",
         "Ilkinji girişden soň oflaýn işleýär, programma dükany gerek däl"
       ],
@@ -7287,7 +7287,7 @@
         ],
         [
           "Çaklamak gerek bolýarmy?",
-          "Ýok. Her tapmaçanyň diňe bir çözgüdi bar we diňe logika bilen çözülýär. Päsgel bolsaňyz, maslahat indiki öýjügi görkezýär we gerek bolan usulyň adyny aýdýar, meselem, ýeke dalaşgär, gulplanan dalaşgärler, jübüt ýa-da üçlük, X-Wing, Y-Wing, Skyscraper ýa-da Unique Rectangle. Sany goýmak üçin maslahata ýene degiň."
+          "Ýok. Her tapmaçanyň diňe bir çözgüdi bar we diňe logika bilen çözülýär. Päsgel bolsaňyz, maslahat indiki öýjügi görkezýär we gerek bolan usulyň adyny aýdýar, meselem, ýeke dalaşgär, gulplanan dalaşgärler, jübüt ýa-da üçlük, X-Wing, Y-Wing, Skyscraper ýa-da Unique Rectangle, Usta derejesinde bolsa zynjyr, diýen ýaly gulplanan toplum ýa-da mejbury tor. Sany goýmak üçin maslahata ýene degiň."
         ],
         [
           "Kompýuterde klawiatura bilen oýnap bolýarmy?",
@@ -7309,7 +7309,7 @@
       "languagesLabel": "Diller",
       "ogAlt": "Bare Sudoku logotipi we Mugt onlaýn sudoku, mahabatsyz sözleri",
       "dailyTitle": "Gündelik Sudoku: Her Gün Täze Tapmaça, Mugt we Mahabatsyz",
-      "dailyDescription": "Her gün bäş derejede täze sudoku, hemmä üçin bir tapmaça. Bugüniň tapmaçasyny Aňsatdan Ustaha çöz we wagtyňy payla. Mahabat ýok, hasap ýok.",
+      "dailyDescription": "Her gün bäş derejede täze sudoku, hemmä üçin bir tapmaça. Bugüniň tapmaçasyny Aňsat derejesinden Usta derejesine çenli çöz we wagtyňy payla. Mahabat ýok, hasap ýok.",
       "dailyH1": "Gündelik Sudoku",
       "dailyIntro": "Her gün dereje başyna bir täze tapmaça gelýär, dünyadaky hemmä oýunçy üçin bir tapmaça. Çöz, soňra wagtyňy dostlaryn bilen payla. Gündelik tapmaça enjamyňda sene-den döredilýär; şonuň üçin internet ýok-da işleýär we şeninden öň tapmaça gije jewe gidýär.",
       "solver": {
@@ -7350,7 +7350,7 @@
       },
       "print": {
         "title": "Çap edilýän Sudoku: Her Derejede Mugt Tapmaçalar",
-        "description": "Mugt sudoku tapmaçalaryny çap et: Aňsat'dan Usta'çä derejesini saýla, sayfada bir bilen alty tapmaça; çözgütler ayrça sayfada basylýar. Mahabatsyz, hasapsyz.",
+        "description": "Mugt sudoku tapmaçalaryny çap et: Aňsat derejesinden Usta derejesine çenli bir derejäni saýla, sayfada bir bilen alty tapmaça; çözgütler ayrça sayfada basylýar. Mahabatsyz, hasapsyz.",
         "h1": "Çap edilýän sudoku tapmaçalary",
         "intro": "Bir dereje we sahyfada näçe tapmaça isleýändigiňi saýla, soňra çap et. Tapmaçalar oýun bilen birmeňzeş tuzuwçydan gelýär; her biri takyk bir çözgüde owaş, tahmin gerek däl, derejesi we derejesini görkez. Çözgütler ayrça sayfaya çap edilýär, isleseň daşarda galdyryryş; sayfanyň aşagyndaky baglanyşyk şol tapmaçalary çözgütleri bilen geri getirýär.",
         "link": "Sudoku çap et",
@@ -7385,15 +7385,15 @@
     },
     "tt": {
       "title": "Bare Sudoku: бушлай онлайн судоку, рекламасыз, теркәлүсез",
-      "description": "Браузерда бушлай судоку: реклама юк, аккаунт юк, күзәтү юк. Дүрт дәрәҗә, билгеләр, кире кайтару һәм логиканы аңлаткан киңәшләр. Офлайн эшли. {size} KB Android кушымтасы да бар.",
+      "description": "Браузерда бушлай судоку: реклама юк, аккаунт юк, күзәтү юк. Биш дәрәҗә, билгеләр, кире кайтару һәм логиканы аңлаткан киңәшләр. Офлайн эшли. {size} KB Android кушымтасы да бар.",
       "h1": "Bare Sudoku: бушлай онлайн судоку, рекламасыз, теркәлүсез",
       "intro": "Bare Sudoku: браузерда эшләүче бушлай судоку уены. Реклама юк, аккаунт юк, күзәтү юк һәм бернәрсә дә урнаштырырга кирәкми: битне ачыгыз, дәрәҗәне сайлагыз һәм уйнагыз. Һәр табышмакның нәкъ бер чишелеше бар һәм ул логика белән генә чишелә, һәр киңәш үз сәбәбен аңлата. Уен офлайн эшли һәм GPL-3.0 лицензиясе белән ачык чыганаклы.",
       "featuresHeading": "Нәрсә аласыз",
       "features": [
-        "Дүрт дәрәҗә: җиңел, уртача, авыр һәм эксперт",
+        "Биш дәрәҗә: җиңел, уртача, авыр, эксперт һәм мастар",
         "Һәр табышмакның бер чишелеше бар, беркайчан да фаразларга кирәкми",
         "Билгеләр, кире кайтару, бетерү һәм бер басу белән барлык билгеләрне тутыру",
-        "Ысулны аңлаткан киңәшләр: бердәнберләр һәм парлардан X-Wing, Y-Wing, Skyscraper һәм Unique Rectangle ысулларына кадәр",
+        "Ысулны аңлаткан киңәшләр: бердәнберләр һәм парлардан X-Wing, Y-Wing, Skyscraper һәм Unique Rectangle ысулларына кадәр, ә Мастар дәрәҗәсендә чылбырлар һәм Forcing Net",
         "Автоматик саклау, караңгы режим, клавиатура һәм аркылы урнашу",
         "Беренче керүдән соң офлайн эшли, кушымта кибете кирәкми"
       ],
@@ -7434,7 +7434,7 @@
         ],
         [
           "Фаразларга кирәкме?",
-          "Юк. Һәр табышмакның нәкъ бер чишелеше бар һәм ул логика белән генә чишелә. Тукталып калсагыз, киңәш киләсе күзәнәкне күрсәтә һәм кирәк булган алымның исемен әйтә, мәсәлән, бердәнбер кандидат, бикләнгән кандидатлар, пар яки өчлек, X-Wing, Y-Wing, Skyscraper яки Unique Rectangle. Санны кую өчен киңәшкә кабат басыгыз."
+          "Юк. Һәр табышмакның нәкъ бер чишелеше бар һәм ул логика белән генә чишелә. Тукталып калсагыз, киңәш киләсе күзәнәкне күрсәтә һәм кирәк булган алымның исемен әйтә, мәсәлән, бердәнбер кандидат, бикләнгән кандидатлар, пар яки өчлек, X-Wing, Y-Wing, Skyscraper яки Unique Rectangle, ә Мастар дәрәҗәсендә чылбырлар, ALS-XZ яки Forcing Net. Санны кую өчен киңәшкә кабат басыгыз."
         ],
         [
           "Компьютерда клавиатура белән уйнап буламы?",
@@ -7532,15 +7532,15 @@
     },
     "ba": {
       "title": "Bare Sudoku: бушлай онлайн судоку, рекламаһыҙ, теркәлеүһеҙ",
-      "description": "Браузерҙа бушлай судоку: реклама юҡ, аккаунт юҡ, күҙәтеү юҡ. Дүрт кимәл, билдәләр, кире ҡайтарыу һәм логиканы аңлатҡан кәңәштәр. Офлайн эшләй. {size} KB Android ҡушымтаһы ла бар.",
+      "description": "Браузерҙа бушлай судоку: реклама юҡ, аккаунт юҡ, күҙәтеү юҡ. Биш кимәл, билдәләр, кире ҡайтарыу һәм логиканы аңлатҡан кәңәштәр. Офлайн эшләй. {size} KB Android ҡушымтаһы ла бар.",
       "h1": "Bare Sudoku: бушлай онлайн судоку, рекламаһыҙ, теркәлеүһеҙ",
       "intro": "Bare Sudoku: браузерҙа эшләгән бушлай судоку уйыны. Реклама юҡ, аккаунт юҡ, күҙәтеү юҡ һәм бер нәмә лә ҡуйырға кәрәкмәй: битте асығыҙ, кимәлде һайлағыҙ һәм уйнағыҙ. Һәр йомаҡтың теүәл бер сиселеше бар һәм ул логика менән генә сиселә, һәр кәңәш үҙ сәбәбен аңлата. Уйын офлайн эшләй һәм GPL-3.0 лицензияһы менән асыҡ сығанаҡлы.",
       "featuresHeading": "Нимә алаһығыҙ",
       "features": [
-        "Дүрт кимәл: еңел, уртаса, ауыр һәм эксперт",
+        "Биш кимәл: еңел, уртаса, ауыр, эксперт һәм мастар",
         "Һәр йомаҡтың бер сиселеше бар, бер ҡасан да фараз итергә кәрәкмәй",
         "Билдәләр, кире ҡайтарыу, юйыу һәм бер баҫыу менән бөтә билдәләрҙе тултырыу",
-        "Ысулды аңлатҡан кәңәштәр: яңғыҙҙар һәм парҙарҙан алып X-Wing, Y-Wing, Skyscraper һәм Unique Rectangle ысулдарына тиклем",
+        "Ысулды аңлатҡан кәңәштәр: яңғыҙҙар һәм парҙарҙан алып X-Wing, Y-Wing, Skyscraper һәм Unique Rectangle ысулдарына тиклем, ә Мастар кимәлендә сылбырҙар һәм Forcing Net",
         "Автоматик һаҡлау, ҡараңғы режим, клавиатура һәм арҡыры урынлашыу",
         "Беренсе инеүҙән һуң офлайн эшләй, ҡушымта магазины кәрәкмәй"
       ],
@@ -7581,7 +7581,7 @@
         ],
         [
           "Фаразларға кәрәкме?",
-          "Юҡ. Һәр йомаҡтың теүәл бер сиселеше бар һәм ул логика менән генә сиселә. Туҡталып ҡалһағыҙ, кәңәш киләһе күҙәнәкте күрһәтә һәм уға кәрәк булған алымдың исемен әйтә, мәҫәлән, яңғыҙ, бикләнгән кандидаттар, пар йәки өслөк, X-Wing, Y-Wing, Skyscraper йәки Unique Rectangle. Һанды ҡуйыу өсөн кәңәшкә ҡабат баҫығыҙ."
+          "Юҡ. Һәр йомаҡтың теүәл бер сиселеше бар һәм ул логика менән генә сиселә. Туҡталып ҡалһағыҙ, кәңәш киләһе күҙәнәкте күрһәтә һәм уға кәрәк булған алымдың исемен әйтә, мәҫәлән, яңғыҙ, бикләнгән кандидаттар, пар йәки өслөк, X-Wing, Y-Wing, Skyscraper йәки Unique Rectangle, ә Мастар кимәлендә сылбырҙар, ALS-XZ йәки Forcing Net. Һанды ҡуйыу өсөн кәңәшкә ҡабат баҫығыҙ."
         ],
         [
           "Компьютерҙа клавиатура менән уйнап буламы?",
@@ -7679,15 +7679,15 @@
     },
     "ug": {
       "title": "Bare Sudoku: ھەقسىز توردىكى سۇدوكۇ، ئېلان يوق، تىزىملىتىش يوق",
-      "description": "توركۆرگۈدە ھەقسىز سۇدوكۇ: ئېلان يوق، ھېسابات يوق، ئىزلاش يوق. تۆت دەرىجە، بەلگىلەر، قايتۇرۇش ۋە لوگىكىنى چۈشەندۈرىدىغان يىپ ئۇچلىرى. تورسىز ئىشلەيدۇ. {size} KB Android ئەپىمۇ بار.",
+      "description": "توركۆرگۈدە ھەقسىز سۇدوكۇ: ئېلان يوق، ھېسابات يوق، ئىزلاش يوق. بەش دەرىجە، بەلگىلەر، قايتۇرۇش ۋە لوگىكىنى چۈشەندۈرىدىغان يىپ ئۇچلىرى. تورسىز ئىشلەيدۇ. {size} KB Android ئەپىمۇ بار.",
       "h1": "Bare Sudoku: ھەقسىز توردىكى سۇدوكۇ، ئېلان يوق، تىزىملىتىش يوق",
       "intro": "Bare Sudoku توركۆرگۈڭىزدە ئىشلەيدىغان ھەقسىز سۇدوكۇ ئويۇنى. ئېلان يوق، ھېسابات يوق، ئىزلاش يوق ۋە ھېچنېمە قاچىلاشنىڭ ھاجىتى يوق: بەتنى ئېچىڭ، دەرىجە تاللاڭ، ئوينىڭىز. ھەربىر تېپىشماقنىڭ دەل بىر يېشىمى بار ۋە ئۇ پەقەت لوگىكا بىلەن يېشىلىدۇ، ھەربىر يىپ ئۇچى ئۆز سەۋەبىنى چۈشەندۈرىدۇ. ئويۇن تورسىز ئىشلەيدۇ ۋە GPL-3.0 ئىجازەتنامىسى بىلەن ئوچۇق مەنبەلىك.",
       "featuresHeading": "نېمىگە ئېرىشىسىز",
       "features": [
-        "تۆت دەرىجە: ئاسان، ئوتتۇرا، قىيىن ۋە مۇتەخەسسىس",
+        "بەش دەرىجە: ئاسان، ئوتتۇرا، قىيىن، مۇتەخەسسىس ۋە ئۇستا",
         "ھەربىر تېپىشماقنىڭ بىرلا يېشىمى بار، ھەرگىز پەرەز قىلىش ھاجەتسىز",
         "بەلگىلەر، قايتۇرۇش، ئۆچۈرۈش ۋە بىر بېسىشتا بارلىق بەلگىلەرنى تولدۇرۇش",
-        "ئۇسۇلنى چۈشەندۈرىدىغان يىپ ئۇچلىرى: يالغۇزلار ۋە جۈپلەردىن تارتىپ X-Wing، Y-Wing، Skyscraper ۋە Unique Rectangle غىچە",
+        "ئۇسۇلنى چۈشەندۈرىدىغان يىپ ئۇچلىرى: يالغۇزلار ۋە جۈپلەردىن تارتىپ X-Wing، Y-Wing، Skyscraper ۋە Unique Rectangle غىچە، ئۇستا دەرىجىدە زەنجىرلەر ۋە Forcing Net",
         "ئاپتوماتىك ساقلاش، قاراڭغۇ ھالەت، كۇنۇپكا تاختىسى ۋە توغرىسىغا ئورۇنلاشتۇرۇش",
         "تۇنجى زىيارەتتىن كېيىن تورسىز ئىشلەيدۇ، ئەپ دۇكىنى كېرەك ئەمەس"
       ],
@@ -7728,7 +7728,7 @@
         ],
         [
           "پەرەز قىلىشقا توغرا كېلەمدۇ؟",
-          "ياق. ھەر بىر تېپىشماقنىڭ دەل بىر يېشىمى بار ۋە پەقەت لوگىكا بىلەنلا يېشىلىدۇ. توختاپ قالسىڭىز، يىپ ئۇچى كېيىنكى خانىنى كۆرسىتىدۇ ۋە ئۇنىڭغا لازىم بولغان ئۇسۇلنىڭ نامىنى ئېيتىدۇ، مەسىلەن يالغۇز نامزات، قۇلۇپلانغان نامزاتلار، جۈپ ياكى ئۈچلۈك، X-Wing، Y-Wing، Skyscraper ياكى Unique Rectangle. ساننى قويۇش ئۈچۈن يىپ ئۇچىنى قايتا بېسىڭ."
+          "ياق. ھەر بىر تېپىشماقنىڭ دەل بىر يېشىمى بار ۋە پەقەت لوگىكا بىلەنلا يېشىلىدۇ. توختاپ قالسىڭىز، يىپ ئۇچى كېيىنكى خانىنى كۆرسىتىدۇ ۋە ئۇنىڭغا لازىم بولغان ئۇسۇلنىڭ نامىنى ئېيتىدۇ، مەسىلەن يالغۇز نامزات، قۇلۇپلانغان نامزاتلار، جۈپ ياكى ئۈچلۈك، X-Wing، Y-Wing، Skyscraper ياكى Unique Rectangle، ئۇستا دەرىجىدە زەنجىرلەر، ALS-XZ ياكى Forcing Net. ساننى قويۇش ئۈچۈن يىپ ئۇچىنى قايتا بېسىڭ."
         ],
         [
           "كومپيۇتېردا كۇنۇپكا تاختىسى بىلەن ئوينىغىلى بولامدۇ؟",
@@ -7826,15 +7826,15 @@
     },
     "kaa": {
       "title": "Bare Sudoku: biypul onlayn sudoku, reklamasız, dizimnen ótpesten",
-      "description": "Brauzerde biypul sudoku: reklama joq, akkaunt joq, baqlaw joq. Tórt dáreje, belgiler, artqa qaytarıw hám logikanı túsindiretuǵın keńesler. Oflayn isleydi. {size} KB Android qosımshası da bar.",
+      "description": "Brauzerde biypul sudoku: reklama joq, akkaunt joq, baqlaw joq. Bes dáreje, belgiler, artqa qaytarıw hám logikanı túsindiretuǵın keńesler. Oflayn isleydi. {size} KB Android qosımshası da bar.",
       "h1": "Bare Sudoku: biypul onlayn sudoku, reklamasız, dizimnen ótpesten",
       "intro": "Bare Sudoku: brauzerde isleytuǵın biypul sudoku oyını. Reklama joq, akkaunt joq, baqlaw joq hám hesh nárse ornatıwdıń keregi joq: betti ashıń, dárejeni tańlań hám oynań. Hár bir jumbaqtıń dál bir sheshimi bar hám ol tek logika menen sheshiledi, hár bir keńes óz sebebin túsindiredi. Oyın oflayn isleydi hám GPL-3.0 litsenziyası menen ashıq baslanǵısh kodlı.",
       "featuresHeading": "Ne alasız",
       "features": [
-        "Tórt dáreje: ańsat, ortasha, qıyın hám ekspert",
+        "Bes dáreje: ańsat, ortasha, qıyın, ekspert hám usta",
         "Hár bir jumbaqtıń bir sheshimi bar, hesh qashan boljawdıń keregi joq",
         "Belgiler, artqa qaytarıw, óshiriw hám bir basıw menen barlıq belgilerdi toltırıw",
-        "Usıldı túsindiretuǵın keńesler: jalǵızlar hám juplardan baslap X-Wing, Y-Wing, Skyscraper hám Unique Rectangle usıllarına shekem",
+        "Usıldı túsindiretuǵın keńesler: jalǵızlar hám juplardan baslap X-Wing, Y-Wing, Skyscraper hám Unique Rectangle usıllarına shekem, al Usta dárejesinde shınjırlar hám Forcing Net",
         "Avtomatik saqlaw, qarańǵı rejim, klaviatura hám kóldeneń jaylasıw",
         "Birinshi kiriwden keyin oflayn isleydi, qosımsha dúkanı kerek emes"
       ],
@@ -7875,7 +7875,7 @@
         ],
         [
           "Shamalaw kerek pe?",
-          "Yaq. Hár bir jumbaqtıń dál bir sheshimi bar hám tek logika menen sheshiledi. Tıǵılıp qalsańız, keńes keyingi katekti kórsetip, oǵan kerek bolǵan usıldıń atın aytadı, máselen, jalǵız talapker, qulıplanǵan talapkerler, jup yamasa úshlik, X-Wing, Y-Wing, Skyscraper yamasa Unique Rectangle. Sandı qoyıw ushın keńesti qayta basıń."
+          "Yaq. Hár bir jumbaqtıń dál bir sheshimi bar hám tek logika menen sheshiledi. Tıǵılıp qalsańız, keńes keyingi katekti kórsetip, oǵan kerek bolǵan usıldıń atın aytadı, máselen, jalǵız talapker, qulıplanǵan talapkerler, jup yamasa úshlik, X-Wing, Y-Wing, Skyscraper yamasa Unique Rectangle, al Usta dárejesinde shınjırlar, ALS-XZ yamasa Forcing Net. Sandı qoyıw ushın keńesti qayta basıń."
         ],
         [
           "Kompyuterde klaviatura menen oynawǵa bola ma?",
@@ -7973,15 +7973,15 @@
     },
     "crh": {
       "title": "Bare Sudoku: bedava onlayn sudoku, reklamsız, qayd olmadan",
-      "description": "Brauzerde bedava sudoku: reklam yoq, esap yoq, izlev yoq. Dört seviye, notlar, keri alma ve mantıqnı añlatqan yardımlar. Oflayn çalışa. {size} KB Android uyğulaması da bar.",
+      "description": "Brauzerde bedava sudoku: reklam yoq, esap yoq, izlev yoq. Beş seviye, notlar, keri alma ve mantıqnı añlatqan yardımlar. Oflayn çalışa. {size} KB Android uyğulaması da bar.",
       "h1": "Bare Sudoku: bedava onlayn sudoku, reklamsız, qayd olmadan",
       "intro": "Bare Sudoku brauzerde çalışqan bedava bir sudoku oyunıdır. Reklam yoq, esap yoq, izlev yoq ve iç bir şey qurmaq kerekmey: saifeni aç, seviyeni sayla ve oyna. Er bir bilmecenıñ tam bir çezimi bar ve o tek mantıqnen çezile, er bir yardım öz sebebini añlata. Oyun oflayn çalışa ve GPL-3.0 litsenziyasınen açıq menbalıdır.",
       "featuresHeading": "Ne alırsıñız",
       "features": [
-        "Dört seviye: qolay, orta, qıyın ve ekspert",
+        "Beş seviye: qolay, orta, qıyın, ekspert ve usta",
         "Er bir bilmecenıñ bir çezimi bar, iç bir vaqıt tahmin etmek kerekmey",
         "Notlar, keri alma, silme ve bir basuvnen bütün notlarnı toldurma",
-        "Usulnı añlatqan yardımlar, tek namzet ve çiftlerden X-Wing, Y-Wing, Skyscraper ve Unique Rectangle'ge qadar",
+        "Usulnı añlatqan yardımlar, tek namzet ve çiftlerden X-Wing, Y-Wing, Skyscraper ve Unique Rectangle'ge qadar, usta seviyesinde ise zincirler ve Forcing Net",
         "Avtomatik saqlav, qaranlıq rejim, klaviatura ve yatıq yerleşim",
         "Birinci ziyarettten soñ oflayn çalışa, uyğulama tükânı kerekmey"
       ],
@@ -8022,7 +8022,7 @@
         ],
         [
           "Tahmin etmek kerek olamı?",
-          "Yoq. Er bilmeceniñ tam bir çezimi bar ve tek mantıq ile çezile. Tıqılıp qalsañız, yardım kelecek hüceyreni köstere ve kerek olğan usulnıñ adını ayta, meselâ tek namzet, kilitli namzetler, çift yaki üçlük, X-Wing, Y-Wing, Skyscraper yaki Unique Rectangle. Raqamnı qoymaq içün yardımğa yañıdan toqunıñız."
+          "Yoq. Er bilmeceniñ tam bir çezimi bar ve tek mantıq ile çezile. Tıqılıp qalsañız, yardım kelecek hüceyreni köstere ve kerek olğan usulnıñ adını ayta, meselâ tek namzet, kilitli namzetler, çift yaki üçlük, X-Wing, Y-Wing, Skyscraper yaki Unique Rectangle, usta seviyesinde ise zincirler, ALS-XZ yaki Forcing Net. Raqamnı qoymaq içün yardımğa yañıdan toqunıñız."
         ],
         [
           "Kompyuterde klaviatura ile oynap olamı?",
@@ -8120,15 +8120,15 @@
     },
     "sah": {
       "title": "Bare Sudoku: босхо онлайн судоку, реклама суох, регистрация суох",
-      "description": "Браузерга босхо судоку: реклама суох, аккаунт суох, кэтээһин суох. Түөрт таһым, бэлиэлэр, төттөрү төннөрүү уонна логиканы быһаарар сүбэлэр. Оффлайн үлэлиир. {size} KB Android сыһыарыы эмиэ баар.",
+      "description": "Браузерга босхо судоку: реклама суох, аккаунт суох, кэтээһин суох. Биэс таһым, бэлиэлэр, төттөрү төннөрүү уонна логиканы быһаарар сүбэлэр. Оффлайн үлэлиир. {size} KB Android сыһыарыы эмиэ баар.",
       "h1": "Bare Sudoku: босхо онлайн судоку, реклама суох, регистрация суох",
       "intro": "Bare Sudoku: браузерга үлэлиир босхо судоку оонньуу. Реклама суох, аккаунт суох, кэтээһин суох уонна туох да туруорар наадата суох: сирэйи ас, таһымы тал уонна оонньоо. Хас биирдии таабырын биир эрэ быһаарыылаах уонна логиканан эрэ быһаарыллар, хас биирдии сүбэ бэйэтин төрүөтүн быһаарар. Оонньуу оффлайн үлэлиир уонна GPL-3.0 лицензиянан аһаҕас кодтаах.",
       "featuresHeading": "Тугу ылаҕын",
       "features": [
-        "Түөрт таһым: чэпчэки, орто, уустук уонна эксперт",
+        "Биэс таһым: чэпчэки, орто, уустук, эксперт уонна мастар",
         "Хас биирдии таабырын биир быһаарыылаах, хаһан да таайар наадата суох",
         "Бэлиэлэр, төттөрү төннөрүү, сотуу уонна биир баттааһынынан бары бэлиэлэри толоруу",
-        "Ньыманы быһаарар сүбэлэр, соҕотохтортон уонна паралартан X-Wing, Y-Wing, Skyscraper уонна Unique Rectangle диэри",
+        "Ньыманы быһаарар сүбэлэр, соҕотохтортон уонна паралартан X-Wing, Y-Wing, Skyscraper уонна Unique Rectangle диэри, оттон Мастар таһымҥа X-Chain уонна Forcing Net",
         "Аптамаатынан хараллыы, хараҥа режим, клавиатура уонна туора туруу",
         "Бастакы киириэ кэннэ оффлайн үлэлиир, сыһыарыы маҕаһыына наадата суох"
       ],
@@ -8169,7 +8169,7 @@
         ],
         [
           "Таайарга наада дуо?",
-          "Суох. Хас биирдии таабырын чопчу биир быһаарыылаах уонна логика эрэ көмөтүнэн быһаарыллар. Тохтоотоххуна, сүбэ кэлэр клетканы көрдөрөр уонна наада буолбут ньыма аатын этэр, холобур, биир кандидат, хатанан кандидаттар, паара эбэтэр үс, X-Wing, Y-Wing, Skyscraper эбэтэр Unique Rectangle. Сыыппараны туруорарга сүбэни хаттаан баттаа."
+          "Суох. Хас биирдии таабырын чопчу биир быһаарыылаах уонна логика эрэ көмөтүнэн быһаарыллар. Тохтоотоххуна, сүбэ кэлэр клетканы көрдөрөр уонна наада буолбут ньыма аатын этэр, холобур, биир кандидат, хатанан кандидаттар, паара эбэтэр үс, X-Wing, Y-Wing, Skyscraper эбэтэр Unique Rectangle, оттон Мастар таһымҥа X-Chain, ALS-XZ эбэтэр Forcing Net. Сыыппараны туруорарга сүбэни хаттаан баттаа."
         ],
         [
           "Компьютерга клавиатуранан оонньуохха сөп дуо?",
@@ -8267,15 +8267,15 @@
     },
     "kum": {
       "title": "Bare Sudoku: гьакъсыз онлайн судоку, рекламасыз, регистрациясыз",
-      "description": "Браузерде гьакъсыз судоку: реклама ёкъ, аккаунт ёкъ, гёзетив ёкъ. Дёрт даража, белгилер, артгъа къайтарыв ва логиканы англатагъан насигьатлар. Оффлайн ишлей. {size} KB Android программа да бар.",
+      "description": "Браузерде гьакъсыз судоку: реклама ёкъ, аккаунт ёкъ, гёзетив ёкъ. Беш даража, белгилер, артгъа къайтарыв ва логиканы англатагъан насигьатлар. Оффлайн ишлей. {size} KB Android программа да бар.",
       "h1": "Bare Sudoku: гьакъсыз онлайн судоку, рекламасыз, регистрациясыз",
       "intro": "Bare Sudoku: браузерде ишлейген гьакъсыз судоку оюн. Реклама ёкъ, аккаунт ёкъ, гёзетив ёкъ ва бир зат да салмагъа тарыкъ тюгюл: бетни ач, даражаны сайла ва ойна. Гьар бир табышманы бир чечими бар ва ол логика булан чечиле, гьар бир насигьат оьзюню себебин англата. Оюн оффлайн ишлей ва GPL-3.0 лицензия булан ачыкъ кодлу.",
       "featuresHeading": "Не аласыз",
       "features": [
-        "Дёрт даража: енгил, орта, къыйын ва эксперт",
+        "Беш даража: енгил, орта, къыйын, эксперт ва мастер",
         "Гьар бир табышманы бир чечими бар, бир заманда да чама этмеге тарыкъ тюгюл",
         "Белгилер, артгъа къайтарыв, оьчюрюв ва бир басыв булан бары да белгилени толтурув",
-        "Усулну англатагъан насигьатлар: ялгъыз кандидат ва экилерден башлап X-Wing, Y-Wing, Skyscraper ва Unique Rectangle усуллагъа ерли",
+        "Усулну англатагъан насигьатлар: ялгъыз кандидат ва экилерден башлап X-Wing, Y-Wing, Skyscraper ва Unique Rectangle усуллагъа ерли, Мастер даражада буса X-Chain ва Forcing Net",
         "Автомат сакълав, къарангы режим, клавиатура ва туура ерлешив",
         "Биринчи гиривден сонг оффлайн ишлей, программа тюкен тарыкъ тюгюл"
       ],
@@ -8316,7 +8316,7 @@
         ],
         [
           "Ойлашып тапмагъа тарыкъмы?",
-          "Ёкъ. Гьар тапмачаны тюз бир чечиви бар ва янгыз логика булан чечиле. Токътап къалсагъыз, насигьат гелеген клетканы гёрсете ва огъар тарыкъ болгъан усулну атын айта, мисал учун: ялгъыз кандидат, бегитилген кандидатлар, эки яда уьч, X-Wing, Y-Wing, Skyscraper яда Unique Rectangle. Санны салмакъ учун насигьатгъа дагъы да басыгъыз."
+          "Ёкъ. Гьар тапмачаны тюз бир чечиви бар ва янгыз логика булан чечиле. Токътап къалсагъыз, насигьат гелеген клетканы гёрсете ва огъар тарыкъ болгъан усулну атын айта, мисал учун: ялгъыз кандидат, бегитилген кандидатлар, эки яда уьч, X-Wing, Y-Wing, Skyscraper яда Unique Rectangle, Мастер даражада буса X-Chain, ALS-XZ яда Forcing Net. Санны салмакъ учун насигьатгъа дагъы да басыгъыз."
         ],
         [
           "Компьютерде клавиатура булан ойнама боламы?",
@@ -8414,15 +8414,15 @@
     },
     "azb": {
       "title": "Bare Sudoku: پولسوز اونلاین سودوکو، رکلامسیز، قئیدیاتسیز",
-      "description": "براوزرده پولسوز سودوکو: رکلام یوخ، حساب یوخ، ایزلمه یوخ. دؤرد سویّه، قئیدلر، گئری آلما و منطقی آچیقلایان ایپوجولار. آفلاین ایشلیر. {size} KB آندروید تطبیقی ده وار.",
+      "description": "براوزرده پولسوز سودوکو: رکلام یوخ، حساب یوخ، ایزلمه یوخ. بش سویّه، قئیدلر، گئری آلما و منطقی آچیقلایان ایپوجولار. آفلاین ایشلیر. {size} KB آندروید تطبیقی ده وار.",
       "h1": "Bare Sudoku: پولسوز اونلاین سودوکو، رکلامسیز، قئیدیاتسیز",
       "intro": "Bare Sudoku براوزرده ایشلین پولسوز بیر سودوکو اویونودور. رکلام یوخ، حساب یوخ، ایزلمه یوخ و هئچ نه قورماق لازیم دئییل: صحیفه‌نی آچ، سویّه‌نی سئچ و اوینا. هر بولماجانین دقیق بیر حلّی وار و تکجه منطق ایله حل اولونور، هر ایپوجو اؤز سببینی آچیقلاییر. اویون آفلاین ایشلیر و GPL-3.0 لیسانسی ایله آچیق قایناقلی‌دیر.",
       "featuresHeading": "نه آلیرسینیز",
       "features": [
-        "دؤرد سویّه: آسان، اورتا، چتین و اوزمان",
+        "بش سویّه: آسان، اورتا، چتین، اوزمان و اوستا",
         "هر بولماجانین بیر حلّی وار، هئچ واخت تخمین لازیم دئییل",
         "قئیدلر، گئری آلما، سیلمه و بیر توخونوشلا بوتون قئیدلری دولدورما",
-        "اوصولو آچیقلایان ایپوجولار، تک نامیزد و جوتلردن X-Wing، Y-Wing، Skyscraper و Unique Rectangle-ه قدر",
+        "اوصولو آچیقلایان ایپوجولار، تک نامیزد و جوتلردن X-Wing، Y-Wing، Skyscraper و Unique Rectangle-ه قدر، اوستا سویّهده ایسه زنجیرلر و Forcing Net",
         "اوتوماتیک ساخلاما، قارانلیق رژیم، کلاویاتورا و یاتای دوزولوش",
         "ایلک زیارتدن سونرا آفلاین ایشلیر، تطبیق ماغازاسی لازیم دئییل"
       ],
@@ -8463,7 +8463,7 @@
         ],
         [
           "هئچ واخت تخمین ائتمک لازیم گلیرمی؟",
-          "یوخ. هر بولماجانین دوز بیر حلّی وار و یالنیز منطیقله حل اولونور. ایلیشسه‌نیز، ایپوجو نؤوبتی خانانی گؤستریر و لازیم اولان اوصولون آدینی چکیر، مثلاً تک نامیزد، کیلیدلی نامیزدلر، جوت یا اوچلوک، X-Wing، Y-Wing، Skyscraper یا Unique Rectangle. رقمی یئرلشدیرمک اوچون ایپوجونا یئنیدن توخونون."
+          "یوخ. هر بولماجانین دوز بیر حلّی وار و یالنیز منطیقله حل اولونور. ایلیشسه‌نیز، ایپوجو نؤوبتی خانانی گؤستریر و لازیم اولان اوصولون آدینی چکیر، مثلاً تک نامیزد، کیلیدلی نامیزدلر، جوت یا اوچلوک، X-Wing، Y-Wing، Skyscraper یا Unique Rectangle، اوستا سویّهده ایسه زنجیرلر، ALS-XZ یا Forcing Net. رقمی یئرلشدیرمک اوچون ایپوجونا یئنیدن توخونون."
         ],
         [
           "کامپیوتئرده کلاویاتورا ایله اوینایا بیله‌رم‌می؟",
@@ -8566,10 +8566,10 @@
       "intro": "Bare Sudoku on tasuta sudokumäng, mis töötab brauseris. Ei reklaame, ei kontot, ei jälgimist ega midagi paigaldada: ava leht, vali tase ja mängi. Igal mõistatusel on täpselt üks lahendus ja selle saab lahendada ainult loogikaga, iga vihje selgitab oma põhjendust. Mäng töötab võrguühenduseta ja on avatud lähtekoodiga GPL-3.0-litsentsi all.",
       "featuresHeading": "Mida saad",
       "features": [
-        "Viis taset: lihtne, keskmine, raske, eksperttasemel ja peatasandil",
+        "Viis taset: Lihtne, Keskmine, Raske, Ekspert ja Meister",
         "Igal mõistatusel on üks lahendus ja arvamist pole kunagi vaja",
         "Märkmed, tagasivõtmine, kustutamine ja kõigi märkmete täitmine ühe puudutusega",
-        "Vihjed, mis selgitavad tehnikat, üksikutest ja paaridest kuni X-Wing, Skyscraper ja Unique Rectangle ning peatasandil ahelad ja sundtakistuse võrgud",
+        "Vihjed, mis selgitavad tehnikat, üksikutest ja paaridest kuni X-Wing, Skyscraper ja Unique Rectangle ning Meistri tasemel ahelad ja sundtakistuse võrgud",
         "Automaatne salvestus, tume režiim, klaviatuur ja rõhtpaigutus",
         "Töötab pärast esimest külastust võrguühenduseta, rakendustepoodi pole vaja"
       ],
@@ -8610,7 +8610,7 @@
         ],
         [
           "Kas pean kunagi arvama?",
-          "Ei. Igal mõistusel on täpselt üks lahendus ja seda saab lahendada ainult loogiliselt. Kui olete ummikus, näitab vihje järgmist lahtrit ja nimetab vajalikku tehnikat, näiteks üksik, lukustatud kandidaadid, paar või kolmik, X-Wing, Y-Wing, Skyscraper või Unique Rectangle ning peatasandil ahel, peaaegu lukustatud komplekt või sundtakistuse võrk. Jälgige vihjet uuesti, et number paigaldada."
+          "Ei. Igal mõistusel on täpselt üks lahendus ja seda saab lahendada ainult loogiliselt. Kui olete ummikus, näitab vihje järgmist lahtrit ja nimetab vajalikku tehnikat, näiteks üksik, lukustatud kandidaadid, paar või kolmik, X-Wing, Y-Wing, Skyscraper või Unique Rectangle ning Meistri tasemel ahel, peaaegu lukustatud komplekt või sundtakistuse võrk. Jälgige vihjet uuesti, et number paigaldada."
         ],
         [
           "Kas saan arvutis klaviatuuriga mängida?",
@@ -8632,7 +8632,7 @@
       "languagesLabel": "Keeled",
       "ogAlt": "Bare Sudoku logo sõnadega Tasuta sudoku veebis, reklaamita",
       "dailyTitle": "Päevane Sudoku: Uus Pusle Tasuta, Ilma Reklaamideta",
-      "dailyDescription": "Uus sudoku iga päev viiel tasemel, sama kõigile. Lahenda täna pusle Kergest Meistri tasemeni ja jaga aeg. Ilma reklaamideta, ilma registreerimiseta.",
+      "dailyDescription": "Uus sudoku iga päev viiel tasemel, sama kõigile. Lahenda täna pusle tasemetel Lihtne kuni Meister ja jaga aeg. Ilma reklaamideta, ilma registreerimiseta.",
       "dailyH1": "Päevane Sudoku",
       "dailyIntro": "Iga päev ilmub uus pusle tasemele, sama kõigile mängijatele maailmas. Lahenda see, siis jaga aeg sõpradega. Päevaseid puslet genereeritakse su seadmes kuupäeva järgi; seega toimib ka ilma internetita, ja eile pusle kaob keskööl.",
       "solver": {
@@ -8673,7 +8673,7 @@
       },
       "print": {
         "title": "Prinditav Sudoku: tasuta mõistatused igal tasemel",
-        "description": "Prindi tasuta sudokumõistatusi - vali tase Lihtsest kuni Meistri ja 1-6 mõistatust lehele, lahendused eraldi lehel. Ilma reklaami, ilma registreerimiseta.",
+        "description": "Prindi tasuta sudokumõistatusi - vali tase Lihtne kuni Meister ja 1-6 mõistatust lehele, lahendused eraldi lehel. Ilma reklaami, ilma registreerimiseta.",
         "h1": "Prinditavad sudokumõistatused",
         "intro": "Vali tase ja kui palju mõistatusi soovid lehele, seejärel prindi. Mõistatused pärinevad samast generaatorist kui mäng, seega igal on täpselt üks lahendus, arvamist pole vaja ja see näitab oma taset ja hinnangut. Lahendused prinditakse eraldi lehele, nii et võid need välja jätta, ja lehe all olev link toob samad mõistatused nende lahendusega tagasi.",
         "link": "Prindi Sudoku",
@@ -8708,15 +8708,15 @@
     },
     "qxq": {
       "title": "Bare Sudoku: پولسوز آنلاین سودوکو، تبلیغسیز، قیدسیز",
-      "description": "براوزرده پولسوز سودوکو: تبلیغ یوخ، حساب یوخ، ایزله‌مه یوخ. دؤرد درجه، قیدلر، گئری آلما و منطقی آچیقلایان ایشاره‌لر. اینترنتسیز ایشله‌یر. {size} KB لیک Android اویغولاماسی دا وار.",
+      "description": "براوزرده پولسوز سودوکو: تبلیغ یوخ، حساب یوخ، ایزله‌مه یوخ. بئش درجه، قیدلر، گئری آلما و منطقی آچیقلایان ایشاره‌لر. اینترنتسیز ایشله‌یر. {size} KB لیک Android اویغولاماسی دا وار.",
       "h1": "Bare Sudoku: پولسوز آنلاین سودوکو، تبلیغسیز، قیدسیز",
       "intro": "Bare Sudoku سنین براوزرینده ایشله‌ین پولسوز بیر سودوکو اویونودور. تبلیغ یوخ، حساب یوخ، ایزله‌مه یوخ و هئچ نه یوکله‌مک لازیم دئییل: صفحه‌نی آچ، درجه‌نی سئچ و اوینا. هر بولماجانین بیرجه حلی وار و یالنیز منطق ایله حل اولور، هر ایشاره اؤز سببینی آچیقلاییر. اویون اینترنتسیز ایشله‌یر و GPL-3.0 لیسانسی ایله آچیق قایناقدیر.",
       "featuresHeading": "نه وار",
       "features": [
-        "دؤرد درجه: آسان، اورتا، چتین و اوستا",
+        "بئش درجه: آسان، اورتا، چتین، اوستا و بزرگ",
         "هر بولماجانین بیرجه حلی وار، تخمین ائتمک هئچ واخت لازیم دئییل",
         "قیدلر، گئری آلما، سیلمه و بیر توخونوشلا بوتون قیدلری دولدورما",
-        "تکنیکی آچیقلیان ایشاره‌لار: تک نامزد و جؤتلردن X-Wing، Y-Wing، Skyscraper و Unique Rectangle ا",
+        "تکنیکی آچیقلیان ایشاره‌لار: تک نامزد و جؤتلردن X-Wing، Y-Wing، Skyscraper و Unique Rectangle، بزرگ درجه‌ده ایسه زنجیرلر و Forcing Net",
         "اؤزو ساخلاما، قارانلیق حالت، کلاویه و یاتیق دوزن",
         "بیرینجی گیریشدن سونرا اینترنتسیز ایشله‌یر، اویغولاما دوکانی لازیم دئییل"
       ],
@@ -8757,7 +8757,7 @@
         ],
         [
           "تخمین ائتمک لازیم اولور؟",
-          "یوخ. هر بولماجانین دوز بیر حلی وار و یالنیز منطق ایله حل آلور. ایلیشسن، ایشاره سونراکی خانانی گؤستریر و تکنیکین آدینی دئییر؛ مثلاً تک نامزد، رقمین ستیر، ستون یا قوتودا یالنیز یئری، بستیل نامزدلار، جؤت یا اوچلو، X-Wing، Y-Wing، Skyscraper یا Unique Rectangle. رقمی قویماق اوچون ایشاره‌یه گینه باس."
+          "یوخ. هر بولماجانین دوز بیر حلی وار و یالنیز منطق ایله حل آلور. ایلیشسن، ایشاره سونراکی خانانی گؤستریر و تکنیکین آدینی دئییر؛ مثلاً تک نامزد، رقمین ستیر، ستون یا قوتودا یالنیز یئری، بستیل نامزدلار، جؤت یا اوچلو، X-Wing، Y-Wing، Skyscraper یا Unique Rectangle، بزرگ درجه‌ده ایسه زنجیرلر، ALS-XZ یا Forcing Net. رقمی قویماق اوچون ایشاره‌یه گینه باس."
         ],
         [
           "کامپیوترده کلاویه ایله اوینایا بیلرم؟",
