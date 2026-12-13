@@ -10,6 +10,7 @@ const S_EXPLAIN = S_MASTER + 10, S_SHARE_PUZZLE = S_MASTER + 11;
 const S_TIMER = S_MASTER + 12, S_SHORTCUTS = S_MASTER + 13, S_ENTER = S_MASTER + 14, S_MOVE = S_MASTER + 15, S_MENU = S_MASTER + 16;
 const S_ARCHIVE = S_MASTER + 17, S_SOLVERS = S_MASTER + 18, S_FASTER = S_MASTER + 19, S_WEEKLY = S_MASTER + 20;
 const S_COLOR = S_MASTER + 21, S_CORNER = S_MASTER + 22, S_SHARED = S_MASTER + 23, S_SUPPORT = S_MASTER + 24;
+const S_THEME = S_MASTER + 25, S_THEME_NAME = S_MASTER + 26;
 const SHORTCUTS = [['1-9', S_ENTER], ['\u2190 \u2191 \u2192 \u2193', S_MOVE], ['Backspace, 0', S_UNDO + 1], ['N', S_UNDO + 2], ['F', S_UNDO + 3], ['U, Ctrl+Z', S_UNDO], ['H', S_UNDO + 4], ['C', S_COLOR], ['Esc', S_MENU], ['?', S_SHORTCUTS]];
 const KEY = 'baresudoku';
 const $ = id => document.getElementById(id);
@@ -38,6 +39,8 @@ let archiveMonth = '';
 let weeklyPuzzle = null;
 let compare = null;
 let showTimer = fetchStored(TIMER_KEY) !== '0';
+const THEMES = 5, PAPER = 4, THEME_KEY = KEY + '.theme';
+let theme = Math.max(0, Math.min(THEMES - 1, parseInt(fetchStored(THEME_KEY), 10) || 0));
 let colorMode = false;
 let pendingShared = null;
 const LANGS = Array.from($('lang').options, o => o.value);
@@ -196,6 +199,21 @@ function switchLang(code) {
   location.href = pathOf(code);
 }
 
+function applyTheme() {
+  const root = document.documentElement;
+  if (theme) root.dataset.theme = theme;
+  else delete root.dataset.theme;
+  document.querySelectorAll('meta[name="theme-color"]').forEach(m => {
+    if (!m.dataset.base) m.dataset.base = m.content;
+    m.content = theme === PAPER ? '#f3e9d2' : m.dataset.base;
+  });
+  document.querySelectorAll('#theme-row button').forEach(b => {
+    const on = +b.dataset.theme === theme;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+}
+
 function renderLabels() {
   toolButtons.forEach((b, i) => { b.querySelector('span').textContent = strings[i < 5 ? S_UNDO + i : S_COLOR]; });
   document.querySelectorAll('#panel [data-level]').forEach(b => {
@@ -226,6 +244,8 @@ function renderLabels() {
   weekly.textContent = strings[S_WEEKLY];
   weekly.href = DAILY_PATH + '?w=' + isoWeek(new Date());
   weekly.hidden = !DAILY || !!WEEK || !weeklyAvailable();
+  $('theme-label').textContent = strings[S_THEME] + ':';
+  document.querySelectorAll('#theme-row button').forEach(b => b.setAttribute('aria-label', strings[S_THEME] + ': ' + strings[S_THEME_NAME + +b.dataset.theme]));
   $('keys-btn').textContent = strings[S_SHORTCUTS];
   $('keys-btn').hidden = matchMedia('(pointer: coarse)').matches;
   $('support-btn').textContent = strings[S_SUPPORT];
@@ -1036,6 +1056,11 @@ function bind() {
   });
   $('archive-btn').addEventListener('click', () => openDialog('archive'));
   $('keys-btn').addEventListener('click', () => openDialog('keys'));
+  document.querySelectorAll('#theme-row button').forEach(b => b.addEventListener('click', () => {
+    theme = +b.dataset.theme;
+    store(THEME_KEY, String(theme));
+    applyTheme();
+  }));
   $('keys-back').addEventListener('click', closeDialog);
   $('shared-play').addEventListener('click', acceptShared);
   $('shared-back').addEventListener('click', declineShared);
@@ -1153,6 +1178,7 @@ function init() {
       return;
     }
   }
+  applyTheme();
   buildBoard();
   bind();
   const lang = LANGS.includes(pageLang) ? pageLang : 'en';
