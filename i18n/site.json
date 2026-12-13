@@ -2521,7 +2521,7 @@
         },
         "levels": {
           "title": "Sudoku-Schwierigkeitsstufen erklärt: Von Leicht bis Meister",
-          "description": "Was macht ein Sudoku leicht, schwer oder zum Meister? Die schwierigste nötige Technik, nicht die Zahl der vorgegebenen Ziffern. Gemessen an {puzzles} Rätseln.",
+          "description": "Was bestimmt, ob ein Sudoku Leicht, Schwer oder Meister ist? Die schwierigste nötige Technik, nicht die Vorgaben. Gemessen an {puzzles} erzeugten Rätseln.",
           "h1": "Sudoku-Schwierigkeitsstufen erklärt",
           "link": "Sudoku-Schwierigkeitsstufen",
           "labels": {
@@ -2666,7 +2666,7 @@
             {
               "h": "So liest du die Tabelle",
               "p": [
-                "Lies die Tabelle nicht als Rangliste der Schwierigkeit. Jede Stufe wählen andere Menschen: Anfänger spielen meist Leicht, erfahrene Löser spielen Meister, und ein aufgegebenes Spiel wird nicht gezeitet. Ein Meister-Rätsel ist viel schwerer als ein Rätsel der Stufe Mittel, aber wer es beendet, ist schnell.",
+                "Lies die Tabelle nicht als Rangliste der Schwierigkeit. Jede Stufe wählen andere Menschen: Anfänger spielen meist Leicht, erfahrene Löser spielen Meister, und bei einem aufgegebenen Spiel wird keine Zeit gemessen. Ein Meister-Rätsel ist viel schwerer als ein Rätsel der Stufe Mittel, aber wer es beendet, ist schnell.",
                 "Der Anteil beendeter Spiele zeigt die andere Hälfte des Bildes: {completion} aller begonnenen Spiele wurden beendet, {games} von {started}."
               ]
             },
@@ -2675,7 +2675,7 @@
               "figure": "data",
               "list": [
                 "Der Timer läuft nur, solange du spielst. Er stoppt, wenn das Spiel im Hintergrund ist, wenn das Menü offen ist und nach einer Minute ohne Aktivität.",
-                "Nur beendete Spiele werden gezeitet, und ein mit Tipps beendetes Spiel zählt wie jedes andere.",
+                "Nur bei beendeten Spielen wird die Zeit gemessen, und ein mit Tipps beendetes Spiel zählt wie jedes andere.",
                 "Spiele von mehr als drei Stunden bleiben aus den Durchschnitten heraus.",
                 "Automatisierte Besuche werden herausgefiltert, und es wird weder eine IP-Adresse noch eine Kennung gespeichert.",
                 "Die Zahlen gelten nur für das Web-Spiel, weil die Apps keine Verbindung zum Internet aufbauen."
@@ -2702,7 +2702,7 @@
             ],
             [
               "Dauern schwerere Stufen immer länger?",
-              "Nicht in den Durchschnitten. Jede Stufe wird von anderen Menschen gespielt, und nur beendete Spiele werden gezeitet, daher beschreiben die Durchschnitte die Spieler ebenso wie die Rätsel. Für eine einzelne Person dauert eine schwerere Stufe länger."
+              "Nicht in den Durchschnitten. Jede Stufe wird von anderen Menschen gespielt, und nur bei beendeten Spielen wird die Zeit gemessen, daher beschreiben die Durchschnitte die Spieler ebenso wie die Rätsel. Für eine einzelne Person dauert eine schwerere Stufe länger."
             ],
             [
               "Wie viele Menschen beenden das Sudoku, das sie beginnen?",
@@ -2710,7 +2710,7 @@
             ],
             [
               "Hat Bare Sudoku einen Timer, und kann ich ihn ausblenden?",
-              "Ja. Das Spiel zeitet jedes Rätsel und pausiert, wenn du es verlässt. Timer anzeigen im Menü blendet die Uhr aus oder ein."
+              "Ja. Das Spiel misst die Zeit jedes Rätsels und pausiert, wenn du es verlässt. Timer anzeigen im Menü blendet die Uhr aus oder ein."
             ],
             [
               "Woher kommen diese Zahlen?",
@@ -5486,7 +5486,7 @@
       "dailyTitle": "Dagelijks Sudoku: elke dag een puzzel, gratis en reclamevrij",
       "dailyDescription": "Elke dag een nieuw sudoku, dezelfde puzzel voor iedereen. Los van Makkelijk tot Meester op en deel je tijd. Gratis, geen reclame, geen account.",
       "dailyH1": "Dagelijks Sudoku",
-      "dailyIntro": "Elke dag een nieuwe puzzel per niveau, hetzelfde voor alle spelers ter wereld. Los het op en deel je tijd met vrienden. De dagelijkse puzzel wordt op je apparaat gegenereerd op basis van de datum en werkt dus ook offline. Eerdere dagen blijven open in het archief, en elke week heeft zijn eigen Meester-puzzel.",
+      "dailyIntro": "Elke dag een nieuwe puzzel per niveau, hetzelfde voor alle spelers ter wereld. Los hem op en deel je tijd met vrienden. De dagelijkse puzzel wordt op je apparaat gegenereerd op basis van de datum en werkt dus ook offline. Eerdere dagen blijven open in het archief, en elke week heeft zijn eigen Meester-puzzel.",
       "solver": {
         "title": "Gratis Sudoku-oplosser met uitleg, stap voor stap",
         "description": "Plak of typ een sudoku en krijg de oplossing stap voor stap. Elke zet noemt zijn techniek: singles, X-Wing, ketens en meer, met de moeilijkheid.",
@@ -5890,7 +5890,7 @@
             {
               "h": "Welk niveau moet je spelen?",
               "list": [
-                "Als je nieuw bent met Sudoku: begin met Makkelijk en lees [hoe speel je Sudoku](how-to-play).",
+                "Als je nieuw bent met Sudoku: begin met Makkelijk en lees [hoe je speelt](how-to-play).",
                 "Als je Gemiddeld oplost zonder vast te lopen: ga naar Moeilijk en leer [geblokkeerde kandidaten](locked-candidates).",
                 "Als Moeilijk routine voelt: Expert leert je telkens één patroon, en de [hints noemen de techniek](hints) als je vastloopt.",
                 "Als je de moeilijkste puzzels wilt: speel Meester en probeer de Puzzel van de week op de [dagelijkse pagina](daily)."
@@ -6146,7 +6146,7 @@
       "dailyTitle": "Codzienne sudoku: nowa zagadka każdego dnia, bez reklam",
       "dailyDescription": "Nowe sudoku co dzień na pięciu poziomach, ta sama dla każdego. Rozwiąż od Łatwej do Mistrz i podziel swoim czasem. Bez reklam, bez rejestracji.",
       "dailyH1": "Codzienne sudoku",
-      "dailyIntro": "Każdego dnia pojawia się jedna nowa zagadka na poziom, taka sama dla każdego gracza na świecie. Rozwiąż ją, a potem podziel się swoim czasem ze znajomymi. Codzienne sudoku jest generowane na Twoim urządzeniu z daty, więc działa również offline. Wcześniejsze dni pozostają otwarte w archiwum, a każdy tydzień ma własną zagadkę na poziomie Mistrz.",
+      "dailyIntro": "Każdego dnia pojawia się jedna nowa zagadka na poziom, taka sama dla każdego gracza na świecie. Rozwiąż ją, a potem podziel się swoim czasem ze znajomymi. Codzienne sudoku jest generowane na Twoim urządzeniu na podstawie daty, więc działa również offline. Wcześniejsze dni pozostają otwarte w archiwum, a każdy tydzień ma własną zagadkę na poziomie Mistrz.",
       "solver": {
         "title": "Darmowy solwer sudoku z wyjaśnieniami krok po kroku",
         "description": "Wklej lub wpisz sudoku i uzyskaj rozwiązanie krok po kroku. Każdy ruch nazywa swoją technikę, od singli do X-Wing i łańcuchów, wraz z oceną trudności.",
@@ -6481,7 +6481,7 @@
         },
         "levels": {
           "title": "Poziomy trudności sudoku: od Łatwego do Mistrza",
-          "description": "Co sprawia, że sudoku jest Łatwe, Trudne lub Mistrz? Najtrudniejsza technika, nie liczba danych cyfr. Zmierzone na {puzzles} wygenerowanych zagadek.",
+          "description": "Co sprawia, że sudoku ma poziom Łatwy, Trudny lub Mistrz? Najtrudniejsza technika, nie liczba danych cyfr. Zmierzone na {puzzles} wygenerowanych zagadek.",
           "h1": "Poziomy trudności sudoku wyjaśnione",
           "link": "Poziomy trudności sudoku",
           "labels": {
@@ -6553,7 +6553,7 @@
                 "Dopiero zaczynasz z sudoku: zacznij od poziomu Łatwy i przeczytaj, [jak grać](how-to-play).",
                 "Poziom Średni rozwiązujesz bez zacięć: przejdź na Trudny i naucz się [zablokowanych kandydatów](locked-candidates).",
                 "Poziom Trudny to rutyna: Ekspert uczy jednego wzoru naraz, a [podpowiedzi nazywają technikę](hints), gdy utkniesz.",
-                "Chcesz najtrudniejszych zagadek: graj na poziomie Mistrz i wypróbuj zagadkę tygodnia na [stronie codziennej](daily)."
+                "Chcesz najtrudniejszych zagadek: graj na poziomie Mistrz i wypróbuj Łamigłówkę tygodnia na [stronie codziennej](daily)."
               ]
             },
             {
@@ -6637,7 +6637,7 @@
                 "Zegar chodzi tylko wtedy, gdy grasz. Zatrzymuje się, gdy gra jest w tle, gdy menu jest otwarte i po minucie bez żadnej aktywności.",
                 "Mierzone są tylko ukończone gry, a gra ukończona z podpowiedziami liczy się jak każda inna.",
                 "Gry dłuższe niż trzy godziny są pomijane w średnich.",
-                "Wizyty automatyczne są odfiltrowywane, a adres IP ani identyfikator nie są przechowywane.",
+                "Wizyty automatyczne są odfiltrowywane i nie jest przechowywany żaden adres IP ani identyfikator.",
                 "Liczby dotyczą tylko gry w przeglądarce, bo aplikacje nie łączą się z internetem."
               ]
             },
@@ -6689,7 +6689,7 @@
           "Tak. Archiwum w menu otwiera kalendarz z każdym dniem od 1 stycznia 2025. Wybierz dzień, potem poziom i graj w tę zagadkę."
         ],
         [
-          "Czym jest zagadka tygodnia?",
+          "Czym jest Łamigłówka tygodnia?",
           "Jedna zagadka na poziomie Mistrz na każdy tydzień, taka sama dla wszystkich, oceniana od {weeklyLow} do {weeklyHigh}. Jest trudniejsza niż większość codziennych zagadek na poziomie Mistrz. Znajdziesz ją w menu strony codziennej."
         ],
         [
@@ -7141,7 +7141,7 @@
         },
         "levels": {
           "title": "Úrovně obtížnosti sudoku vysvětlené: od Lehké po Mistra",
-          "description": "Čím je sudoku Lehké, Těžké nebo Mistr? Nejtěžší technikou, kterou vyžaduje, ne počtem zadaných číslic. Změřeno na {puzzles} vygenerovaných zadáních.",
+          "description": "Čím je sudoku úrovně Lehká, Těžká nebo Mistr? Nejtěžší technikou, kterou vyžaduje, ne počtem zadaných číslic. Změřeno na {puzzles} vygenerovaných zadáních.",
           "h1": "Úrovně obtížnosti sudoku vysvětlené",
           "link": "Úrovně obtížnosti sudoku",
           "labels": {
@@ -7801,7 +7801,7 @@
         },
         "levels": {
           "title": "Úrovne obtiažnosti sudoku vysvetlené: od Ľahkej po Majstra",
-          "description": "Čím je sudoku Ľahké, Ťažké alebo Majster? Najťažšou technikou, ktorú vyžaduje, nie počtom zadaných číslic. Zmerané na {puzzles} vygenerovaných zadaniach.",
+          "description": "Čím je sudoku úrovne Ľahká, Ťažká alebo Majster? Najťažšou technikou, ktorú vyžaduje, nie počtom číslic. Zmerané na {puzzles} vygenerovaných zadaniach.",
           "h1": "Úrovne obtiažnosti sudoku vysvetlené",
           "link": "Úrovne obtiažnosti sudoku",
           "labels": {
@@ -7939,7 +7939,7 @@
             {
               "h": "Aký je dobrý čas v sudoku?",
               "p": [
-                "Ak dokončíte blízko priemeru svojej úrovne, riešite zhruba rovnako rýchlo ako typický hráč tu. Začiatočníci potrebujú viac času a to je v poriadku: rýchlosť vychádza z rozpoznávania vzorov, nie zo ponáhľania.",
+                "Ak dokončíte blízko priemeru svojej úrovne, riešite zhruba rovnako rýchlo ako typický hráč tu. Začiatočníci potrebujú viac času a to je v poriadku: rýchlosť vychádza z rozpoznávania vzorov, nie z ponáhľania.",
                 "Porovnanie so sebou samým povie viac než porovnanie s ostatnými. Položka Štatistika v menu hry uchováva počet vyriešených zadaní, váš najlepší čas a priemerný čas na každej úrovni, len vo vašom zariadení."
               ]
             },
@@ -8614,7 +8614,7 @@
               "h": "Hogyan mérjük az időket",
               "figure": "data",
               "list": [
-                "Az időzítő csak játék közben fut. Megáll, ha a játék a háttérben van, ha a menü nyitva van, és egy perc tevékenység nélkül.",
+                "Az időzítő csak játék közben fut. Megáll, ha a játék a háttérben van, ha a menü nyitva van, és egy perc tétlenség után.",
                 "Csak a befejezett játékokat mérjük, és a tippekkel befejezett játék ugyanúgy számít, mint bármelyik másik.",
                 "A három óránál hosszabb játékokat kihagyjuk az átlagokból.",
                 "Az automatikus látogatásokat kiszűrjük, és nem tárolunk IP-címet vagy azonosítót.",
@@ -8786,7 +8786,7 @@
       "dailyTitle": "Sudoku Zilei: Puzzle Nou, Gratuit și Fără Reclame",
       "dailyDescription": "Sudoku nou zilnic la cinci niveluri, același puzzle pentru toți. Rezolvă de la Ușor la Maestru și distribuie scorul. Fără reclame, fără cont.",
       "dailyH1": "Sudoku zilei",
-      "dailyIntro": "În fiecare zi vine un puzzle nou la fiecare nivel, același pentru toți jucătorii din lume. Rezolvă-l, apoi distribuie-ți scorul cu prietenii. Puzzle-ul zilei se generează pe dispozitivul tău din dată, deci funcționează și offline. Zilele anterioare rămân deschise în arhivă, iar fiecare săptămână are propriul puzzle Maestru.",
+      "dailyIntro": "În fiecare zi vine un puzzle nou la fiecare nivel, același pentru toți jucătorii din lume. Rezolvă-l, apoi distribuie-ți timpul cu prietenii. Puzzle-ul zilei se generează pe dispozitivul tău din dată, deci funcționează și offline. Zilele anterioare rămân deschise în arhivă, iar fiecare săptămână are propriul puzzle Maestru.",
       "solver": {
         "title": "Rezolvitor Sudoku gratuit, cu explicații pas cu pas",
         "description": "Lipește sau tastează orice Sudoku și obține soluția pas cu pas. Fiecare mutare numește tehnica sa, de la single-uri la X-Wing și lanțuri, cu dificultatea.",
@@ -9135,7 +9135,7 @@
             "source": "Cod sursă"
           },
           "intro": [
-            "Un Sudoku este atât de greu cât este cea mai grea tehnică de care are nevoie, nu atât de gol pe cât arată. Bare Sudoku a generat {puzzles} de puzzle-uri, câte {perLevel} pe nivel, și a rezolvat fiecare puzzle cu rezolvitorul pe care se bazează indiciile sale. Un puzzle Mediu obișnuit începe cu {mediumGivens} cifre date, Greu cu {hardGivens}, Expert cu {expertGivens}, iar Maestru cu {masterGivens}. Doar Ușor începe cu mai multe: {easyGivens}.",
+            "Un Sudoku este atât de greu cât este cea mai grea tehnică de care are nevoie, nu atât de gol pe cât arată. Bare Sudoku a generat {puzzles} de puzzle-uri, câte {perLevel} pe nivel, și a rezolvat fiecare puzzle cu rezolvitorul pe care se bazează indiciile sale. Un puzzle Mediu obișnuit începe cu {mediumGivens} de cifre date, Greu cu {hardGivens}, Expert cu {expertGivens}, iar Maestru cu {masterGivens}. Doar Ușor începe cu mai multe: {easyGivens}.",
             "Această pagină arată ce cere fiecare dintre cele cinci niveluri, ce tehnici apar la fiecare nivel și cât de des, și cum se calculează evaluarea de lângă numele nivelului. Fiecare număr provine din acest eșantion."
           ],
           "sections": [
@@ -9207,14 +9207,14 @@
           "faq": [
             [
               "Un Sudoku mai greu are mai puține cifre date?",
-              "Doar la capătul ușor. Într-un eșantion de {puzzles} de puzzle-uri generate, puzzle-urile obișnuite Mediu, Greu, Expert și Maestru au început cu {mediumGivens}, {hardGivens}, {expertGivens} și {masterGivens} cifre date. Dificultatea vine din tehnicile de care are nevoie un puzzle."
+              "Doar la capătul ușor. Într-un eșantion de {puzzles} de puzzle-uri generate, puzzle-urile obișnuite Mediu, Greu, Expert și Maestru au început cu {mediumGivens}, {hardGivens}, {expertGivens} și {masterGivens} de cifre date. Dificultatea vine din tehnicile de care are nevoie un puzzle."
             ],
             [
               "Ce face un Sudoku greu?",
               "Cea mai grea tehnică de care ai nevoie ca să mergi mai departe. Dacă single-urile sunt mereu suficiente, puzzle-ul este ușor oricât de gol ar părea. Dacă trebuie să găsești un tipar, cum ar fi un X-Wing, sau un lanț înainte de a putea plasa următoarea cifră, este greu."
             ],
             [
-              "Ce tehnici am nevoie pentru un Sudoku Greu?",
+              "De ce tehnici am nevoie pentru un Sudoku Greu?",
               "Single-uri, candidați blocați și perechi sau triplete. În eșantion, rezolvitorul a folosit candidați blocați în {hardLocked} din puzzle-urile Greu și o pereche sau un triplet în {hardPairs}."
             ],
             [
@@ -9285,7 +9285,7 @@
               "h": "Cum să devii mai rapid",
               "list": [
                 "Învață să cauți [single-uri ascunse](hidden-single): single-urile fac cea mai mare parte din muncă la fiecare nivel.",
-                "De la Greu în sus, folosește notițele și completează-le cu o singură atingere în loc de mână.",
+                "De la Greu în sus, folosește notițele și completează-le cu o singură atingere în loc să le scrii de mână.",
                 "Când te blochezi, cere un indiciu și citește ce tehnică numește. Vezi [indicii care explică logica](hints).",
                 "Joacă [puzzle-ul zilei](daily): când termini, arată câți jucători l-au rezolvat și ce pondere dintre ei a fost mai înceată decât tine."
               ]
@@ -9795,7 +9795,7 @@
             "source": "Πηγαίος κώδικας"
           },
           "intro": [
-            "Ένα Sudoku είναι τόσο δύσκολο όσο η πιο δύσκολη τεχνική που χρειάζεται, όχι τόσο άδειο όσο φαίνεται. Το Bare Sudoku παρήγαγε {puzzles} γρίφους, {perLevel} ανά επίπεδο, και έλυσε τον καθένα με τον επιλυτή πάνω στον οποίο βασίζονται οι βοήθειές του. Ένας τυπικός γρίφος Μέτριο ξεκινά με {mediumGivens} δοσμένα ψηφία, ο Δύσκολο με {hardGivens}, ο Ειδικός με {expertGivens} και ο Μάστερ με {masterGivens}. Μόνο το Εύκολο ξεκινά με περισσότερα: {easyGivens}.",
+            "Ένα Sudoku είναι τόσο δύσκολο όσο η πιο δύσκολη τεχνική που χρειάζεται, όχι τόσο άδειο όσο φαίνεται. Το Bare Sudoku παρήγαγε {puzzles} γρίφους, {perLevel} ανά επίπεδο, και έλυσε τον καθένα με τον επιλυτή πάνω στον οποίο βασίζονται οι βοήθειές του. Ένας τυπικός γρίφος Μέτριο ξεκινά με {mediumGivens} δοσμένα ψηφία, ένας γρίφος Δύσκολο με {hardGivens}, ένας γρίφος Ειδικός με {expertGivens} και ένας γρίφος Μάστερ με {masterGivens}. Μόνο το Εύκολο ξεκινά με περισσότερα: {easyGivens}.",
             "Αυτή η σελίδα δείχνει τι ζητά καθένα από τα πέντε επίπεδα, ποιες τεχνικές εμφανίζονται σε κάθε επίπεδο και πόσο συχνά, και πώς υπολογίζεται η βαθμολογία δίπλα στο όνομα του επιπέδου. Κάθε αριθμός προέρχεται από αυτό το δείγμα."
           ],
           "sections": [
@@ -9852,7 +9852,7 @@
               "list": [
                 "Είσαι νέος στο Sudoku: ξεκίνα με το Εύκολο και διάβασε [πώς παίζεται](how-to-play).",
                 "Λύνεις το Μέτριο χωρίς να κολλάς: πέρασε στο Δύσκολο και μάθε τους [κλειδωμένους υποψηφίους](locked-candidates).",
-                "Το Δύσκολο έγινε ρουτίνα: το Ειδικός σε μαθαίνει ένα μοτίβο τη φορά και οι [βοήθειες ονομάζουν την τεχνική](hints) όταν κολλάς.",
+                "Το Δύσκολο έγινε ρουτίνα: το επίπεδο Ειδικός σε μαθαίνει ένα μοτίβο τη φορά και οι [βοήθειες ονομάζουν την τεχνική](hints) όταν κολλάς.",
                 "Θέλεις τους πιο δύσκολους γρίφους: παίξε Μάστερ και δοκίμασε το Δεσμευμένο της εβδομάδας στην [ημερήσια σελίδα](daily)."
               ]
             },
@@ -9878,7 +9878,7 @@
               "Μονά, κλειδωμένους υποψηφίους και ζεύγη ή τριάδες. Στο δείγμα ο επιλυτής χρησιμοποίησε κλειδωμένους υποψηφίους στο {hardLocked} των γρίφων Δύσκολο και ζεύγος ή τριάδα στο {hardPairs}."
             ],
             [
-              "Ποια είναι η διαφορά ανάμεσα στο Ειδικός και στο Μάστερ;",
+              "Ποια είναι η διαφορά ανάμεσα στο επίπεδο Ειδικός και στο Μάστερ;",
               "Οι γρίφοι Ειδικός χρειάζονται προχωρημένα μοτίβα, όπως Skyscraper, Y-Wing και X-Wing, αλλά όχι αλυσίδες. Οι γρίφοι Μάστερ χρειάζονται αλυσίδες ή πιο δύσκολες τεχνικές και έχουν βαθμολογία {masterRatingMin} ή μεγαλύτερη."
             ],
             [
@@ -10513,7 +10513,7 @@
                 "Du är ny med sudoku: börja med Lätt och läs [hur man spelar](how-to-play).",
                 "Du löser Medel utan att fastna: gå vidare till Svår och lär dig [låsta kandidater](locked-candidates).",
                 "Svår känns rutin: Expert lär dig ett mönster i taget, och [ledtrådarna namnger tekniken](hints) när du fastnar.",
-                "Du vill ha de svåraste pusslen: spela Mästare och testa Veckans pussel på [dagliga sidan](daily)."
+                "Du vill ha de svåraste pusslen: spela Mästare och testa Veckans pussel på [den dagliga sidan](daily)."
               ]
             },
             {
@@ -10552,7 +10552,7 @@
           ]
         },
         "times": {
-          "title": "Hur lång tid tar en sudoku? Snittider per nivå",
+          "title": "Hur lång tid tar en sudoku? Snitttider per nivå",
           "description": "Hur lång tid tar en sudoku? Genomsnittlig lösningstid per nivå i {games} avslutade spel i Bare Sudoku, från Lätt ({easyTime}) till Mästare ({masterTime}).",
           "h1": "Hur lång tid tar en sudoku?",
           "link": "Genomsnittliga lösningstider för sudoku",
@@ -10605,7 +10605,7 @@
               "h": "Så blir du snabbare",
               "list": [
                 "Lär dig att leta efter [dolda singlar](hidden-single): singlar gör det mesta av arbetet på varje nivå.",
-                "Från Svår och uppåt: använd anteckningar och fyll i dem med ett tryck i stället för för hand.",
+                "Från Svår och uppåt: använd anteckningar och fyll i dem med ett tryck i stället för att skriva dem för hand.",
                 "När du fastnar, be om en ledtråd och läs vilken teknik den namnger. Se [ledtrådar som förklarar logiken](hints).",
                 "Spela [dagens pussel](daily): när du är klar visar det hur många spelare som löste det och hur stor andel av dem som var långsammare än du."
               ]
@@ -10650,7 +10650,7 @@
         ],
         [
           "Vad är Veckans pussel?",
-          "Ett Mästare-pussel för varje vecka, samma för alla, med betyg mellan {weeklyLow} och {weeklyHigh}. Det är svårare än de flesta dagliga Mästare-pussel. Du hittar det i menyn på dagliga sidan."
+          "Ett Mästare-pussel för varje vecka, samma för alla, med betyg mellan {weeklyLow} och {weeklyHigh}. Det är svårare än de flesta dagliga Mästare-pussel. Du hittar det i menyn på den dagliga sidan."
         ],
         [
           "Hur vet jag hur bra det gick?",
@@ -11426,7 +11426,7 @@
       "dailyTitle": "Daglig Sudoku: Et Nytt Brett Hver Dag, Gratis og Uten Reklame",
       "dailyDescription": "Et nytt Sudoku hver dag på fem nivåer, samme brett for alle. Løs dagens brett, fra Lett til Mester, og del tiden din. Ingen reklame, ingen konto.",
       "dailyH1": "Daglig Sudoku",
-      "dailyIntro": "Hver dag kommer ett nytt brett per nivå, samme for hver spiller i verden. Løs det og del siden tiden din med venner. Det daglige brettet genereres på enheten din fra datoen, så det fungerer frakoblet også. Tidligere dager forblir åpne i arkivet, og hver uke har sitt eget Mester-brett.",
+      "dailyIntro": "Hver dag kommer ett nytt brett per nivå, samme for hver spiller i verden. Løs det og del deretter tiden din med venner. Det daglige brettet genereres på enheten din fra datoen, så det fungerer frakoblet også. Tidligere dager forblir åpne i arkivet, og hver uke har sitt eget Mester-brett.",
       "solver": {
         "title": "Gratis Sudoku-løser med forklaringer trinn for trinn",
         "description": "Lim inn eller skriv et Sudoku og få løsningen trinn for trinn. Hvert trekk viser sin teknikk, fra singler til X-Wing, med vanskelighetsgrad.",
@@ -11796,7 +11796,7 @@
             {
               "h": "Hvorfor antall gitte sifre ikke avgjør vanskelighetsgraden",
               "p": [
-                "I utvalget starter hvert Middels, Vanskelig, Ekspert og Mester brett med mellom {givensMin} og {givensMax} gitte sifre. Et Mester brett og et Middels brett ser like ut før du begynner. Forskjellen ligger i hva de tomme rutene tillater.",
+                "I utvalget starter hvert Middels, Vanskelig, Ekspert og Mester brett med mellom {givensMin} og {givensMax} gitte sifre. Et Mester-brett og et Middels brett ser like ut før du begynner. Forskjellen ligger i hva de tomme rutene tillater.",
                 "Gitte sifre har bare betydning i den lette enden. Et Lett brett har {easyGivens} av dem, noe som gir så mange singler at du ikke trenger notater. På alle andre nivåer sier antallet ingenting: det som teller er om singler er nok, eller om du må fjerne kandidater med et mønster før neste siffer kan plasseres."
               ]
             },
@@ -11847,7 +11847,7 @@
           "faq": [
             [
               "Har et vanskeligere sudoku færre gitte sifre?",
-              "Bare i den lette enden. I et utvalg på {puzzles} genererte brett startet de typiske Middels, Vanskelig, Ekspert og Mester brettene med {mediumGivens}, {hardGivens}, {expertGivens} og {masterGivens} gitte sifre. Vanskeligheten kommer av teknikkene et brett krever."
+              "Bare i den lette enden. I et utvalg på {puzzles} genererte brett startet de typiske Middels, Vanskelig, Ekspert og Mester-brettene med {mediumGivens}, {hardGivens}, {expertGivens} og {masterGivens} gitte sifre. Vanskeligheten kommer av teknikkene et brett krever."
             ],
             [
               "Hva gjør et sudoku vanskelig?",
@@ -11906,7 +11906,7 @@
             {
               "h": "Slik leser du tabellen",
               "p": [
-                "Ikke les tabellen som en rangering av vanskelighet. Ulike folk velger hvert nivå: nybegynnere spiller mest Lett, erfarne løsere spiller Mester, og et spill som gis opp blir ikke tidtatt. Et Mester brett er langt vanskeligere enn et Middels brett, men de som fullfører det, er raske.",
+                "Ikke les tabellen som en rangering av vanskelighet. Ulike folk velger hvert nivå: nybegynnere spiller mest Lett, erfarne løsere spiller Mester, og et spill som gis opp blir ikke tidtatt. Et Mester-brett er langt vanskeligere enn et Middels brett, men de som fullfører det, er raske.",
                 "Andelen fullførte spill viser den andre halvdelen av bildet: {completion} av alle påbegynte spill ble fullført, {games} av {started}."
               ]
             },
@@ -12507,7 +12507,7 @@
           "faq": [
             [
               "Onko vaikeammassa sudokussa vähemmän annettuja numeroita?",
-              "Vain helpossa päässä. Otoksessa, jossa oli {puzzles} luotua tehtävää, tyypillisissä Keskitason, Vaikeissa, Asiantuntijan ja Mestarin tehtävissä oli alussa {mediumGivens}, {hardGivens}, {expertGivens} ja {masterGivens} annettua numeroa. Vaikeus tulee tehtävän vaatimista tekniikoista."
+              "Vain helpossa päässä. Otoksessa, jossa oli {puzzles} luotua tehtävää, tyypillisissä Keskitason, Vaikean, Asiantuntijan ja Mestarin tehtävissä oli alussa {mediumGivens}, {hardGivens}, {expertGivens} ja {masterGivens} annettua numeroa. Vaikeus tulee tehtävän vaatimista tekniikoista."
             ],
             [
               "Mikä tekee sudokusta vaikean?",
@@ -14066,7 +14066,7 @@
       "dailyTitle": "Дневно Судоку: Нова Задача Всеки Ден, Безплатно и Без Реклами",
       "dailyDescription": "Ново судоку всеки ден на пет нива, една и съща задача за всички. Реши днешната задача от Лесно до Майстор и сподели времето си. Без реклами, без регистрация.",
       "dailyH1": "Дневно Судоку",
-      "dailyIntro": "Всеки ден идва нова задача за всяко ниво, една и съща за всеки играч в света. Реши я, после сподели времето си с приятели. Дневната задача се генерира на твое устройство от датата, така че работи и офлайн. По-старите дни остават отворени в архива, а всяка седмица има своя задача на ниво Майстор.",
+      "dailyIntro": "Всеки ден идва нова задача за всяко ниво, една и съща за всеки играч в света. Реши я, после сподели времето си с приятели. Дневната задача се генерира на твоето устройство от датата, така че работи и офлайн. По-старите дни остават отворени в архива, а всяка седмица има своя задача на ниво Майстор.",
       "solver": {
         "title": "Безплатен решавач на Судоку с обяснения стъпка по стъпка",
         "description": "Залепи или напиши всяко Судоку и получи решението стъпка-по-стъпка. Всеки ход назвава своята техника, от единични кандидати до X-Wing и вериги, с трудност.",
@@ -14539,7 +14539,7 @@
             {
               "h": "Какво е добро време за судоку?",
               "p": [
-                "Ако завършваш близо до средното за твоето ниво, решаваш приблизително толкова бързо, колкото типичния играч тук. Начинаещите отнемат повече време и това е нормално: скоростта идва от разпознаването на фигури, а не от бързане.",
+                "Ако завършваш близо до средното за твоето ниво, решаваш приблизително толкова бързо, колкото типичният играч тук. На начинаещите им трябва повече време и това е нормално: скоростта идва от разпознаването на фигури, а не от бързане.",
                 "Сравнението със самия себе си казва повече от сравнението с другите. Статистика в менюто на играта пази броя решени задачи, най-доброто ти време и средното ти време за всяко ниво, само на твоето устройство."
               ]
             },
@@ -14726,7 +14726,7 @@
       "dailyTitle": "Dnevni Sudoku: Nova Zagonetka Besplatno, Bez Oglasa",
       "dailyDescription": "Nova sudoku svakog dana na pet nivoa, ista za sve. Reši zagonetku od Lako do Majstor i podeli vreme. Bez oglasa, bez registracije.",
       "dailyH1": "Dnevni Sudoku",
-      "dailyIntro": "Svaki dan dolazi nova zagonetka po nivou, ista za sve igrače u svetu. Reši je, zatim podeli vreme sa prijateljima. Dnevna zagonetka se generiše na tvoj uređaj po datumu; zato radi i bez interneta. Raniji dani ostaju otvoreni u arhivi, a svaka nedelja ima svoju zagonetku nivoa Majstor.",
+      "dailyIntro": "Svaki dan dolazi nova zagonetka po nivou, ista za sve igrače u svetu. Reši je, zatim podeli vreme sa prijateljima. Dnevna zagonetka se generiše na tvom uređaju na osnovu datuma, pa radi i bez interneta. Raniji dani ostaju otvoreni u arhivi, a svaka nedelja ima svoju zagonetku nivoa Majstor.",
       "solver": {
         "title": "Besplatan Sudoku rešavač sa objašnjenjima korak po korak",
         "description": "Zalepi ili otkucaj bilo koju sudoku i dobij rešenje korak po korak. Svaki potez imenuje svoju tehniku, od singlica do X-Wing-a i lanaca, sa procenom težine.",
@@ -16406,7 +16406,7 @@
               ],
               "figure": "levels",
               "list": [
-                "سهل: المفردات فقط، مع {easyGivensMin} رقمًا معطى على الأقل، فيوجد دائمًا خطوة تالية سهلة.",
+                "سهل: المفردات فقط، مع {easyGivensMin} رقمًا معطى على الأقل، فتوجد دائمًا خطوة تالية سهلة.",
                 "متوسط: المفردات فقط أيضًا، لكن بأرقام معطاة أقل بكثير، فعليك أن تبحث عنها.",
                 "صعب: يحتاج مرة واحدة على الأقل إلى [المرشحين المحصورين](locked-candidates) أو إلى [زوج أو ثلاثي](naked-pairs).",
                 "خبير: يحتاج إلى نمط متقدم واحد على الأقل، مثل [Skyscraper](skyscraper) أو [Y-Wing](y-wing) أو [X-Wing](x-wing)، ولا يحتاج إلى سلاسل.",
@@ -16459,7 +16459,7 @@
             {
               "h": "كيف صُنعت العيّنة",
               "p": [
-                "صنع مولّد لعبة الويب الألغاز البالغ عددها {puzzles} بحبّة عشوائية ثابتة، بواقع {perLevel} لكل مستوى، وحلّها الحلّال الخاص به، الذي يجرّب التقنيات بترتيب ثابت. تُحتسب التقنية للغز إذا استخدمها الحلّال مرة واحدة على الأقل. توجد مسارات حل أخرى، فقد تحل اللغز نفسه بتقنيات مختلفة. النتائج متاحة للجميع."
+                "صنع مولّد لعبة الويب الألغاز البالغ عددها {puzzles} ببذرة عشوائية ثابتة، بواقع {perLevel} لكل مستوى، وحلّها الحلّال الخاص به، الذي يجرّب التقنيات بترتيب ثابت. تُحتسب التقنية للغز إذا استخدمها الحلّال مرة واحدة على الأقل. توجد مسارات حل أخرى، فقد تحل اللغز نفسه بتقنيات مختلفة. النتائج متاحة للجميع."
               ],
               "figure": "data"
             }
@@ -16706,7 +16706,7 @@
       "dailyTitle": "سودوکوی روزانه: جدول جدید هر روز، رایگان و بدون تبلیغ",
       "dailyDescription": "سودوکوی جدید هر روز در پنج سطح، جدولی که برای همه یکی است. جدول امروز را از آسان تا استاد حل کنید و زمانتان را اشتراک کنید. بدون تبلیغ، بدون ثبت‌نام.",
       "dailyH1": "سودوکوی روزانه",
-      "dailyIntro": "هر روز یک جدول جدید برای هر سطح می‌آید که برای هر بازیکن در جهان یکی است. آن را حل کن و زمانت را با دوستان اشتراک کن. جدول روزانه در دستگاهت از تاریخ ساخته می‌شود؛ بنابراین آفلاین هم کار می‌کند. روزهای قبل در بایگانی باز می‌مانند و هر هفته جدول استاد خودش را دارد.",
+      "dailyIntro": "هر روز یک جدول جدید برای هر سطح می‌آید که برای هر بازیکن در جهان یکی است. آن را حل کن و زمانت را با دوستان به اشتراک بگذار. جدول روزانه در دستگاهت از تاریخ ساخته می‌شود؛ بنابراین آفلاین هم کار می‌کند. روزهای قبل در بایگانی باز می‌مانند و هر هفته جدول استاد خودش را دارد.",
       "solver": {
         "title": "حل‌کنندهٔ رایگان سودوکو با توضیح مرحله‌به‌مرحله",
         "description": "هر سودوکویی را بچسباند یا تایپ کنید و حل را مرحله‌به‌مرحله بگیرید. هر حرکت تکنیکش را می‌نامد، از تک‌گزینه‌ها تا X-Wing و زنجیرها، با درجهٔ سختی.",
@@ -17042,7 +17042,7 @@
         "levels": {
           "title": "سطح‌های دشواری سودوکو: از آسان تا استاد",
           "description": "چه چیزی یک سودوکو را آسان، سخت یا استاد می‌کند؟ سخت‌ترین تکنیکی که لازم دارد، نه تعداد رقم‌های داده‌شده. اندازه‌گیری روی {puzzles} جدول ساخته‌شده.",
-          "h1": "سطح‌های دشواری سودوکو توضیح داده شد",
+          "h1": "سطح‌های دشواری سودوکو و توضیح آن‌ها",
           "link": "سطح‌های دشواری سودوکو",
           "labels": {
             "level": "سطح",
@@ -17056,7 +17056,7 @@
           },
           "intro": [
             "یک سودوکو به‌اندازهٔ سخت‌ترین تکنیکی که لازم دارد سخت است، نه به‌اندازهٔ خالی‌بودنش. Bare Sudoku تعداد {puzzles} جدول ساخت، {perLevel} جدول برای هر سطح، و هر کدام را با همان حل‌کننده‌ای حل کرد که پشت راهنمایی‌هایش است. یک جدول معمولی سطح متوسط با {mediumGivens} رقم داده‌شده شروع می‌شود، سخت با {hardGivens}، حرفه‌ای با {expertGivens} و استاد با {masterGivens}. فقط آسان با تعداد بیشتری شروع می‌شود: {easyGivens}.",
-            "این صفحه نشان می‌دهد هر یک از پنج سطح چه چیزی از تو می‌خواهد، کدام تکنیک‌ها در هر سطح و با چه تکرار ظاهر می‌شوند و درجهٔ کنار نام سطح چطور محاسبه می‌شود. همهٔ عددها از همان نمونه می‌آیند."
+            "این صفحه نشان می‌دهد هر یک از پنج سطح چه چیزی از تو می‌خواهد، کدام تکنیک‌ها در هر سطح و چند بار ظاهر می‌شوند و درجهٔ کنار نام سطح چطور محاسبه می‌شود. همهٔ عددها از همان نمونه می‌آیند."
           ],
           "sections": [
             {
@@ -17726,7 +17726,7 @@
               ],
               "figure": "levels",
               "list": [
-                "קל: יחידים בלבד, עם לפחות {easyGivensMin} ספרות נתונות, ולכן תמיד יש מהלך הבא קל.",
+                "קל: יחידים בלבד, עם לפחות {easyGivensMin} ספרות נתונות, ולכן תמיד יש מהלך קל הבא.",
                 "בינוני: גם כאן יחידים בלבד, אבל עם הרבה פחות ספרות נתונות, ולכן צריך לחפש אותם.",
                 "קשה: דורשת [מועמדים נעולים](locked-candidates) או [זוג או שלשה](naked-pairs) לפחות פעם אחת.",
                 "מומחה: דורשת לפחות תבנית מתקדמת אחת, כמו [Skyscraper](skyscraper), [Y-Wing](y-wing) או [X-Wing](x-wing), ובלי שרשראות.",
@@ -17756,7 +17756,7 @@
             {
               "h": "מה דורשות חידות מורה",
               "p": [
-                "בחלק של {masterChain} מחידות מורה השלב הקשה ביותר היה שרשרת: X-Chain, XY-Chain, לולאה סגורה או AIC. האחרות דרשו קבוצות כמעט נעולות או שרשראות כפיה. בדרך לאותו שלב, חידות מורה משתמשות גם בתבניות של מומחה."
+                "בחלק של {masterChain} מחידות מורה השלב הקשה ביותר היה שרשרת: X-Chain, XY-Chain, לולאה סגורה או AIC. האחרות דרשו קבוצות כמעט נעולות או Forcing Chains. בדרך לאותו שלב, חידות מורה משתמשות גם בתבניות של מומחה."
               ],
               "figure": "master"
             },
@@ -17791,7 +17791,7 @@
             ],
             [
               "מה הופך סודוקו לקשה?",
-              "הטכניקה הקשה ביותר שצריך כדי להמשיך. אם יחידים תמיד מספיקים, החידה קלה, ויהיה מראה הריקנות שלה אשר יהיה. אם צריך למצוא תבנית כמו X-Wing או שרשרת לפני שאפשר להציב את הספרה הבאה, היא קשה."
+              "הטכניקה הקשה ביותר שצריך כדי להמשיך. אם יחידים תמיד מספיקים, החידה קלה, גם אם היא נראית ריקה מאוד. אם צריך למצוא תבנית כמו X-Wing או שרשרת לפני שאפשר להציב את הספרה הבאה, היא קשה."
             ],
             [
               "אילו טכניקות צריך לסודוקו ברמה קשה?",
@@ -17839,7 +17839,7 @@
             {
               "h": "מהו זמן טוב בסודוקו?",
               "p": [
-                "אם אתה מסיים קרוב לממוצע של הרמה שלך, אתה פותר בערך באותה מהירות כמו השחקן האופייני כאן. מתחילים לוקחים יותר זמן, וזה בסדר: מהירות באה מזיהוי תבניות, לא מלחץ.",
+                "אם אתה מסיים קרוב לממוצע של הרמה שלך, אתה פותר בערך באותה מהירות כמו השחקן האופייני כאן. מתחילים לוקחים יותר זמן, וזה בסדר: מהירות באה מזיהוי תבניות, לא מחיפזון.",
                 "השוואה לעצמך אומרת יותר מהשוואה לאחרים. סטטיסטיקה בתפריט המשחק שומרת את מספר החידות שפתרת, את הזמן הטוב ביותר שלך ואת הזמן הממוצע שלך בכל רמה, במכשיר שלך בלבד."
               ]
             },
@@ -18527,7 +18527,7 @@
                 "[छिपे एकल](hidden-single) खोजना सीखें: हर स्तर पर ज़्यादातर काम एकल करते हैं।",
                 "कठिन से ऊपर नोट्स इस्तेमाल करें, और उन्हें हाथ से भरने के बजाय एक टैप से भरें।",
                 "अटक जाएँ तो संकेत माँगें और पढ़ें कि वह कौन सी तकनीक बताता है। [तर्क समझाने वाले संकेत](hints) देखें।",
-                "[दैनिक पहेली](daily) खेलें: पूरी करने पर वह दिखाती है कि कितने खिलाड़ियों ने उसे हल किया और उनमें से कितने हिस्से ने आपसे ज़्यादा समय लिया।"
+                "[दैनिक पहेली](daily) खेलें: पूरी करने पर वह दिखाती है कि कितने खिलाड़ियों ने उसे हल किया और उनमें से कितना हिस्सा आपसे धीमा रहा।"
               ]
             }
           ],
@@ -18574,7 +18574,7 @@
         ],
         [
           "मुझे कैसे पता चलेगा कि मैंने कितना अच्छा किया?",
-          "दैनिक पहेली हल करने पर गेम दिखाता है कि कितने खिलाड़ियों ने उसे हल किया और उनमें से कितने हिस्से ने आपसे ज़्यादा समय लिया। तुलना गुमनाम काउंटरों से होती है, बिना खाते और बिना नाम के।"
+          "दैनिक पहेली हल करने पर गेम दिखाता है कि कितने खिलाड़ियों ने उसे हल किया और उनमें से कितना हिस्सा आपसे धीमा रहा। तुलना गुमनाम काउंटरों से होती है, बिना खाते और बिना नाम के।"
         ],
         [
           "दैनिक शृंखला क्या है?",
@@ -19099,7 +19099,7 @@
             {
               "h": "নমুনা কীভাবে তৈরি হয়েছে",
               "p": [
-                "{puzzles} ধাঁধা ওয়েব গেমের জেনারেটর একটি নির্দিষ্ট সিড দিয়ে তৈরি করেছে, প্রতিটি স্তরে {perLevel} ধাঁধা করে, আর তার সমাধানকারী সেগুলো সমাধান করেছে, যে কৌশলগুলো একটি নির্দিষ্ট ক্রমে চেষ্টা করে। সমাধানকারী কোনো কৌশল অন্তত একবার ব্যবহার করলে তবেই সেটি ওই ধাঁধার জন্য গোনা হয়। সমাধানের অন্য পথও আছে, তাই আপনি একই ধাঁধা ভিন্ন কৌশলে সমাধান করতে পারেন। ফলাফল সবার জন্য উন্মুক্ত।"
+                "{puzzles} ধাঁধা ওয়েব গেমের জেনারেটর একটি নির্দিষ্ট সিড দিয়ে তৈরি করেছে, প্রতিটি স্তরে {perLevel} ধাঁধা করে, আর সেগুলো সমাধান করেছে এর সমাধানকারী, যা কৌশলগুলো একটি নির্দিষ্ট ক্রমে চেষ্টা করে। সমাধানকারী কোনো কৌশল অন্তত একবার ব্যবহার করলে তবেই সেটি ওই ধাঁধার জন্য গোনা হয়। সমাধানের অন্য পথও আছে, তাই আপনি একই ধাঁধা ভিন্ন কৌশলে সমাধান করতে পারেন। ফলাফল সবার জন্য উন্মুক্ত।"
               ],
               "figure": "data"
             }
@@ -20453,7 +20453,7 @@
         },
         "times": {
           "title": "Berapa Lama Sudoku Mengambil Masa? Purata Masa mengikut Tahap",
-          "description": "Berapa lama sebuah Sudoku? Purata masa mengikut tahap daripada {games} permainan siap di Bare Sudoku, dari Mudah ({easyTime}) hingga Guru ({masterTime}).",
+          "description": "Berapa lama Sudoku mengambil masa? Purata masa mengikut tahap daripada {games} permainan siap di Bare Sudoku, Mudah ({easyTime}) hingga Guru ({masterTime}).",
           "h1": "Berapa lama sebuah Sudoku mengambil masa?",
           "link": "Purata masa menyelesaikan Sudoku",
           "labels": {
@@ -21986,7 +21986,7 @@
       "dailyTitle": "毎日ナンプレ：毎日新しい問題、無料",
       "dailyDescription": "毎日5つのレベルで新しいナンプレ、全員同じ問題。今日の問題を簡単から達人まで解いて、タイムをシェア。広告なし、登録不要。",
       "dailyH1": "毎日ナンプレ",
-      "dailyIntro": "毎日1つのレベルごとに新しい問題が出現し、世界中すべてのプレイヤーが同じ問題を解きます。解いたら友達とタイムをシェア。毎日の問題はデバイスの日付から生成されるのでオフラインでも動作します。過去の日の問題はアーカイブに残り、毎週専用の達人問題もあります。",
+      "dailyIntro": "毎日、レベルごとに新しい問題が1つずつ用意され、世界中のプレイヤーが同じ問題を解きます。解いたら友達とタイムをシェアしましょう。毎日の問題はデバイスの日付から生成されるので、オフラインでも動作します。過去の日の問題はアーカイブに残り、毎週専用の達人問題もあります。",
       "solver": {
         "title": "無料ナンプレソルバー：手順ごとに解説つきで解く",
         "description": "ナンプレを貼り付けるか入力して、段階的に解答を取得。各ステップはその技を名前で呼び、シングルからX-Wingとチェーンまで、難易度評価付き。",
@@ -23050,7 +23050,7 @@
             {
               "h": "어떤 난이도를 플레이해야 할까요?",
               "list": [
-                "스도쿠가 처음이라면: 쉬움으로 시작하고 [하는 법](how-to-play)을 읽어 보세요.",
+                "스도쿠가 처음이라면: 쉬움으로 시작하고 [스도쿠 하는 법](how-to-play)을 읽어 보세요.",
                 "보통을 막힘없이 푼다면: 어려움으로 넘어가 [잠긴 후보](locked-candidates)를 배우세요.",
                 "어려움이 익숙해졌다면: 전문가에서는 패턴을 하나씩 배우게 되며, 막히면 [힌트가 기법의 이름을 알려 줍니다](hints).",
                 "가장 어려운 퍼즐을 원한다면: 달인을 플레이하고, [일일 페이지](daily)에서 주간 문제에 도전해 보세요."
@@ -24624,7 +24624,7 @@
       "dailyTitle": "روزانہ سوڈوکو: ہر دن نیا بلما، مفت اور بغیر اشتہار",
       "dailyDescription": "ہر دن پانچ درجوں میں نیا سوڈوکو، سب کے لیے ایک جیسا۔ آج کا بلما آسان سے لے کر استاد تک حل کریں اور وقت شیئر کریں۔ کوئی اشتہار نہیں، کوئی رجسٹریشن نہیں۔",
       "dailyH1": "روزانہ سوڈوکو",
-      "dailyIntro": "ہر دن ہر درجے میں ایک نیا بلما آتا ہے، دنیا بھر کے ہر کھلاڑی کے لیے ایک جیسا۔ اسے حل کریں، پھر اپنا وقت دوستوں کے ساتھ شیئر کریں۔ روزانہ کا بلما آپ کے آلے میں تاریخ سے بنایا جاتا ہے، اس لیے یہ آف لائن بھی کام کرتا ہے۔ گزرے دن آرکائیو میں کھلے رہتے ہیں، اور ہر ہفتے کا اپنا استاد بلما ہوتا ہے۔",
+      "dailyIntro": "ہر دن ہر درجے میں ایک نئی پہیلی آتی ہے، دنیا بھر کے ہر کھلاڑی کے لیے ایک جیسی۔ اسے حل کریں، پھر اپنا وقت دوستوں کے ساتھ شیئر کریں۔ روزانہ کی پہیلی آپ کے آلے میں تاریخ سے بنائی جاتی ہے، اس لیے یہ آف لائن بھی کام کرتی ہے۔ گزرے دن آرکائیو میں کھلے رہتے ہیں، اور ہر ہفتے کی اپنی استاد پہیلی ہوتی ہے۔",
       "solver": {
         "title": "مفت سوڈوکو حل کار: وضاحت کے ساتھ مرحلہ وار",
         "description": "کوئی بھی سوڈوکو لگائیں یا ٹائپ کریں اور حل مرحلہ وار حاصل کریں۔ ہر حرکت اپنی تکنیک کا نام بتاتی ہے: سنگلز سے X-Wing اور زنجیریں، مشکل ریٹنگ کے ساتھ۔",
@@ -25160,23 +25160,23 @@
       "dailyFaq": [
         [
           "روزانہ سوڈوکو کب بدلتا ہے؟",
-          "آپ کے آلے کی گھڑی کے مطابق آدھی رات کو۔ بلما تاریخ سے بنتا ہے، اس لیے اس تاریخ کے لیے سب کو وہی پانچ بلما ملتے ہیں، ہر درجے کا ایک۔"
+          "آپ کے آلے کی گھڑی کے مطابق آدھی رات کو۔ پہیلی تاریخ سے بنتی ہے، اس لیے اس تاریخ کے لیے سب کو وہی پانچ پہیلیاں ملتی ہیں، ہر درجے کی ایک۔"
         ],
         [
-          "کیا میں گزرے دنوں کے بلما کھیل سکتا ہوں؟",
-          "جی ہاں۔ مینو میں آرکائیو ایک کیلنڈر کھولتا ہے جس میں 1 جنوری 2025 سے ہر دن موجود ہے۔ ایک دن چنیں، پھر درجہ، اور وہ بلما کھیلیں۔"
+          "کیا میں گزرے دنوں کی پہیلیاں کھیل سکتا ہوں؟",
+          "جی ہاں۔ مینو میں آرکائیو ایک کیلنڈر کھولتا ہے جس میں 1 جنوری 2025 سے ہر دن موجود ہے۔ ایک دن چنیں، پھر درجہ، اور وہ پہیلی کھیلیں۔"
         ],
         [
           "ہفتہ کا بلما کیا ہے؟",
-          "ہر ہفتے ایک استاد بلما، سب کے لیے ایک جیسا، جس کی درجہ بندی {weeklyLow} اور {weeklyHigh} کے درمیان ہے۔ یہ روزانہ کے زیادہ تر استاد بلما سے مشکل ہے۔ آپ اسے روزانہ صفحے کے مینو میں پائیں گے۔"
+          "ہر ہفتے ایک استاد پہیلی، سب کے لیے ایک جیسی، جس کی درجہ بندی {weeklyLow} اور {weeklyHigh} کے درمیان ہے۔ یہ روزانہ کی زیادہ تر استاد پہیلیوں سے مشکل ہے۔ آپ اسے روزانہ صفحے کے مینو میں پائیں گے۔"
         ],
         [
           "مجھے کیسے پتا چلے کہ میں نے کیسا کیا؟",
-          "روزانہ بلما حل کرنے پر کھیل دکھاتا ہے کہ کتنے کھلاڑیوں نے اسے حل کیا اور ان میں سے کتنے حصے نے آپ سے زیادہ وقت لیا۔ موازنہ گمنام کاؤنٹرز سے ہوتا ہے، بغیر اکاؤنٹ اور بغیر نام کے۔"
+          "روزانہ پہیلی حل کرنے پر کھیل دکھاتا ہے کہ کتنے کھلاڑیوں نے اسے حل کیا اور ان میں سے کتنے حصے نے آپ سے زیادہ وقت لیا۔ موازنہ گمنام کاؤنٹرز سے ہوتا ہے، بغیر اکاؤنٹ اور بغیر نام کے۔"
         ],
         [
           "روزانہ سلسلہ کیا ہے؟",
-          "مسلسل ان دنوں کی تعداد جن میں آپ نے روزانہ بلما حل کیا۔ یہ آپ کے آلے پر رکھا جاتا ہے اور اعدادوشمار کے تحت دکھایا جاتا ہے۔"
+          "مسلسل ان دنوں کی تعداد جن میں آپ نے روزانہ پہیلی حل کی۔ یہ آپ کے آلے پر رکھا جاتا ہے اور اعدادوشمار کے تحت دکھایا جاتا ہے۔"
         ],
         [
           "کیا روزانہ سوڈوکو مفت ہے؟",
@@ -25282,7 +25282,7 @@
       "dailyTitle": "நாள் சுடோகு: புதிய புதிர் ஒவ்வொரு நாள், இலவசம்",
       "dailyDescription": "ஒவ்வொரு நாளும் ஐந்து நிலைகளில் புதிய சுடோகு, அனைவருக்கும் ஒரே புதிர். இன்றைய பதிலை தீர்ந்து வேகம் பகிரவும். விளம்பரம் இல்லை, பதிவு இல்லை.",
       "dailyH1": "நாள் சுடோகு",
-      "dailyIntro": "ஒவ்வொரு நாளும் ஒவ்வொரு நிலைக்கும் ஒரு புதிய புதிர் வருகிறது, உலகெங்கிலும் உள்ள ஒவ்வொரு விளையாடியும் ஒரே புதிரைப் பெறுவர். அதை தீர்ந்து, உங்கள் நேரத்தை நண்பர்களுடன் பகிரவும். நாள் சுடோகு உங்கள் சாதனத்தில் தேதியிலிருந்து உருவாக்கப்படுவதால், இது ஆஃப்லைனிலும் வேலை செய்கிறது. முந்தைய நாட்கள் ஆவணக்காப்பகத்தில் திறந்தே இருக்கும், ஒவ்வொரு வாரத்துக்கும் தனி வல்லுனர் புதிர் உண்டு.",
+      "dailyIntro": "ஒவ்வொரு நாளும் ஒவ்வொரு நிலைக்கும் ஒரு புதிய புதிர் வருகிறது, உலகெங்கிலும் உள்ள ஒவ்வொரு ஆட்டக்காரருக்கும் ஒரே புதிர். அதைத் தீர்த்து, உங்கள் நேரத்தை நண்பர்களுடன் பகிருங்கள். நாள் சுடோகு உங்கள் சாதனத்தில் தேதியிலிருந்து உருவாக்கப்படுவதால், இது ஆஃப்லைனிலும் வேலை செய்கிறது. முந்தைய நாட்கள் ஆவணக்காப்பகத்தில் திறந்தே இருக்கும், ஒவ்வொரு வாரத்துக்கும் தனி வல்லுனர் புதிர் உண்டு.",
       "solver": {
         "title": "விளக்கங்களுடன் இலவச சுடோகு தீர்ப்பாளர், படிப்படியாக",
         "description": "சுடோகு ஒட்டவும் அல்லது தட்டவும், தீர்வை படிப்படியாகப் பெறுங்கள். ஒவ்வொரு நகர்வும் நுட்பத்தைச் சொல்கிறது: சிங்கிள்கள் முதல் X-Wing, சங்கிலிகள்.",
@@ -25940,7 +25940,7 @@
       "dailyTitle": "రోజువారీ సుడోకు: ప్రతిరోజు నూతన పజిల్, ఉచితం",
       "dailyDescription": "ప్రతిరోజు ఐదు స్థాయిలలో నూతన సుడోకు, అందరికి ఒకేవిధమైనది. ఈ రోజు పజిల్‌ను పరిష్కరించి సమయం భాగస్వామ్యం చేయండి. ప్రకటనలు లేవు, నమోదు లేదు.",
       "dailyH1": "రోజువారీ సుడోకు",
-      "dailyIntro": "ప్రతిరోజు ప్రతి స్థాయిలో ఒక్కటి నూతన పజిల్ వచ్చుతుంది, ప్రపంచ జనస్యకు ఒకేవిధమైనది. దానిని పరిష్కరించండి, ఆపై మీ సమయం స్నేహితులతో భాగస్వామ్యం చేయండి. రోజువారీ పజిల్ మీ పరికరంలో తేదీ నుండి ఉత్పత్తి చేయబడుతుంది, కాబట్టి ఇది ఆఫ్‌లైన్‌లో కూడా పనిచేస్తుంది. మునుపటి రోజులు ఆర్కైవ్‌లో తెరిచే ఉంటాయి, ప్రతి వారానికి దాని స్వంత ఆచార్య పజిల్ ఉంటుంది.",
+      "dailyIntro": "ప్రతిరోజూ ప్రతి స్థాయిలో ఒక కొత్త పజిల్ వస్తుంది, ప్రపంచవ్యాప్తంగా ప్రతి ఆటగాడికీ ఒకేలా ఉంటుంది. దాన్ని పరిష్కరించి, మీ సమయాన్ని స్నేహితులతో పంచుకోండి. రోజువారీ పజిల్ మీ పరికరంలో తేదీ నుండి ఉత్పత్తి అవుతుంది, కాబట్టి ఇది ఆఫ్‌లైన్‌లో కూడా పనిచేస్తుంది. మునుపటి రోజులు ఆర్కైవ్‌లో తెరిచే ఉంటాయి, ప్రతి వారానికి దాని స్వంత ఆచార్య పజిల్ ఉంటుంది.",
       "solver": {
         "title": "వివరణలతో ఉచిత సుడోకు సమాధానకారి, దశలవారీగా",
         "description": "ఏదైనా సుడోకుని అంటించండి లేదా టైప్ చేయండి, పరిష్కారం దశకు దశ పొందండి. ప్రతి చలన దాని తంత్రం పేరు చెబుతుంది: సింగిల్‌ల నుండి X-Wing, శృంఖలాల వరకు.",
@@ -26598,7 +26598,7 @@
       "dailyTitle": "Araw-araw na Sudoku: Bagong puzzle araw-araw, libre at walang ads",
       "dailyDescription": "Bagong Sudoku araw-araw sa limang antas, parehong puzzle para sa lahat. Lutasin ngayon at ibahagi ang iyong oras. Walang ads, walang sign-up.",
       "dailyH1": "Araw-araw na Sudoku",
-      "dailyIntro": "Araw-araw may bagong puzzle bawat antas, pareho para sa bawat manlalaro sa mundo. Lutasin ito, pagkatapos ibahagi ang iyong oras sa mga kaibigan. Ang araw-araw na puzzle ay nabuo sa iyong device mula sa petsa, kaya gumagana ito offline din. Nananatiling bukas sa arkibo ang mga nakaraang araw, at may sariling Dalubhasa na puzzle ang bawat linggo.",
+      "dailyIntro": "Araw-araw may bagong puzzle sa bawat antas, pareho para sa bawat manlalaro sa mundo. Lutasin ito, pagkatapos ay ibahagi ang iyong oras sa mga kaibigan. Binubuo ang araw-araw na puzzle sa iyong device mula sa petsa, kaya gumagana ito offline din. Nananatiling bukas sa arkibo ang mga nakaraang araw, at may sariling Dalubhasa na puzzle ang bawat linggo.",
       "solver": {
         "title": "Libreng Sudoku Solver na may Paliwanag, Hakbang-hakbang",
         "description": "Ipasok ang anumang Sudoku at makuha ang solusyon hakbang-hakbang. Bawat galaw ay nagpapakita ng teknik, mula singles hanggang X-Wing, na may rating.",
@@ -27134,7 +27134,7 @@
       "dailyFaq": [
         [
           "Kailan nagbabago ang araw-araw na Sudoku?",
-          "Sa hatinggabi ayon sa orasan ng iyong device. Ginagawa ang puzzle mula sa petsa, kaya iisang limang puzzle ang nakukuha ng lahat para sa petsang iyon, isa bawat antas."
+          "Sa hatinggabi ayon sa orasan ng iyong device. Ginagawa ang puzzle mula sa petsa, kaya ang parehong limang puzzle ang nakukuha ng lahat para sa petsang iyon, isa bawat antas."
         ],
         [
           "Maaari ko bang laruin ang mga puzzle ng mga nakaraang araw?",
@@ -27256,7 +27256,7 @@
       "dailyTitle": "Sudoku diàri: trencaclosques diari, gratuït i sense anuncis",
       "dailyDescription": "Un sudoku nou cada dia a cinc nivells, el mateix per a tothom. Resol d'avui, de Fàcil a Mestre, i comparteix el teu temps. Sense anuncis, sense registre.",
       "dailyH1": "Sudoku diàri",
-      "dailyIntro": "Cada dia comporta un trencaclosques nou per nivell, igual per a cada jugador del món. Resol-lo i comparteix el teu temps amb amics. El trencaclosques diari es genera al teu dispositiu a partir de la data; funciona sense connexió. Els dies anteriors queden oberts a l'arxiu, i cada setmana té el seu propi trencaclosques Mestre.",
+      "dailyIntro": "Cada dia porta un trencaclosques nou per nivell, igual per a tots els jugadors del món. Resol-lo i comparteix el teu temps amb amics. El trencaclosques diari es genera al teu dispositiu a partir de la data; funciona sense connexió. Els dies anteriors queden oberts a l'arxiu, i cada setmana té el seu propi trencaclosques Mestre.",
       "solver": {
         "title": "Sudoku Solver gratuït amb explicacions pas a pas",
         "description": "Enganxa o escriu qualsevol sudoku i obtén la solució pas a pas. Cada moviment indica la tècnica, de les individuals a X-Wing i cadenes, amb el rating.",
@@ -27914,7 +27914,7 @@
       "dailyTitle": "Dnevni Sudoku: Nova Uganka Brezplačno, Brez Oglasov",
       "dailyDescription": "Nova sudoku vsak dan na petih ravneh, ista za vse. Reši uganko od Lahko do Mojster in deli svoj čas. Brez oglasov, brez prijave.",
       "dailyH1": "Dnevni Sudoku",
-      "dailyIntro": "Vsak dan prinese novo uganko na raven, enako za vse igralce na svetu. Reši jo, nato deli čas s prijatelji. Dnevna uganka se ustvari na tvoji napravi glede na datum; zato deluje tudi brez interneta. Prejšnji dnevi ostanejo odprti v arhivu, vsak teden pa ima svojo uganko Mojster.",
+      "dailyIntro": "Vsak dan prinese novo uganko za vsako raven, enako za vse igralce na svetu. Reši jo, nato deli čas s prijatelji. Dnevna uganka se ustvari na tvoji napravi glede na datum, zato deluje tudi brez interneta. Prejšnji dnevi ostanejo odprti v arhivu, vsak teden pa ima svojo uganko Mojster.",
       "solver": {
         "title": "Brezplačen reševalnik sudoku s pojasnili korak za korakom",
         "description": "Prilepи ali vnesi katero koli sudoku in dobi rešitev korak za korakom. Vsak poteza poimenov svojo tehniko, od singlov do X-Wing-a in verig, s težavnostjo ocene.",
@@ -28572,7 +28572,7 @@
       "dailyTitle": "Kasdieninis Sudoku: Naujas Galvosūkis Nemokamai, Be Reklam",
       "dailyDescription": "Naujas sudoku penkiais lygiais, tas pats visiems. Išspęsk nuo Lengva iki Meistras ir dalinkis laiku. Be reklam, be registracijos.",
       "dailyH1": "Kasdieninis Sudoku",
-      "dailyIntro": "Kiekvieną dieną atsiranda naujas galvosūkis pagal lygį, tas pats visiems žaidėjams pasaulyje. Išspręsk jį, tada dalinkis laiku su draugais. Kasdieninis galvosūkis generuojamas tavo įrenginyje pagal datą; todėl veikia ir neprisijungus. Ankstesnės dienos lieka atviros archyve, o kiekviena savaitė turi savo Meistras galvosūkį.",
+      "dailyIntro": "Kiekvieną dieną atsiranda naujas galvosūkis kiekvienam lygiui, tas pats visiems žaidėjams pasaulyje. Išspręsk jį, tada pasidalink savo laiku su draugais. Kasdieninis galvosūkis generuojamas tavo įrenginyje pagal datą, todėl veikia ir neprisijungus. Ankstesnės dienos lieka atviros archyve, o kiekviena savaitė turi savo Meistras galvosūkį.",
       "solver": {
         "title": "Nemokamas Sudoku sprendėjas: paaiškinimai žingsnis po žingsnio",
         "description": "Įklijuok arba įvelsk sudoku ir gauk sprendimą žingsnis po žingsnio. Kiekviena judama savą metodą, nuo vienečių iki X-Wing, su sunkumo įvertinimu.",
@@ -28921,7 +28921,7 @@
             "source": "Šaltinio kodas"
           },
           "intro": [
-            "Sudoku yra tiek sunkus, kokios sunkiausios technikos jam reikia, o ne tiek tuščias, kaip atrodo. Bare Sudoku sugeneravo {puzzles} galvosūkių, po {perLevel} kiekvienam lygiui, ir kiekvieną išsprendė sprendėju, kuris veikia už jo užuominų. Tipiškas Vidutinė lygio galvosūkis prasideda nuo {mediumGivens} duotų skaitmenų, Sunku nuo {hardGivens}, Ekspertas nuo {expertGivens} ir Meistras nuo {masterGivens}. Tik Lengva prasideda nuo daugiau duotų skaitmenų: {easyGivens}.",
+            "Sudoku yra tiek sunkus, kokios sunkiausios technikos jam reikia, o ne tiek tuščias, kaip atrodo. Bare Sudoku sugeneravo {puzzles} galvosūkių, po {perLevel} kiekvienam lygiui, ir kiekvieną išsprendė sprendėju, kuriuo remiasi jo užuominos. Tipiškas Vidutinė lygio galvosūkis prasideda nuo {mediumGivens} duotų skaitmenų, Sunku nuo {hardGivens}, Ekspertas nuo {expertGivens} ir Meistras nuo {masterGivens}. Tik Lengva prasideda nuo daugiau duotų skaitmenų: {easyGivens}.",
             "Šiame puslapyje parodyta, ko kiekvienas iš penkių lygių reikalauja iš tavęs, kurios technikos kiekviename lygyje pasitaiko ir kaip dažnai, ir kaip apskaičiuojamas vertinimas šalia lygio pavadinimo. Kiekvienas skaičius paimtas iš tos imties."
           ],
           "sections": [
@@ -29045,7 +29045,7 @@
             {
               "h": "Koks yra geras sudoku laikas?",
               "p": [
-                "Jei užbaigi arti savo lygio vidurkio, sprendi maždaug taip greitai kaip tipiškas čia žaidžiantis žaidėjas. Pradedantiesiems užtrunka ilgiau ir tai gerai: greitis ateina iš schemų atpažinimo, o ne iš skubėjimo.",
+                "Jei užbaigi arti savo lygio vidurkio, sprendi maždaug taip greitai kaip tipiškas žaidėjas čia. Pradedantiesiems užtrunka ilgiau ir tai gerai: greitis ateina iš schemų atpažinimo, o ne iš skubėjimo.",
                 "Lyginimas su savimi pasako daugiau nei lyginimas su kitais. Statistika žaidimo meniu saugo tavo išspręstų galvosūkių skaičių, geriausią laiką ir vidutinį laiką kiekviename lygyje, tik tavo įrenginyje."
               ]
             },
@@ -29080,7 +29080,7 @@
           "faq": [
             [
               "Kiek laiko trunka išspręsti sudoku?",
-              "Priklauso nuo lygio ir nuo sprendėjo. Užbaigtų Bare Sudoku žaidimų (viso: {games}) vidurkis buvo {easyTime} Lengva, {mediumTime} Vidutinė, {hardTime} Sunku, {expertTime} Ekspertas ir {masterTime} Meistras, minutėmis ir sekundėmis."
+              "Priklauso nuo lygio ir nuo sprendėjo. Užbaigtų Bare Sudoku žaidimų (viso: {games}) vidurkis buvo: Lengva {easyTime}, Vidutinė {mediumTime}, Sunku {hardTime}, Ekspertas {expertTime} ir Meistras {masterTime}, minutėmis ir sekundėmis."
             ],
             [
               "Koks geras laikas Lengva sudoku?",
@@ -29230,7 +29230,7 @@
       "dailyTitle": "Ikdienas Sudoku: Jauna Mīkla Bezmaksas, Bez Reklāmām",
       "dailyDescription": "Jauna sudoku katru dienu piecus līmeņus, vienāda ikvienam. Atrisini mīklu no Viegli līdz Meistars un koplietojies ar laiku. Bez reklāmām, bez reģistrācijas.",
       "dailyH1": "Ikdienas Sudoku",
-      "dailyIntro": "Katru dienu parādās jauna mīkla līmenim, vienāda visiem spēlētājiem pasaulē. Atrisini to, tad koplietojies laiku ar draugiem. Ikdienas mīkla tiek ģenerēta tavā ierīcē pēc datuma; tāpēc darbojas arī bezsaistē. Iepriekšējās dienas paliek atvērtas arhīvā, un katrai nedēļai ir sava Meistars mīkla.",
+      "dailyIntro": "Katru dienu parādās pa jaunai mīklai katram līmenim, vienādai visiem spēlētājiem pasaulē. Atrisini to, tad parādi draugiem savu laiku. Ikdienas mīkla tiek ģenerēta tavā ierīcē pēc datuma, tāpēc darbojas arī bezsaistē. Iepriekšējās dienas paliek atvērtas arhīvā, un katrai nedēļai ir sava Meistars mīkla.",
       "solver": {
         "title": "Bezmaksas Sudoku risinātājs ar paskaidrojumiem soli pa solim",
         "description": "Ielīmē vai ievadi sudoku un saņem risinājumu soli pa solim. Katrs gājiens nosauc savu paņēmienu, no singliem līdz X-Wing un ķēdēm, ar grūtības vērtējumu.",
@@ -29888,7 +29888,7 @@
       "dailyTitle": "Күндүк судоку: Ар күнү жаңы табышмак, акысыз жана жарнамасыз",
       "dailyDescription": "Ар күнү беш деңгээлде жаңа судоку, ар кимге бирдей табышмак. Бүгүнкү табышмакты Жеңилден Мастерге чейин чечип, убактыңды бөлүшүү. Жарнама жок, катталоо жок.",
       "dailyH1": "Күндүк судоку",
-      "dailyIntro": "Ар күнү деңгээл сайын бир жаңы табышмак келет, дүйнөнүн ар бир ойнучусу үчүн бирдей. Чечип, анан убактыңызды досторуңуз менен бөлүшүңүз. Күндүк табышмак түзмөгүңүздө датадан жасалат; ошондуктан интернетсиз да иштейт. Мурунку күндөр архивде ачык бойдон калат жана ар бир аптанын өз Мастер табышмагы бар.",
+      "dailyIntro": "Ар күнү деңгээл сайын бир жаңы табышмак келет, дүйнөнүн ар бир оюнчусу үчүн бирдей. Чечип, анан убактыңызды досторуңуз менен бөлүшүңүз. Күндүк табышмак түзмөгүңүздө датадан жасалат; ошондуктан интернетсиз да иштейт. Мурунку күндөр архивде ачык бойдон калат жана ар бир аптанын өз Мастер табышмагы бар.",
       "solver": {
         "title": "Акысыз судоку чешүүчү: түшүндүрмөлөр менен этап-этап",
         "description": "Судокуну чалыштыр же жаз, чечүүнү этап-этап алгыла. Жүрүш техникасын айтат: жалгыз талапкерлерден X-Wing жана чынжырга чейин, кыйынчылык деңгээли менен.",
@@ -30237,14 +30237,14 @@
             "source": "Баштапкы код"
           },
           "intro": [
-            "Судоку анын кандай бош көрүнгөнүнө эмес, ал талап кылган эң татаал ыкмага жараша кыйын болот. Bare Sudoku ар бир деңгээлден {perLevel}, баары болуп {puzzles} табышмак түзүп, ар бирин өзүнүн кеңештеринин артындагы чешүүчү менен чечти. Типтүү Орточо табышмак {mediumGivens}, Кыйын {hardGivens}, Эксперт {expertGivens} жана Мастер {masterGivens} берилген цифра менен башталат. Жеңил гана көбүрөөк менен башталат: {easyGivens}.",
+            "Судоку анын кандай бош көрүнгөнүнө эмес, ал талап кылган эң татаал ыкмага жараша кыйын болот. Bare Sudoku ар бир деңгээлден {perLevel}, баары болуп {puzzles} табышмак түзүп, ар бирин өзүнүн кеңештеринин артындагы чечүүчү менен чечти. Типтүү Орточо табышмак {mediumGivens}, Кыйын {hardGivens}, Эксперт {expertGivens} жана Мастер {masterGivens} берилген цифра менен башталат. Жеңил гана көбүрөөк менен башталат: {easyGivens}.",
             "Бул баракта беш деңгээлдин ар бири сизден эмнени талап кыларын, кайсы ыкмалар кайсы деңгээлде жана канчалык көп кездешерин жана деңгээлдин атынын жанындагы рейтинг кантип эсептелерин көрөсүз. Бардык сандар ушул тандоодон алынган."
           ],
           "sections": [
             {
               "h": "Беш деңгээл бир караганда",
               "p": [
-                "Деңгээлди чешүүчүгө керек болгон ыкмалар аныктайт, аларды ал эң жеңилинен эң татаалына чейин сынап көрөт. Өз деңгээлинин эрежесине дал келбеген түзүлгөн табышмак ыргытылып, ордуна башкасы жасалат."
+                "Деңгээлди чечүүчүгө керек болгон ыкмалар аныктайт, аларды ал эң жеңилинен эң татаалына чейин сынап көрөт. Өз деңгээлинин эрежесине дал келбеген түзүлгөн табышмак ыргытылып, ордуна башкасы жасалат."
               ],
               "figure": "levels",
               "list": [
@@ -30259,19 +30259,19 @@
               "h": "Эмне үчүн берилген цифралардын саны татаалдыкты аныктабайт",
               "p": [
                 "Тандоодо Орточо, Кыйын, Эксперт жана Мастер табышмактардын баары {givensMin} менен {givensMax} ортосундагы берилген цифра менен башталат. Башталганга чейин Мастер табышмак менен Орточо табышмак окшош көрүнөт. Айырма бош уячалар эмнеге жол берерине байланыштуу.",
-                "Берилген цифралар жеңил четте гана маанилүү. Жеңил табышмакта алар {easyGivens}, бул ушунчалык көп жалгыз калтырат, белгилер керек болбойт. Башка деңгээлдерде сан эч нерсе айтпайт: мааниси жалгыздар жетиш керекпи же кийинки цифраны коюудан мурун үлгү менен талапкерлерди алып салуу керекпи."
+                "Берилген цифралар жеңил четте гана маанилүү. Жеңил табышмакта алар {easyGivens}, бул ушунчалык көп жалгыз калтырат, белгилер керек болбойт. Башка деңгээлдерде сан эч нерсе айтпайт: мааниси жалгыздар жетиштүүбү же кийинки цифраны коюудан мурун үлгү менен талапкерлерди алып салуу керекпи."
               ]
             },
             {
               "h": "Кыйын табышмактарга эмне керек",
               "p": [
-                "Ар бир Кыйын табышмакка жалгыздардан көбү керек. Чешүүчү [бекитилген талапкерлерди](locked-candidates) {perLevel} Кыйын табышмактын {hardLocked} бөлүгүндө, ал эми [жуп же үчтүктү](naked-pairs) {hardPairs} бөлүгүндө колдонду. Мындай кадамдан кийин жалгыздар улантат."
+                "Ар бир Кыйын табышмакка жалгыздардан көбү керек. Чечүүчү [бекитилген талапкерлерди](locked-candidates) {perLevel} Кыйын табышмактын {hardLocked} бөлүгүндө, ал эми [жуп же үчтүктү](naked-pairs) {hardPairs} бөлүгүндө колдонду. Мындай кадамдан кийин жалгыздар улантат."
               ]
             },
             {
               "h": "Эксперт табышмактарга эмне керек",
               "p": [
-                "Эксперт табышмакка жок дегенде бир татаал үлгү керек. Таблицада чешүүчү ар бир ыкманы {perLevel} Эксперт табышмактын канчасында колдонгону көрсөтүлгөн. Көпчүлүк табышмактар бир нече ыкманы колдонот, ошондуктан үлүштөрдүн суммасы бүтүндөн ашат."
+                "Эксперт табышмакка жок дегенде бир татаал үлгү керек. Таблицада чечүүчү ар бир ыкманы {perLevel} Эксперт табышмактын канчасында колдонгону көрсөтүлгөн. Көпчүлүк табышмактар бир нече ыкманы колдонот, ошондуктан үлүштөрдүн суммасы бүтүндөн ашат."
               ],
               "figure": "expert"
             },
@@ -30285,7 +30285,7 @@
             {
               "h": "Рейтинг кантип иштейт",
               "p": [
-                "Оюн деңгээлдин атынын жанында рейтингди көрсөтөт, мисалы Мастер {masterRating}. Бул чешүүчүгө керек болгон эң татаал кадамдын рейтинги. Жалгыздар {rateSingle}, бекитилген талапкерлер {rateLocked}, X-Wing {rateXWing}, Skyscraper {rateSkyscraper}, Y-Wing {rateYWing}, ал эми XY-Chain {rateXyChain} менен башталат. Акыркы чара болгон мажбурлоочу торлор {rateNet} менен башталат.",
+                "Оюн деңгээлдин атынын жанында рейтингди көрсөтөт, мисалы Мастер {masterRating}. Бул чечүүчүгө керек болгон эң татаал кадамдын рейтинги. Жалгыздар {rateSingle}, бекитилген талапкерлер {rateLocked}, X-Wing {rateXWing}, Skyscraper {rateSkyscraper}, Y-Wing {rateYWing}, ал эми XY-Chain {rateXyChain} менен башталат. Акыркы чара болгон мажбурлоочу торлор {rateNet} менен башталат.",
                 "Тандоодо Кыйын табышмактар {hardRatingMin} менен {hardRatingMax} аралыгында, Эксперт {expertRatingMin} менен {expertRatingMax} аралыгында жана Мастер {masterRatingMin} менен {masterRatingMax} аралыгында бааланды. Деңгээл табышмакка кандай ыкма керек экенин, рейтинг болсо анын эң татаал кадамы канчалык кыйын экенин айтат."
               ]
             },
@@ -30294,14 +30294,14 @@
               "list": [
                 "Судокуга жаңы киргенде: Жеңилден баштаңыз жана [кантип ойноо керек](how-to-play) барагын окуңуз.",
                 "Орточону тыгылбай чечсеңиз: Кыйынга өтүп, [бекитилген талапкерлерди](locked-candidates) үйрөнүңүз.",
-                "Кыйын көнүмүш сезилсе: Эксперт сизге бир эле үлгүнү үйрөтөт, ал эми тыгылганда [кеңештер ыкманын атын айтат](hints).",
+                "Кыйын көнүмүш сезилсе: Эксперт сизге үлгүлөрдү бирден үйрөтөт, ал эми тыгылганда [кеңештер ыкманын атын айтат](hints).",
                 "Эң кыйын табышмактарды кааласаңыз: Мастерди ойноп, [күндүк баракта](daily) апты табышмагын сынап көрүңүз."
               ]
             },
             {
               "h": "Тандоо кантип жасалды",
               "p": [
-                "{puzzles} табышмакты веб оюндун генератору туруктуу урук менен, ар бир деңгээл үчүн {perLevel} дана түзүп, ыкмаларды белгилүү бир тартипте сынаган чешүүчү менен чечти. Ыкма табышмак үчүн чешүүчү аны жок дегенде бир жолу колдонсо эсептелет. Башка чечүү жолдору да бар, ошондуктан бир эле табышмакты башка ыкмалар менен чече аласыз. Жыйынтыктар ачык."
+                "{puzzles} табышмакты веб оюндун генератору туруктуу урук менен, ар бир деңгээл үчүн {perLevel} дана түзүп, ыкмаларды белгилүү бир тартипте сынаган чечүүчү менен чечти. Ыкма табышмак үчүн чечүүчү аны жок дегенде бир жолу колдонсо эсептелет. Башка чечүү жолдору да бар, ошондуктан бир эле табышмакты башка ыкмалар менен чече аласыз. Жыйынтыктар ачык."
               ],
               "figure": "data"
             }
@@ -30317,7 +30317,7 @@
             ],
             [
               "Кыйын судоку үчүн кайсы ыкмалар керек?",
-              "Жалгыздар, бекитилген талапкерлер жана жуптар же үчтүктөр. Тандоодо чешүүчү бекитилген талапкерлерди Кыйын табышмактардын {hardLocked} бөлүгүндө, жуп же үчтүктү {hardPairs} бөлүгүндө колдонду."
+              "Жалгыздар, бекитилген талапкерлер жана жуптар же үчтүктөр. Тандоодо чечүүчү бекитилген талапкерлерди Кыйын табышмактардын {hardLocked} бөлүгүндө, жуп же үчтүктү {hardPairs} бөлүгүндө колдонду."
             ],
             [
               "Эксперт менен Мастердин айырмасы эмнеде?",
@@ -30325,11 +30325,11 @@
             ],
             [
               "Деңгээлдер ар бир судоку колдонмосунда же гезитте бирдейби?",
-              "Жок. Стандарт жок, ар бир басмачы табышмактарды өз жолу менен баалайт, ошондуктан бирөөнүн Кыйыны башкасынын Орточосу болушу мүмкүн. Bare Sudoku ыкмалар боюнча баалап, рейтингди көрсөтөт, андыктан анын табышмактарын бири-бири менен салыштырууга болот."
+              "Жок. Стандарт жок, ар бир басылма табышмактарды өз жолу менен баалайт, ошондуктан бирөөнүн Кыйыны башкасынын Орточосу болушу мүмкүн. Bare Sudoku ыкмалар боюнча баалап, рейтингди көрсөтөт, андыктан анын табышмактарын бири-бири менен салыштырууга болот."
             ],
             [
               "Өз табышмагымдын деңгээлин текшерсем болобу?",
-              "Ооба. Аны ушул сайттагы судоку чешүүчүгө киргизиңиз же чаптаңыз. Ал ар бир кадамды ыкмасы менен тизмектеп, табышмактын деңгээли жана рейтинги менен аяктайт."
+              "Ооба. Аны ушул сайттагы судоку чечүүчүгө киргизиңиз же чаптаңыз. Ал ар бир кадамды ыкмасы менен тизмектеп, табышмактын деңгээли жана рейтинги менен аяктайт."
             ]
           ]
         },
@@ -30546,7 +30546,7 @@
       "dailyTitle": "Күнделік судоку: әр күні жаңа жұмбақ, тегін және жарнамасыз",
       "dailyDescription": "Әр күні бес деңгейде жаңа судоку, барлығына бірдей жұмбақ. Бүгінгі жұмбақты Оңайдан Ұстаға дейін шешіп, уақытыңызды бөлісіңіз. Жарнама жоқ, тіркелу жоқ.",
       "dailyH1": "Күнделік судоку",
-      "dailyIntro": "Әр күні әрбір деңгей үшін жаңа жұмбақ, әлем бойындағы әр ойыншы үшін бірдей. Шешіңіз, сосын уақытыңызды достарыңызбен бөлісіңіз. Күнделік жұмбақ сіздің құрылғыңызда күннен генерацияланады; сондықтан офлайнда да жұмыс істейді. Алдыңғы күндер архивте ашық қалады және әр аптаның өз Ұста жұмбағы бар.",
+      "dailyIntro": "Әр күні әрбір деңгей үшін жаңа жұмбақ, әлем бойындағы әр ойыншы үшін бірдей. Шешіңіз, сосын уақытыңызды достарыңызбен бөлісіңіз. Күнделікті жұмбақ сіздің құрылғыңызда күннен генерацияланады; сондықтан офлайнда да жұмыс істейді. Алдыңғы күндер архивте ашық қалады және әр аптаның өз Ұста жұмбағы бар.",
       "solver": {
         "title": "Тегін судоку шешушісі: қадам-қадам түсіндірмемен",
         "description": "Кез келген судокуды араластырыңыз немесе теріңіз, шешімді қадам-қадам алыңыз. Әрбір құрылымы техникасын көрсетеді, жалғыздар мен X-Wing және тізбектерге.",
@@ -30953,7 +30953,7 @@
                 "Судокуға жаңа келсеңіз: Оңайдан бастап, [қалай ойнау керек](how-to-play) бетін оқыңыз.",
                 "Орташаны тұрып қалмай шешсеңіз: Қиынға өтіп, [бекітілген үміткерлерді](locked-candidates) үйреніңіз.",
                 "Қиын әдеттегідей сезілсе: Сарапшы сізге бір уақытта бір үлгіні үйретеді, ал тұрып қалғанда [кеңестер тәсілдің атын айтады](hints).",
-                "Ең қиын жұмбақтарды қаласаңыз: Ұстаны ойнап, [күнделік беттегі](daily) аптаның жұмбағын байқап көріңіз."
+                "Ең қиын жұмбақтарды қаласаңыз: Ұстаны ойнап, [күнделікті беттегі](daily) аптаның жұмбағын байқап көріңіз."
               ]
             },
             {
@@ -31047,7 +31047,7 @@
                 "[Жасырын жалғыздарды](hidden-single) іздеуді үйреніңіз: жалғыздар әр деңгейде жұмыстың көбін атқарады.",
                 "Қиыннан бастап белгілерді қолданып, оларды қолмен емес, бір түртумен толтырыңыз.",
                 "Тұрып қалғанда кеңес сұраңыз да, ол қай тәсілдің атын айтқанын оқыңыз. [Логиканы түсіндіретін кеңестерді](hints) қараңыз.",
-                "[Күнделік жұмбақты](daily) ойнаңыз: оны аяқтағанда, қанша ойыншы шешкенін және олардың қандай үлесі сізден баяу болғанын көрсетеді."
+                "[Күнделікті жұмбақты](daily) ойнаңыз: оны аяқтағанда, қанша ойыншы шешкенін және олардың қандай үлесі сізден баяу болғанын көрсетеді."
               ]
             }
           ],
@@ -31090,15 +31090,15 @@
         ],
         [
           "Аптаның жұмбағы деген не?",
-          "Әр апта үшін бір Ұста жұмбақ, барлығына бірдей, бағалауы {weeklyLow} мен {weeklyHigh} аралығында. Ол күнделік Ұста жұмбақтардың көбінен қиынырақ. Оны күнделік беттің мәзірінен табасыз."
+          "Әр апта үшін бір Ұста жұмбақ, барлығына бірдей, бағалауы {weeklyLow} мен {weeklyHigh} аралығында. Ол күнделікті Ұста жұмбақтардың көбінен қиынырақ. Оны күнделікті беттің мәзірінен табасыз."
         ],
         [
           "Қаншалықты жақсы шешкенімді қалай білемін?",
-          "Күнделік жұмбақты шешкенде, ойын оны қанша ойыншы шешкенін және олардың қандай үлесі сізден баяу болғанын көрсетеді. Салыстыру анонимді есептегіштермен жүргізіледі, аккаунтсыз және атаусыз."
+          "Күнделікті жұмбақты шешкенде, ойын оны қанша ойыншы шешкенін және олардың қандай үлесі сізден баяу болғанын көрсетеді. Салыстыру анонимді есептегіштермен жүргізіледі, аккаунтсыз және атаусыз."
         ],
         [
           "«Күнделік ретінде» деген не?",
-          "Күнделік жұмбақты қатарынан неше күн шешкеніңіздің саны. Ол құрылғыңызда сақталады және Статистика бөлімінде көрсетіледі."
+          "Күнделікті жұмбақты қатарынан неше күн шешкеніңіздің саны. Ол құрылғыңызда сақталады және Статистика бөлімінде көрсетіледі."
         ],
         [
           "Күнделік судоку тегін бе?",
@@ -31862,7 +31862,7 @@
       "dailyTitle": "Gündelik Sudoku: Her Gün Täze Tapmaça, Mugt we Mahabatsyz",
       "dailyDescription": "Her gün bäş derejede täze sudoku, hemmä üçin bir tapmaça. Bugüniň tapmaçasyny Aňsat derejesinden Usta derejesine çenli çöz we wagtyňy payla. Mahabat ýok, hasap ýok.",
       "dailyH1": "Gündelik Sudoku",
-      "dailyIntro": "Her gün dereje başyna bir täze tapmaça gelýär, dünyadaky hemmä oýunçy üçin bir tapmaça. Çöz, soňra wagtyňy dostlaryň bilen payla. Gündelik tapmaça enjamyňda sene boýunça döredilýär; şonuň üçin internetsiz hem işleýär. Öňki günler arhiwde açyk galýar we her hepdäniň öz Usta tapmaçasy bar.",
+      "dailyIntro": "Her gün dereje başyna bir täze tapmaça gelýär, dünýädäki hemme oýunçy üçin birmeňzeş. Çöz, soňra wagtyňy dostlaryň bilen payla. Gündelik tapmaça enjamyňda sene boýunça döredilýär; şonuň üçin internetsiz hem işleýär. Öňki günler arhiwde açyk galýar we her hepdäniň öz Usta tapmaçasy bar.",
       "solver": {
         "title": "Mugt Sudoku çözüji: düşündirişli adym-adym çözgüt",
         "description": "Islendik sudokuny yapyşdyr ýa-da ýaz, çözümi adym-adym al. Her ýöräniş ulanylýan usulyni söýleýär: ýekeleri X-Wing we zinjirlerine çenli, kynlyk derejesi bilen.",
@@ -32218,7 +32218,7 @@
             {
               "h": "Bäş dereje bir seretmekde",
               "p": [
-                "Derejäni çözüjiniň iň aňsatdan iň kyna çenli synap görýän usullaryndan haýsylaryna zerurlyk çekýändigi kesgitleýär. Öz derejesiniň düzgünine gabat gelmeýän döredilen tapmaça taşlanýar we ýerine başgasy döredilýär."
+                "Derejäni çözüjiniň iň aňsatdan iň kyna çenli synap görýän usullaryndan haýsylaryna zerurlyk çekýändigini kesgitleýär. Öz derejesiniň düzgünine gabat gelmeýän döredilen tapmaça taşlanýar we ýerine başgasy döredilýär."
               ],
               "figure": "levels",
               "list": [
@@ -32350,10 +32350,10 @@
               "h": "Wagtlar nähili ölçenýär",
               "figure": "data",
               "list": [
-                "Taymer diňe oýnaýan wagtyň işleýär. Oýun arka planda bolanda, menýu açyk bolanda we bir minut hiç hereket edilmände durýar.",
+                "Taymer diňe oýnaýan wagtyňda işleýär. Oýun arka planda bolanda, menýu açyk bolanda we bir minut hiç hereket bolmasa durýar.",
                 "Diňe tamamlanan oýunlaryň wagty ölçenýär; maslahat bilen tamamlanan oýun hem beýlekiler ýaly sanalýar.",
                 "Üç sagatdan uzak oýunlar ortaçalara goşulmaýar.",
-                "Awtomatik gezelençler süzülýär; IP salgy ýa-da kesgitleýji saklanmaýar.",
+                "Awtomatik girişler süzülýär; IP salgy ýa-da kesgitleýji saklanmaýar.",
                 "Sanlar diňe web oýny öz içine alýar, sebäbi programmalar internete baglanmaýar."
               ]
             },
@@ -32520,7 +32520,7 @@
       "dailyTitle": "Көндәлек Судоку: Һәр Көнне Яңа Табышмак, Бушлай һәм Рекламасыз",
       "dailyDescription": "Һәр көнне биш дәрәҗәдә яңа судоку, һәммә өчен бер табышмак. Бүген табышмакны Җиңелдән Мастарга кадәр чиш һәм вакытыңны уртаташ. Реклама юк, теркәлү юк.",
       "dailyH1": "Көндәлек Судоку",
-      "dailyIntro": "Һәр көнне дәрәҗә буенча бер яңа табышмак килә, дөнядагы һәр уенчы өчен бер табышмак. Чишегез, аннары вакытыгызны дусларыгыз белән уртаташыгыз. Көндәлек табышмак җайланмагызда датадан төзелә; шуңа күрә интернетсыз да эшли. Элекке көннәр архивта ачык кала һәм һәр атнаның үз Мастар табышмагы бар.",
+      "dailyIntro": "Һәр көнне дәрәҗә буенча бер яңа табышмак килә, дөнядагы һәр уенчы өчен бер үк. Чишегез, аннары вакытыгызны дусларыгыз белән уртаклашыгыз. Көндәлек табышмак җайланмагызда датадан төзелә; шуңа күрә интернетсыз да эшли. Элекке көннәр архивта ачык кала һәм һәр атнаның үз Мастар табышмагы бар.",
       "solver": {
         "title": "Бушлай Судоку чишүче: аңлатмалар белән адым-адым",
         "description": "Судокуны урнаштыр яки языгыз, чишелешне адым-адым алыгыз. Һәр ход техникасын сөйли: бердәнберләр X-Wing'ка һәм чылбырларга кадәр, кыйнарлык дәрәҗәсе белән.",
@@ -32891,7 +32891,7 @@
               "h": "Бирелгән саннар саны нигә авырлыкны билгеләми",
               "p": [
                 "Сайламада Уртача, Авыр, Эксперт һәм Мастар табышмакларның барысы да {givensMin} белән {givensMax} арасындагы бирелгән сан белән башлана. Башлаганчы Мастар табышмак белән Уртача табышмак бер-берсенә охшаш күренә. Аермасы буш күзәнәкләр нәрсәгә юл куюында.",
-                "Бирелгән саннар бары җиңел очта гына мөһим. Җиңел табышмакта алар {easyGivens}, бу шулкадәр күп бердәнбер калдыра ки, билгеләр кирәк булмый. Башка дәрәҗәләрдә сан бернәрсә дә әйтми: мөһиме бердәнберләр җитәме, әллә киләсе санны куйганчы калып ярдәмендә кандидатларны алырга кирәкме."
+                "Бирелгән саннар бары җиңел очта гына мөһим. Җиңел табышмакта алар {easyGivens}, бу шулкадәр күп бердәнбер калдыра ки, билгеләр кирәк булмый. Башка дәрәҗәләрдә сан бернәрсә дә әйтми: мөһиме бердәнберләр җитәме, әллә киләсе санны куйганчы калып ярдәмендә кандидатларны алып ташларга кирәкме."
               ]
             },
             {
@@ -32940,7 +32940,7 @@
           ],
           "faq": [
             [
-              "Авыррак судокуда бирелгән саннар азрак мы?",
+              "Авыррак судокуда бирелгән саннар азракмы?",
               "Бары җиңел очта гына. {puzzles} төзелгән табышмак сайламасында гадәти Уртача, Авыр, Эксперт һәм Мастар табышмаклар тиешенчә {mediumGivens}, {hardGivens}, {expertGivens} һәм {masterGivens} бирелгән сан белән башланды. Авырлык табышмакка кирәк ысуллардан килә."
             ],
             [
@@ -33178,7 +33178,7 @@
       "dailyTitle": "Төндәлек судоку: Һәр Төндә Яңы йомаҡ, Бушлай һәм Рекламаһыҙ",
       "dailyDescription": "Һәр төндә биш кимәлдә яңа судоку, һәммәгә бер йомаҡ. Бөгөндөң йомаҡын Еңелдән Мастарға кадәр сисе һәм ваҡытыңды уртаташ. Реклама юҡ, теркәлеү юҡ.",
       "dailyH1": "Төндәлек судоку",
-      "dailyIntro": "Һәр көн кимәл буйынса бер яңы йомаҡ килә, донъялағы һәр уйынсы өсөн бер йомаҡ. Сисегеҙ, аҙаҡ ваҡытығыҙҙы дуҫтарығыҙ менән уртаташығыҙ. Көндәлек йомаҡ ҡоролмағыҙҙа датанан яһала; шуға интернетһыҙ ҙа эшләй. Үткән көндәр архивта асыҡ ҡала һәм һәр аптаның үҙ Мастар йомағы бар.",
+      "dailyIntro": "Һәр көн кимәл буйынса бер яңы йомаҡ килә, донъялағы һәр уйынсы өсөн бер үк. Сисегеҙ, аҙаҡ ваҡытығыҙҙы дуҫтарығыҙ менән уртаҡлашығыҙ. Көндәлек йомаҡ ҡоролмағыҙҙа датанан яһала; шуға интернетһыҙ ҙа эшләй. Үткән көндәр архивта асыҡ ҡала һәм һәр аптаның үҙ Мастар йомағы бар.",
       "solver": {
         "title": "Бушлай судоку сисеүсе: аңлатмалар менән ҡәҙәм-ҡәҙәм",
         "description": "Судокуны урнаштыр йәки яз, сисеүне ҡәҙәм-ҡәҙәм алығыҙ. Һәр һыҙыш техникаһын айта: яңғыҙҙарҙан X-Wing һәм чынжырға кадәр, ауырлыҡ кимәле менән.",
@@ -33513,7 +33513,7 @@
         },
         "levels": {
           "title": "Судоку кимәлдәре аңлатмаһы: Еңелдән Мастарға тиклем",
-          "description": "Судокуны ни Еңел, Ауыр йәки Мастар итә? Бирелгән һандар һаны түгел, ә уға кәрәк иң ҡатмарлы ысул. {puzzles} яһалған йомаҡта үлсәнде.",
+          "description": "Судокуны нимә Еңел, Ауыр йәки Мастар итә? Бирелгән һандар һаны түгел, ә уға кәрәк иң ҡатмарлы ысул. {puzzles} яһалған йомаҡта үлсәнде.",
           "h1": "Судоку кимәлдәре аңлатмаһы",
           "link": "Судоку кимәлдәре",
           "labels": {
@@ -33549,7 +33549,7 @@
               "h": "Бирелгән һандар һаны ни өсөн ауырлыҡты билдәләмәй",
               "p": [
                 "Һайланмала Уртаса, Ауыр, Эксперт һәм Мастар йомаҡтарҙың барыһы ла {givensMin} менән {givensMax} араһындағы бирелгән һан менән башлана. Башлағансы Мастар йомаҡ менән Уртаса йомаҡ бер-береһенә оҡшаш күренә. Айырма буш күҙәнәктәр нимәгә юл ҡуйыуында.",
-                "Бирелгән һандар бары еңел оста ғына мөһим. Еңел йомаҡта улар {easyGivens}, был шул тиклем күп яңғыҙ ҡалдыра, билдәләр кәрәк булмай. Башҡа кимәлдәрҙә һан бер нәмә лә әйтмәй: мөһиме яңғыҙҙар еткеме, әллә киләһе һанды ҡуйғансы ҡалып ярҙамында кандидаттарҙы алырға кәрәкме."
+                "Бирелгән һандар бары еңел оста ғына мөһим. Еңел йомаҡта улар {easyGivens}, был шул тиклем күп яңғыҙ ҡалдыра, билдәләр кәрәк булмай. Башҡа кимәлдәрҙә һан бер нәмә лә әйтмәй: мөһиме яңғыҙҙар еткеме, әллә киләһе һанды ҡуйғансы ҡалып ярҙамында кандидаттарҙы алып ташларға кәрәкме."
               ]
             },
             {
@@ -33599,7 +33599,7 @@
           "faq": [
             [
               "Ауырыраҡ судокуҙа бирелгән һандар аҙыраҡмы?",
-              "Бары еңел оста ғына. {puzzles} яһалған йомаҡтың һайланмаһында ғәҙәти Уртаса, Ауыр, Эксперт һәм Мастар йомаҡтар тап шулай {mediumGivens}, {hardGivens}, {expertGivens} һәм {masterGivens} бирелгән һан менән башланды. Ауырлыҡ йомаҡҡа кәрәк ысулдарҙан килә."
+              "Бары еңел оста ғына. {puzzles} яһалған йомаҡтың һайланмаһында ғәҙәти Уртаса, Ауыр, Эксперт һәм Мастар йомаҡтар шул тәртиптә {mediumGivens}, {hardGivens}, {expertGivens} һәм {masterGivens} бирелгән һан менән башланды. Ауырлыҡ йомаҡҡа кәрәк ысулдарҙан килә."
             ],
             [
               "Судокуны нимә ауыр итә?",
@@ -33614,7 +33614,7 @@
               "Эксперт йомаҡтарға Skyscraper, Y-Wing һәм X-Wing кеүек ҡатмарлы ҡалыптар кәрәк, әммә сылбырҙар кәрәкмәй. Мастар йомаҡтарға сылбырҙар йәки ауырыраҡ ысулдар кәрәк һәм уларҙың рейтингы {masterRatingMin} йәки унан юғарыраҡ."
             ],
             [
-              "Кимәлдәр һәр судоку ҡушымтаһында йәки гәзиттә бер үк мәле?",
+              "Кимәлдәр һәр судоку ҡушымтаһында йәки гәзиттә бер үкме?",
               "Юҡ. Стандарт юҡ, һәр нәшер йомаҡтарҙы үҙенсә баһалай, шуға күрә береһенең Ауыры икенсеһенең Уртасаһы булыуы мөмкин. Bare Sudoku ысулдар буйынса баһалай һәм рейтингты күрһәтә, шуға күрә уның йомаҡтарын бер-береһе менән сағыштырырға була."
             ],
             [
@@ -33836,7 +33836,7 @@
       "dailyTitle": "كۈندىلىك سۇدوكۇ: ھەردىم يېڭى تېپىشماق، ھەقسىز ۋە ئېلانسىز",
       "dailyDescription": "ھەردىم بەش دەرىجىدە يېڭى سۇدوكۇ، ھەمىسىگە بىردەك تېپىشماق. بۈگۈنۈڭ تېپىشماقىنى ئاسان'دىن ئۇستا'غىچە يېشىڭ، ۋاقىتىڭىزنى ئورتاقلىشىڭ. ئېلان يوق، تىزىملىتىش يوق.",
       "dailyH1": "كۈندىلىك سۇدوكۇ",
-      "dailyIntro": "ھەردىم ھەربىر دەرىجىگە يېڭى تېپىشماق بار، پوتىنتا ھەر كىشىگە بىردەك. يېشىڭ، سونى بىلەن ۋاقىتىڭىزنى دوستلىرىڭىز بىلەن ئورتاقلىشىڭ. كۈندىلىك تېپىشماق سىزنىڭ ئۈسكۈنىڭىزدە چېسىسىدىن ياسالىدۇ؛ شۇڭا تورسىز ھەمدە ئىشلەيدۇ. ئالدىنقى كۈنلەر ساقلىغاني بۆلىكىدە ئوچۇق تۇرىدۇ، ھەر ھەپتىنىڭ ئۆزىگە خاس ئۇستا تېپىشماقمۇ بار.",
+      "dailyIntro": "ھەر كۈنى ھەر دەرىجىگە بىردىن يېڭى تېپىشماق چىقىدۇ، دۇنيادىكى ھەممە ئويۇنچىغا بىردەك. ئۇنى يېشىڭ، ئاندىن ۋاقتىڭىزنى دوستلىرىڭىز بىلەن ئورتاقلىشىڭ. كۈندىلىك تېپىشماق ئۈسكۈنىڭىزدە چېسلادىن ھاسىل قىلىنىدۇ، شۇڭا تورسىزمۇ ئىشلەيدۇ. ئالدىنقى كۈنلەر ساقلىغاني بۆلىكىدە ئوچۇق تۇرىدۇ، ھەر ھەپتىنىڭ ئۆزىگە خاس ئۇستا تېپىشماقمۇ بار.",
       "solver": {
         "title": "ھەقسىز سۇدوكۇ يېشىۋەر: چۈشەندۈرۈشلىك، قادام-قادام",
         "description": "يىڭدى سۇدوكۇنى چاپلاشتۇرۇڭ ياكى يېزىڭ، يېشىمنى قادام-قادام ئالىڭ. ھەربىر ھەرىكەت ئۆز ئۇسۇلىنى كۆرسىتىدۇ، يالغۇزلاردىن X-Wing ۋە زەنجىرغىچە.",
@@ -34283,7 +34283,7 @@
         },
         "times": {
           "title": "سۇدوكۇ قانچىلىك ۋاقىت ئالىدۇ؟ دەرىجە بويىچە ئوتتۇرىچە ۋاقىت",
-          "description": "سۇدوكۇ قانچىلىك ۋاقىت ئالىدۇ؟ Bare Sudoku دا تاماملانغان {games} ئويۇندىن دەرىجە بويىچە ئوتتۇرىچە ۋاقىت: ئاسان ({easyTime}) ۋە ئۇستا ({masterTime}).",
+          "description": "سۇدوكۇ قانچىلىك ۋاقىت ئالىدۇ؟ Bare Sudoku دا تاماملانغان {games} ئويۇندىن دەرىجە بويىچە ئوتتۇرىچە ۋاقىت: ئاساندىن ({easyTime}) ئۇستاغىچە ({masterTime}).",
           "h1": "سۇدوكۇ قانچىلىك ۋاقىت ئالىدۇ؟",
           "link": "سۇدوكۇنىڭ ئوتتۇرىچە يېشىش ۋاقتى",
           "labels": {
@@ -34494,7 +34494,7 @@
       "dailyTitle": "Künlük Sudoku: Her Künde Jańa Jumbaġa, Tipleme Uqlansız",
       "dailyDescription": "Her künde bes darajada jańa sudoku, barǵamıñ shinday jumbaġası. Búgin' jumbaġasın Ańsat'tan Usta'ğa shekem, waqitniń payla. Reklama joq, dizimige joq.",
       "dailyH1": "Künlük Sudoku",
-      "dailyIntro": "Her künde darajamañ kóri-kóri jańa jumbaġa, butın dünya oyunshılarının shinday jumbaġası. Sheshiw, soñ waqitniń dostlarıñmen oruslaw. Künlük jumbaġa seniñ shemdegi künnen jaratılıp, oñtayday oflayn islede. Aldınǵı künler Archivte ashıq turadı hám hár aptanıń óz Usta jumbaǵı bar.",
+      "dailyIntro": "Hár kúni hár dárejege bir jańa jumbaq shıǵadı, pútkil dúnyadaǵı barlıq oyınshıǵa birdey. Sheshiń, keyin waqtıńızdı dostlarıńız menen bólisiń. Künlük jumbaq qurılmańızda sáneden jaratıladı, sonlıqtan oflayn da isleydi. Aldınǵı künler Archivte ashıq turadı hám hár aptanıń óz Usta jumbaǵı bar.",
       "solver": {
         "title": "Biypul Sudoku Shesheş: Túsindirmeli, Adym-adym Sheshiw",
         "description": "Sudokuny yaz ya'qında qamay, sheshiwni qadam-qadam biliw. Har jureñ tehnikasın aytsa: yahshi namzettan X-Wing'ge, qıynlyq deresimen.",
@@ -34855,7 +34855,7 @@
               "figure": "levels",
               "list": [
                 "Ańsat: tek jalǵızlar hám keminde {easyGivensMin} berilgen san; sonlıqtan keyingi ańsat júris hámme waqıt bar.",
-                "Ortasha: jáne tek jalǵızlar, biraq berilgen sanlar bir neshe márte az; jalǵızlardı izlep tabıwıńız kerek.",
+                "Ortasha: jáne tek jalǵızlar, biraq berilgen sanlar ádewir az; jalǵızlardı izlep tabıwıńız kerek.",
                 "Qıyın: keminde bir márte [qulıplanǵan talapkerler](locked-candidates) yamasa [jup yamasa úshlik](naked-pairs) kerek.",
                 "Ekspert: [Skyscraper](skyscraper), [Y-Wing](y-wing) yamasa [X-Wing](x-wing) sıyaqlı keminde bir quramalı úlgi kerek, shınjır kerek emes.",
                 "Usta: [XY-Chain](xy-chain) yamasa [AIC](aic) sıyaqlı shınjır yamasa odan qıyınıraq usıl kerek; bahası {masterRatingMin} yamasa odan joqarı."
@@ -34891,7 +34891,7 @@
             {
               "h": "Baha qalay esaplanadı",
               "p": [
-                "Oyın dáreje atınıń janında baha kórsetedi, máselen Usta {masterRating}. Bul sheshiwshige kerek bolǵan eń qıyın adımnıń bahası. Jalǵızlar {rateSingle}, qulıplanǵan talapkerler {rateLocked}, X-Wing {rateXWing}, Skyscraper {rateSkyscraper}, Y-Wing {rateYWing} bahalanadı, XY-Chain eń tómeni menen {rateXyChain} bahalanadı. Aqırǵı shara bolǵan májbúrlew tarları eń tómeni menen {rateNet} bahalanadı.",
+                "Oyın dáreje atınıń janında baha kórsetedi, máselen Usta {masterRating}. Bul sheshiwshige kerek bolǵan eń qıyın adımnıń bahası. Jalǵızlar {rateSingle}, qulıplanǵan talapkerler {rateLocked}, X-Wing {rateXWing}, Skyscraper {rateSkyscraper}, Y-Wing {rateYWing} bahalanadı, XY-Chain eń tómeni menen {rateXyChain} bahalanadı. Aqırǵı shara bolǵan májbúrlew torları eń tómeni menen {rateNet} bahalanadı.",
                 "Úlgide Qıyın jumbaqlar {hardRatingMin} hám {hardRatingMax} aralıǵında, Ekspert jumbaqlar {expertRatingMin} hám {expertRatingMax} aralıǵında, Usta jumbaqlar {masterRatingMin} hám {masterRatingMax} aralıǵında bahalandı. Dáreje jumbaqqa qanday usıl kerekligin, baha bolsa onıń eń qıyın adımınıń qanshelli qıyın ekenin aytadı."
               ]
             },
@@ -34974,7 +34974,7 @@
             {
               "h": "Kesteni qalay oqıw kerek",
               "p": [
-                "Kesteni qıyınlıq tártibi dep oqımań. Hár bir dárejeni hár qıylı adamlar tańlaydı: jańa baslawshılar kóbinese Ańsattı, tájiriybeli sheshiwshiler Ustanı oynaydı, jarım jolda taslanǵan oyınnıń waqtı ólshenbeydi. Usta jumbaq Ortasha jumbaqtan ájayıp qıyın, biraq onı tamamlaǵanlar tez.",
+                "Kesteni qıyınlıq tártibi dep oqımań. Hár bir dárejeni hár qıylı adamlar tańlaydı: jańa baslawshılar kóbinese Ańsattı, tájiriybeli sheshiwshiler Ustanı oynaydı, jarım jolda taslanǵan oyınnıń waqtı ólshenbeydi. Usta jumbaq Ortasha jumbaqtan áldeqayda qıyın, biraq onı tamamlaǵanlar tez.",
                 "Tamamlanǵan oyınlardıń úlesi súwrettiń ekinshi yarımın kórsetedi: baslanǵan barlıq oyınlardıń {completion} bólegi tamamlandı, yaǵnıy {started} oyınnan {games} oyın."
               ]
             },
@@ -35152,7 +35152,7 @@
       "dailyTitle": "Günlük Sudoku: Kün Saçında Bilmece, Bedava ve Reklamsız",
       "dailyDescription": "Kün saçında beş seviyede yañı sudoku, herkese aynı bilmece. Bugünün bilmecesini Qolay'dan Usta'ğa çöz, vaqıtını paylaş. Reklam yoq, hesap yoq.",
       "dailyH1": "Günlük Sudoku",
-      "dailyIntro": "Kün saçında seviye başına yañı bilmece, bütün dünyada oyunçılar ushın aynı. Çöz, soñ vaqıtını dostlarıñ buleh paylaş. Günlük bilmece cihazda tarixten yaradılır; oñtayday oflayn çalışır. Evelki künler Arxivde açıq qala ve er aftanıñ öz Usta bilmecesi bar.",
+      "dailyIntro": "Er kün er seviye içün bir yañı bilmece kele, bütün dünyada er oyunçı içün aynı. Çöz, soñra vaqıtıñnı dostlarıñ ile paylaş. Günlük bilmece cihazda tarixten yaradılır; şuña köre oflayn da çalışa. Evelki künler Arxivde açıq qala ve er aftanıñ öz Usta bilmecesi bar.",
       "solver": {
         "title": "Bedava Sudoku Çözücü: Añlatmalı, Adım Adım Çözim",
         "description": "İstediñiz sudokuny yazıñız ya'qında qopya etiñiz, çözimni adım adım aliñız. Her hareke usulün söyleyer: tek adaydan X-Wing'e, zorluq derecesiyle.",
@@ -35487,7 +35487,7 @@
         },
         "levels": {
           "title": "Sudoku Seviyeleri Añlatıldı: Qolaydan Ustağa Qadar",
-          "description": "Sudokuni Qolay, Qıyın yaki Usta ete nedir? Berilgen raqamlar sayısı degil, onıñ talap etken eñ qıyın usulı. {puzzles} yaratılğan bilmecede ölçüldi.",
+          "description": "Sudokuni Qolay, Qıyın yaki Usta etken nedir? Berilgen raqamlar sayısı degil, onıñ talap etken eñ qıyın usulı. {puzzles} yaratılğan bilmecede ölçüldi.",
           "h1": "Sudoku seviyeleri añlatıldı",
           "link": "Sudoku seviyeleri",
           "labels": {
@@ -35508,12 +35508,12 @@
             {
               "h": "Beş seviye bir baqışta",
               "p": [
-                "Seviyeni çözücüniñ eñ qolaydan eñ qıyınğa doğru tecribe etken usullarından qaysısına muhtaç olğanı belgiley. Seviyesiniñ qaidesine uymağan bilmece ataıla ve yañısı yaratıla."
+                "Seviyeni çözücüniñ eñ qolaydan eñ qıyınğa doğru tecribe etken usullarından qaysısına muhtaç olğanı belgiley. Seviyesiniñ qaidesine uymağan bilmece atıla ve yañısı yaratıla."
               ],
               "figure": "levels",
               "list": [
                 "Qolay: tek tekler ve eñ az {easyGivensMin} berilgen raqam; şuña köre er vaqıt qolay bir sonraki areket bar.",
-                "Orta: yine tek tekler, amma berilgen raqam añlayışlı derecede az; teklerni izlep tapmaq kerek.",
+                "Orta: yine tek tekler, amma berilgen raqam çoq daa az; teklerni izlep tapmaq kerek.",
                 "Qıyın: eñ az bir kere [kilitli namzetler](locked-candidates) yaki [çift yaki üçlük](naked-pairs) kerek.",
                 "Ekspert: [Skyscraper](skyscraper), [Y-Wing](y-wing) yaki [X-Wing](x-wing) kibi eñ az bir mürekkep şekil kerek, zincir kerek degil.",
                 "Usta: [XY-Chain](xy-chain) yaki [AIC](aic) kibi bir zincir yaki daa qıyın usul kerek; derecesi {masterRatingMin} yaki ondan yuqarı."
@@ -35633,7 +35633,7 @@
               "h": "Tablo nasıl oqula",
               "p": [
                 "Tablonı qıyınlıq sırası kibi oquma. Er seviyeni başqa-başqa insanlar saylay: yañı başlağanlar çoqusı Qolay, tecribeli çözücilar Usta oynay ve yarımda taşlanğan oyunnıñ vaqıtı ölçülmey. Usta bir bilmece Orta bir bilmeceden pek qıyın, amma onı bitirgenler tezdir.",
-                "Bitken oyunlarnıñ payı resimniñ diger yarısını köstere: başlanğan er bir oyunnıñ {completion} qısmı bitirildi, yani {started} oyundan {games}."
+                "Bitken oyunlarnıñ payı resimniñ diger yarısını köstere: başlanğan bütün oyunlarnıñ {completion} qısmı bitirildi, yani {started} oyundan {games}."
               ]
             },
             {
@@ -35810,7 +35810,7 @@
       "dailyTitle": "Кун Судоку: Кун Саһыннан Саҥа Таабыр, Босхо уонна Реклама суох",
       "dailyDescription": "Кун саһыннан биис таһымга саҥа судоку, барыта охотун ааҕар таабыр. Бүгүн таабырын Чэпчэки булан Мастар хоорун чечип, уырдыманы бөлүс. Реклама суох, каата суох.",
       "dailyH1": "Кун Судоку",
-      "dailyIntro": "Кун саһыннан таһым сиэннэ саҥа таабыр, бүтүн дүнэгэй охотун ааҕар таабыр. Чечип, аттан уырдыманы достарыҥ булан бөлүс. Күн таабырынын тэрилгэр күнтэн оҥороллор; онон оффлайн үлэлиир. Бүппүт күннэр Архивка аһаҕас хаалаллар уонна хас нэдээлэ бэйэтин Мастар таабырыннаах.",
+      "dailyIntro": "Хас күн аайы хас биирдии таһымҥа биирдии саҥа таабырын тахсар, аан дойдуга бары оонньооччуга биир курдук. Быһаар, онтон уырдыманы доҕотторуҥ кытта бөлүс. Күн таабырынын тэрилгэр күнтэн оҥороллор; онон оффлайн үлэлиир. Бүппүт күннэр Архивка аһаҕас хаалаллар уонна хас нэдээлэ бэйэтин Мастар таабырыннаах.",
       "solver": {
         "title": "Босхо Судоку Чэпсиһэ: Быһаарыылаах, Адым Адым",
         "description": "Суоҕа биирдии судокуну биэргирбит, чечиһиитин адым адым ала. Хас хайдах ньыманы ааттар: биир кандидаттан X-Wing диэри, уустуу даңаһынан.",
@@ -36171,7 +36171,7 @@
               "figure": "levels",
               "list": [
                 "Чэпчэки: соҕотохтор эрэ уонна саатар {easyGivensMin} бэриллибит сыыппара; ол иһин чэпчэки аныгыскы хардыы мэлдьи баар.",
-                "Орто: эмиэ соҕотохтор эрэ, ол эрээри бэриллибит сыыппара төһө эрэ аҕыйах; соҕотохтору көрдөөн булуох тустааххын.",
+                "Орто: эмиэ соҕотохтор эрэ, ол эрээри бэриллибит сыыппара быдан аҕыйах; соҕотохтору көрдөөн булуох тустааххын.",
                 "Уустук: саатар биирдэ [хатанан кандидаттар](locked-candidates) эбэтэр [паара эбэтэр үс](naked-pairs) наада.",
                 "Эксперт: [Skyscraper](skyscraper), [Y-Wing](y-wing) эбэтэр [X-Wing](x-wing) курдук саатар биир уустук ойуу наада, ситим наадата суох.",
                 "Мастар: [XY-Chain](xy-chain) эбэтэр [AIC](aic) курдук ситим эбэтэр өссө уустук ньыма наада; сыаната {masterRatingMin} эбэтэр үрдүк."
@@ -36181,7 +36181,7 @@
               "h": "Бэриллибит сыыппара ахсаана уустугу тоҕо быһаарбатый",
               "p": [
                 "Ылыллыбыт таабырыннарга Орто, Уустук, Эксперт уонна Мастар таабырыннар бары {givensMin} уонна {givensMax} икки ардыгар бэриллибит сыыппараннан саҕаланаллар. Мастар таабырын уонна Орто таабырын саҕалыыр иннинэ биир курдук көстөллөр. Тус-туспа буолуута кураанах клеткалар тугу көҥүллүүллэриттэн тутулуктаах.",
-                "Бэриллибит сыыппаралар чэпчэки өттүгэр эрэ суолталаахтар. Чэпчэки таабырыҥҥа кинилэртэн {easyGivens} баар, ол наһаа элбэх соҕотоҕу хаалларар, онон бэлиэлэр наадалара суох. Атын ханнык баҕарар таһымҥа бу ахсаан туох да этэр: суолталааҕа соҕотохтор тиийэллэрэ дуу, эбэтэр аныгыскы сыыппараны туруорарга диэри ойуунан кандидаттары сотуох тустааҕа дуу."
+                "Бэриллибит сыыппаралар чэпчэки өттүгэр эрэ суолталаахтар. Чэпчэки таабырыҥҥа кинилэртэн {easyGivens} баар, ол наһаа элбэх соҕотоҕу хаалларар, онон бэлиэлэр наадалара суох. Атын ханнык баҕарар таһымҥа бу ахсаан туох да этбэт: суолталааҕа соҕотохтор тиийэллэрэ дуу, эбэтэр аныгыскы сыыппараны туруорарга диэри ойуунан кандидаттары сотуох тустааҕа дуу."
               ]
             },
             {
@@ -36193,7 +36193,7 @@
             {
               "h": "Эксперт таабырыннарга туох наадатый",
               "p": [
-                "Эксперт таабырыҥҥа саатар биир уустук ойуу наада. Табылыынаҕа чэпсиһэ хас биирдии ньыманы {perLevel} Эксперт таабырыҥҥа хайдахтарыгар туһаммытын көрдөрөр. Элбэх таабырын хас да ньыманы холбуу туһанар, онон чаастар суммалара бүтүнтэн тахсар."
+                "Эксперт таабырыҥҥа саатар биир уустук ойуу наада. Табылыынаҕа чэпсиһэ хас биирдии ньыманы {perLevel} Эксперт таабырыҥҥа хаһыгар туһаммытын көрдөрөр. Элбэх таабырын хас да ньыманы холбуу туһанар, онон чаастар суммалара бүтүнтэн тахсар."
               ],
               "figure": "expert"
             },
@@ -36223,7 +36223,7 @@
             {
               "h": "Ылыллыбыт таабырыннар хайдах оҥоһуллубуттарый",
               "p": [
-                "{puzzles} таабырыны веб оонньуу айааччыта уларыйбат төрүөт ахсаанынан, хас таһым аайы {perLevel}, айдаҕына ньымалары уларыйбат бэрээдэгинэн боруобалыыр чэпсиһэнэн быһаарда. Чэпсиһэ ньыманы таабырыҥҥа саатар биирдэ туһаннаҕына, ол ньыма ол таабырын иһин ааҕыллар. Атын быһаарыы суоллара эмиэ бааллар, онон биир таабырыны эн атын ньымалартан быһаараргын сөп. Түмүктэр барыларыгар аһаҕастар."
+                "{puzzles} таабырыны веб оонньуу айааччыта уларыйбат төрүөт ахсаанынан, хас таһым аайы {perLevel}, айан, ньымалары уларыйбат бэрээдэгинэн боруобалыыр чэпсиһэнэн быһаарда. Чэпсиһэ ньыманы таабырыҥҥа саатар биирдэ туһаннаҕына, ол ньыма ол таабырын иһин ааҕыллар. Атын быһаарыы суоллара эмиэ бааллар, онон биир таабырыны эн атын ньымалартан быһаараргын сөп. Түмүктэр барыларыгар аһаҕастар."
               ],
               "figure": "data"
             }
@@ -36283,7 +36283,7 @@
             {
               "h": "Үчүгэй судоку уырдымата диэн тугуй?",
               "p": [
-                "Таһыҥ орто ахсаанын чугаһынан бүтэрдэххинэ, манна баар көрсүбэт оонньооччу курдук түргэнник быһаарар буолаҕын. Саҥа саҕалааччылар уһуннук барар, онно туох да буолбат: түргэн буолуу тиэтэйиигэ буолбакка, ойууну билэргэ олоҕурар.",
+                "Таһыҥ орто ахсаанын чугаһынан бүтэрдэххинэ, манна баар үгэстээх оонньооччу курдук түргэнник быһаарар буолаҕын. Саҥа саҕалааччылар уһуннук барар, онно туох да буолбат: түргэн буолуу тиэтэйиигэ буолбакка, ойууну билэргэ олоҕурар.",
                 "Бэйэҥ кытта тэҥнээһин атыттары кытта тэҥнииртэн ордук туох эрэ этэр. Оонньуу менютугар Статистика хас таһым аайы быһаарбыт таабырыҥҥын ахсаанын, саамай үчүгэй уырдымаҥҥын уонна орто уырдымаҥҥын эн тэрилгэр эрэ харайар."
               ]
             },
@@ -36468,7 +36468,7 @@
       "dailyTitle": "Кюнлюк Судоку: Кюн Сайында Янгы Табышма, Акъсыз Ве Рекламасыз",
       "dailyDescription": "Кюн сайында беш даражада янгы судоку, барыси учун бир табышма. Бюгюнкю табышманы Енгилден Мастерге чечип, вакъытыны олашмакъ. Реклама йокъ, эсеп йокъ.",
       "dailyH1": "Кюнлюк Судоку",
-      "dailyIntro": "Кюн сайында даража башына янгы табышма, дюнйанынъ барыса учун бир табышма. Чечип, соньа вакъытыны достларыныз булан олашмакъ. Гюнлюк табышма алатынгда датадан къурула; шону учун оффлайн да ишлей. Алдагъы гюнлер Архивде ачыкъ къала ва гьар аптаны оьз Мастер табышмасы бар.",
+      "dailyIntro": "Гьар гюн гьар даражагъа бир янгы табышма чыгъа, дюньяда бары оюнчугъа бирдей. Чеч, сонг вакъытынгны достларынг булан олаш. Гюнлюк табышма алатынгда датадан къурула; шону учун оффлайн да ишлей. Алдагъы гюнлер Архивде ачыкъ къала ва гьар аптаны оьз Мастер табышмасы бар.",
       "solver": {
         "title": "Гьакъсыз Судоку Чечювджи: Англатывлу, Адым Адым",
         "description": "Исценсе судокуну йаз яхъшы беслеп, чечиўни адым адым ала. Харь юрюш техникасын айт: бир кандидаттан X-Wing'е, зиялылыкъ даражасы булан.",
@@ -36829,7 +36829,7 @@
               "figure": "levels",
               "list": [
                 "Енгил: тек ялгъызлар ва энг аз да {easyGivensMin} берилген сан; шону учун гьар заман енгил гележек юрюш бар.",
-                "Орта: гьали де тек ялгъызлар, амма берилген сан къайтар аз; ялгъызланы излеп табмагъа тарыкъ.",
+                "Орта: гьали де тек ялгъызлар, амма берилген сан бек аз; ялгъызланы излеп табмагъа тарыкъ.",
                 "Къыйын: энг аз да бир керен [бегитилген кандидатлар](locked-candidates) яда [эки яда уьч](naked-pairs) тарыкъ.",
                 "Эксперт: [Skyscraper](skyscraper), [Y-Wing](y-wing) яда [X-Wing](x-wing) йимик энг аз да бир къыйын фигура тарыкъ, чынжыр тарыкъ тюгюл.",
                 "Мастер: [XY-Chain](xy-chain) яда [AIC](aic) йимик чынжыр яда дагъы къыйын усул тарыкъ; багьасы {masterRatingMin} яда ондан юкъары."
@@ -36838,7 +36838,7 @@
             {
               "h": "Берилген сан санаву не учун къыйынлыкъны белгилемей",
               "p": [
-                "Жыйымда Орта, Къыйын, Эксперт ва Мастер табышмаланы барысы да {givensMin} булан {givensMax} арасында берилген сан булан башлана. Мастер табышма булан Орта табышма башлайгъанча бир-бирине ошай. Айрымлыкъ бош клеткалар не этмеге рагьмат береген затдадыр.",
+                "Жыйымда Орта, Къыйын, Эксперт ва Мастер табышмаланы барысы да {givensMin} булан {givensMax} арасында берилген сан булан башлана. Мастер табышма булан Орта табышма башлайгъанча бир-бирине ошай. Айрымлыкъ бош клеткалар не этмеге рухсат береген затдадыр.",
                 "Берилген санлар тек енгил якъда гъана агьамиятлы. Енгил табышмада оланы {easyGivens} бар, шо аслу кёп ялгъыз къалдыра, шону учун белгиге тарыкъ болмай. Башгъа гьар даражада бу сан бир зат да айтмай: агьамиятлысы ялгъызлар етишегенми, яда гележек санны салмагъа алда фигура булан кандидатланы тайдырмагъа тарыкъмы."
               ]
             },
@@ -36909,7 +36909,7 @@
             ],
             [
               "Оьз табышмамны даражасын тергемеге боламы?",
-              "Гьали. Ону бу сайтдагъы судоку чечювджиге яз яда ябышдыр. Ол гьар адымны усулу булан тизе ва табышманы даражасы ва багьасы булан бите."
+              "Бола. Ону бу сайтдагъы судоку чечювджиге яз яда ябышдыр. Ол гьар адымны усулу булан тизе ва табышманы даражасы ва багьасы булан бите."
             ]
           ]
         },
@@ -37008,7 +37008,7 @@
         ],
         [
           "Алдагъы гюнлени табышмаларын ойнамагъа боламы?",
-          "Гьали. Менюдагъы Архив 2025-нчи йылны 1 январындан берли гьар гюнню ичине алагъан календарны ача. Бир гюнню, сонг бир даражаны сайлап, шо табышманы ойна."
+          "Бола. Менюдагъы Архив 2025-нчи йылны 1 январындан берли гьар гюнню ичине алагъан календарны ача. Бир гюнню, сонг бир даражаны сайлап, шо табышманы ойна."
         ],
         [
           "Апта табышмасы не?",
@@ -37126,7 +37126,7 @@
       "dailyTitle": "گونلوک سودوکو: هر رؤز یئنی بولماجا، پولسوز و رکلاماسیز",
       "dailyDescription": "هر رؤز بش سویّهده یئنی سودوکو، همی اوچون اینه بولماجا. بو گون بولماجاسینی آسان'دان اوستا'یا حل ات، واختینی پایلاش. رکلام یوخ، قئیدیات یوخ.",
       "dailyH1": "گونلوک سودوکو",
-      "dailyIntro": "هر رؤز هر سویّه اوچون یئنی بولماجا، دونیاداکی هر اویونچو اوچون اینه. حل ات، سونرا واختینی دؤستلرینله پایلاش. گونلوک بولماجا جیهازدا تاریخین اساسینده یاراتیلیر؛ بونا گؤره آفلاین ده ایشلیر. اوّلکی گونلر آرشیوده آچیق قالیر و هر هفته‌نین اؤز اوستا بولماجاسی وار.",
+      "dailyIntro": "هر رؤز هر سویّه اوچون یئنی بولماجا، دونیاداکی هر اویونچو اوچون عینی. حل ات، سونرا واختینی دؤستلرینله پایلاش. گونلوک بولماجا جیهازدا تاریخین اساسینده یاراتیلیر؛ بونا گؤره آفلاین ده ایشلیر. اوّلکی گونلر آرشیوده آچیق قالیر و هر هفته‌نین اؤز اوستا بولماجاسی وار.",
       "solver": {
         "title": "پولسوز سودوکو حل ائدیجی: ایزاحلی، مرحله‌مرحله",
         "description": "هر سودوکویی بچسبانید و یا بنویسید، راه‌حل را گام‌به‌گام بگیرید. هر حرکت تکنیک‌اش را نشان می‌دهد، از تک‌ها تا X-Wing و زنجیر.",
@@ -37531,8 +37531,8 @@
               "h": "هانسی سویّه‌نی اوینامالی؟",
               "list": [
                 "سودوکویا یئنیسنسه: آساندان باشلا و [سودوکو نئجه اوینانیر](how-to-play) صحیفه‌سینی اوخو.",
-                "اورتانی ساتیشمادان حل ائدیرسنسه: چتینه کئچ و [کیلیدلی نامیزدلری](locked-candidates) اؤیرن.",
-                "چتین عادی گلیرسه: اوزمان سنه هر دفعه بیر نقش اؤیرداجک، ساتیشاندا [ایپوجولار اوصولون آدینی دئییر](hints).",
+                "اورتانی ایلیشمه‌دن حل ائدیرسنسه: چتینه کئچ و [کیلیدلی نامیزدلری](locked-candidates) اؤیرن.",
+                "چتین عادی گلیرسه: اوزمان سنه هر دفعه بیر نقش اؤیرداجک، ایلیشدیگینده [ایپوجولار اوصولون آدینی دئییر](hints).",
                 "ان چتین بولماجالاری ایستیرسنسه: اوستا اوینا و [گونلوک صحیفه‌ده‌کی](daily) هفتنین بولماجاسینی سینا."
               ]
             },
@@ -37625,8 +37625,8 @@
               "h": "نئجه سورعتلنمک اولار",
               "list": [
                 "[گیزلی تکلری](hidden-single) آختارماغی اؤیرن: هر سویّه‌ده ایشین چوخونو تکلر گؤرور.",
-                "چتین سویّه‌دن باشلایاراق قئیدلردن ایستیفاده ائت و اونلاری الله یازماق یئرینه بیر توخونوشلا دولدور.",
-                "ساتیشاندا ایپوجو ایسته و اونون هانسی اوصولون آدینی چکدیگینی اوخو. باخ: [منطقی آچیقلایان ایپوجولار](hints).",
+                "چتین سویّه‌دن باشلایاراق قئیدلردن ایستیفاده ائت و اونلاری ال ایله یازماق یئرینه بیر توخونوشلا دولدور.",
+                "ایلیشدیگینده ایپوجو ایسته و اونون هانسی اوصولون آدینی چکدیگینی اوخو. باخ: [منطقی آچیقلایان ایپوجولار](hints).",
                 "[گونلوک بولماجانی](daily) اوینا: بیتیرنده اونو نئچه اویونچونون حل ائتدیگینی و اونلارین نه قدرینین سندن یاواش اولدوغونو گؤستریر."
               ]
             }
@@ -37784,7 +37784,7 @@
       "dailyTitle": "Päevane Sudoku: Uus Pusle Tasuta, Ilma Reklaamideta",
       "dailyDescription": "Uus sudoku iga päev viiel tasemel, sama kõigile. Lahenda täna pusle tasemetel Lihtne kuni Meister ja jaga aeg. Ilma reklaamideta, ilma registreerimiseta.",
       "dailyH1": "Päevane Sudoku",
-      "dailyIntro": "Iga päev ilmub uus pusle tasemele, sama kõigile mängijatele maailmas. Lahenda see, siis jaga aeg sõpradega. Päevast pusle genereeritakse su seadmes kuupäeva järgi, seega toimib see ka ilma internetita. Varasemad päevad jäävad arhiivi lahti ja igal nädalal on oma Meistri pusle.",
+      "dailyIntro": "Iga päev ilmub iga taseme kohta uus pusle, sama kõigile mängijatele maailmas. Lahenda see, siis jaga aeg sõpradega. Päevane pusle genereeritakse su seadmes kuupäeva järgi, seega toimib see ka ilma internetita. Varasemad päevad jäävad arhiivi lahti ja igal nädalal on oma Meistri pusle.",
       "solver": {
         "title": "Tasuta sudoku lahendaja samm-sammult selgitustega",
         "description": "Kleebi või sisesta mis tahes sudoku ja saa lahendus samm-sammu. Iga käik nimetab oma tehnika, singliest X-Wing-i ja ahelateni, raskusastmega.",
@@ -38167,7 +38167,7 @@
             {
               "h": "Mida Ekspert pusled vajavad",
               "p": [
-                "Ekspert pusle vajab vähemalt ühte arenenud mustrit. Tabel näitab, mitmes {perLevel} Ekspert pusles lahendaja iga tehnikat kasutas. Enamik pusle kasutab mitut, seega osakaalude summa ületab terviku."
+                "Ekspert pusle vajab vähemalt ühte arenenud mustrit. Tabel näitab, kui paljudes {perLevel} Ekspert pusles lahendaja iga tehnikat kasutas. Enamik puslesid kasutab mitut, seega osakaalude summa ületab terviku."
               ],
               "figure": "expert"
             },
@@ -38197,7 +38197,7 @@
             {
               "h": "Kuidas valim tehti",
               "p": [
-                "{puzzles} pusle tegi veebimängu generaator kindla seemnega, {perLevel} iga taseme kohta, ja lahendas selle lahendaja, mis proovib tehnikaid kindlas järjekorras. Tehnika loetakse pusle jaoks, kui lahendaja kasutas seda vähemalt korra. Olemas on ka teisi lahendusteid, nii et sama pusle võid lahendada teiste tehnikatega. Tulemused on avalikud."
+                "Veebimängu generaator tegi {puzzles} pusle kindla seemnega, {perLevel} iga taseme kohta, ja mängu lahendaja, mis proovib tehnikaid kindlas järjekorras, lahendas need. Tehnika loetakse pusle jaoks, kui lahendaja kasutas seda vähemalt korra. Olemas on ka teisi lahendusteid, nii et sama pusle võid lahendada teiste tehnikatega. Tulemused on avalikud."
               ],
               "figure": "data"
             }
@@ -38217,7 +38217,7 @@
             ],
             [
               "Mis vahe on Eksperdil ja Meistril?",
-              "Ekspert pusled vajavad arenenud mustreid nagu Skyscraper, Y-Wing ja X-Wing, kuid mitte ahelaid. Meister pusled vajavad ahelaid või raskemaid tehnikaid ning on hinnatud {masterRatingMin} või kõrgemaks."
+              "Ekspert pusled vajavad arenenud mustreid nagu Skyscraper, Y-Wing ja X-Wing, kuid mitte ahelaid. Meister pusled vajavad ahelaid või raskemaid tehnikaid ning nende hinne on {masterRatingMin} või kõrgem."
             ],
             [
               "Kas tasemed on igas sudokurakenduses ja ajalehes samad?",
@@ -38274,7 +38274,7 @@
               "list": [
                 "Taimer jookseb ainult mängides. See peatub, kui mäng on taustal, kui menüü on avatud ja pärast minutit ilma tegevuseta.",
                 "Ajastatakse ainult lõpetatud mänge ja vihjega lõpetatud mäng loetakse nagu iga teinegi.",
-                "Kolm tundi pikemad mängud jäetakse keskmistest välja.",
+                "Üle kolme tunni kestnud mängud jäetakse keskmistest välja.",
                 "Automaatsed külastused filtreeritakse välja ning IP-aadressi ega tunnust ei salvestata.",
                 "Arvud hõlmavad ainult veebimängu, sest rakendused ei ühendu internetiga."
               ]
@@ -38320,7 +38320,7 @@
       "dailyFaq": [
         [
           "Millal päevane sudoku muutub?",
-          "Keskööl sinu seadme kella järgi. Pusle tehakse kuupäevast, seega saavad kõik selle kuupäeva jaoks samad viis pusle, üks iga taseme kohta."
+          "Keskööl sinu seadme kella järgi. Pusle tehakse kuupäevast, seega saavad kõik selle kuupäeva jaoks samad viis puslet, üks iga taseme kohta."
         ],
         [
           "Kas saan mängida varasemate päevade puslesid?",
@@ -38442,7 +38442,7 @@
       "dailyTitle": "روزانه سودوکو: هر روز یک معما نو، رایگان و بدون تبلیغ",
       "dailyDescription": "هر روز بسه حسب معما جدید، برای تمام یکی معما. امروز را از آسان تا بزرگ حل کنید و وقتتان را بیرلیشدیرید. تبلیغ ندارد، ثبت نام ندارد.",
       "dailyH1": "روزانه سودوکو",
-      "dailyIntro": "هر روز برای درجه یکی معما نو، برای تمام بازی کنندگان دنیا یکی. حل کنید، سپس وقتتان را با دوستان بیرلیشدیرید. معما روزانه روی دستگاه شما از تاریخ ساخته شده است؛ بنابراین بدون اینترنت هم کار میکند. روزهای قبلی در آرشیو باز می‌مانند و هر هفته معمای بزرگ مخصوص خودش را دارد.",
+      "dailyIntro": "هر روز هر درجه اوچون بیر یئنی بولماجا، دونیادا کی هر اویونچو اوچون عینی. حل ائت، سونرا وقتینی دوستلارینلا بیرلیشدیر. روزانه بولماجا جهازدا تاریخدن یاراتیلیر؛ بونا گؤره آفلاین ده ایشلیر. اوّلکی گونلر آرشیوده آچیق قالیر و هر هفته‌نین اؤز بزرگ بولماجاسی وار.",
       "solver": {
         "title": "پولسوز حل کننده سودوکو: توضیحلی، قدم به قدم",
         "description": "هر سودوکویی را بچسبانید یا تایپ کنید، راه حل را قدم به قدم بگیرید. هر حرکت تکنیک خود را می گوید: از نامزد تنها تا X-Wing و زنجیر، با درجه سختی.",
@@ -38847,8 +38847,8 @@
               "h": "هانسی درجه‌نی اوینامالی؟",
               "list": [
                 "سودوکویا یئنیسنسه: آساندان باشلا و [سودوکو نئجه اوینانیر](how-to-play) صفحه‌سینی اوخو.",
-                "اورتانی ساتیشمادان حل ائدیرسنسه: چتینه کئچ و [قیفیللی نامزدلری](locked-candidates) اؤیرن.",
-                "چتین عادی گلیرسه: اوستا سنه هر دفعه بیر نقش اؤیرداجک، ساتیشاندا [ایشاره‌لار تکنیکین آدینی دئییر](hints).",
+                "اورتانی ایلیشمه‌دن حل ائدیرسنسه: چتینه کئچ و [قیفیللی نامزدلری](locked-candidates) اؤیرن.",
+                "چتین عادی گلیرسه: اوستا سنه هر دفعه بیر نقش اؤیرداجک، ایلیشدیگینده [ایشاره‌لار تکنیکین آدینی دئییر](hints).",
                 "ان چتین بولماجالاری ایستیرسنسه: بزرگ اوینا و [روزانه صفحه‌ده‌کی](daily) ھفتنین بولماجانی سینا."
               ]
             },
@@ -38941,8 +38941,8 @@
               "h": "نئجه سورعتلنمک اولار",
               "list": [
                 "[گیزلی تکلری](hidden-single) آختارماغی اؤیرن: هر درجه‌ده ایشین چوخونو تکلر گؤرور.",
-                "چتین درجه‌دن باشلایاراق قیددن ایستیفاده ائت و اونلاری الله یازماق یئرینه بیر توخونوشلا دولدور.",
-                "ساتیشاندا ایشاره ایسته و اونون هانسی تکنیکین آدینی چکدیگینی اوخو. باخ: [منطقی آچیقلایان ایشاره‌لار](hints).",
+                "چتین درجه‌دن باشلایاراق قیددن ایستیفاده ائت و اونلاری ال ایله یازماق یئرینه بیر توخونوشلا دولدور.",
+                "ایلیشدیگینده ایشاره ایسته و اونون هانسی تکنیکین آدینی چکدیگینی اوخو. باخ: [منطقی آچیقلایان ایشاره‌لار](hints).",
                 "[روزانه بولماجانی](daily) اوینا: بیتیرنده اونو نئچه اویونچونون حل ائتدیگینی و اونلارین نه قدرینین سندن یاواش اولدوغونو گؤستریر."
               ]
             }
