@@ -23,7 +23,7 @@
       "android": "Bare Sudoku is also a native Android app: version {version}, about {size} KB, no permissions, no internet access, plain Java with zero libraries. It is not on Google Play; download the signed APK from GitHub Releases and install it on Android 8 or newer.",
       "androidLink": "Download the APK",
       "privacyHeading": "Privacy",
-      "privacy": "Bare Sudoku stores no personal data: no account, no cookies, no IP addresses. Your current game is saved only in your browser. The site keeps anonymous counters (page opens, games started and finished, level, language, device type and referring site), and the totals are public at baresudoku.com/stats/. The Android app has no internet permission at all.",
+      "privacy": "Bare Sudoku stores no personal data: no account, no cookies, no IP addresses. Your current game is saved only in your browser. The site keeps anonymous counters (page opens, games started and finished, level, language, device type and referring site), and the totals are public at baresudoku.com/stats/. The Android app from Google Play and GitHub has no internet permission at all.",
       "faqHeading": "Frequently asked questions",
       "faq": [
         [
@@ -149,7 +149,7 @@
       "updated": "Updated",
       "languagesLabel": "Languages",
       "ogAlt": "Bare Sudoku logo with the words Free Sudoku online, no ads",
-      "privacyExtra": "This policy covers the web game at baresudoku.com, the Android app and the iOS app. None of them shows ads or asks for personal data. The web game sends only the anonymous counters described above, to baresudoku.com itself; the apps do not connect to the internet at all. Questions: open an issue on GitHub.",
+      "privacyExtra": "This policy covers the web game at baresudoku.com and the Android, iOS and Windows apps. None of them shows ads or asks for personal data. The web game sends only the anonymous counters described above, to baresudoku.com itself. The apps do not connect to the internet, with one exception: the optional Supporter purchase and tips. These go through the store's own payment system (App Store, Microsoft Store, or Huawei In-App Purchases in the AppGallery version, which has internet permission for this reason only). The store handles the payment; Bare Sudoku receives no payment details or personal data and only remembers on the device that you are a supporter. Questions: open an issue on GitHub.",
       "dailyTitle": "Daily Sudoku: A New Puzzle Every Day, Free and Ad-Free",
       "dailyDescription": "A new Sudoku every day at five levels, the same puzzle for everyone. Solve today's puzzle, from Easy to Master, and share your time. No ads, no sign-up.",
       "dailyH1": "Daily Sudoku",
@@ -736,7 +736,7 @@
       "android": "Bare Sudoku'nun yerel bir Android uygulaması da var: sürüm {version}, yaklaşık {size} KB, izin yok, internet erişimi yok, sıfır kütüphaneyle düz Java. Google Play'de değil; imzalı APK'yı GitHub Releases'ten indirip Android 8 ve üstüne kurabilirsin.",
       "androidLink": "APK'yı indir",
       "privacyHeading": "Gizlilik",
-      "privacy": "Bare Sudoku kişisel veri saklamaz: hesap, çerez ve IP adresi yoktur. Mevcut oyunun yalnızca tarayıcında saklanır. Site anonim sayaçlar tutar (sayfa açılışı, başlanan ve bitirilen oyun, seviye, dil, cihaz türü ve gelinen site); toplamlar baresudoku.com/stats/ adresinde herkese açıktır. Android uygulamasının internet izni bile yoktur.",
+      "privacy": "Bare Sudoku kişisel veri saklamaz: hesap, çerez ve IP adresi yoktur. Mevcut oyunun yalnızca tarayıcında saklanır. Site anonim sayaçlar tutar (sayfa açılışı, başlanan ve bitirilen oyun, seviye, dil, cihaz türü ve gelinen site); toplamlar baresudoku.com/stats/ adresinde herkese açıktır. Google Play ve GitHub'daki Android uygulamasının internet izni bile yoktur.",
       "faqHeading": "Sık sorulan sorular",
       "faq": [
         [
@@ -862,7 +862,7 @@
       "updated": "Güncelleme",
       "languagesLabel": "Diller",
       "ogAlt": "Bare Sudoku logosu ve Ücretsiz online sudoku, reklamsız yazısı",
-      "privacyExtra": "Bu politika baresudoku.com'daki web oyununu, Android uygulamasını ve iOS uygulamasını kapsar. Hiçbiri reklam göstermez ve kişisel veri istemez. Web oyunu yalnızca yukarıda anlatılan anonim sayaçları, yalnızca baresudoku.com'a gönderir; uygulamalar internete hiç bağlanmaz. Sorular için GitHub'da bir konu açabilirsin.",
+      "privacyExtra": "Bu politika baresudoku.com'daki web oyununu ve Android, iOS ve Windows uygulamalarını kapsar. Hiçbiri reklam göstermez ve kişisel veri istemez. Web oyunu yalnızca yukarıda anlatılan anonim sayaçları, yalnızca baresudoku.com'a gönderir. Uygulamalar internete bağlanmaz; tek istisna isteğe bağlı Destekçi satın alımı ve bahşişlerdir. Bunlar mağazanın kendi ödeme sisteminden geçer (App Store, Microsoft Store ya da AppGallery sürümünde Huawei Uygulama İçi Ödemeler; bu sürümün internet izni yalnızca bu yüzden vardır). Ödemeyi mağaza yürütür; Bare Sudoku ödeme bilgisi ya da kişisel veri almaz, yalnızca destekçi olduğunu cihazda hatırlar. Sorular için GitHub'da bir konu açabilirsin.",
       "dailyTitle": "Günlük Sudoku: Her Gün Yeni Bulmaca, Ücretsiz ve Reklamsız",
       "dailyDescription": "Her gün beş seviyede yeni bir sudoku, herkes için aynı bulmaca. Bugünün bulmacasını Kolay'dan Usta'ya çöz ve süreni paylaş. Reklam yok, kayıt yok.",
       "dailyH1": "Günlük Sudoku",
