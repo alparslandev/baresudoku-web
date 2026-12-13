@@ -1,3 +1,4 @@
+import hashlib
 import json
 import os
 import sys
@@ -11,10 +12,13 @@ import i18n
 KEY = "7f33bd9e0dc8c5e8bb6f0a533e5bf5be"
 HOST = "baresudoku.com"
 ENDPOINT = "https://api.indexnow.org/indexnow"
+BASE = "https://" + HOST
+PAGES = "pages.json"
+PREVIOUS = os.path.join(ROOT, ".indexnow-previous.json")
 
 
-def url_list(languages, guide_languages, daily_languages=(), solver_languages=(), print_languages=(), app_languages=(), topic_languages={}):
-    base = "https://" + HOST
+def url_list(languages, guide_languages, daily_languages=(), solver_languages=(), print_languages=(), app_languages=(), topic_languages={}, about_languages=()):
+    base = BASE
     pages = [base + i18n.path(code) for code in languages]
     pages += [base + i18n.path(code) + "daily/" for code in daily_languages]
     pages += [base + i18n.path(code) + "solver/" for code in solver_languages]
@@ -22,6 +26,7 @@ def url_list(languages, guide_languages, daily_languages=(), solver_languages=()
     pages += [base + i18n.path(code) + slug + "/" for slug in i18n.APP_SLUGS for code in app_languages]
     pages += [base + i18n.path(code) + slug + "/" for slug in i18n.TOPIC_SLUGS for code in topic_languages.get(slug, ())]
     pages += [base + i18n.path(code) + "privacy/" for code in languages]
+    pages += [base + i18n.path(code) + "about/" for code in about_languages]
     for code in guide_languages:
         pages.append(base + i18n.path(code) + "how-to-play/")
         pages.append(base + i18n.path(code) + "techniques/")
@@ -38,8 +43,39 @@ def removed_pages(base):
         return [base + i18n.path(code) for code in json.load(f)["codes"]]
 
 
-def ping(languages, guide_languages, daily_languages=(), solver_languages=(), print_languages=(), app_languages=(), topic_languages={}):
-    body = json.dumps({"host": HOST, "key": KEY, "keyLocation": "https://%s/%s.txt" % (HOST, KEY), "urlList": url_list(languages, guide_languages, daily_languages, solver_languages, print_languages, app_languages, topic_languages)}).encode("utf-8")
+def fingerprints(dist, urls, volatile):
+    marks = {}
+    for url in urls:
+        rel = url[len(BASE):]
+        target = os.path.join(dist, rel.lstrip("/") + ("index.html" if rel.endswith("/") else ""))
+        if not os.path.isfile(target):
+            marks[rel] = "-"
+            continue
+        with open(target, encoding="utf-8") as f:
+            text = f.read()
+        for token in volatile:
+            text = text.replace(token, "")
+        marks[rel] = hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
+    return marks
+
+
+def live_fingerprints():
+    try:
+        with urllib.request.urlopen("%s/%s" % (BASE, PAGES), timeout=20) as response:
+            marks = json.loads(response.read().decode("utf-8"))
+            return marks if isinstance(marks, dict) else None
+    except Exception:
+        return None
+
+
+def changed_pages(previous, current):
+    if previous is None:
+        return sorted(current)
+    return sorted([rel for rel in current if previous.get(rel) != current[rel]] + [rel for rel in previous if rel not in current])
+
+
+def ping(urls):
+    body = json.dumps({"host": HOST, "key": KEY, "keyLocation": "https://%s/%s.txt" % (HOST, KEY), "urlList": urls}).encode("utf-8")
     request = urllib.request.Request(ENDPOINT, data=body, headers={"Content-Type": "application/json; charset=utf-8"}, method="POST")
     try:
         with urllib.request.urlopen(request, timeout=20) as response:
@@ -50,14 +86,30 @@ def ping(languages, guide_languages, daily_languages=(), solver_languages=(), pr
         return str(error)
 
 
+def snapshot():
+    marks = live_fingerprints()
+    with open(PREVIOUS, "w", encoding="utf-8") as f:
+        json.dump(marks, f)
+    print("IndexNow: yayindaki sayfa izleri %s" % ("alindi (%d sayfa)" % len(marks) if marks is not None else "yok, tum sayfalar bildirilecek"))
+
+
+def submit():
+    with open(os.path.join(ROOT, "dist", PAGES), encoding="utf-8") as f:
+        current = json.load(f)
+    previous = None
+    if os.path.exists(PREVIOUS):
+        with open(PREVIOUS, encoding="utf-8") as f:
+            previous = json.load(f)
+        os.remove(PREVIOUS)
+    pages = changed_pages(previous, current)
+    if not pages:
+        print("IndexNow: degisen sayfa yok (%d sayfa ayni)" % len(current))
+        return
+    print("IndexNow: %s (%d / %d URL)" % (ping([BASE + rel for rel in pages]), len(pages), len(current)))
+
+
 if __name__ == "__main__":
-    keys, languages = i18n.load()
-    guide_languages = i18n.load_guide(languages)
-    site = i18n.load_site(languages)
-    daily_languages = [code for code in languages if i18n.has_daily(site[code])]
-    solver_languages = [code for code in languages if i18n.has_solver(site[code])]
-    print_languages = [code for code in languages if i18n.has_print(site[code])]
-    app_languages = [code for code in languages if i18n.has_apps(site[code])]
-    topic_languages = {slug: [code for code in languages if i18n.has_topic(code, site[code], site["en"], slug)] for slug in i18n.TOPIC_SLUGS}
-    pages = url_list(languages, guide_languages, daily_languages, solver_languages, print_languages, app_languages, topic_languages)
-    print("IndexNow: %s (%d URL)" % (ping(languages, guide_languages, daily_languages, solver_languages, print_languages, app_languages, topic_languages), len(pages)))
+    if "--snapshot" in sys.argv:
+        snapshot()
+    else:
+        submit()

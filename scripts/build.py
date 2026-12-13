@@ -895,6 +895,8 @@ def main():
     write(dist, "humans.txt", humans_file(lastmod, len(languages), web, version))
     write(dist, os.path.join(".well-known", "security.txt"), security_file(expires))
     write(dist, indexnow.KEY + ".txt", indexnow.KEY)
+    pages = indexnow.url_list(languages, guides, list(daily_codes), solver_codes, print_codes, app_codes, TOPIC_CODES, ABOUT_CODES)
+    write(dist, indexnow.PAGES, json.dumps(indexnow.fingerprints(dist, pages, [lastmod, web]), separators=(",", ":")) + "\n")
     check_placeholders(dist)
     print("dist hazir: %d dil sayfasi + %d gunluk sayfa + %d cozucu sayfasi + %d yazdirma sayfasi + gizlilik sayfalari + %d rehber sayfasi (%d dil) + %d konu sayfasi, sayfa basina ~%d bayt, web %s, Android %s (%d KB), guncelleme %s" % (len(languages), len(daily_codes), len(solver_codes), len(print_codes), guide_count, len(guides), topic_count, total // len(languages), web, version, size, lastmod))
     if i18n.PADDED:
