@@ -13,14 +13,14 @@ HOST = "baresudoku.com"
 ENDPOINT = "https://api.indexnow.org/indexnow"
 
 
-def url_list(languages, guide_languages, daily_languages=(), solver_languages=(), print_languages=(), app_languages=(), topic_languages=()):
+def url_list(languages, guide_languages, daily_languages=(), solver_languages=(), print_languages=(), app_languages=(), topic_languages={}):
     base = "https://" + HOST
     pages = [base + i18n.path(code) for code in languages]
     pages += [base + i18n.path(code) + "daily/" for code in daily_languages]
     pages += [base + i18n.path(code) + "solver/" for code in solver_languages]
     pages += [base + i18n.path(code) + "print/" for code in print_languages]
     pages += [base + i18n.path(code) + slug + "/" for slug in i18n.APP_SLUGS for code in app_languages]
-    pages += [base + i18n.path(code) + slug + "/" for slug in i18n.TOPIC_SLUGS for code in topic_languages]
+    pages += [base + i18n.path(code) + slug + "/" for slug in i18n.TOPIC_SLUGS for code in topic_languages.get(slug, ())]
     pages += [base + i18n.path(code) + "privacy/" for code in languages]
     for code in guide_languages:
         pages.append(base + i18n.path(code) + "how-to-play/")
@@ -38,7 +38,7 @@ def removed_pages(base):
         return [base + i18n.path(code) for code in json.load(f)["codes"]]
 
 
-def ping(languages, guide_languages, daily_languages=(), solver_languages=(), print_languages=(), app_languages=(), topic_languages=()):
+def ping(languages, guide_languages, daily_languages=(), solver_languages=(), print_languages=(), app_languages=(), topic_languages={}):
     body = json.dumps({"host": HOST, "key": KEY, "keyLocation": "https://%s/%s.txt" % (HOST, KEY), "urlList": url_list(languages, guide_languages, daily_languages, solver_languages, print_languages, app_languages, topic_languages)}).encode("utf-8")
     request = urllib.request.Request(ENDPOINT, data=body, headers={"Content-Type": "application/json; charset=utf-8"}, method="POST")
     try:
@@ -58,6 +58,6 @@ if __name__ == "__main__":
     solver_languages = [code for code in languages if i18n.has_solver(site[code])]
     print_languages = [code for code in languages if i18n.has_print(site[code])]
     app_languages = [code for code in languages if i18n.has_apps(site[code])]
-    topic_languages = [code for code in languages if i18n.has_topics(code, site[code], site["en"])]
+    topic_languages = {slug: [code for code in languages if i18n.has_topic(code, site[code], site["en"], slug)] for slug in i18n.TOPIC_SLUGS}
     pages = url_list(languages, guide_languages, daily_languages, solver_languages, print_languages, app_languages, topic_languages)
     print("IndexNow: %s (%d URL)" % (ping(languages, guide_languages, daily_languages, solver_languages, print_languages, app_languages, topic_languages), len(pages)))

@@ -88,7 +88,7 @@
         ],
         [
           "What is the difference between the Easy, Medium, Hard, Expert and Master levels?",
-          "The level is set by the techniques the puzzle needs. Easy and Medium are solved with singles only, and Easy starts with at least 38 given digits. Hard needs locked candidates or pairs and triples. Expert needs at least one advanced pattern, such as X-Wing, Y-Wing, Skyscraper or Unique Rectangle. Master needs chains, almost locked sets or forcing nets. The number next to the level name is the puzzle's difficulty rating: the hardest step it needs, on a scale where singles are 1.0 and the hardest forcing nets are above 9. Every level has exactly one solution."
+          "The level is set by the techniques the puzzle needs. Easy and Medium are solved with singles only, and Easy starts with at least 37 given digits. Hard needs locked candidates or pairs and triples. Expert needs at least one advanced pattern, such as X-Wing, Y-Wing, Skyscraper or Unique Rectangle. Master needs chains, almost locked sets or forcing nets. The number next to the level name is the puzzle's difficulty rating: the hardest step it needs, on a scale where singles are 1.0 and the hardest forcing nets are above 9. Every level has exactly one solution."
         ],
         [
           "Can I restart the same puzzle from scratch?",
@@ -153,7 +153,7 @@
       "dailyTitle": "Daily Sudoku: A New Puzzle Every Day, Free and Ad-Free",
       "dailyDescription": "A new Sudoku every day at five levels, the same puzzle for everyone. Solve today's puzzle, from Easy to Master, and share your time. No ads, no sign-up.",
       "dailyH1": "Daily Sudoku",
-      "dailyIntro": "Every day brings one new puzzle per level, the same for every player in the world. Solve it, then share your time with friends. The daily puzzle is generated on your device from the date, so it works offline too, and yesterday's puzzle is gone at midnight.",
+      "dailyIntro": "Every day brings one new puzzle per level, the same for every player in the world. Solve it, then share your time with friends. The daily puzzle is generated on your device from the date, so it works offline too. Earlier days stay open in the archive, and every week has its own Master puzzle.",
       "solver": {
         "title": "Free Sudoku Solver with Step-by-Step Explanations",
         "description": "Paste or type any Sudoku and get the solution step by step. Each move names its technique, from singles to X-Wing and chains, with the difficulty rating.",
@@ -485,8 +485,233 @@
               "School filters sometimes block game sites by category. Bare Sudoku has no ads, no chat and no third-party content, and its source code is public; that is what a network administrator needs to know to allow baresudoku.com."
             ]
           ]
+        },
+        "levels": {
+          "title": "Sudoku Difficulty Levels Explained: Easy to Master",
+          "description": "What makes a Sudoku Easy, Hard or Master? The hardest technique it needs, not the number of givens. Measured on {puzzles} generated puzzles.",
+          "h1": "Sudoku difficulty levels explained",
+          "link": "Sudoku difficulty levels",
+          "labels": {
+            "level": "Level",
+            "givens": "Givens (median)",
+            "range": "Givens (range)",
+            "rating": "Rating",
+            "technique": "Technique",
+            "share": "Share of puzzles",
+            "data": "Data file (JSON)",
+            "source": "Source code"
+          },
+          "intro": [
+            "A Sudoku is as hard as the hardest technique it needs, not as empty as it looks. Bare Sudoku generated {puzzles} puzzles, {perLevel} per level, and solved each one with the solver behind its hints. The typical Medium puzzle starts with {mediumGivens} given digits, Hard with {hardGivens}, Expert with {expertGivens} and Master with {masterGivens}. Only Easy starts with more: {easyGivens}.",
+            "This page shows what each of the five levels asks of you, which techniques appear at each level and how often, and how the rating next to the level name is worked out. Every number comes from that sample."
+          ],
+          "sections": [
+            {
+              "h": "The five levels at a glance",
+              "p": [
+                "The level is set by the techniques the solver needs, tried from the easiest to the hardest. A generated puzzle that does not fit the rule of its level is thrown away and another one is made."
+              ],
+              "figure": "levels",
+              "list": [
+                "Easy: singles only, with at least {easyGivensMin} given digits, so there is always an easy next move.",
+                "Medium: singles only, but with far fewer given digits, so you have to look for them.",
+                "Hard: needs [locked candidates](locked-candidates) or [a pair or a triple](naked-pairs) at least once.",
+                "Expert: needs at least one advanced pattern, such as a [Skyscraper](skyscraper), a [Y-Wing](y-wing) or an [X-Wing](x-wing), and no chains.",
+                "Master: needs a chain or a harder technique, such as an [XY-Chain](xy-chain) or an [AIC](aic), and is rated {masterRatingMin} or higher."
+              ]
+            },
+            {
+              "h": "Why the number of givens does not set the difficulty",
+              "p": [
+                "In the sample, every Medium, Hard, Expert and Master puzzle starts with between {givensMin} and {givensMax} given digits. A Master puzzle and a Medium puzzle look alike before you start. The difference is in what the empty cells allow.",
+                "Given digits matter only at the easy end. An Easy puzzle has {easyGivens} of them, which leaves so many singles that you do not need notes. At every other level the count tells you nothing: what matters is whether singles are enough, or whether you must remove candidates with a pattern before the next digit can be placed."
+              ]
+            },
+            {
+              "h": "What Hard puzzles need",
+              "p": [
+                "Every Hard puzzle needs more than singles. The solver used [locked candidates](locked-candidates) in {hardLocked} of the {perLevel} Hard puzzles and [a pair or a triple](naked-pairs) in {hardPairs}. After such a step, singles carry on."
+              ]
+            },
+            {
+              "h": "What Expert puzzles need",
+              "p": [
+                "An Expert puzzle needs at least one advanced pattern. The table shows in how many of the {perLevel} Expert puzzles the solver used each technique. Most puzzles use several, so the shares add up to more than the whole."
+              ],
+              "figure": "expert"
+            },
+            {
+              "h": "What Master puzzles need",
+              "p": [
+                "In {masterChain} of the Master puzzles the hardest step was a chain: an X-Chain, an XY-Chain, a nice loop or an AIC. The others needed almost locked sets or forcing chains. On the way to that step, Master puzzles use the Expert patterns as well."
+              ],
+              "figure": "master"
+            },
+            {
+              "h": "How the rating works",
+              "p": [
+                "Next to the level name the game shows a rating, for example Master {masterRating}. It is the rating of the hardest step the solver needed. Singles are {rateSingle}, locked candidates {rateLocked}, an X-Wing {rateXWing}, a Skyscraper {rateSkyscraper}, a Y-Wing {rateYWing} and an XY-Chain starts at {rateXyChain}. Forcing nets, the last resort, start at {rateNet}.",
+                "In the sample, Hard puzzles were rated {hardRatingMin} to {hardRatingMax}, Expert {expertRatingMin} to {expertRatingMax} and Master {masterRatingMin} to {masterRatingMax}. The level tells you what kind of technique a puzzle needs, and the rating tells you how hard its hardest step is."
+              ]
+            },
+            {
+              "h": "Which level should you play?",
+              "list": [
+                "New to Sudoku: start with Easy and read [how to play](how-to-play).",
+                "You solve Medium without getting stuck: move to Hard and learn [locked candidates](locked-candidates).",
+                "Hard feels routine: Expert teaches you one pattern at a time, and the [hints name the technique](hints) when you are stuck.",
+                "You want the hardest puzzles: play Master, and try the puzzle of the week on the [daily page](daily)."
+              ]
+            },
+            {
+              "h": "How the sample was made",
+              "p": [
+                "The {puzzles} puzzles were made with a fixed seed by the generator of the web game, {perLevel} for each level, and solved by its solver, which tries the techniques in a fixed order. A technique counts for a puzzle when the solver used it at least once. Other solving paths exist, so you may solve the same puzzle with different techniques. The results are public."
+              ],
+              "figure": "data"
+            }
+          ],
+          "faq": [
+            [
+              "Does a harder Sudoku have fewer given digits?",
+              "Only at the easy end. In a sample of {puzzles} generated puzzles, the typical Medium, Hard, Expert and Master puzzles started with {mediumGivens}, {hardGivens}, {expertGivens} and {masterGivens} given digits. Difficulty comes from the techniques a puzzle needs."
+            ],
+            [
+              "What makes a Sudoku hard?",
+              "The hardest technique you need in order to go on. If singles are always enough, the puzzle is easy however empty it looks. If you must find a pattern such as an X-Wing or a chain before the next digit can be placed, it is hard."
+            ],
+            [
+              "Which techniques do I need for a Hard Sudoku?",
+              "Singles, locked candidates and pairs or triples. In the sample the solver used locked candidates in {hardLocked} of the Hard puzzles and a pair or a triple in {hardPairs}."
+            ],
+            [
+              "What is the difference between Expert and Master?",
+              "Expert puzzles need advanced patterns such as Skyscraper, Y-Wing and X-Wing, but no chains. Master puzzles need chains or harder techniques and are rated {masterRatingMin} or higher."
+            ],
+            [
+              "Are the levels the same in every Sudoku app or newspaper?",
+              "No. There is no standard, and each publisher grades its puzzles in its own way, so the Hard of one can be the Medium of another. Bare Sudoku grades by technique and shows the rating, so you can compare its puzzles with each other."
+            ],
+            [
+              "Can I check the level of my own puzzle?",
+              "Yes. Type or paste it into the Sudoku solver on this site. It lists every step with its technique and ends with the level and the rating of the puzzle."
+            ]
+          ]
+        },
+        "times": {
+          "title": "How Long Does a Sudoku Take? Average Times by Level",
+          "description": "How long does a Sudoku take? Average solving times by level from {games} finished games on Bare Sudoku, from Easy ({easyTime}) to Master ({masterTime}).",
+          "h1": "How long does a Sudoku take?",
+          "link": "Average Sudoku solving times",
+          "labels": {
+            "level": "Level",
+            "finished": "Finished games",
+            "average": "Average time",
+            "rate": "Finished after starting",
+            "data": "Data file (JSON)",
+            "source": "Public counters"
+          },
+          "intro": [
+            "On Bare Sudoku an Easy puzzle takes {easyTime} on average and a Hard puzzle {hardTime}, in minutes and seconds. These are the averages of {games} games finished in the web game between {from} and {to}, measured by the timer of the game.",
+            "The numbers come from anonymous counters: there are no accounts and nothing that identifies a player, and the totals are public. They are averages of real games by all kinds of players, not records and not targets."
+          ],
+          "sections": [
+            {
+              "h": "Average solving time by level",
+              "p": [
+                "Each row counts finished games only. The last column shows what share of the games started at that level were finished."
+              ],
+              "figure": "times"
+            },
+            {
+              "h": "What is a good Sudoku time?",
+              "p": [
+                "If you finish near the average of your level, you solve about as fast as the typical player here. Beginners take longer, and that is fine: speed comes from recognising patterns, not from hurrying.",
+                "Comparing with yourself tells you more than comparing with others. Statistics in the game menu keeps your number of solved puzzles, your best time and your average time for each level, on your device only."
+              ]
+            },
+            {
+              "h": "How to read the table",
+              "p": [
+                "Do not read the table as a ranking of difficulty. Different people choose each level: beginners mostly play Easy, experienced solvers play Master, and a game that is given up is not timed. A Master puzzle is far harder than a Medium puzzle, but the people who finish it are fast.",
+                "The share of finished games shows the other half of the picture: {completion} of all started games were finished, {games} of {started}."
+              ]
+            },
+            {
+              "h": "How the times are measured",
+              "list": [
+                "The timer runs only while you play. It stops when the game is in the background, when the menu is open and after one minute without any activity.",
+                "Only finished games are timed, and a game finished with hints counts like any other.",
+                "Games longer than three hours are left out of the averages.",
+                "Automated visits are filtered out, and no IP address or identifier is stored.",
+                "The numbers cover the web game only, because the apps do not connect to the internet."
+              ],
+              "figure": "data"
+            },
+            {
+              "h": "How to get faster",
+              "list": [
+                "Learn to scan for [hidden singles](hidden-single): singles do most of the work at every level.",
+                "From Hard upward, use notes, and fill them in with one tap instead of by hand.",
+                "When you are stuck, ask for a hint and read which technique it names. See [hints that explain the logic](hints).",
+                "Play the [daily puzzle](daily): when you finish, it shows how many players solved it and what share of them was slower than you."
+              ]
+            }
+          ],
+          "faq": [
+            [
+              "How long does it take to solve a Sudoku?",
+              "It depends on the level and on the solver. In {games} finished games on Bare Sudoku the average was {easyTime} for Easy, {mediumTime} for Medium, {hardTime} for Hard, {expertTime} for Expert and {masterTime} for Master, in minutes and seconds."
+            ],
+            [
+              "What is a good time for an Easy Sudoku?",
+              "The average finished Easy game on Bare Sudoku takes {easyTime}, in minutes and seconds. A time near that is typical."
+            ],
+            [
+              "Do harder levels always take longer?",
+              "Not in the averages. Each level is played by different people and only finished games are timed, so the averages describe the players as much as the puzzles. For one person, a harder level takes longer."
+            ],
+            [
+              "How many people finish the Sudoku they start?",
+              "On Bare Sudoku {completion} of the started games were finished: {games} of {started}."
+            ],
+            [
+              "Does Bare Sudoku have a timer, and can I hide it?",
+              "Yes. The game times every puzzle and pauses when you leave it. Show timer in the menu hides or shows the clock."
+            ],
+            [
+              "Where do these numbers come from?",
+              "From the anonymous counters of the web game: games started, games finished and solving time by level. No account, cookie, IP address or identifier is stored, and the totals are public on the stats page."
+            ]
+          ]
         }
-      }
+      },
+      "dailyFaq": [
+        [
+          "When does the daily Sudoku change?",
+          "At midnight on the clock of your device. The puzzle is made from the date, so everyone gets the same five puzzles for that date, one per level."
+        ],
+        [
+          "Can I play the puzzles of earlier days?",
+          "Yes. Archive in the menu opens a calendar with every day since 1 January 2025. Pick a day, then a level, and play that puzzle."
+        ],
+        [
+          "What is the puzzle of the week?",
+          "One Master puzzle for each week, the same for everyone, rated between {weeklyLow} and {weeklyHigh}. That is harder than most daily Master puzzles. You find it in the menu of the daily page."
+        ],
+        [
+          "How do I know how well I did?",
+          "When you solve a daily puzzle, the game shows how many players solved it and what share of them was slower than you. The comparison uses anonymous counters, with no account and no name."
+        ],
+        [
+          "What is the daily streak?",
+          "The number of days in a row on which you solved a daily puzzle. It is kept on your device and shown under Statistics."
+        ],
+        [
+          "Is the daily Sudoku free?",
+          "Yes. Like the rest of Bare Sudoku it is free, with no ads and no sign-up, and it works offline after the first visit."
+        ]
+      ]
     },
     "tr": {
       "title": "Bare Sudoku: Ücretsiz Online Sudoku, Reklamsız, Üyeliksiz",
@@ -576,7 +801,7 @@
         ],
         [
           "Kolay, Orta, Zor, Uzman ve Usta seviyeleri arasındaki fark ne?",
-          "Seviyeyi bulmacanın gerektirdiği teknikler belirler. Kolay ve Orta yalnızca tek adaylarla çözülür; Kolay en az 38 verili rakamla başlar. Zor, kilitli adaylar veya çift ve üçlü gerektirir. Uzman, X-Wing, Y-Wing, Skyscraper veya Unique Rectangle gibi en az bir ileri örüntü gerektirir. Usta, zincirler, neredeyse kilitli kümeler veya zorlama ağları gerektirir. Seviye adının yanındaki sayı bulmacanın zorluk derecesidir: gerektirdiği en zor adım; teklerin 1,0 olduğu, en zor zorlama ağlarının 9'u geçtiği bir ölçekte. Her seviyede tam olarak tek çözüm vardır."
+          "Seviyeyi bulmacanın gerektirdiği teknikler belirler. Kolay ve Orta yalnızca tek adaylarla çözülür; Kolay en az 37 verili rakamla başlar. Zor, kilitli adaylar veya çift ve üçlü gerektirir. Uzman, X-Wing, Y-Wing, Skyscraper veya Unique Rectangle gibi en az bir ileri örüntü gerektirir. Usta, zincirler, neredeyse kilitli kümeler veya zorlama ağları gerektirir. Seviye adının yanındaki sayı bulmacanın zorluk derecesidir: gerektirdiği en zor adım; teklerin 1,0 olduğu, en zor zorlama ağlarının 9'u geçtiği bir ölçekte. Her seviyede tam olarak tek çözüm vardır."
         ],
         [
           "Aynı bulmacaya baştan başlayabilir miyim?",
@@ -641,7 +866,7 @@
       "dailyTitle": "Günlük Sudoku: Her Gün Yeni Bulmaca, Ücretsiz ve Reklamsız",
       "dailyDescription": "Her gün beş seviyede yeni bir sudoku, herkes için aynı bulmaca. Bugünün bulmacasını Kolay'dan Usta'ya çöz ve süreni paylaş. Reklam yok, kayıt yok.",
       "dailyH1": "Günlük Sudoku",
-      "dailyIntro": "Her gün seviye başına bir yeni bulmaca gelir, dünyadaki her oyuncu için aynısı. Çöz, sonra süreni arkadaşlarınla paylaş. Günlük bulmaca cihazında tarihten üretilir; bu yüzden internetsiz de çalışır ve dünün bulmacası gece yarısı gider.",
+      "dailyIntro": "Her gün seviye başına bir yeni bulmaca gelir, dünyadaki her oyuncu için aynısı. Çöz, sonra süreni arkadaşlarınla paylaş. Günlük bulmaca cihazında tarihten üretilir; bu yüzden internetsiz de çalışır. Önceki günler arşivde açık kalır ve her haftanın kendi Usta bulmacası vardır.",
       "solver": {
         "title": "Ücretsiz Sudoku Çözücü: Açıklamalı, Adım Adım Çözüm",
         "description": "Herhangi bir sudokuyu yapıştır ya da yaz, çözümünü adım adım al. Her hamle kullandığı tekniği söyler: tek adaydan X-Wing'e ve zincirlere, zorluk derecesiyle.",
@@ -973,8 +1198,233 @@
               "Okul filtreleri oyun sitelerini bazen kategoriye göre engeller. Bare Sudoku'da reklam, sohbet ve üçüncü taraf içeriği yoktur, kaynak kodu da herkese açıktır; ağ yöneticisinin baresudoku.com'a izin vermesi için bilmesi gereken budur."
             ]
           ]
+        },
+        "levels": {
+          "title": "Sudoku Zorluk Seviyeleri: Kolaydan Ustaya Ne Değişir?",
+          "description": "Bir sudokuyu Kolay, Zor ya da Usta yapan ne? Verili rakam sayısı değil, gerektirdiği en zor teknik. {puzzles} üretilmiş bulmacada ölçüldü.",
+          "h1": "Sudoku zorluk seviyeleri",
+          "link": "Sudoku zorluk seviyeleri",
+          "labels": {
+            "level": "Seviye",
+            "givens": "Verili rakam (ortanca)",
+            "range": "Verili rakam (aralık)",
+            "rating": "Derece",
+            "technique": "Teknik",
+            "share": "Bulmaca payı",
+            "data": "Veri dosyası (JSON)",
+            "source": "Kaynak kod"
+          },
+          "intro": [
+            "Bir sudokunun zorluğunu ne kadar boş göründüğü değil, gerektirdiği en zor teknik belirler. Bare Sudoku, her seviyeden {perLevel} olmak üzere {puzzles} bulmaca üretti ve her birini ipuçlarını veren çözücüyle çözdü. Tipik bir Orta bulmaca {mediumGivens}, Zor {hardGivens}, Uzman {expertGivens}, Usta {masterGivens} verili rakamla başlıyor. Yalnızca Kolay daha fazlasıyla başlıyor: {easyGivens}.",
+            "Bu sayfa beş seviyenin her birinin senden ne istediğini, hangi tekniğin hangi seviyede ne sıklıkta çıktığını ve seviye adının yanındaki derecenin nasıl hesaplandığını gösterir. Bütün sayılar bu örneklemden gelir."
+          ],
+          "sections": [
+            {
+              "h": "Beş seviye bir bakışta",
+              "p": [
+                "Seviyeyi, çözücünün kolaydan zora doğru denediği tekniklerden hangilerine ihtiyaç duyduğu belirler. Seviyesinin kuralına uymayan bulmaca atılır ve yenisi üretilir."
+              ],
+              "figure": "levels",
+              "list": [
+                "Kolay: yalnızca tekler ve en az {easyGivensMin} verili rakam; bu yüzden her zaman kolay bir sonraki hamle vardır.",
+                "Orta: yine yalnızca tekler, ama çok daha az verili rakamla; tekleri arayıp bulman gerekir.",
+                "Zor: en az bir kez [kilitli adaylar](locked-candidates) ya da [çift veya üçlü](naked-pairs) gerekir.",
+                "Uzman: [Skyscraper](skyscraper), [Y-Wing](y-wing) ya da [X-Wing](x-wing) gibi en az bir ileri örüntü gerekir, zincir gerekmez.",
+                "Usta: [XY-Chain](xy-chain) ya da [AIC](aic) gibi bir zincir veya daha zor bir teknik gerekir; derecesi {masterRatingMin} ya da üstüdür."
+              ]
+            },
+            {
+              "h": "Verili rakam sayısı zorluğu neden belirlemez?",
+              "p": [
+                "Örneklemde Orta, Zor, Uzman ve Usta bulmacaların hepsi {givensMin} ile {givensMax} arasında verili rakamla başlıyor. Bir Usta bulmaca ile bir Orta bulmaca başlamadan önce birbirine benzer. Fark, boş hücrelerin neye izin verdiğindedir.",
+                "Verili rakam sayısı yalnızca kolay uçta önemlidir. Kolay bir bulmacada {easyGivens} verili rakam vardır; bu o kadar çok tek bırakır ki nota gerek kalmaz. Diğer seviyelerde sayı hiçbir şey söylemez: önemli olan teklerin yetip yetmediği, yoksa bir sonraki rakamı yerleştirmeden önce bir örüntüyle aday silmen gerekip gerekmediğidir."
+              ]
+            },
+            {
+              "h": "Zor bulmacalar ne ister?",
+              "p": [
+                "Her Zor bulmaca teklerden fazlasını ister. Çözücü {perLevel} Zor bulmacanın {hardLocked} kadarında [kilitli adaylar](locked-candidates), {hardPairs} kadarında [çift veya üçlü](naked-pairs) kullandı. Böyle bir adımdan sonra tekler işi sürdürür."
+              ]
+            },
+            {
+              "h": "Uzman bulmacalar ne ister?",
+              "p": [
+                "Uzman bir bulmaca en az bir ileri örüntü ister. Tablo, çözücünün her tekniği {perLevel} Uzman bulmacanın kaçında kullandığını gösterir. Çoğu bulmaca birkaç teknik birden kullanır; bu yüzden payların toplamı bütünü aşar."
+              ],
+              "figure": "expert"
+            },
+            {
+              "h": "Usta bulmacalar ne ister?",
+              "p": [
+                "Usta bulmacaların {masterChain} kadarında en zor adım bir zincirdi: X-Chain, XY-Chain, kapalı zincir ya da AIC. Kalanlar neredeyse kilitli kümeler ya da zorlama zincirleri gerektirdi. Usta bulmacalar o adıma varana kadar Uzman örüntülerini de kullanır."
+              ],
+              "figure": "master"
+            },
+            {
+              "h": "Derece nasıl hesaplanır?",
+              "p": [
+                "Oyun, seviye adının yanında bir derece gösterir; örneğin Usta {masterRating}. Bu, çözücünün ihtiyaç duyduğu en zor adımın derecesidir. Tekler {rateSingle}, kilitli adaylar {rateLocked}, X-Wing {rateXWing}, Skyscraper {rateSkyscraper}, Y-Wing {rateYWing} derecesindedir, XY-Chain {rateXyChain} derecesinden başlar. Son çare olan zorlama ağları {rateNet} derecesinden başlar.",
+                "Örneklemde Zor bulmacalar {hardRatingMin} ile {hardRatingMax}, Uzman bulmacalar {expertRatingMin} ile {expertRatingMax}, Usta bulmacalar {masterRatingMin} ile {masterRatingMax} arasında derecelendi. Seviye bulmacanın ne tür bir teknik istediğini, derece ise en zor adımının ne kadar zor olduğunu söyler."
+              ]
+            },
+            {
+              "h": "Hangi seviyeyi oynamalısın?",
+              "list": [
+                "Sudokuya yeni başlıyorsan: Kolay ile başla ve [nasıl oynanır](how-to-play) rehberini oku.",
+                "Orta bulmacaları takılmadan çözüyorsan: Zor seviyeye geç ve [kilitli adayları](locked-candidates) öğren.",
+                "Zor artık sıradan geliyorsa: Uzman sana her seferinde bir örüntü öğretir; takıldığında [ipuçları tekniğin adını söyler](hints).",
+                "En zor bulmacaları istiyorsan: Usta oyna ve [günlük sayfadaki](daily) haftanın bulmacasını dene."
+              ]
+            },
+            {
+              "h": "Örneklem nasıl hazırlandı?",
+              "p": [
+                "{puzzles} bulmaca, web oyununun üreteciyle sabit bir tohumdan, her seviye için {perLevel} adet üretildi ve teknikleri sabit bir sırayla deneyen çözücüsüyle çözüldü. Çözücü bir tekniği bir bulmacada en az bir kez kullandıysa o teknik o bulmaca için sayıldı. Başka çözüm yolları da vardır; aynı bulmacayı sen farklı tekniklerle çözebilirsin. Sonuçlar herkese açıktır."
+              ],
+              "figure": "data"
+            }
+          ],
+          "faq": [
+            [
+              "Daha zor sudokuda daha az verili rakam mı olur?",
+              "Yalnızca kolay uçta. {puzzles} üretilmiş bulmacalık örneklemde tipik Orta, Zor, Uzman ve Usta bulmacalar sırasıyla {mediumGivens}, {hardGivens}, {expertGivens} ve {masterGivens} verili rakamla başladı. Zorluk, bulmacanın gerektirdiği tekniklerden gelir."
+            ],
+            [
+              "Bir sudokuyu zor yapan nedir?",
+              "İlerleyebilmek için gereken en zor teknik. Tekler her zaman yetiyorsa bulmaca ne kadar boş görünürse görünsün kolaydır. Bir sonraki rakamı yerleştirmeden önce X-Wing ya da zincir gibi bir örüntü bulman gerekiyorsa zordur."
+            ],
+            [
+              "Zor bir sudoku için hangi teknikler gerekir?",
+              "Tekler, kilitli adaylar ve çiftler ya da üçlüler. Örneklemde çözücü Zor bulmacaların {hardLocked} kadarında kilitli adaylar, {hardPairs} kadarında çift veya üçlü kullandı."
+            ],
+            [
+              "Uzman ile Usta arasındaki fark nedir?",
+              "Uzman bulmacalar Skyscraper, Y-Wing ve X-Wing gibi ileri örüntüler ister ama zincir istemez. Usta bulmacalar zincir ya da daha zor teknikler ister ve dereceleri {masterRatingMin} ya da üstüdür."
+            ],
+            [
+              "Seviyeler her sudoku uygulamasında ve gazetede aynı mı?",
+              "Hayır. Bir standart yoktur; her yayıncı bulmacalarını kendi yöntemiyle derecelendirir, bu yüzden birinin Zor dediği ötekinin Ortası olabilir. Bare Sudoku tekniğe göre derecelendirir ve dereceyi gösterir; böylece bulmacalarını birbiriyle karşılaştırabilirsin."
+            ],
+            [
+              "Kendi bulmacamın seviyesini öğrenebilir miyim?",
+              "Evet. Bulmacayı bu sitedeki sudoku çözücüye yaz ya da yapıştır. Çözücü her adımı tekniğiyle listeler ve sonunda bulmacanın seviyesini ve derecesini verir."
+            ]
+          ]
+        },
+        "times": {
+          "title": "Bir Sudoku Ne Kadar Sürer? Seviyeye Göre Ortalama Süreler",
+          "description": "Bir sudoku ne kadar sürer? Bare Sudoku'da biten {games} oyundan seviyeye göre ortalama çözüm süreleri: Kolay ({easyTime}) ile Usta ({masterTime}) arası.",
+          "h1": "Bir sudoku ne kadar sürer?",
+          "link": "Ortalama sudoku çözüm süreleri",
+          "labels": {
+            "level": "Seviye",
+            "finished": "Biten oyun",
+            "average": "Ortalama süre",
+            "rate": "Başlayıp bitirme",
+            "data": "Veri dosyası (JSON)",
+            "source": "Açık sayaçlar"
+          },
+          "intro": [
+            "Bare Sudoku'da Kolay bir bulmaca ortalama {easyTime}, Zor bir bulmaca {hardTime} sürüyor (dakika ve saniye). Bunlar, {from} ile {to} arasında web oyununda bitirilen {games} oyunun ortalamasıdır; süreyi oyunun kendi zamanlayıcısı ölçer.",
+            "Sayılar anonim sayaçlardan gelir: hesap yoktur, oyuncuyu tanıtan hiçbir şey tutulmaz ve toplamlar herkese açıktır. Bunlar her türden oyuncunun gerçek oyunlarının ortalamasıdır; rekor da değildir, hedef de."
+          ],
+          "sections": [
+            {
+              "h": "Seviyeye göre ortalama çözüm süresi",
+              "p": [
+                "Her satır yalnızca biten oyunları sayar. Son sütun, o seviyede başlanan oyunların ne kadarının bitirildiğini gösterir."
+              ],
+              "figure": "times"
+            },
+            {
+              "h": "İyi bir sudoku süresi nedir?",
+              "p": [
+                "Seviyenin ortalamasına yakın bitiriyorsan buradaki tipik oyuncu kadar hızlı çözüyorsun. Yeni başlayanlar daha uzun sürede çözer ve bunda bir sorun yoktur: hız acele etmekten değil, örüntüleri tanımaktan gelir.",
+                "Kendinle karşılaştırmak başkalarıyla karşılaştırmaktan daha çok şey söyler. Oyun menüsündeki İstatistik, her seviye için çözdüğün bulmaca sayısını, en iyi süreni ve ortalama süreni yalnızca cihazında tutar."
+              ]
+            },
+            {
+              "h": "Tablo nasıl okunmalı?",
+              "p": [
+                "Tabloyu zorluk sıralaması gibi okuma. Her seviyeyi farklı insanlar seçer: yeni başlayanlar çoğunlukla Kolay, deneyimli çözücüler Usta oynar ve yarıda bırakılan oyunun süresi sayılmaz. Usta bir bulmaca Orta bir bulmacadan çok daha zordur, ama onu bitirenler hızlıdır.",
+                "Biten oyunların payı resmin öbür yarısını gösterir: başlanan bütün oyunların {completion} kadarı bitirildi, {started} oyundan {games}."
+              ]
+            },
+            {
+              "h": "Süreler nasıl ölçülüyor?",
+              "list": [
+                "Zamanlayıcı yalnızca oynarken çalışır. Oyun arka plandayken, menü açıkken ve bir dakika hiçbir işlem yapılmadığında durur.",
+                "Yalnızca biten oyunların süresi sayılır; ipucuyla bitirilen oyun da diğerleri gibi sayılır.",
+                "Üç saatten uzun süren oyunlar ortalamaya katılmaz.",
+                "Otomatik ziyaretler ayıklanır; IP adresi ya da kimlik bilgisi tutulmaz.",
+                "Sayılar yalnızca web oyununu kapsar, çünkü uygulamalar internete bağlanmaz."
+              ],
+              "figure": "data"
+            },
+            {
+              "h": "Nasıl hızlanırsın?",
+              "list": [
+                "[Gizli tekleri](hidden-single) taramayı öğren: her seviyede işin çoğunu tekler yapar.",
+                "Zor seviyeden itibaren not kullan ve notları elle yazmak yerine tek dokunuşla doldur.",
+                "Takıldığında ipucu iste ve hangi tekniğin adını verdiğini oku. Bkz. [mantığı açıklayan ipuçları](hints).",
+                "[Günlük bulmacayı](daily) oyna: bitirdiğinde kaç oyuncunun çözdüğünü ve yüzde kaçının senden yavaş olduğunu gösterir."
+              ]
+            }
+          ],
+          "faq": [
+            [
+              "Bir sudokuyu çözmek ne kadar sürer?",
+              "Seviyeye ve çözene göre değişir. Bare Sudoku'da biten {games} oyunda ortalama süre Kolay için {easyTime}, Orta için {mediumTime}, Zor için {hardTime}, Uzman için {expertTime}, Usta için {masterTime} oldu (dakika ve saniye)."
+            ],
+            [
+              "Kolay bir sudoku için iyi süre nedir?",
+              "Bare Sudoku'da biten Kolay oyunların ortalaması {easyTime} (dakika ve saniye). Buna yakın bir süre tipiktir."
+            ],
+            [
+              "Zor seviyeler her zaman daha mı uzun sürer?",
+              "Ortalamalarda hayır. Her seviyeyi farklı insanlar oynar ve yalnızca biten oyunların süresi sayılır; bu yüzden ortalamalar bulmacalar kadar oyuncuları da anlatır. Tek bir kişi için daha zor seviye daha uzun sürer."
+            ],
+            [
+              "İnsanların ne kadarı başladığı sudokuyu bitiriyor?",
+              "Bare Sudoku'da başlanan oyunların {completion} kadarı bitirildi: {started} oyundan {games}."
+            ],
+            [
+              "Bare Sudoku'da zamanlayıcı var mı, gizleyebilir miyim?",
+              "Evet. Oyun her bulmacanın süresini tutar ve oyundan çıktığında durur. Menüdeki Zamanlayıcıyı göster seçeneği saati gizler ya da gösterir."
+            ],
+            [
+              "Bu sayılar nereden geliyor?",
+              "Web oyununun anonim sayaçlarından: başlanan oyunlar, biten oyunlar ve seviyeye göre çözüm süresi. Hesap, çerez, IP adresi ya da kimlik bilgisi tutulmaz; toplamlar istatistik sayfasında herkese açıktır."
+            ]
+          ]
         }
-      }
+      },
+      "dailyFaq": [
+        [
+          "Günlük sudoku ne zaman değişir?",
+          "Cihazının saatine göre gece yarısı. Bulmaca tarihten üretilir; bu yüzden o tarih için herkes aynı beş bulmacayı alır, seviye başına bir tane."
+        ],
+        [
+          "Önceki günlerin bulmacalarını oynayabilir miyim?",
+          "Evet. Menüdeki Arşiv, 1 Ocak 2025'ten bugüne her günü içeren bir takvim açar. Bir gün, sonra bir seviye seç ve o bulmacayı oyna."
+        ],
+        [
+          "Haftanın bulmacası nedir?",
+          "Her hafta için bir Usta bulmaca; herkes için aynıdır ve derecesi {weeklyLow} ile {weeklyHigh} arasındadır. Bu, günlük Usta bulmacaların çoğundan zordur. Günlük sayfanın menüsünde bulursun."
+        ],
+        [
+          "Ne kadar iyi çözdüğümü nasıl anlarım?",
+          "Günlük bir bulmacayı çözdüğünde oyun, onu kaç oyuncunun çözdüğünü ve yüzde kaçının senden yavaş olduğunu gösterir. Karşılaştırma anonim sayaçlarla yapılır; hesap da ad da yoktur."
+        ],
+        [
+          "Günlük seri nedir?",
+          "Art arda kaç gün günlük bulmaca çözdüğünün sayısıdır. Cihazında tutulur ve İstatistik altında gösterilir."
+        ],
+        [
+          "Günlük sudoku ücretsiz mi?",
+          "Evet. Bare Sudoku'nun geri kalanı gibi ücretsizdir, reklamsızdır, üyelik istemez ve ilk ziyaretten sonra internetsiz çalışır."
+        ]
+      ]
     },
     "az": {
       "title": "Bare Sudoku: pulsuz onlayn sudoku, reklamsız, qeydiyyatsız",

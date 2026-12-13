@@ -1,0 +1,1117 @@
+{
+ "en": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "January {d}, {y}",
+   "February {d}, {y}",
+   "March {d}, {y}",
+   "April {d}, {y}",
+   "May {d}, {y}",
+   "June {d}, {y}",
+   "July {d}, {y}",
+   "August {d}, {y}",
+   "September {d}, {y}",
+   "October {d}, {y}",
+   "November {d}, {y}",
+   "December {d}, {y}"
+  ]
+ },
+ "tr": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "%#",
+  "dates": [
+   "{d} Ocak {y}",
+   "{d} Şubat {y}",
+   "{d} Mart {y}",
+   "{d} Nisan {y}",
+   "{d} Mayıs {y}",
+   "{d} Haziran {y}",
+   "{d} Temmuz {y}",
+   "{d} Ağustos {y}",
+   "{d} Eylül {y}",
+   "{d} Ekim {y}",
+   "{d} Kasım {y}",
+   "{d} Aralık {y}"
+  ]
+ },
+ "az": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{d} yanvar {y}",
+   "{d} fevral {y}",
+   "{d} mart {y}",
+   "{d} aprel {y}",
+   "{d} may {y}",
+   "{d} iyun {y}",
+   "{d} iyul {y}",
+   "{d} avqust {y}",
+   "{d} sentyabr {y}",
+   "{d} oktyabr {y}",
+   "{d} noyabr {y}",
+   "{d} dekabr {y}"
+  ]
+ },
+ "de": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d}. Januar {y}",
+   "{d}. Februar {y}",
+   "{d}. März {y}",
+   "{d}. April {y}",
+   "{d}. Mai {y}",
+   "{d}. Juni {y}",
+   "{d}. Juli {y}",
+   "{d}. August {y}",
+   "{d}. September {y}",
+   "{d}. Oktober {y}",
+   "{d}. November {y}",
+   "{d}. Dezember {y}"
+  ]
+ },
+ "fr": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d} janvier {y}",
+   "{d} février {y}",
+   "{d} mars {y}",
+   "{d} avril {y}",
+   "{d} mai {y}",
+   "{d} juin {y}",
+   "{d} juillet {y}",
+   "{d} août {y}",
+   "{d} septembre {y}",
+   "{d} octobre {y}",
+   "{d} novembre {y}",
+   "{d} décembre {y}"
+  ]
+ },
+ "es": {
+  "group": ".",
+  "groupFrom": 5,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d} de enero de {y}",
+   "{d} de febrero de {y}",
+   "{d} de marzo de {y}",
+   "{d} de abril de {y}",
+   "{d} de mayo de {y}",
+   "{d} de junio de {y}",
+   "{d} de julio de {y}",
+   "{d} de agosto de {y}",
+   "{d} de septiembre de {y}",
+   "{d} de octubre de {y}",
+   "{d} de noviembre de {y}",
+   "{d} de diciembre de {y}"
+  ]
+ },
+ "pt": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{d} de janeiro de {y}",
+   "{d} de fevereiro de {y}",
+   "{d} de março de {y}",
+   "{d} de abril de {y}",
+   "{d} de maio de {y}",
+   "{d} de junho de {y}",
+   "{d} de julho de {y}",
+   "{d} de agosto de {y}",
+   "{d} de setembro de {y}",
+   "{d} de outubro de {y}",
+   "{d} de novembro de {y}",
+   "{d} de dezembro de {y}"
+  ]
+ },
+ "it": {
+  "group": ".",
+  "groupFrom": 5,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{d} gennaio {y}",
+   "{d} febbraio {y}",
+   "{d} marzo {y}",
+   "{d} aprile {y}",
+   "{d} maggio {y}",
+   "{d} giugno {y}",
+   "{d} luglio {y}",
+   "{d} agosto {y}",
+   "{d} settembre {y}",
+   "{d} ottobre {y}",
+   "{d} novembre {y}",
+   "{d} dicembre {y}"
+  ]
+ },
+ "nl": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{d} januari {y}",
+   "{d} februari {y}",
+   "{d} maart {y}",
+   "{d} april {y}",
+   "{d} mei {y}",
+   "{d} juni {y}",
+   "{d} juli {y}",
+   "{d} augustus {y}",
+   "{d} september {y}",
+   "{d} oktober {y}",
+   "{d} november {y}",
+   "{d} december {y}"
+  ]
+ },
+ "pl": {
+  "group": " ",
+  "groupFrom": 5,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{d} stycznia {y}",
+   "{d} lutego {y}",
+   "{d} marca {y}",
+   "{d} kwietnia {y}",
+   "{d} maja {y}",
+   "{d} czerwca {y}",
+   "{d} lipca {y}",
+   "{d} sierpnia {y}",
+   "{d} września {y}",
+   "{d} października {y}",
+   "{d} listopada {y}",
+   "{d} grudnia {y}"
+  ]
+ },
+ "cs": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d}. ledna {y}",
+   "{d}. února {y}",
+   "{d}. března {y}",
+   "{d}. dubna {y}",
+   "{d}. května {y}",
+   "{d}. června {y}",
+   "{d}. července {y}",
+   "{d}. srpna {y}",
+   "{d}. září {y}",
+   "{d}. října {y}",
+   "{d}. listopadu {y}",
+   "{d}. prosince {y}"
+  ]
+ },
+ "sk": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d}. januára {y}",
+   "{d}. februára {y}",
+   "{d}. marca {y}",
+   "{d}. apríla {y}",
+   "{d}. mája {y}",
+   "{d}. júna {y}",
+   "{d}. júla {y}",
+   "{d}. augusta {y}",
+   "{d}. septembra {y}",
+   "{d}. októbra {y}",
+   "{d}. novembra {y}",
+   "{d}. decembra {y}"
+  ]
+ },
+ "hu": {
+  "group": " ",
+  "groupFrom": 5,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{y}. január {d}.",
+   "{y}. február {d}.",
+   "{y}. március {d}.",
+   "{y}. április {d}.",
+   "{y}. május {d}.",
+   "{y}. június {d}.",
+   "{y}. július {d}.",
+   "{y}. augusztus {d}.",
+   "{y}. szeptember {d}.",
+   "{y}. október {d}.",
+   "{y}. november {d}.",
+   "{y}. december {d}."
+  ]
+ },
+ "ro": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d} ianuarie {y}",
+   "{d} februarie {y}",
+   "{d} martie {y}",
+   "{d} aprilie {y}",
+   "{d} mai {y}",
+   "{d} iunie {y}",
+   "{d} iulie {y}",
+   "{d} august {y}",
+   "{d} septembrie {y}",
+   "{d} octombrie {y}",
+   "{d} noiembrie {y}",
+   "{d} decembrie {y}"
+  ]
+ },
+ "el": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{d} Ιανουαρίου {y}",
+   "{d} Φεβρουαρίου {y}",
+   "{d} Μαρτίου {y}",
+   "{d} Απριλίου {y}",
+   "{d} Μαΐου {y}",
+   "{d} Ιουνίου {y}",
+   "{d} Ιουλίου {y}",
+   "{d} Αυγούστου {y}",
+   "{d} Σεπτεμβρίου {y}",
+   "{d} Οκτωβρίου {y}",
+   "{d} Νοεμβρίου {y}",
+   "{d} Δεκεμβρίου {y}"
+  ]
+ },
+ "sv": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d} januari {y}",
+   "{d} februari {y}",
+   "{d} mars {y}",
+   "{d} april {y}",
+   "{d} maj {y}",
+   "{d} juni {y}",
+   "{d} juli {y}",
+   "{d} augusti {y}",
+   "{d} september {y}",
+   "{d} oktober {y}",
+   "{d} november {y}",
+   "{d} december {y}"
+  ]
+ },
+ "da": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d}. januar {y}",
+   "{d}. februar {y}",
+   "{d}. marts {y}",
+   "{d}. april {y}",
+   "{d}. maj {y}",
+   "{d}. juni {y}",
+   "{d}. juli {y}",
+   "{d}. august {y}",
+   "{d}. september {y}",
+   "{d}. oktober {y}",
+   "{d}. november {y}",
+   "{d}. december {y}"
+  ]
+ },
+ "nb": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d}. januar {y}",
+   "{d}. februar {y}",
+   "{d}. mars {y}",
+   "{d}. april {y}",
+   "{d}. mai {y}",
+   "{d}. juni {y}",
+   "{d}. juli {y}",
+   "{d}. august {y}",
+   "{d}. september {y}",
+   "{d}. oktober {y}",
+   "{d}. november {y}",
+   "{d}. desember {y}"
+  ]
+ },
+ "fi": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d}. tammikuuta {y}",
+   "{d}. helmikuuta {y}",
+   "{d}. maaliskuuta {y}",
+   "{d}. huhtikuuta {y}",
+   "{d}. toukokuuta {y}",
+   "{d}. kesäkuuta {y}",
+   "{d}. heinäkuuta {y}",
+   "{d}. elokuuta {y}",
+   "{d}. syyskuuta {y}",
+   "{d}. lokakuuta {y}",
+   "{d}. marraskuuta {y}",
+   "{d}. joulukuuta {y}"
+  ]
+ },
+ "ru": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d} января {y} г.",
+   "{d} февраля {y} г.",
+   "{d} марта {y} г.",
+   "{d} апреля {y} г.",
+   "{d} мая {y} г.",
+   "{d} июня {y} г.",
+   "{d} июля {y} г.",
+   "{d} августа {y} г.",
+   "{d} сентября {y} г.",
+   "{d} октября {y} г.",
+   "{d} ноября {y} г.",
+   "{d} декабря {y} г."
+  ]
+ },
+ "uk": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{d} січня {y} р.",
+   "{d} лютого {y} р.",
+   "{d} березня {y} р.",
+   "{d} квітня {y} р.",
+   "{d} травня {y} р.",
+   "{d} червня {y} р.",
+   "{d} липня {y} р.",
+   "{d} серпня {y} р.",
+   "{d} вересня {y} р.",
+   "{d} жовтня {y} р.",
+   "{d} листопада {y} р.",
+   "{d} грудня {y} р."
+  ]
+ },
+ "bg": {
+  "group": " ",
+  "groupFrom": 5,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{d} януари {y} г.",
+   "{d} февруари {y} г.",
+   "{d} март {y} г.",
+   "{d} април {y} г.",
+   "{d} май {y} г.",
+   "{d} юни {y} г.",
+   "{d} юли {y} г.",
+   "{d} август {y} г.",
+   "{d} септември {y} г.",
+   "{d} октомври {y} г.",
+   "{d} ноември {y} г.",
+   "{d} декември {y} г."
+  ]
+ },
+ "sr": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{d}. јануар {y}.",
+   "{d}. фебруар {y}.",
+   "{d}. март {y}.",
+   "{d}. април {y}.",
+   "{d}. мај {y}.",
+   "{d}. јун {y}.",
+   "{d}. јул {y}.",
+   "{d}. август {y}.",
+   "{d}. септембар {y}.",
+   "{d}. октобар {y}.",
+   "{d}. новембар {y}.",
+   "{d}. децембар {y}."
+  ]
+ },
+ "hr": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d}. siječnja {y}.",
+   "{d}. veljače {y}.",
+   "{d}. ožujka {y}.",
+   "{d}. travnja {y}.",
+   "{d}. svibnja {y}.",
+   "{d}. lipnja {y}.",
+   "{d}. srpnja {y}.",
+   "{d}. kolovoza {y}.",
+   "{d}. rujna {y}.",
+   "{d}. listopada {y}.",
+   "{d}. studenoga {y}.",
+   "{d}. prosinca {y}."
+  ]
+ },
+ "ar": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#‎%‎",
+  "dates": [
+   "{d} يناير، {y}",
+   "{d} فبراير، {y}",
+   "{d} مارس، {y}",
+   "{d} أبريل، {y}",
+   "{d} مايو، {y}",
+   "{d} يونيو، {y}",
+   "{d} يوليو، {y}",
+   "{d} أغسطس، {y}",
+   "{d} سبتمبر، {y}",
+   "{d} أكتوبر، {y}",
+   "{d} نوفمبر، {y}",
+   "{d} ديسمبر، {y}"
+  ]
+ },
+ "fa": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{d} ژانویهٔ {y}",
+   "{d} فوریهٔ {y}",
+   "{d} مارس {y}",
+   "{d} آوریل {y}",
+   "{d} مهٔ {y}",
+   "{d} ژوئن {y}",
+   "{d} ژوئیهٔ {y}",
+   "{d} اوت {y}",
+   "{d} سپتامبر {y}",
+   "{d} اکتبر {y}",
+   "{d} نوامبر {y}",
+   "{d} دسامبر {y}"
+  ]
+ },
+ "he": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{d} בינואר {y}",
+   "{d} בפברואר {y}",
+   "{d} במרץ {y}",
+   "{d} באפריל {y}",
+   "{d} במאי {y}",
+   "{d} ביוני {y}",
+   "{d} ביולי {y}",
+   "{d} באוגוסט {y}",
+   "{d} בספטמבר {y}",
+   "{d} באוקטובר {y}",
+   "{d} בנובמבר {y}",
+   "{d} בדצמבר {y}"
+  ]
+ },
+ "hi": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{d} जनवरी {y}",
+   "{d} फ़रवरी {y}",
+   "{d} मार्च {y}",
+   "{d} अप्रैल {y}",
+   "{d} मई {y}",
+   "{d} जून {y}",
+   "{d} जुलाई {y}",
+   "{d} अगस्त {y}",
+   "{d} सितंबर {y}",
+   "{d} अक्तूबर {y}",
+   "{d} नवंबर {y}",
+   "{d} दिसंबर {y}"
+  ]
+ },
+ "bn": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{d} জানুয়ারি, {y}",
+   "{d} ফেব্রুয়ারি, {y}",
+   "{d} মার্চ, {y}",
+   "{d} এপ্রিল, {y}",
+   "{d} মে, {y}",
+   "{d} জুন, {y}",
+   "{d} জুলাই, {y}",
+   "{d} আগস্ট, {y}",
+   "{d} সেপ্টেম্বর, {y}",
+   "{d} অক্টোবর, {y}",
+   "{d} নভেম্বর, {y}",
+   "{d} ডিসেম্বর, {y}"
+  ]
+ },
+ "id": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{d} Januari {y}",
+   "{d} Februari {y}",
+   "{d} Maret {y}",
+   "{d} April {y}",
+   "{d} Mei {y}",
+   "{d} Juni {y}",
+   "{d} Juli {y}",
+   "{d} Agustus {y}",
+   "{d} September {y}",
+   "{d} Oktober {y}",
+   "{d} November {y}",
+   "{d} Desember {y}"
+  ]
+ },
+ "ms": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{d} Januari {y}",
+   "{d} Februari {y}",
+   "{d} Mac {y}",
+   "{d} April {y}",
+   "{d} Mei {y}",
+   "{d} Jun {y}",
+   "{d} Julai {y}",
+   "{d} Ogos {y}",
+   "{d} September {y}",
+   "{d} Oktober {y}",
+   "{d} November {y}",
+   "{d} Disember {y}"
+  ]
+ },
+ "vi": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "ngày {d} tháng 1, {y}",
+   "ngày {d} tháng 2, {y}",
+   "ngày {d} tháng 3, {y}",
+   "ngày {d} tháng 4, {y}",
+   "ngày {d} tháng 5, {y}",
+   "ngày {d} tháng 6, {y}",
+   "ngày {d} tháng 7, {y}",
+   "ngày {d} tháng 8, {y}",
+   "ngày {d} tháng 9, {y}",
+   "ngày {d} tháng 10, {y}",
+   "ngày {d} tháng 11, {y}",
+   "ngày {d} tháng 12, {y}"
+  ]
+ },
+ "th": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{d} มกราคม ค.ศ. {y}",
+   "{d} กุมภาพันธ์ ค.ศ. {y}",
+   "{d} มีนาคม ค.ศ. {y}",
+   "{d} เมษายน ค.ศ. {y}",
+   "{d} พฤษภาคม ค.ศ. {y}",
+   "{d} มิถุนายน ค.ศ. {y}",
+   "{d} กรกฎาคม ค.ศ. {y}",
+   "{d} สิงหาคม ค.ศ. {y}",
+   "{d} กันยายน ค.ศ. {y}",
+   "{d} ตุลาคม ค.ศ. {y}",
+   "{d} พฤศจิกายน ค.ศ. {y}",
+   "{d} ธันวาคม ค.ศ. {y}"
+  ]
+ },
+ "ja": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{y}年1月{d}日",
+   "{y}年2月{d}日",
+   "{y}年3月{d}日",
+   "{y}年4月{d}日",
+   "{y}年5月{d}日",
+   "{y}年6月{d}日",
+   "{y}年7月{d}日",
+   "{y}年8月{d}日",
+   "{y}年9月{d}日",
+   "{y}年10月{d}日",
+   "{y}年11月{d}日",
+   "{y}年12月{d}日"
+  ]
+ },
+ "ko": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{y}년 1월 {d}일",
+   "{y}년 2월 {d}일",
+   "{y}년 3월 {d}일",
+   "{y}년 4월 {d}일",
+   "{y}년 5월 {d}일",
+   "{y}년 6월 {d}일",
+   "{y}년 7월 {d}일",
+   "{y}년 8월 {d}일",
+   "{y}년 9월 {d}일",
+   "{y}년 10월 {d}일",
+   "{y}년 11월 {d}일",
+   "{y}년 12월 {d}일"
+  ]
+ },
+ "zh-Hans": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{y}年1月{d}日",
+   "{y}年2月{d}日",
+   "{y}年3月{d}日",
+   "{y}年4月{d}日",
+   "{y}年5月{d}日",
+   "{y}年6月{d}日",
+   "{y}年7月{d}日",
+   "{y}年8月{d}日",
+   "{y}年9月{d}日",
+   "{y}年10月{d}日",
+   "{y}年11月{d}日",
+   "{y}年12月{d}日"
+  ]
+ },
+ "zh-Hant": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{y}年1月{d}日",
+   "{y}年2月{d}日",
+   "{y}年3月{d}日",
+   "{y}年4月{d}日",
+   "{y}年5月{d}日",
+   "{y}年6月{d}日",
+   "{y}年7月{d}日",
+   "{y}年8月{d}日",
+   "{y}年9月{d}日",
+   "{y}年10月{d}日",
+   "{y}年11月{d}日",
+   "{y}年12月{d}日"
+  ]
+ },
+ "ur": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{d} جنوری، {y}",
+   "{d} فروری، {y}",
+   "{d} مارچ، {y}",
+   "{d} اپریل، {y}",
+   "{d} مئی، {y}",
+   "{d} جون، {y}",
+   "{d} جولائی، {y}",
+   "{d} اگست، {y}",
+   "{d} ستمبر، {y}",
+   "{d} اکتوبر، {y}",
+   "{d} نومبر، {y}",
+   "{d} دسمبر، {y}"
+  ]
+ },
+ "ta": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{d} ஜனவரி, {y}",
+   "{d} பிப்ரவரி, {y}",
+   "{d} மார்ச், {y}",
+   "{d} ஏப்ரல், {y}",
+   "{d} மே, {y}",
+   "{d} ஜூன், {y}",
+   "{d} ஜூலை, {y}",
+   "{d} ஆகஸ்ட், {y}",
+   "{d} செப்டம்பர், {y}",
+   "{d} அக்டோபர், {y}",
+   "{d} நவம்பர், {y}",
+   "{d} டிசம்பர், {y}"
+  ]
+ },
+ "te": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{d} జనవరి {y}",
+   "{d} ఫిబ్రవరి {y}",
+   "{d} మార్చి {y}",
+   "{d} ఏప్రిల్ {y}",
+   "{d} మే {y}",
+   "{d} జూన్ {y}",
+   "{d} జులై {y}",
+   "{d} ఆగస్టు {y}",
+   "{d} సెప్టెంబర్ {y}",
+   "{d} అక్టోబర్ {y}",
+   "{d} నవంబర్ {y}",
+   "{d} డిసెంబర్ {y}"
+  ]
+ },
+ "tl": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "Enero {d}, {y}",
+   "Pebrero {d}, {y}",
+   "Marso {d}, {y}",
+   "Abril {d}, {y}",
+   "Mayo {d}, {y}",
+   "Hunyo {d}, {y}",
+   "Hulyo {d}, {y}",
+   "Agosto {d}, {y}",
+   "Setyembre {d}, {y}",
+   "Oktubre {d}, {y}",
+   "Nobyembre {d}, {y}",
+   "Disyembre {d}, {y}"
+  ]
+ },
+ "ca": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d} de gener del {y}",
+   "{d} de febrer del {y}",
+   "{d} de març del {y}",
+   "{d} d’abril del {y}",
+   "{d} de maig del {y}",
+   "{d} de juny del {y}",
+   "{d} de juliol del {y}",
+   "{d} d’agost del {y}",
+   "{d} de setembre del {y}",
+   "{d} d’octubre del {y}",
+   "{d} de novembre del {y}",
+   "{d} de desembre del {y}"
+  ]
+ },
+ "sl": {
+  "group": ".",
+  "groupFrom": 5,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d}. januar {y}",
+   "{d}. februar {y}",
+   "{d}. marec {y}",
+   "{d}. april {y}",
+   "{d}. maj {y}",
+   "{d}. junij {y}",
+   "{d}. julij {y}",
+   "{d}. avgust {y}",
+   "{d}. september {y}",
+   "{d}. oktober {y}",
+   "{d}. november {y}",
+   "{d}. december {y}"
+  ]
+ },
+ "lt": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{y} m. sausio {d} d.",
+   "{y} m. vasario {d} d.",
+   "{y} m. kovo {d} d.",
+   "{y} m. balandžio {d} d.",
+   "{y} m. gegužės {d} d.",
+   "{y} m. birželio {d} d.",
+   "{y} m. liepos {d} d.",
+   "{y} m. rugpjūčio {d} d.",
+   "{y} m. rugsėjo {d} d.",
+   "{y} m. spalio {d} d.",
+   "{y} m. lapkričio {d} d.",
+   "{y} m. gruodžio {d} d."
+  ]
+ },
+ "lv": {
+  "group": " ",
+  "groupFrom": 5,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{y}. gada {d}. janvāris",
+   "{y}. gada {d}. februāris",
+   "{y}. gada {d}. marts",
+   "{y}. gada {d}. aprīlis",
+   "{y}. gada {d}. maijs",
+   "{y}. gada {d}. jūnijs",
+   "{y}. gada {d}. jūlijs",
+   "{y}. gada {d}. augusts",
+   "{y}. gada {d}. septembris",
+   "{y}. gada {d}. oktobris",
+   "{y}. gada {d}. novembris",
+   "{y}. gada {d}. decembris"
+  ]
+ },
+ "ky": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{y}-ж., {d}-январь",
+   "{y}-ж., {d}-февраль",
+   "{y}-ж., {d}-март",
+   "{y}-ж., {d}-апрель",
+   "{y}-ж., {d}-май",
+   "{y}-ж., {d}-июнь",
+   "{y}-ж., {d}-июль",
+   "{y}-ж., {d}-август",
+   "{y}-ж., {d}-сентябрь",
+   "{y}-ж., {d}-октябрь",
+   "{y}-ж., {d}-ноябрь",
+   "{y}-ж., {d}-декабрь"
+  ]
+ },
+ "kk": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{y} ж. {d} қаңтар",
+   "{y} ж. {d} ақпан",
+   "{y} ж. {d} наурыз",
+   "{y} ж. {d} сәуір",
+   "{y} ж. {d} мамыр",
+   "{y} ж. {d} маусым",
+   "{y} ж. {d} шілде",
+   "{y} ж. {d} тамыз",
+   "{y} ж. {d} қыркүйек",
+   "{y} ж. {d} қазан",
+   "{y} ж. {d} қараша",
+   "{y} ж. {d} желтоқсан"
+  ]
+ },
+ "uz": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{d}-yanvar, {y}",
+   "{d}-fevral, {y}",
+   "{d}-mart, {y}",
+   "{d}-aprel, {y}",
+   "{d}-may, {y}",
+   "{d}-iyun, {y}",
+   "{d}-iyul, {y}",
+   "{d}-avgust, {y}",
+   "{d}-sentabr, {y}",
+   "{d}-oktabr, {y}",
+   "{d}-noyabr, {y}",
+   "{d}-dekabr, {y}"
+  ]
+ },
+ "tk": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d} ýanwar {y}",
+   "{d} fewral {y}",
+   "{d} mart {y}",
+   "{d} aprel {y}",
+   "{d} maý {y}",
+   "{d} iýun {y}",
+   "{d} iýul {y}",
+   "{d} awgust {y}",
+   "{d} sentýabr {y}",
+   "{d} oktýabr {y}",
+   "{d} noýabr {y}",
+   "{d} dekabr {y}"
+  ]
+ },
+ "tt": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": [
+   "{d} гыйнвар, {y} ел",
+   "{d} февраль, {y} ел",
+   "{d} март, {y} ел",
+   "{d} апрель, {y} ел",
+   "{d} май, {y} ел",
+   "{d} июнь, {y} ел",
+   "{d} июль, {y} ел",
+   "{d} август, {y} ел",
+   "{d} сентябрь, {y} ел",
+   "{d} октябрь, {y} ел",
+   "{d} ноябрь, {y} ел",
+   "{d} декабрь, {y} ел"
+  ]
+ },
+ "ba": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{d} ғинуар, {y} й.",
+   "{d} февраль, {y} й.",
+   "{d} март, {y} й.",
+   "{d} апрель, {y} й.",
+   "{d} май, {y} й.",
+   "{d} июнь, {y} й.",
+   "{d} июль, {y} й.",
+   "{d} август, {y} й.",
+   "{d} сентябрь, {y} й.",
+   "{d} октябрь, {y} й.",
+   "{d} ноябрь, {y} й.",
+   "{d} декабрь, {y} й."
+  ]
+ },
+ "ug": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": [
+   "{d}-يانۋار، {y}",
+   "{d}-فېۋرال، {y}",
+   "{d}-مارت، {y}",
+   "{d}-ئاپرېل، {y}",
+   "{d}-ماي، {y}",
+   "{d}-ئىيۇن، {y}",
+   "{d}-ئىيۇل، {y}",
+   "{d}-ئاۋغۇست، {y}",
+   "{d}-سېنتەبىر، {y}",
+   "{d}-ئۆكتەبىر، {y}",
+   "{d}-نويابىر، {y}",
+   "{d}-دېكابىر، {y}"
+  ]
+ },
+ "kaa": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": "dmy"
+ },
+ "crh": {
+  "group": ".",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "%#",
+  "dates": "dmy"
+ },
+ "sah": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{y}, Тохсунньу {d}",
+   "{y}, Олунньу {d}",
+   "{y}, Кулун тутар {d}",
+   "{y}, Муус устар {d}",
+   "{y}, Ыам ыйын {d}",
+   "{y}, Бэс ыйын {d}",
+   "{y}, От ыйын {d}",
+   "{y}, Атырдьых ыйын {d}",
+   "{y}, Балаҕан ыйын {d}",
+   "{y}, Алтынньы {d}",
+   "{y}, Сэтинньи {d}",
+   "{y}, ахсынньы {d}"
+  ]
+ },
+ "kum": {
+  "group": " ",
+  "groupFrom": 4,
+  "decimal": ",",
+  "percent": "# %",
+  "dates": "dmy"
+ },
+ "azb": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": "iso"
+ },
+ "et": {
+  "group": " ",
+  "groupFrom": 5,
+  "decimal": ",",
+  "percent": "#%",
+  "dates": [
+   "{d}. jaanuar {y}",
+   "{d}. veebruar {y}",
+   "{d}. märts {y}",
+   "{d}. aprill {y}",
+   "{d}. mai {y}",
+   "{d}. juuni {y}",
+   "{d}. juuli {y}",
+   "{d}. august {y}",
+   "{d}. september {y}",
+   "{d}. oktoober {y}",
+   "{d}. november {y}",
+   "{d}. detsember {y}"
+  ]
+ },
+ "qxq": {
+  "group": ",",
+  "groupFrom": 4,
+  "decimal": ".",
+  "percent": "#%",
+  "dates": "iso"
+ }
+}

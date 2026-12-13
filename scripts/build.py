@@ -13,6 +13,7 @@ import i18n
 import icons
 import indexnow
 import guide
+import facts
 import topics
 from consts import SITE, NAME, AUTHOR, AUTHOR_URL, AUTHOR_LINKS, PERSON_ID, WEBSITE_ID, GAME_ID, WEB_REPO, ANDROID_REPO, TEST_GROUP, TEST_OPTIN, OG_IMAGE, SAME_AS, og_locale
 
@@ -50,6 +51,8 @@ BOTS = [
 ]
 CONTENT_SIGNAL = "Content-Signal: search=yes, ai-input=yes, ai-train=yes"
 ROBOTS_DISALLOW = ["Disallow: /api/", "Disallow: /stats/"]
+TOPIC_CODES = {}
+DAILY_FAQ_CODES = set()
 CSP = "default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'unsafe-inline'; img-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
 DISCOVERY_CACHE = "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
 PAGE_CACHE = "public, max-age=600, s-maxage=86400, stale-while-revalidate=604800"
@@ -172,8 +175,7 @@ def content(code, entry, languages, version, size, lastmod, web, learn, solver_c
             extras.append((solver_path(code), entry["solver"]["link"]))
         if code in print_codes:
             extras.append((print_path(code), entry["print"]["link"]))
-        if entry.get("topics"):
-            extras += topics.home_links(code, entry)
+        extras += topics.home_links(code, entry, TOPIC_CODES)
         parts.append(guide.learn_block(code, learn, extras))
     parts.append("<h2>%s</h2>" % f(entry["appleHeading"]))
     parts.append('<p>%s <a href="%s">%s</a></p>' % (f(entry["apple"]), APP_STORE_URL, f(entry["appleLink"])))
@@ -194,9 +196,16 @@ def content(code, entry, languages, version, size, lastmod, web, learn, solver_c
     return "\n".join(parts)
 
 
+def daily_faq(code, entry):
+    return topics.filled_faq(entry["dailyFaq"], facts.values(code)) if code in DAILY_FAQ_CODES else []
+
+
 def daily_content(code, entry, daily_codes, play_label):
     parts = ['<section id="about">', "<h1>%s</h1>" % esc(entry["dailyH1"]), "<p>%s</p>" % esc(entry["dailyIntro"])]
     parts.append('<p><a href="%s">%s</a></p>' % (i18n.path(code), esc(play_label)))
+    faq = daily_faq(code, entry)
+    if faq:
+        parts += guide.faq_html(entry["faqHeading"], faq)
     parts.append('<nav aria-label="%s">%s</nav>' % (esc(entry["languagesLabel"]), "".join('<a href="%s" hreflang="%s" lang="%s">%s</a>' % (daily_path(c), c, c, esc(daily_codes[c])) for c in daily_codes)))
     parts.append("</section>")
     return "\n".join(parts)
@@ -316,15 +325,18 @@ def print_page(template, css, table, code, entry, guide_entry, languages, print_
 
 
 def daily_jsonld(code, entry, lastmod):
+    faq = daily_faq(code, entry)
     graph = [
         {"@type": "WebSite", "@id": WEBSITE_ID, "url": SITE + "/", "name": NAME, "publisher": {"@id": PERSON_ID}},
         {"@type": "Person", "@id": PERSON_ID, "name": AUTHOR, "alternateName": "alparslandev", "url": AUTHOR_URL, "sameAs": SAME_AS},
         {
-            "@type": "WebPage", "@id": daily_url(code) + "#webpage", "url": daily_url(code), "name": entry["dailyTitle"], "description": entry["dailyDescription"],
+            "@type": ["WebPage", "FAQPage"] if faq else "WebPage", "@id": daily_url(code) + "#webpage", "url": daily_url(code), "name": entry["dailyTitle"], "description": entry["dailyDescription"],
             "inLanguage": code, "dateModified": lastmod, "isPartOf": {"@id": WEBSITE_ID}, "about": {"@id": GAME_ID},
             "primaryImageOfPage": {"@type": "ImageObject", "contentUrl": OG_IMAGE, "width": 1200, "height": 630},
         },
     ]
+    if faq:
+        graph[2]["mainEntity"] = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 
 
@@ -492,6 +504,7 @@ def headers_file(sitemaps):
     for name in sitemaps:
         lines += ["/" + name, "  Content-Type: application/xml; charset=utf-8", "  Cache-Control: " + DISCOVERY_CACHE]
     lines += ["/manifest.webmanifest", "  Content-Type: application/manifest+json; charset=utf-8", "  Cache-Control: public, max-age=86400"]
+    lines += ["/data/*", "  Content-Type: application/json; charset=utf-8", "  Cache-Control: " + DISCOVERY_CACHE, "  Access-Control-Allow-Origin: *"]
     for path in ("/icon.svg", "/favicon.ico", "/icon-192.png", "/icon-512.png", "/icon-maskable-512.png", "/og.png"):
         lines += [path, "  Cache-Control: public, max-age=2592000"]
     rules = sum(1 for line in lines if line.startswith("/"))
@@ -526,7 +539,7 @@ def sitemap_files(languages, guide_languages, lastmod, guide_dates, daily_codes,
     for slug in i18n.APP_SLUGS:
         files["sitemap-%s.xml" % slug] = urlset(app_codes, app_path(slug), lambda c: lastmod)
     for slug in i18n.TOPIC_SLUGS:
-        files["sitemap-%s.xml" % slug] = urlset(topic_codes, topics.path(slug), lambda c: lastmod)
+        files["sitemap-%s.xml" % slug] = urlset(topic_codes[slug], topics.path(slug), lambda c: lastmod)
     for name, resolve, codes in guide.sitemap_groups(guide_languages):
         files["sitemap-%s.xml" % name] = urlset(codes, resolve, lambda c: guide_dates[c][1])
     newest = max([lastmod] + [d[1] for d in guide_dates.values()])
@@ -687,7 +700,7 @@ def llms_full_file(site, languages, version, size, lastmod, guide_en, strings_en
     lines += full_text(site["tr"], version, size)
     lines += ["", "---", ""]
     lines += guide.full_text_lines(guide_en, site["en"], strings_en, examples)
-    lines += topics.full_text_lines(site["en"])
+    lines += topics.full_text_lines(site["en"], strings_en)
     lines += ["", "---", "", "## Other languages"]
     for code in languages:
         if code in ("en", "tr"):
@@ -747,6 +760,9 @@ def main():
     daily_codes = {code: languages[code][0] for code in languages if i18n.has_daily(site[code])}
     solver_codes = [code for code in languages if i18n.has_solver(site[code]) and code in guides]
     print_codes = [code for code in languages if i18n.has_print(site[code]) and code in guides]
+    topic_base = [code for code in languages if code in guides and code in daily_codes and code in solver_codes and code in print_codes]
+    TOPIC_CODES.update({slug: [code for code in topic_base if i18n.has_topic(code, site[code], site["en"], slug)] for slug in i18n.TOPIC_SLUGS})
+    DAILY_FAQ_CODES.update(code for code in daily_codes if i18n.has_daily_faq(code, site[code], site["en"]))
     play_index = i18n.index_of(keys, "play")
     script = "%s\n%s\n" % (read("src", "engine.js").strip(), read("src", "app.js").strip())
     css = read("src", "style.css").strip()
@@ -784,14 +800,13 @@ def main():
             write(dist, os.path.join(app_path(slug)(code).strip("/"), "index.html"), app_page(privacy_template, css, code, site[code], slug, app_codes, languages, version, size, lastmod))
     names = {code: languages[code][0] for code in languages}
     guide_count, guide_dates = guide.write_all(write, dist, read("src", "guide.html"), css, guides, site, table, examples, names)
-    topic_codes = [code for code in languages if code in guides and code in daily_codes and code in solver_codes and code in print_codes and i18n.has_topics(code, site[code], site["en"])]
-    topic_count = topics.write_all(write, dist, read("src", "guide.html"), css, topic_codes, site, guides, table, examples, names, lastmod)
+    topic_count = topics.write_all(write, dist, read("src", "guide.html"), css, TOPIC_CODES, site, guides, table, examples, names, lastmod)
     not_found = read("src", "404.html").replace("{{CSS}}", css).replace("{{LANGUAGE_LINKS}}", language_links(languages))
     write(dist, "404.html", not_found)
     write(dist, "sw.js", read("src", "sw.js").replace("{{HASH}}", digest.hexdigest()[:10]))
     shutil.copytree(os.path.join(ROOT, "static"), dist, dirs_exist_ok=True)
     icons.write(dist)
-    sitemaps = sitemap_files(languages, guides, lastmod, guide_dates, daily_codes, solver_codes, print_codes, app_codes, topic_codes)
+    sitemaps = sitemap_files(languages, guides, lastmod, guide_dates, daily_codes, solver_codes, print_codes, app_codes, TOPIC_CODES)
     write(dist, "_headers", headers_file([name for name in sitemaps if name != "sitemap.xml"]))
     write(dist, "_redirects", redirects_file(removed_languages()))
     write(dist, "robots.txt", robots_file())

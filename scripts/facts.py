@@ -1,0 +1,200 @@
+import json
+import os
+
+import guide
+import i18n
+from consts import SITE, WEB_REPO
+
+LEVEL_KEYS = ("easy", "medium", "hard", "expert", "master")
+LEVEL_NAMES = ("Easy", "Medium", "Hard", "Expert", "Master")
+CHAIN_IDS = (27, 28, 29, 30, 31)
+SHOWN_SHARE = 0.05
+S_TECH = guide.S_LOCKED
+DATA_PATHS = {"levels": "/data/levels.json", "times": "/data/times.json"}
+
+
+def load(name):
+    with open(os.path.join(guide.ROOT, "src", name), encoding="utf-8") as f:
+        return json.load(f)
+
+
+SAMPLE = load("sample.json")
+TIMES = load("times.json")
+FORMATS = load("formats.json")
+SLUG_BY_INDEX = {}
+for _slug in i18n.TECHNIQUES:
+    SLUG_BY_INDEX.setdefault(guide.HINT_INDEX[_slug], _slug)
+
+
+def number(code, n):
+    f = FORMATS[code]
+    digits = str(n)
+    if len(digits) < f["groupFrom"] or not f["group"]:
+        return digits
+    groups = []
+    while digits:
+        groups.insert(0, digits[-3:])
+        digits = digits[:-3]
+    return f["group"].join(groups)
+
+
+def percent(code, share):
+    value = 100 * share
+    shown = str(int(round(value))) if value >= 0.95 or value == 0 else ("%.1f" % value).replace(".", FORMATS[code]["decimal"])
+    return FORMATS[code]["percent"].replace("#", shown)
+
+
+def clock(seconds):
+    whole = int(round(seconds))
+    return "%d:%02d" % (whole // 60, whole % 60)
+
+
+def date(code, iso):
+    year, month, day = iso.split("-")
+    pattern = FORMATS[code]["dates"]
+    if pattern == "iso":
+        return iso
+    if pattern == "dmy":
+        return "%s.%s.%s" % (day, month, year)
+    return pattern[int(month) - 1].replace("{d}", str(int(day))).replace("{y}", year)
+
+
+def string_index(tech):
+    return S_TECH + tech - 1 if tech < 7 else guide.S_TECH_EXTRA + tech - 7
+
+
+def tech_name(strings, tech):
+    return strings[string_index(tech)]
+
+
+def tech_slug(tech):
+    return SLUG_BY_INDEX.get(string_index(tech))
+
+
+def average(level):
+    return level["seconds"] / level["timed"]
+
+
+def values(code):
+    levels = SAMPLE["levels"]
+    n = SAMPLE["perLevel"]
+    base = SAMPLE["base"]
+    rating = lambda r: guide.rating_text(code, r)
+    out = {"puzzles": number(code, n * len(levels)), "perLevel": number(code, n)}
+    for key, level in zip(LEVEL_KEYS, levels):
+        out[key + "Givens"] = level["givens"]["median"]
+    out["easyGivensMin"] = levels[0]["givens"]["min"]
+    out["givensMin"] = min(level["givens"]["min"] for level in levels[1:])
+    out["givensMax"] = max(level["givens"]["max"] for level in levels[1:])
+    out["hardLocked"] = percent(code, levels[2]["used"][1] / n)
+    out["hardPairs"] = percent(code, levels[2]["used"][2] / n)
+    out["masterChain"] = percent(code, sum(levels[4]["hardest"][tech] for tech in CHAIN_IDS) / n)
+    for key, k in (("hard", 2), ("expert", 3), ("master", 4)):
+        out[key + "RatingMin"] = rating(levels[k]["rating"]["min"])
+        out[key + "RatingMax"] = rating(levels[k]["rating"]["max"])
+    out["masterRating"] = rating(levels[4]["rating"]["median"])
+    for key, tech in (("rateSingle", 0), ("rateLocked", 1), ("rateXWing", 3), ("rateYWing", 4), ("rateSkyscraper", 7), ("rateXyChain", 28), ("rateNet", 40)):
+        out[key] = rating(base[tech])
+    out["weeklyLow"] = rating(SAMPLE["weekly"]["min"])
+    out["weeklyHigh"] = rating(SAMPLE["weekly"]["max"])
+    finished = sum(level["finished"] for level in TIMES["levels"])
+    started = sum(level["started"] for level in TIMES["levels"])
+    out["games"] = number(code, finished)
+    out["started"] = number(code, started)
+    out["completion"] = percent(code, finished / started)
+    out["from"] = date(code, TIMES["from"])
+    out["to"] = date(code, TIMES["to"])
+    for key, level in zip(LEVEL_KEYS, TIMES["levels"]):
+        out[key + "Time"] = clock(average(level))
+    return out
+
+
+def table(head, rows):
+    cells = lambda tag, row: "".join("<%s>%s</%s>" % (tag, cell, tag) for cell in row)
+    return '<table class="data"><thead><tr>%s</tr></thead><tbody>%s</tbody></table>' % (cells("th", [guide.esc(h) for h in head]), "".join("<tr>%s</tr>" % cells("td", row) for row in rows))
+
+
+def span(low, high):
+    return low if low == high else "%s-%s" % (low, high)
+
+
+def levels_table(code, strings, labels):
+    rows = []
+    for k, level in enumerate(SAMPLE["levels"]):
+        givens, rating = level["givens"], level["rating"]
+        rows.append([guide.esc(guide.level_name(strings, k)), str(givens["median"]), span(str(givens["min"]), str(givens["max"])), span(guide.rating_text(code, rating["min"]), guide.rating_text(code, rating["max"]))])
+    return table([labels["level"], labels["givens"], labels["range"], labels["rating"]], rows)
+
+
+def shown_techniques(level):
+    n = SAMPLE["perLevel"]
+    used = SAMPLE["levels"][level]["used"]
+    ranked = sorted((tech for tech in range(1, len(used)) if used[tech] / n >= SHOWN_SHARE), key=lambda tech: (-used[tech], tech))
+    return [(tech, used[tech] / n) for tech in ranked]
+
+
+def technique_table(code, level, strings, guide_entry, labels):
+    rows = []
+    for tech, share in shown_techniques(level):
+        name = guide.esc(tech_name(strings, tech))
+        slug = tech_slug(tech)
+        if slug in guide_entry["tech"]:
+            name = '<a href="%s">%s</a>' % (guide.tech_path(code, slug), name)
+        rows.append([name, guide.esc(percent(code, share))])
+    return table([labels["technique"], labels["share"]], rows)
+
+
+def times_table(code, strings, labels):
+    rows = []
+    for k, level in enumerate(TIMES["levels"]):
+        rows.append([guide.esc(guide.level_name(strings, k)), guide.esc(number(code, level["finished"])), clock(average(level)), guide.esc(percent(code, level["finished"] / level["started"]))])
+    return table([labels["level"], labels["finished"], labels["average"], labels["rate"]], rows)
+
+
+def data_links(slug, labels):
+    source = WEB_REPO if slug == "levels" else "/stats/"
+    return '<p class="facts"><a href="%s">%s</a> · <a href="%s">%s</a></p>' % (DATA_PATHS[slug], guide.esc(labels["data"]), source, guide.esc(labels["source"]))
+
+
+def frequency(code, slug, strings):
+    tech = next((t for t in range(1, len(SAMPLE["base"])) if tech_slug(t) == slug), 0)
+    n = SAMPLE["perLevel"]
+    shares = [(k, level["used"][tech] / n) for k, level in enumerate(SAMPLE["levels"]) if level["used"][tech]]
+    return ", ".join("%s %s" % (guide.level_name(strings, k), percent(code, share)) for k, share in shares)
+
+
+def english_technique(tech):
+    names = ["Single", "Locked candidates", "Pair or triple", "X-Wing", "Y-Wing", "Swordfish", "XYZ-Wing"] + list(i18n.FIXED_EXTRA)
+    return names[tech]
+
+
+def levels_file(modified):
+    n = SAMPLE["perLevel"]
+    levels = []
+    for name, level in zip(LEVEL_NAMES, SAMPLE["levels"]):
+        techniques = [{"technique": english_technique(tech), "puzzles": count, "share": round(count / n, 4), "hardestStepIn": level["hardest"][tech]} for tech, count in enumerate(level["used"]) if count]
+        techniques.sort(key=lambda item: -item["puzzles"])
+        rating = {k: v / 10 for k, v in level["rating"].items() if k in ("min", "median", "max")}
+        levels.append({"level": name, "puzzles": n, "givens": level["givens"], "rating": rating, "techniques": techniques})
+    return {
+        "name": "Bare Sudoku difficulty levels: givens, ratings and technique frequency",
+        "description": "Sample of %d puzzles (%d per level) made by the Bare Sudoku generator with a fixed seed and solved by its solver. A technique counts for a puzzle when the solver used it at least once; hardestStepIn counts the puzzles whose hardest step it was." % (n * len(levels), n),
+        "page": SITE + "/levels/", "source": WEB_REPO, "seed": SAMPLE["seed"], "updated": modified, "levels": levels,
+    }
+
+
+def times_file(modified):
+    levels = [{"level": name, "started": level["started"], "finished": level["finished"], "averageSeconds": int(round(average(level))), "averageTime": clock(average(level)), "finishedShare": round(level["finished"] / level["started"], 4)} for name, level in zip(LEVEL_NAMES, TIMES["levels"])]
+    return {
+        "name": "Bare Sudoku solving times by level",
+        "description": "Finished games and average solving time by level in the Bare Sudoku web game, from anonymous counters. Only finished games are timed; games longer than three hours are left out of the averages.",
+        "page": SITE + "/times/", "source": SITE + "/stats/", "from": TIMES["from"], "to": TIMES["to"], "updated": modified, "levels": levels,
+    }
+
+
+def dataset(slug, url, title, description, modified):
+    return {
+        "@type": "Dataset", "@id": url + "#dataset", "name": title, "description": description, "url": url, "dateModified": modified,
+        "creator": {"@id": SITE + "/#person"}, "isAccessibleForFree": True,
+        "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": SITE + DATA_PATHS[slug]},
+    }

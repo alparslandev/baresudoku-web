@@ -322,6 +322,10 @@ def index_body(code, entry, site_entry, strings, modified):
     parts = ["<h1>%s</h1>" % esc(index["h1"])]
     parts += ["<p>%s</p>" % rich(p, code) for p in index["intro"]]
     parts.append("<p>%s</p>" % esc(labels["notation"]))
+    levels = (site_entry.get("topics") or {}).get("levels")
+    if levels:
+        import facts
+        parts.append('<p>%s <a href="%slevels/">%s</a></p>' % (fill(levels["intro"][0], facts.values(code)), i18n.path(code), esc(levels["link"])))
     items = []
     for slug in i18n.techniques_of(entry):
         t = entry["tech"][slug]
@@ -354,6 +358,9 @@ def tech_body(code, entry, site_entry, strings, slug, examples, modified, practi
     parts.append("<h2>%s</h2><ul>%s</ul>" % (esc(labels["mistakes"]), "".join("<li>%s</li>" % esc(m) for m in t["mistakes"])))
     parts.append("<h2>%s</h2>" % esc(labels["inGame"]))
     parts.append('<p class="facts">%s<br>%s</p>' % (fill(labels["level"], {"level": level_name(strings, i18n.TECH_LEVEL[slug])}), fill(labels["hint"], {"text": hint_text(slug, strings, shown[0])})))
+    if labels.get("frequency"):
+        import facts
+        parts.append('<p class="facts">%s</p>' % fill(labels["frequency"], {"perLevel": facts.number(code, facts.SAMPLE["perLevel"]), "shares": facts.frequency(code, slug, strings)}))
     parts.append('<p class="try">%s</p>' % " · ".join(try_links(code, labels, site_entry, shown[0]["given"])))
     parts.append(practice_html(code, entry, site_entry, strings, slug, practice, fallback))
     parts += faq_html(site_entry["faqHeading"], t["faq"])

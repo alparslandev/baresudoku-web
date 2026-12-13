@@ -31,7 +31,8 @@
         "breadcrumb": "Breadcrumb",
         "playExample": "Play this puzzle",
         "practice": "Practice puzzles",
-        "practiceIntro": "In these puzzles, {technique} is the hardest technique you need. Each link opens the puzzle in the game; the solver link shows every step."
+        "practiceIntro": "In these puzzles, {technique} is the hardest technique you need. Each link opens the puzzle in the game; the solver link shows every step.",
+        "frequency": "How often the solver uses it, in {perLevel} generated puzzles per level: {shares}."
       },
       "howTo": {
         "title": "How to Play Sudoku: Rules, Board and First Moves",
@@ -108,7 +109,7 @@
           ],
           [
             "What is the difference between Easy, Medium, Hard, Expert and Master?",
-            "The level is set by the techniques the puzzle needs. Easy and Medium are solved with singles only, and Easy starts with at least 38 given digits. Hard needs locked candidates or pairs and triples. Expert needs at least one advanced pattern, such as an X-Wing, a Y-Wing, a Skyscraper or a Unique Rectangle. Master needs chains, almost locked sets or forcing nets. The number next to the level name is the puzzle's difficulty rating, set by the hardest step it needs."
+            "The level is set by the techniques the puzzle needs. Easy and Medium are solved with singles only, and Easy starts with at least 37 given digits. Hard needs locked candidates or pairs and triples. Expert needs at least one advanced pattern, such as an X-Wing, a Y-Wing, a Skyscraper or a Unique Rectangle. Master needs chains, almost locked sets or forcing nets. The number next to the level name is the puzzle's difficulty rating, set by the hardest step it needs."
           ],
           [
             "Is it better to fill notes for every cell or only for some?",
@@ -1370,7 +1371,8 @@
         "breadcrumb": "Sayfa yolu",
         "playExample": "Bu bulmacayı oyna",
         "practice": "Alıştırma bulmacaları",
-        "practiceIntro": "Bu bulmacalarda {technique}, ihtiyaç duyduğunuz en zor tekniktir. Her bağlantı bulmacayı oyunda açar; çözücü bağlantısı her adımı gösterir."
+        "practiceIntro": "Bu bulmacalarda {technique}, ihtiyaç duyduğunuz en zor tekniktir. Her bağlantı bulmacayı oyunda açar; çözücü bağlantısı her adımı gösterir.",
+        "frequency": "Çözücünün bu tekniği kullanma sıklığı (seviye başına {perLevel} üretilmiş bulmacada): {shares}."
       },
       "howTo": {
         "title": "Sudoku Nasıl Oynanır: Kurallar, Tahta ve İlk Hamleler",
@@ -1447,7 +1449,7 @@
           ],
           [
             "Kolay, Orta, Zor, Uzman ve Usta arasındaki fark nedir?",
-            "Seviyeyi bulmacanın gerektirdiği teknikler belirler. Kolay ve Orta yalnızca teklerle çözülür; Kolay en az 38 verili rakamla başlar. Zor, kilitli adaylar ya da çift ve üçlü gerektirir. Uzman, X-Wing, Y-Wing, Skyscraper ya da Unique Rectangle gibi en az bir ileri örüntü gerektirir. Usta, zincirler, neredeyse kilitli kümeler ya da zorlama ağları gerektirir. Seviye adının yanındaki sayı bulmacanın zorluk derecesidir; onu gerektirdiği en zor adım belirler."
+            "Seviyeyi bulmacanın gerektirdiği teknikler belirler. Kolay ve Orta yalnızca teklerle çözülür; Kolay en az 37 verili rakamla başlar. Zor, kilitli adaylar ya da çift ve üçlü gerektirir. Uzman, X-Wing, Y-Wing, Skyscraper ya da Unique Rectangle gibi en az bir ileri örüntü gerektirir. Usta, zincirler, neredeyse kilitli kümeler ya da zorlama ağları gerektirir. Seviye adının yanındaki sayı bulmacanın zorluk derecesidir; onu gerektirdiği en zor adım belirler."
           ],
           [
             "Notları her hücreye mi yoksa yalnızca bazılarına mı yazmak daha iyi?",
@@ -2785,7 +2787,7 @@
           ],
           [
             "Asan, Orta, Çətin, Ekspert və Usta arasında fərq nədir?",
-            "Səviyyə tapmacasının tələb etdiyi texnikalar ilə müəyyən edilir. Asan və Orta yalnız tuntiklər ilə həll olunur, Asan ən azı 38 verilmiş rəqəmlə başlanır. Çətin qilitli namizədlər və ya cütlüklər və üçlüklər tələb edir. Ekspert X-Wing, Y-Wing, Skyscraper və ya Unique Rectangle kimi ən azı bir qabaqcıl nümunə tələb edir. Usta zəncir, demək olar qilitli dəstlər və ya məcburi şəbəkələr tələb edir. Səviyyə adının yanındakı rəqəm tapmacasının çətinlik reytingidir, onun tələb etdiyi ən çətin addım ilə təyin edilir."
+            "Səviyyə tapmacasının tələb etdiyi texnikalar ilə müəyyən edilir. Asan və Orta yalnız tuntiklər ilə həll olunur, Asan ən azı 37 verilmiş rəqəmlə başlanır. Çətin qilitli namizədlər və ya cütlüklər və üçlüklər tələb edir. Ekspert X-Wing, Y-Wing, Skyscraper və ya Unique Rectangle kimi ən azı bir qabaqcıl nümunə tələb edir. Usta zəncir, demək olar qilitli dəstlər və ya məcburi şəbəkələr tələb edir. Səviyyə adının yanındakı rəqəm tapmacasının çətinlik reytingidir, onun tələb etdiyi ən çətin addım ilə təyin edilir."
           ],
           [
             "Qeydləri bütün xanalar üçün doldurmaq yaxşıdır, yoxsa yalnız bəziləri üçün?",
@@ -4123,7 +4125,7 @@
           ],
           [
             "Was ist der Unterschied zwischen Leicht, Mittel, Schwer, Experte und Meister?",
-            "Die Stufe hängt von den Techniken ab, die das Rätsel braucht. Leicht und Mittel werden nur mit Einern gelöst, und Leicht beginnt mit mindestens 38 vorgegebenen Ziffern. Schwer braucht blockierte Kandidaten oder Paare und Tripel. Experte braucht mindestens ein fortgeschrittenes Muster, etwa einen X-Wing, einen Y-Wing, einen Skyscraper oder ein Unique Rectangle. Meister braucht Ketten, fast gesperrte Sets oder Erzwingungsnetze. Die Zahl neben dem Stufennamen ist die Schwierigkeitsbewertung des Rätsels, bestimmt durch den schwierigsten Schritt, den es braucht."
+            "Die Stufe hängt von den Techniken ab, die das Rätsel braucht. Leicht und Mittel werden nur mit Einern gelöst, und Leicht beginnt mit mindestens 37 vorgegebenen Ziffern. Schwer braucht blockierte Kandidaten oder Paare und Tripel. Experte braucht mindestens ein fortgeschrittenes Muster, etwa einen X-Wing, einen Y-Wing, einen Skyscraper oder ein Unique Rectangle. Meister braucht Ketten, fast gesperrte Sets oder Erzwingungsnetze. Die Zahl neben dem Stufennamen ist die Schwierigkeitsbewertung des Rätsels, bestimmt durch den schwierigsten Schritt, den es braucht."
           ],
           [
             "Solltest du Notizen für alle Felder schreiben oder nur für einige?",
@@ -5461,7 +5463,7 @@
           ],
           [
             "Quelle est la différence entre Facile, Moyen, Difficile, Expert et Maître ?",
-            "Le niveau dépend des techniques dont la grille a besoin. Facile et Moyen se résolvent uniquement avec des singletons, et Facile commence avec au moins 38 chiffres donnés. Difficile demande des candidats bloqués ou des paires et triplets. Expert demande au moins un motif avancé, comme un X-Wing, un Y-Wing, un Skyscraper ou un Unique Rectangle. Maître demande des chaînes, des ensembles presque verrouillés ou des réseaux de forçage."
+            "Le niveau dépend des techniques dont la grille a besoin. Facile et Moyen se résolvent uniquement avec des singletons, et Facile commence avec au moins 37 chiffres donnés. Difficile demande des candidats bloqués ou des paires et triplets. Expert demande au moins un motif avancé, comme un X-Wing, un Y-Wing, un Skyscraper ou un Unique Rectangle. Maître demande des chaînes, des ensembles presque verrouillés ou des réseaux de forçage."
           ],
           [
             "Vaut-il mieux remplir les notes de toutes les cases ou seulement de certaines ?",
@@ -6799,7 +6801,7 @@
           ],
           [
             "¿Qué diferencia hay entre Fácil, Medio, Difícil, Experto y Maestro?",
-            "El nivel lo fijan las técnicas que necesita el puzle. Fácil y Medio se resuelven solo con solitarios, y Fácil empieza con al menos 38 números dados. Difícil necesita candidatos bloqueados o pares y tríos. Experto necesita al menos un patrón avanzado, como un X-Wing, un Y-Wing, un Skyscraper o un Unique Rectangle. Maestro necesita cadenas, conjuntos casi bloqueados o redes de forzado."
+            "El nivel lo fijan las técnicas que necesita el puzle. Fácil y Medio se resuelven solo con solitarios, y Fácil empieza con al menos 37 números dados. Difícil necesita candidatos bloqueados o pares y tríos. Experto necesita al menos un patrón avanzado, como un X-Wing, un Y-Wing, un Skyscraper o un Unique Rectangle. Maestro necesita cadenas, conjuntos casi bloqueados o redes de forzado."
           ],
           [
             "¿Es mejor rellenar las notas de todas las casillas o solo de algunas?",
@@ -8137,7 +8139,7 @@
           ],
           [
             "Qual é a diferença entre Fácil, Médio, Difícil, Especialista e Mestre?",
-            "O nível é definido pelas técnicas de que o puzzle precisa. Fácil e Médio resolvem-se só com singles, e o Fácil começa com pelo menos 38 algarismos dados. Difícil exige candidatos bloqueados ou pares e trios. Especialista exige pelo menos um padrão avançado, como um X-Wing, um Y-Wing, um Skyscraper ou um Unique Rectangle. Mestre exige cadeias, conjuntos quase bloqueados ou redes de forçamento."
+            "O nível é definido pelas técnicas de que o puzzle precisa. Fácil e Médio resolvem-se só com singles, e o Fácil começa com pelo menos 37 algarismos dados. Difícil exige candidatos bloqueados ou pares e trios. Especialista exige pelo menos um padrão avançado, como um X-Wing, um Y-Wing, um Skyscraper ou um Unique Rectangle. Mestre exige cadeias, conjuntos quase bloqueados ou redes de forçamento."
           ],
           [
             "É melhor preencher notas em todas as células ou só em algumas?",
@@ -9475,7 +9477,7 @@
           ],
           [
             "Che differenza c'è tra Facile, Medio, Difficile, Esperto e Maestro?",
-            "Il livello dipende dalle tecniche che lo schema richiede. Facile e Medio si risolvono solo con i singoli, e Facile parte con almeno 38 cifre date. Difficile richiede candidati bloccati oppure coppie e triple. Esperto richiede almeno una configurazione avanzata, come un X-Wing, un Y-Wing, uno Skyscraper o un Unique Rectangle. Maestro richiede catene, insiemi quasi bloccati o reti di forzatura."
+            "Il livello dipende dalle tecniche che lo schema richiede. Facile e Medio si risolvono solo con i singoli, e Facile parte con almeno 37 cifre date. Difficile richiede candidati bloccati oppure coppie e triple. Esperto richiede almeno una configurazione avanzata, come un X-Wing, un Y-Wing, uno Skyscraper o un Unique Rectangle. Maestro richiede catene, insiemi quasi bloccati o reti di forzatura."
           ],
           [
             "Meglio scrivere le note in tutte le caselle o solo in alcune?",
@@ -10813,7 +10815,7 @@
           ],
           [
             "Wat is het verschil tussen Makkelijk, Gemiddeld, Moeilijk, Expert en Meester?",
-            "Het niveau wordt bepaald door de technieken die de puzzel nodig heeft. Makkelijk en Gemiddeld los je op met alleen singles, en Makkelijk begint met minstens 38 gegeven cijfers. Moeilijk vraagt geblokkeerde kandidaten of paren en drietallen. Expert vraagt minstens één gevorderd patroon, zoals een X-Wing, een Y-Wing, een Skyscraper of een Unique Rectangle. Meester vraagt ketens, bijna geblokkeerde verzamelingen of dwangnetwerken."
+            "Het niveau wordt bepaald door de technieken die de puzzel nodig heeft. Makkelijk en Gemiddeld los je op met alleen singles, en Makkelijk begint met minstens 37 gegeven cijfers. Moeilijk vraagt geblokkeerde kandidaten of paren en drietallen. Expert vraagt minstens één gevorderd patroon, zoals een X-Wing, een Y-Wing, een Skyscraper of een Unique Rectangle. Meester vraagt ketens, bijna geblokkeerde verzamelingen of dwangnetwerken."
           ],
           [
             "Kun je beter notities in elk vakje zetten of maar in een paar?",
@@ -12151,7 +12153,7 @@
           ],
           [
             "Jaka jest różnica między poziomami Łatwy, Średni, Trudny, Ekspert i Mistrz?",
-            "Poziom jest ustalany przez techniki, które puzzle potrzebuje. Poziomy Łatwy i Średni rozwiązywane są tylko pojedynczymi, a poziom Łatwy zaczyna się co najmniej 38 danymi cyframi. Poziom Trudny wymaga zablokowanych kandydatów lub par i trojek. Poziom Ekspert wymaga co najmniej jednego zaawansowanego wzoru, takiego jak X-Wing, Y-Wing, Skyscraper lub Unikalny Prostokąt. Poziom Mistrz wymaga łańcuchów, prawie zablokowanych zestawów lub sieci wymuszających. Liczba obok nazwy poziomu to ocena trudności puzzli, określona przez najtrudniejszy krok, którego potrzebuje."
+            "Poziom jest ustalany przez techniki, które puzzle potrzebuje. Poziomy Łatwy i Średni rozwiązywane są tylko pojedynczymi, a poziom Łatwy zaczyna się co najmniej 37 danymi cyframi. Poziom Trudny wymaga zablokowanych kandydatów lub par i trojek. Poziom Ekspert wymaga co najmniej jednego zaawansowanego wzoru, takiego jak X-Wing, Y-Wing, Skyscraper lub Unikalny Prostokąt. Poziom Mistrz wymaga łańcuchów, prawie zablokowanych zestawów lub sieci wymuszających. Liczba obok nazwy poziomu to ocena trudności puzzli, określona przez najtrudniejszy krok, którego potrzebuje."
           ],
           [
             "Lepiej wpisywać notatki we wszystkie pola czy tylko w niektóre?",
@@ -13489,7 +13491,7 @@
           ],
           [
             "Jaký je rozdíl mezi úrovněmi Lehká, Střední, Těžká, Expert a Mistr?",
-            "Úroveň určují techniky, které zadání vyžaduje. Lehká a střední zadání se řeší jen singly a lehké zadání začíná nejméně s 38 zadanými číslicemi. Těžká zadání vyžadují uzamčené kandidáty nebo dvojice a trojice. Úroveň Expert vyžaduje alespoň jeden pokročilý vzor, například X-Wing, Y-Wing, Skyscraper nebo Unique Rectangle. Úroveň Mistr vyžaduje řetězce, téměř uzamčené množiny nebo vynucovací sítě. Číslo vedle názvu úrovně je hodnocení obtížnosti zadání, dané nejtěžším krokem, který vyžaduje."
+            "Úroveň určují techniky, které zadání vyžaduje. Lehká a střední zadání se řeší jen singly a lehké zadání začíná nejméně s 37 zadanými číslicemi. Těžká zadání vyžadují uzamčené kandidáty nebo dvojice a trojice. Úroveň Expert vyžaduje alespoň jeden pokročilý vzor, například X-Wing, Y-Wing, Skyscraper nebo Unique Rectangle. Úroveň Mistr vyžaduje řetězce, téměř uzamčené množiny nebo vynucovací sítě. Číslo vedle názvu úrovně je hodnocení obtížnosti zadání, dané nejtěžším krokem, který vyžaduje."
           ],
           [
             "Je lepší vyplnit poznámky do všech políček, nebo jen do některých?",
@@ -14827,7 +14829,7 @@
           ],
           [
             "Aký je rozdiel medzi úrovňami Ľahká, Stredná, Ťažká, Expert a Majster?",
-            "Úroveň určujú techniky, ktoré zadanie vyžaduje. Ľahké a stredné zadania sa riešia len singlami a ľahké zadanie začína najmenej s 38 zadanými číslicami. Ťažké zadania vyžadujú uzamknutých kandidátov alebo dvojice a trojice. Úroveň Expert vyžaduje aspoň jeden pokročilý vzor, napríklad X-Wing, Y-Wing, Skyscraper alebo Unique Rectangle. Úroveň Majster vyžaduje reťazce, takmer uzamknuté množiny alebo vynucovacie siete. Číslo vedľa názvu úrovne je hodnotenie obtiažnosti zadania, dané najťažším krokom, ktorý vyžaduje."
+            "Úroveň určujú techniky, ktoré zadanie vyžaduje. Ľahké a stredné zadania sa riešia len singlami a ľahké zadanie začína najmenej s 37 zadanými číslicami. Ťažké zadania vyžadujú uzamknutých kandidátov alebo dvojice a trojice. Úroveň Expert vyžaduje aspoň jeden pokročilý vzor, napríklad X-Wing, Y-Wing, Skyscraper alebo Unique Rectangle. Úroveň Majster vyžaduje reťazce, takmer uzamknuté množiny alebo vynucovacie siete. Číslo vedľa názvu úrovne je hodnotenie obtiažnosti zadania, dané najťažším krokom, ktorý vyžaduje."
           ],
           [
             "Je lepšie vyplniť poznámky do všetkých políčok, alebo len do niektorých?",
@@ -16165,7 +16167,7 @@
           ],
           [
             "Mi a különbség a Könnyű, a Közepes, a Nehéz, a Szakértő és a Mester szint között?",
-            "A szintet a feladvány által igényelt technikák határozzák meg. A Könnyű és a Közepes feladványok csak single-ökkel megoldhatók, és a Könnyű feladványok legalább 38 adott számjeggyel indulnak. A Nehéz szinthez zárt jelöltek vagy párok és hármasok kellenek. A Szakértő szinthez legalább egy haladó minta kell, például egy X-Wing, egy Y-Wing, egy Skyscraper vagy egy Unique Rectangle. A Mester szinthez láncok, majdnem zárt halmazok vagy kényszerítő hálók kellenek. A szintnév melletti szám a feladvány nehézségi értéke, amelyet a legnehezebb szükséges lépés határoz meg."
+            "A szintet a feladvány által igényelt technikák határozzák meg. A Könnyű és a Közepes feladványok csak single-ökkel megoldhatók, és a Könnyű feladványok legalább 37 adott számjeggyel indulnak. A Nehéz szinthez zárt jelöltek vagy párok és hármasok kellenek. A Szakértő szinthez legalább egy haladó minta kell, például egy X-Wing, egy Y-Wing, egy Skyscraper vagy egy Unique Rectangle. A Mester szinthez láncok, majdnem zárt halmazok vagy kényszerítő hálók kellenek. A szintnév melletti szám a feladvány nehézségi értéke, amelyet a legnehezebb szükséges lépés határoz meg."
           ],
           [
             "Érdemesebb minden cellába jegyzetet írni, vagy csak néhányba?",
@@ -17503,7 +17505,7 @@
           ],
           [
             "Care este diferența dintre Ușor, Mediu, Greu, Expert și Maestru?",
-            "Nivelul este stabilit de tehnicile de care are nevoie grila. Ușor și Mediu se rezolvă doar cu single-uri, iar Ușor începe cu cel puțin 38 de cifre date. Greu cere candidați blocați sau perechi și triplete. Expert cere cel puțin un tipar avansat, cum ar fi un X-Wing, un Y-Wing, un Skyscraper sau un Unique Rectangle. Maestru cere lanțuri, seturi aproape blocate sau rețele de forțare. Numărul de lângă numele nivelului este evaluarea de dificultate a grilei, dată de cel mai greu pas de care are nevoie."
+            "Nivelul este stabilit de tehnicile de care are nevoie grila. Ușor și Mediu se rezolvă doar cu single-uri, iar Ușor începe cu cel puțin 37 de cifre date. Greu cere candidați blocați sau perechi și triplete. Expert cere cel puțin un tipar avansat, cum ar fi un X-Wing, un Y-Wing, un Skyscraper sau un Unique Rectangle. Maestru cere lanțuri, seturi aproape blocate sau rețele de forțare. Numărul de lângă numele nivelului este evaluarea de dificultate a grilei, dată de cel mai greu pas de care are nevoie."
           ],
           [
             "Este mai bine să completezi notițe în toate celulele sau doar în unele?",
@@ -18841,7 +18843,7 @@
           ],
           [
             "Ποια η διαφορά ανάμεσα σε Εύκολο, Μέτριο, Δύσκολο, Ειδικός και Μάστερ;",
-            "Το επίπεδο καθορίζεται από τις τεχνικές που χρειάζεται ο γρίφος. Το Εύκολο και το Μέτριο λύνονται μόνο με μονά, και το Εύκολο ξεκινά με τουλάχιστον 38 δοσμένα ψηφία. Το Δύσκολο χρειάζεται κλειδωμένους υποψηφίους ή ζεύγη και τριάδες. Το Ειδικός χρειάζεται τουλάχιστον ένα προχωρημένο μοτίβο, όπως ένα X-Wing, ένα Y-Wing, ένα Skyscraper ή ένα Unique Rectangle. Το Μάστερ χρειάζεται ζυγούς, σχεδόν κλειδωμένα σύνολα ή δίκτυα αναγκασμού. Ο αριθμός δίπλα στο όνομα του επιπέδου είναι η βαθμολογία δυσκολίας του γρίφου, η οποία καθορίζεται από το πιο δύσκολο βήμα που χρειάζεται."
+            "Το επίπεδο καθορίζεται από τις τεχνικές που χρειάζεται ο γρίφος. Το Εύκολο και το Μέτριο λύνονται μόνο με μονά, και το Εύκολο ξεκινά με τουλάχιστον 37 δοσμένα ψηφία. Το Δύσκολο χρειάζεται κλειδωμένους υποψηφίους ή ζεύγη και τριάδες. Το Ειδικός χρειάζεται τουλάχιστον ένα προχωρημένο μοτίβο, όπως ένα X-Wing, ένα Y-Wing, ένα Skyscraper ή ένα Unique Rectangle. Το Μάστερ χρειάζεται ζυγούς, σχεδόν κλειδωμένα σύνολα ή δίκτυα αναγκασμού. Ο αριθμός δίπλα στο όνομα του επιπέδου είναι η βαθμολογία δυσκολίας του γρίφου, η οποία καθορίζεται από το πιο δύσκολο βήμα που χρειάζεται."
           ],
           [
             "Είναι καλύτερο να γράφετε σημειώσεις σε κάθε κελί ή μόνο σε μερικά;",
@@ -20179,7 +20181,7 @@
           ],
           [
             "Vad är skillnaden mellan Lätt, Medel, Svår, Expert och Mästare?",
-            "Nivån bestäms av de tekniker pusslet kräver. Lätt och Medel löses med enbart singlar, och Lätt börjar med minst 38 givna siffror. Svår kräver låsta kandidater eller par och tripplar. Expert kräver minst ett avancerat mönster, till exempel en X-Wing, en Y-Wing, en Skyscraper eller en Unique Rectangle. Mästare kräver kedjor, nästan låsta mängder eller tvingande nät."
+            "Nivån bestäms av de tekniker pusslet kräver. Lätt och Medel löses med enbart singlar, och Lätt börjar med minst 37 givna siffror. Svår kräver låsta kandidater eller par och tripplar. Expert kräver minst ett avancerat mönster, till exempel en X-Wing, en Y-Wing, en Skyscraper eller en Unique Rectangle. Mästare kräver kedjor, nästan låsta mängder eller tvingande nät."
           ],
           [
             "Är det bättre att fylla i anteckningar i alla celler eller bara i några?",
@@ -21517,7 +21519,7 @@
           ],
           [
             "Hvad er forskellen på Let, Mellem, Svær, Ekspert og Mester?",
-            "Niveauet bestemmes af de teknikker, opgaven kræver. Let og Mellem løses kun med singles, og Let starter med mindst 38 givne tal. Svær kræver låste kandidater eller par og tripler. Ekspert kræver mindst ét avanceret mønster, for eksempel en X-Wing, en Y-Wing, en Skyscraper eller et Unique Rectangle. Mester kræver kæder, næsten låste mængder eller tvangsnet."
+            "Niveauet bestemmes af de teknikker, opgaven kræver. Let og Mellem løses kun med singles, og Let starter med mindst 37 givne tal. Svær kræver låste kandidater eller par og tripler. Ekspert kræver mindst ét avanceret mønster, for eksempel en X-Wing, en Y-Wing, en Skyscraper eller et Unique Rectangle. Mester kræver kæder, næsten låste mængder eller tvangsnet."
           ],
           [
             "Er det bedst at skrive noter i alle felter eller kun i nogle?",
@@ -22855,7 +22857,7 @@
           ],
           [
             "Hva er forskjellen på Lett, Middels, Vanskelig, Ekspert og Mester?",
-            "Nivået bestemmes av teknikkene brettet krever. Lett og Middels løses bare med singler, og Lett starter med minst 38 gitte sifre. Vanskelig krever låste kandidater eller par og tripler. Ekspert krever minst ett avansert mønster, for eksempel en X-Wing, en Y-Wing, en Skyscraper eller et Unique Rectangle. Mester krever kjeder, nesten låste mengder eller tvangsnett."
+            "Nivået bestemmes av teknikkene brettet krever. Lett og Middels løses bare med singler, og Lett starter med minst 37 gitte sifre. Vanskelig krever låste kandidater eller par og tripler. Ekspert krever minst ett avansert mønster, for eksempel en X-Wing, en Y-Wing, en Skyscraper eller et Unique Rectangle. Mester krever kjeder, nesten låste mengder eller tvangsnett."
           ],
           [
             "Er det best å fylle notater i alle ruter eller bare i noen?",
@@ -24193,7 +24195,7 @@
           ],
           [
             "Mitä eroa on tasoilla Helppo, Keskitaso, Vaikea, Asiantuntija ja Mestari?",
-            "Taso määräytyy sen mukaan, mitä tekniikoita ruudukko vaatii. Helppo ja Keskitaso ratkeavat pelkillä singleillä, ja Helpossa on alussa vähintään 38 annettua numeroa. Vaikea vaatii lukittuja ehdokkaita tai pareja ja kolmikoita. Asiantuntija vaatii vähintään yhden edistyneen kuvion, kuten X-Wingin, Y-Wingin, Skyscraperin tai Unique Rectanglen. Mestari vaatii ketjuja, lähes lukittuja joukkoja tai pakotusverkkoja. Tason nimen vieressä oleva luku on ruudukon vaikeusarvio, joka määräytyy vaikeimman vaaditun vaiheen mukaan."
+            "Taso määräytyy sen mukaan, mitä tekniikoita ruudukko vaatii. Helppo ja Keskitaso ratkeavat pelkillä singleillä, ja Helpossa on alussa vähintään 37 annettua numeroa. Vaikea vaatii lukittuja ehdokkaita tai pareja ja kolmikoita. Asiantuntija vaatii vähintään yhden edistyneen kuvion, kuten X-Wingin, Y-Wingin, Skyscraperin tai Unique Rectanglen. Mestari vaatii ketjuja, lähes lukittuja joukkoja tai pakotusverkkoja. Tason nimen vieressä oleva luku on ruudukon vaikeusarvio, joka määräytyy vaikeimman vaaditun vaiheen mukaan."
           ],
           [
             "Kannattaako muistiinpanot täyttää kaikkiin ruutuihin vai vain osaan?",
@@ -25531,7 +25533,7 @@
           ],
           [
             "Чем отличаются уровни Легко, Средне, Сложно, Эксперт и Мастер?",
-            "Уровень определяется техниками, которые нужны головоломке. Легко и Средне решаются одними одиночками, причём на уровне Легко с самого начала дано не меньше 38 цифр. Для уровня Сложно нужны заблокированные кандидаты или пары и тройки. Для уровня Эксперт нужна хотя бы одна продвинутая фигура, например X-Wing, Y-Wing, Skyscraper или Unique Rectangle. Для уровня Мастер нужны цепочки, почти заблокированные множества или сети принуждения."
+            "Уровень определяется техниками, которые нужны головоломке. Легко и Средне решаются одними одиночками, причём на уровне Легко с самого начала дано не меньше 37 цифр. Для уровня Сложно нужны заблокированные кандидаты или пары и тройки. Для уровня Эксперт нужна хотя бы одна продвинутая фигура, например X-Wing, Y-Wing, Skyscraper или Unique Rectangle. Для уровня Мастер нужны цепочки, почти заблокированные множества или сети принуждения."
           ],
           [
             "Лучше заполнять заметки во всех клетках или только в некоторых?",
@@ -26869,7 +26871,7 @@
           ],
           [
             "Чим відрізняються рівні Легко, Середньо, Складно, Експерт і Майстер?",
-            "Рівень визначають техніки, потрібні головоломці. Легко і Середньо розв'язуються самими одинаками, причому на рівні Легко від початку задано щонайменше 38 цифр. Для рівня Складно потрібні заблоковані кандидати або пари й трійки. Для рівня Експерт потрібна щонайменше одна просунута фігура, наприклад X-Wing, Y-Wing, Skyscraper або Unique Rectangle. Для рівня Майстер потрібні ланцюги, майже заблоковані множини або примусові мережі."
+            "Рівень визначають техніки, потрібні головоломці. Легко і Середньо розв'язуються самими одинаками, причому на рівні Легко від початку задано щонайменше 37 цифр. Для рівня Складно потрібні заблоковані кандидати або пари й трійки. Для рівня Експерт потрібна щонайменше одна просунута фігура, наприклад X-Wing, Y-Wing, Skyscraper або Unique Rectangle. Для рівня Майстер потрібні ланцюги, майже заблоковані множини або примусові мережі."
           ],
           [
             "Краще заповнювати нотатки в усіх клітинках чи лише в деяких?",
@@ -28207,7 +28209,7 @@
           ],
           [
             "Каква е разликата между Лесно, Средно, Трудно, Експерт и Майстор?",
-            "Нивото се определя от техниките, които задачата нуждае. Лесно и Средно се решават само с единаци, и Лесно започва с поне 38 дадени цифри. Трудно нуждае заключени кандидати или двойки и тройки. Експерт нуждае поне една напреднала фигура, например X-Wing, Y-Wing, Skyscraper или Unique Rectangle. Майстор нуждае вериги, почти заключени набори или принудни мрежи. Числото до името на нивото е рейтинг на сложност на задачата, определен от най-трудната стъпка, която нуждае."
+            "Нивото се определя от техниките, които задачата нуждае. Лесно и Средно се решават само с единаци, и Лесно започва с поне 37 дадени цифри. Трудно нуждае заключени кандидати или двойки и тройки. Експерт нуждае поне една напреднала фигура, например X-Wing, Y-Wing, Skyscraper или Unique Rectangle. Майстор нуждае вериги, почти заключени набори или принудни мрежи. Числото до името на нивото е рейтинг на сложност на задачата, определен от най-трудната стъпка, която нуждае."
           ],
           [
             "По-добре ли е да попълвате бележки във всяка клетка или само в някои?",
@@ -29545,7 +29547,7 @@
           ],
           [
             "Koja je razlika između nivoa Lako, Srednje, Teško, Ekspert i Majstor?",
-            "Nivo određuju tehnike koje zagonetka zahteva. Nivoi Lako i Srednje se rešavaju samo s pojedinima, a Lako počinje s najmanje 38 datih cifara. Teško treba zakljucane kandidate ili parove i trojke. Ekspert treba barem jedan napredni obrazac, kao što su X-Wing, Y-Wing, Skyscraper ili Unique Rectangle. Majstor treba lance, skoro zakljucane skupove ili prisilne mreže. Broj pored imena nivoa je ocena težine zagonetke, određena najtežim korakom koji zahteva."
+            "Nivo određuju tehnike koje zagonetka zahteva. Nivoi Lako i Srednje se rešavaju samo s pojedinima, a Lako počinje s najmanje 37 datih cifara. Teško treba zakljucane kandidate ili parove i trojke. Ekspert treba barem jedan napredni obrazac, kao što su X-Wing, Y-Wing, Skyscraper ili Unique Rectangle. Majstor treba lance, skoro zakljucane skupove ili prisilne mreže. Broj pored imena nivoa je ocena težine zagonetke, određena najtežim korakom koji zahteva."
           ],
           [
             "Da li je bolje popuniti beleške za svako polje ili samo za neka?",
@@ -30883,7 +30885,7 @@
           ],
           [
             "Koja je razlika između razina Lako, Srednje, Teško, Ekspert i Majstor?",
-            "Razinu određuju tehnike koje zagonetka zahtijeva. Razine Lako i Srednje rješavaju se samo s pojedinima, a Lako počinje s najmanje 38 danih znamenki. Teško treba zaključane kandidate ili parove i trojke. Ekspert treba barem jedan napredni uzorak, kao što su X-Wing, Y-Wing, Skyscraper ili Unique Rectangle. Majstor treba lance, gotovo zaključane skupove ili prisilne mreže. Broj pored imena razine je ocjena težine zagonetke, određena najtežim korakom koji zahtijeva."
+            "Razinu određuju tehnike koje zagonetka zahtijeva. Razine Lako i Srednje rješavaju se samo s pojedinima, a Lako počinje s najmanje 37 danih znamenki. Teško treba zaključane kandidate ili parove i trojke. Ekspert treba barem jedan napredni uzorak, kao što su X-Wing, Y-Wing, Skyscraper ili Unique Rectangle. Majstor treba lance, gotovo zaključane skupove ili prisilne mreže. Broj pored imena razine je ocjena težine zagonetke, određena najtežim korakom koji zahtijeva."
           ],
           [
             "Je li bolje popuniti bilješke za svako polje ili samo za neka?",
@@ -32221,7 +32223,7 @@
           ],
           [
             "ما الفرق بين المستويات سهل ومتوسط وصعب وخبير والأستاذ؟",
-            "يُحدَّد المستوى بالتقنيات التي يحتاجها اللغز. مستويا سهل ومتوسط يُحلّان بالمفرد المكشوف والمفرد المخفي فقط، ويبدأ مستوى سهل بما لا يقل عن 38 رقمًا معطى. مستوى صعب يحتاج إلى المرشحين المحصورين أو الأزواج والثلاثيات. مستوى خبير يحتاج إلى نمط متقدم واحد على الأقل، مثل X-Wing أو Y-Wing أو Skyscraper أو Unique Rectangle. مستوى الأستاذ يحتاج إلى السلاسل أو المجموعات شبه المقفلة أو Forcing Nets."
+            "يُحدَّد المستوى بالتقنيات التي يحتاجها اللغز. مستويا سهل ومتوسط يُحلّان بالمفرد المكشوف والمفرد المخفي فقط، ويبدأ مستوى سهل بما لا يقل عن 37 رقمًا معطى. مستوى صعب يحتاج إلى المرشحين المحصورين أو الأزواج والثلاثيات. مستوى خبير يحتاج إلى نمط متقدم واحد على الأقل، مثل X-Wing أو Y-Wing أو Skyscraper أو Unique Rectangle. مستوى الأستاذ يحتاج إلى السلاسل أو المجموعات شبه المقفلة أو Forcing Nets."
           ],
           [
             "هل الأفضل ملء الملاحظات لكل الخلايا أم لبعضها فقط؟",
@@ -33559,7 +33561,7 @@
           ],
           [
             "فرق آسان، متوسط، سخت، حرفه‌ای و استاد چیست؟",
-            "سطح را تکنیک‌هایی تعیین می‌کنند که جدول به آن‌ها نیاز دارد. آسان و متوسط فقط با تک‌گزینه‌ها حل می‌شوند و آسان با دست‌کم 38 رقم داده‌شده شروع می‌شود. سخت به نامزدهای قفل‌شده یا جفت‌ها و سه‌تایی‌ها نیاز دارد. حرفه‌ای دست‌کم به یک الگوی پیشرفته نیاز دارد، مثل X-Wing، Y-Wing، Skyscraper یا Unique Rectangle. استاد به زنجیره‌ها، مجموعه‌های تقریباً قفل‌شده یا Forcing Nets نیاز دارد."
+            "سطح را تکنیک‌هایی تعیین می‌کنند که جدول به آن‌ها نیاز دارد. آسان و متوسط فقط با تک‌گزینه‌ها حل می‌شوند و آسان با دست‌کم 37 رقم داده‌شده شروع می‌شود. سخت به نامزدهای قفل‌شده یا جفت‌ها و سه‌تایی‌ها نیاز دارد. حرفه‌ای دست‌کم به یک الگوی پیشرفته نیاز دارد، مثل X-Wing، Y-Wing، Skyscraper یا Unique Rectangle. استاد به زنجیره‌ها، مجموعه‌های تقریباً قفل‌شده یا Forcing Nets نیاز دارد."
           ],
           [
             "بهتر است برای همهٔ خانه‌ها یادداشت بنویسیم یا فقط برای بعضی؟",
@@ -34897,7 +34899,7 @@
           ],
           [
             "מה ההבדל בין קל, בינוני, קשה, מומחה ומורה?",
-            "הרמה נקבעת לפי הטכניקות שהחידה דורשת. קל ובינוני נפתרות ביחידים בלבד, וקל מתחילה עם לפחות 38 ספרות נתונות. קשה דורשת מועמדים נעולים או זוגות ושלשות. מומחה דורשת לפחות תבנית מתקדמת אחת, כמו X-Wing, Y-Wing, Skyscraper או Unique Rectangle. מורה דורשת שרשראות, קבוצות כמעט נעולות או Forcing Nets."
+            "הרמה נקבעת לפי הטכניקות שהחידה דורשת. קל ובינוני נפתרות ביחידים בלבד, וקל מתחילה עם לפחות 37 ספרות נתונות. קשה דורשת מועמדים נעולים או זוגות ושלשות. מומחה דורשת לפחות תבנית מתקדמת אחת, כמו X-Wing, Y-Wing, Skyscraper או Unique Rectangle. מורה דורשת שרשראות, קבוצות כמעט נעולות או Forcing Nets."
           ],
           [
             "עדיף למלא הערות בכל התאים או רק בחלק מהם?",
@@ -36235,7 +36237,7 @@
           ],
           [
             "आसान, मध्यम, कठिन, विशेषज्ञ और महारत में क्या फ़र्क है?",
-            "स्तर इस बात से तय होता है कि पहेली को कौन सी तकनीकें चाहिए। आसान और मध्यम केवल एकल से हल होती हैं, और आसान में शुरू में कम से कम 38 अंक दिए होते हैं। कठिन में बंद उम्मीदवार या जोड़ियाँ और तिकड़ियाँ चाहिए। विशेषज्ञ में कम से कम एक उन्नत पैटर्न चाहिए, जैसे X-Wing, Y-Wing, Skyscraper या Unique Rectangle। महारत में चेन, लगभग बंद समूह या Forcing Nets चाहिए।"
+            "स्तर इस बात से तय होता है कि पहेली को कौन सी तकनीकें चाहिए। आसान और मध्यम केवल एकल से हल होती हैं, और आसान में शुरू में कम से कम 37 अंक दिए होते हैं। कठिन में बंद उम्मीदवार या जोड़ियाँ और तिकड़ियाँ चाहिए। विशेषज्ञ में कम से कम एक उन्नत पैटर्न चाहिए, जैसे X-Wing, Y-Wing, Skyscraper या Unique Rectangle। महारत में चेन, लगभग बंद समूह या Forcing Nets चाहिए।"
           ],
           [
             "क्या हर सेल में नोट्स भरना बेहतर है या कुछ में ही?",
@@ -37573,7 +37575,7 @@
           ],
           [
             "সহজ, মাঝারি, কঠিন, বিশেষজ্ঞ আর দক্ষের মধ্যে পার্থক্য কী?",
-            "ধাঁধার যে কৌশলগুলো দরকার, তা দিয়েই স্তর ঠিক হয়। সহজ ও মাঝারি শুধু একক দিয়ে সমাধান হয়, আর সহজ শুরু হয় অন্তত 38টি দেওয়া সংখ্যা নিয়ে। কঠিনে আবদ্ধ প্রার্থী বা জোড়া ও ত্রয়ী লাগে। বিশেষজ্ঞে অন্তত একটি উন্নত প্যাটার্ন লাগে, যেমন X-Wing, Y-Wing, Skyscraper বা Unique Rectangle। দক্ষে চেইন, প্রায়-আবদ্ধ সেট বা Forcing Nets লাগে।"
+            "ধাঁধার যে কৌশলগুলো দরকার, তা দিয়েই স্তর ঠিক হয়। সহজ ও মাঝারি শুধু একক দিয়ে সমাধান হয়, আর সহজ শুরু হয় অন্তত 37টি দেওয়া সংখ্যা নিয়ে। কঠিনে আবদ্ধ প্রার্থী বা জোড়া ও ত্রয়ী লাগে। বিশেষজ্ঞে অন্তত একটি উন্নত প্যাটার্ন লাগে, যেমন X-Wing, Y-Wing, Skyscraper বা Unique Rectangle। দক্ষে চেইন, প্রায়-আবদ্ধ সেট বা Forcing Nets লাগে।"
           ],
           [
             "সব ঘরে নোট লেখা ভালো, নাকি শুধু কয়েকটিতে?",
@@ -38911,7 +38913,7 @@
           ],
           [
             "Apa bedanya Mudah, Sedang, Sulit, Ahli, dan Ahli Besar?",
-            "Level ditentukan oleh teknik yang dibutuhkan teka-teki. Mudah dan Sedang diselesaikan hanya dengan single, dan Mudah dimulai dengan setidaknya 38 angka yang diberikan. Sulit membutuhkan kandidat terkunci atau pasangan dan tripel. Ahli membutuhkan setidaknya satu pola lanjutan, seperti X-Wing, Y-Wing, Skyscraper, atau Unique Rectangle. Ahli Besar membutuhkan chain, almost locked set, atau forcing net."
+            "Level ditentukan oleh teknik yang dibutuhkan teka-teki. Mudah dan Sedang diselesaikan hanya dengan single, dan Mudah dimulai dengan setidaknya 37 angka yang diberikan. Sulit membutuhkan kandidat terkunci atau pasangan dan tripel. Ahli membutuhkan setidaknya satu pola lanjutan, seperti X-Wing, Y-Wing, Skyscraper, atau Unique Rectangle. Ahli Besar membutuhkan chain, almost locked set, atau forcing net."
           ],
           [
             "Lebih baik mengisi catatan di semua sel atau hanya sebagian?",
@@ -40249,7 +40251,7 @@
           ],
           [
             "Apakah perbezaan antara Mudah, Sederhana, Sukar, Pakar dan Guru?",
-            "Tahap ditentukan oleh teknik yang diperlukan oleh teka-teki. Mudah dan Sederhana diselesaikan dengan tunggal sahaja, dan Mudah bermula dengan sekurang-kurangnya 38 digit yang diberi. Sukar memerlukan calon terkunci atau pasangan dan tiga serangkai. Pakar memerlukan sekurang-kurangnya satu corak lanjutan, seperti X-Wing, Y-Wing, Skyscraper atau Unique Rectangle. Guru memerlukan chain, almost locked set atau forcing net."
+            "Tahap ditentukan oleh teknik yang diperlukan oleh teka-teki. Mudah dan Sederhana diselesaikan dengan tunggal sahaja, dan Mudah bermula dengan sekurang-kurangnya 37 digit yang diberi. Sukar memerlukan calon terkunci atau pasangan dan tiga serangkai. Pakar memerlukan sekurang-kurangnya satu corak lanjutan, seperti X-Wing, Y-Wing, Skyscraper atau Unique Rectangle. Guru memerlukan chain, almost locked set atau forcing net."
           ],
           [
             "Lebih baik isi nota untuk setiap sel atau hanya untuk sesetengah sel?",
@@ -41587,7 +41589,7 @@
           ],
           [
             "Dễ, Trung bình, Khó, Chuyên gia và Đại sư khác nhau thế nào?",
-            "Cấp độ được quyết định bởi các kỹ thuật mà câu đố cần. Dễ và Trung bình chỉ cần single, và Dễ bắt đầu với ít nhất 38 chữ số cho sẵn. Khó cần ứng viên bị khóa hoặc cặp và bộ ba. Chuyên gia cần ít nhất một mẫu hình nâng cao, chẳng hạn X-Wing, Y-Wing, Skyscraper hoặc Unique Rectangle. Đại sư cần chain, almost locked set hoặc forcing net."
+            "Cấp độ được quyết định bởi các kỹ thuật mà câu đố cần. Dễ và Trung bình chỉ cần single, và Dễ bắt đầu với ít nhất 37 chữ số cho sẵn. Khó cần ứng viên bị khóa hoặc cặp và bộ ba. Chuyên gia cần ít nhất một mẫu hình nâng cao, chẳng hạn X-Wing, Y-Wing, Skyscraper hoặc Unique Rectangle. Đại sư cần chain, almost locked set hoặc forcing net."
           ],
           [
             "Nên ghi chú cho mọi ô hay chỉ một số ô?",
@@ -42925,7 +42927,7 @@
           ],
           [
             "ระดับง่าย ปานกลาง ยาก ผู้เชี่ยวชาญ และอาจารย์ต่างกันอย่างไร?",
-            "ระดับกำหนดจากเทคนิคที่โจทย์ต้องใช้ ง่ายและปานกลางแก้ได้ด้วยซิงเกิลเท่านั้น และระดับง่ายเริ่มด้วยตัวเลขที่ให้มาอย่างน้อย 38 ตัว ระดับยากต้องใช้ตัวเลือกที่ถูกล็อก หรือคู่และสามตัว ระดับผู้เชี่ยวชาญต้องใช้รูปแบบขั้นสูงอย่างน้อยหนึ่งแบบ เช่น X-Wing, Y-Wing, Skyscraper หรือ Unique Rectangle ระดับอาจารย์ต้องใช้ chain, almost locked set หรือ forcing net"
+            "ระดับกำหนดจากเทคนิคที่โจทย์ต้องใช้ ง่ายและปานกลางแก้ได้ด้วยซิงเกิลเท่านั้น และระดับง่ายเริ่มด้วยตัวเลขที่ให้มาอย่างน้อย 37 ตัว ระดับยากต้องใช้ตัวเลือกที่ถูกล็อก หรือคู่และสามตัว ระดับผู้เชี่ยวชาญต้องใช้รูปแบบขั้นสูงอย่างน้อยหนึ่งแบบ เช่น X-Wing, Y-Wing, Skyscraper หรือ Unique Rectangle ระดับอาจารย์ต้องใช้ chain, almost locked set หรือ forcing net"
           ],
           [
             "ควรเติมโน้ตทุกช่องหรือแค่บางช่อง?",
@@ -44263,7 +44265,7 @@
           ],
           [
             "簡単、普通、難しい、上級、達人の違いは？",
-            "レベルは、その問題に必要なテクニックで決まります。「簡単」と「普通」はシングルだけで解け、「簡単」は最初から38個以上の数字が置かれています。「難しい」にはロックされた候補、またはペアとトリプルが必要です。「上級」にはX-Wing、Y-Wing、Skyscraper、Unique Rectangleのような高度なパターンが少なくとも1つ必要です。「達人」にはチェーン、Almost Locked Set、フォーシングネットが必要です。"
+            "レベルは、その問題に必要なテクニックで決まります。「簡単」と「普通」はシングルだけで解け、「簡単」は最初から37個以上の数字が置かれています。「難しい」にはロックされた候補、またはペアとトリプルが必要です。「上級」にはX-Wing、Y-Wing、Skyscraper、Unique Rectangleのような高度なパターンが少なくとも1つ必要です。「達人」にはチェーン、Almost Locked Set、フォーシングネットが必要です。"
           ],
           [
             "メモはすべてのマスに書くべき？一部だけでいい？",
@@ -45601,7 +45603,7 @@
           ],
           [
             "쉬움, 보통, 어려움, 전문가, 달인은 무엇이 다른가요?",
-            "난이도는 퍼즐에 필요한 기법으로 정해집니다. 쉬움과 보통은 싱글만으로 풀리며, 쉬움은 주어진 숫자가 38개 이상인 상태로 시작합니다. 어려움에는 잠긴 후보나 페어와 트리플이 필요합니다. 전문가에는 X-Wing, Y-Wing, Skyscraper, Unique Rectangle 같은 고급 패턴이 적어도 하나 필요합니다. 달인에는 체인, Almost Locked Set, 포싱 넷이 필요합니다."
+            "난이도는 퍼즐에 필요한 기법으로 정해집니다. 쉬움과 보통은 싱글만으로 풀리며, 쉬움은 주어진 숫자가 37개 이상인 상태로 시작합니다. 어려움에는 잠긴 후보나 페어와 트리플이 필요합니다. 전문가에는 X-Wing, Y-Wing, Skyscraper, Unique Rectangle 같은 고급 패턴이 적어도 하나 필요합니다. 달인에는 체인, Almost Locked Set, 포싱 넷이 필요합니다."
           ],
           [
             "메모는 모든 칸에 채우는 게 좋나요, 일부에만 채우는 게 좋나요?",
@@ -46939,7 +46941,7 @@
           ],
           [
             "简单、中等、困难、专家和大师有什么区别？",
-            "难度由题目所需的技巧决定。简单和中等只用唯一数就能解开，而且简单难度开局至少给出 38 个数字。困难需要区块摒除或数对与三链数。专家至少需要一个高级结构，例如 X-Wing、Y-Wing、Skyscraper 或 Unique Rectangle。大师需要链、几乎锁定集或强制网。"
+            "难度由题目所需的技巧决定。简单和中等只用唯一数就能解开，而且简单难度开局至少给出 37 个数字。困难需要区块摒除或数对与三链数。专家至少需要一个高级结构，例如 X-Wing、Y-Wing、Skyscraper 或 Unique Rectangle。大师需要链、几乎锁定集或强制网。"
           ],
           [
             "笔记应该填满所有格子，还是只填一部分？",
@@ -48277,7 +48279,7 @@
           ],
           [
             "簡單、中等、困難、專家和大師有什麼差別？",
-            "難度由題目所需的技巧決定。簡單和中等只用唯一數就能解開，而且簡單難度開局至少給出 38 個數字。困難需要區塊摒除或數對與三鏈數。專家至少需要一個進階結構，例如 X-Wing、Y-Wing、Skyscraper 或 Unique Rectangle。大師需要鏈、幾乎鎖定集或強制網。"
+            "難度由題目所需的技巧決定。簡單和中等只用唯一數就能解開，而且簡單難度開局至少給出 37 個數字。困難需要區塊摒除或數對與三鏈數。專家至少需要一個進階結構，例如 X-Wing、Y-Wing、Skyscraper 或 Unique Rectangle。大師需要鏈、幾乎鎖定集或強制網。"
           ],
           [
             "筆記應該填滿所有格子，還是只填一部分？",
@@ -49615,7 +49617,7 @@
           ],
           [
             "آسان، درمیانہ، مشکل، ماہر اور استاد میں کیا فرق ہے؟",
-            "درجہ ان تکنیکوں سے طے ہوتا ہے جن کی پہیلی کو ضرورت ہے۔ آسان اور درمیانہ صرف سنگلز سے حل ہوتے ہیں، اور آسان کم از کم 38 دیے گئے ہندسوں سے شروع ہوتا ہے۔ مشکل کے لیے مقفل امیدوار یا جوڑے اور تکڑیاں درکار ہیں۔ ماہر کے لیے کم از کم ایک جدید پیٹرن درکار ہے، جیسے X-Wing، Y-Wing، Skyscraper یا Unique Rectangle۔ استاد کے لیے زنجیریں، تقریباً مقفل سیٹ یا Forcing Nets درکار ہیں۔"
+            "درجہ ان تکنیکوں سے طے ہوتا ہے جن کی پہیلی کو ضرورت ہے۔ آسان اور درمیانہ صرف سنگلز سے حل ہوتے ہیں، اور آسان کم از کم 37 دیے گئے ہندسوں سے شروع ہوتا ہے۔ مشکل کے لیے مقفل امیدوار یا جوڑے اور تکڑیاں درکار ہیں۔ ماہر کے لیے کم از کم ایک جدید پیٹرن درکار ہے، جیسے X-Wing، Y-Wing، Skyscraper یا Unique Rectangle۔ استاد کے لیے زنجیریں، تقریباً مقفل سیٹ یا Forcing Nets درکار ہیں۔"
           ],
           [
             "کیا ہر گھر کے نوٹس بھرنا بہتر ہے یا صرف کچھ کے؟",
@@ -50953,7 +50955,7 @@
           ],
           [
             "எளிது, நடுத்தரம், கடினம், நிபுணர், வல்லுனர் இவற்றுக்கிடையே என்ன வேறுபாடு?",
-            "புதிருக்குத் தேவைப்படும் நுட்பங்களே நிலையைத் தீர்மானிக்கின்றன. எளிது, நடுத்தரம் இரண்டும் சிங்கிள்களால் மட்டுமே தீர்க்கப்படுகின்றன; எளிது குறைந்தது 38 கொடுக்கப்பட்ட இலக்கங்களுடன் தொடங்குகிறது. கடினம் நிலைக்குப் பூட்டிய வேட்பாளர்கள் அல்லது ஜோடிகளும் மும்மைகளும் தேவை. நிபுணர் நிலைக்கு X-Wing, Y-Wing, Skyscraper அல்லது Unique Rectangle போன்ற குறைந்தது ஒரு மேம்பட்ட வடிவம் தேவை. வல்லுனர் நிலைக்குச் சங்கிலிகள், கிட்டத்தட்ட பூட்டிய தொகுப்புகள் அல்லது Forcing Nets தேவை."
+            "புதிருக்குத் தேவைப்படும் நுட்பங்களே நிலையைத் தீர்மானிக்கின்றன. எளிது, நடுத்தரம் இரண்டும் சிங்கிள்களால் மட்டுமே தீர்க்கப்படுகின்றன; எளிது குறைந்தது 37 கொடுக்கப்பட்ட இலக்கங்களுடன் தொடங்குகிறது. கடினம் நிலைக்குப் பூட்டிய வேட்பாளர்கள் அல்லது ஜோடிகளும் மும்மைகளும் தேவை. நிபுணர் நிலைக்கு X-Wing, Y-Wing, Skyscraper அல்லது Unique Rectangle போன்ற குறைந்தது ஒரு மேம்பட்ட வடிவம் தேவை. வல்லுனர் நிலைக்குச் சங்கிலிகள், கிட்டத்தட்ட பூட்டிய தொகுப்புகள் அல்லது Forcing Nets தேவை."
           ],
           [
             "எல்லாக் கட்டங்களுக்கும் குறிப்புகளை நிரப்புவது நல்லதா, சிலவற்றுக்கு மட்டுமா?",
@@ -52291,7 +52293,7 @@
           ],
           [
             "సులభం, మధ్యస్థం, కఠినం, నిపుణుడు, ఆచార్య మధ్య తేడా ఏమిటి?",
-            "పజిల్‌కు అవసరమయ్యే పద్ధతులే స్థాయిని నిర్ణయిస్తాయి. సులభం, మధ్యస్థం సింగిల్స్‌తో మాత్రమే పరిష్కారమవుతాయి; సులభం కనీసం 38 ఇచ్చిన అంకెలతో మొదలవుతుంది. కఠినం స్థాయికి లాక్ చేసిన అభ్యర్థులు లేదా జంటలు మరియు త్రయాలు అవసరం. నిపుణుడు స్థాయికి X-Wing, Y-Wing, Skyscraper లేదా Unique Rectangle వంటి కనీసం ఒక అధునాతన నమూనా అవసరం. ఆచార్య స్థాయికి చైన్లు, దాదాపు లాక్ చేసిన సెట్లు లేదా Forcing Nets అవసరం."
+            "పజిల్‌కు అవసరమయ్యే పద్ధతులే స్థాయిని నిర్ణయిస్తాయి. సులభం, మధ్యస్థం సింగిల్స్‌తో మాత్రమే పరిష్కారమవుతాయి; సులభం కనీసం 37 ఇచ్చిన అంకెలతో మొదలవుతుంది. కఠినం స్థాయికి లాక్ చేసిన అభ్యర్థులు లేదా జంటలు మరియు త్రయాలు అవసరం. నిపుణుడు స్థాయికి X-Wing, Y-Wing, Skyscraper లేదా Unique Rectangle వంటి కనీసం ఒక అధునాతన నమూనా అవసరం. ఆచార్య స్థాయికి చైన్లు, దాదాపు లాక్ చేసిన సెట్లు లేదా Forcing Nets అవసరం."
           ],
           [
             "అన్ని గడులకూ నోట్స్ నింపడం మంచిదా, కొన్నింటికి మాత్రమేనా?",
@@ -53629,7 +53631,7 @@
           ],
           [
             "Ano ang pagkakaiba ng Madali, Katamtaman, Mahirap, Eksperto at Dalubhasa?",
-            "Ang antas ay itinatakda ng mga teknik na kailangan ng puzzle. Ang Madali at Katamtaman ay nalulutas gamit lang ang mga single, at nagsisimula ang Madali sa hindi bababa sa 38 ibinigay na numero. Kailangan ng Mahirap ang naka-lock na kandidato o pares at tatluhan. Kailangan ng Eksperto ang hindi bababa sa isang advanced na pattern, gaya ng X-Wing, Y-Wing, Skyscraper o Unique Rectangle. Kailangan ng Dalubhasa ang chain, almost locked set o forcing net."
+            "Ang antas ay itinatakda ng mga teknik na kailangan ng puzzle. Ang Madali at Katamtaman ay nalulutas gamit lang ang mga single, at nagsisimula ang Madali sa hindi bababa sa 37 ibinigay na numero. Kailangan ng Mahirap ang naka-lock na kandidato o pares at tatluhan. Kailangan ng Eksperto ang hindi bababa sa isang advanced na pattern, gaya ng X-Wing, Y-Wing, Skyscraper o Unique Rectangle. Kailangan ng Dalubhasa ang chain, almost locked set o forcing net."
           ],
           [
             "Mas mabuti bang punan ang tala sa bawat selda o sa ilan lang?",
@@ -54967,7 +54969,7 @@
           ],
           [
             "Quina és la diferència entre Fàcil, Mitjà, Difícil, Expert i Mestre?",
-            "El nivell es determina per les tècniques que necessita el trencaclosques. El Fàcil i el Mitjà es resolen només amb individuals, i el Fàcil comença amb almenys 38 dígits donats. El Difícil necessita candidats bloquejats o parells i trios. L'Expert necessita almenys un patró avançat, com X-Wing, Y-Wing, Skyscraper o Unique Rectangle. El Mestre necessita cadenes, conjunts gairebé bloquejats o xarxes forçades. El número al costat del nom del nivell és la qualificació de dificultat del trencaclosques, determinada per la passa més difícil que necessita."
+            "El nivell es determina per les tècniques que necessita el trencaclosques. El Fàcil i el Mitjà es resolen només amb individuals, i el Fàcil comença amb almenys 37 dígits donats. El Difícil necessita candidats bloquejats o parells i trios. L'Expert necessita almenys un patró avançat, com X-Wing, Y-Wing, Skyscraper o Unique Rectangle. El Mestre necessita cadenes, conjunts gairebé bloquejats o xarxes forçades. El número al costat del nom del nivell és la qualificació de dificultat del trencaclosques, determinada per la passa més difícil que necessita."
           ],
           [
             "És millor omplir les notes de totes les caselles o només d'algunes?",
@@ -56305,7 +56307,7 @@
           ],
           [
             "Kaj je razlika med ravnmi Lahko, Srednje, Težko, Strokovnjak in Mojster?",
-            "Raven je določena s tehnikami, ki jih uganke potrebuje. Uganke na ravneh Lahko in Srednje se rešijo samo z enojci, uganke na ravni Lahko pa se začnejo z najmanj 38 danimi števkami. Uganke na ravni Težko potrebujejo zaklenjene kandidate ali pare in trojke. Uganke na ravni Strokovnjak potrebujejo vsaj en napredni vzorec, kot so X-Wing, Y-Wing, Skyscraper ali Unique Rectangle. Uganke na ravni Mojster potrebujejo verige, skoraj zaklenjene množice ali prisiljene mreže. Število poleg imena ravni je ocena težavnosti uganke, ki jo določa najtežji korak, ki ga potrebuje."
+            "Raven je določena s tehnikami, ki jih uganke potrebuje. Uganke na ravneh Lahko in Srednje se rešijo samo z enojci, uganke na ravni Lahko pa se začnejo z najmanj 37 danimi števkami. Uganke na ravni Težko potrebujejo zaklenjene kandidate ali pare in trojke. Uganke na ravni Strokovnjak potrebujejo vsaj en napredni vzorec, kot so X-Wing, Y-Wing, Skyscraper ali Unique Rectangle. Uganke na ravni Mojster potrebujejo verige, skoraj zaklenjene množice ali prisiljene mreže. Število poleg imena ravni je ocena težavnosti uganke, ki jo določa najtežji korak, ki ga potrebuje."
           ],
           [
             "Je bolje izpolniti zapiske za vsa polja ali le za nekatera?",
@@ -57643,7 +57645,7 @@
           ],
           [
             "Kuo skiriasi Lengva, Vidutinė, Sunku, Ekspertas ir Meistras?",
-            "Lygis nustatomas pagal technikus, kurių reikia galvosūkiui. Lengva ir Vidutinė sprendžiama tik vienetais, Lengva prasideda nuo mažiausiai 38 duotų skaitmenų. Lygiui Sunku reikia užrakintų kandidatų arba porų ir triadų. Lygiui Ekspertas reikia bent vienos pažangios schemos, pavyzdžiui X-Wing, Y-Wing, Skyscraper ar Unique Rectangle. Lygiui Meistras reikia grandinių, beveik užrakintų rinkinių arba priverstinių tinklų. Skaičius šalia lygio pavadinimo yra galvosūkio sunkumų vertinimas, nustatytas pagal sunkiausią žingsnį, kurio reikia."
+            "Lygis nustatomas pagal technikus, kurių reikia galvosūkiui. Lengva ir Vidutinė sprendžiama tik vienetais, Lengva prasideda nuo mažiausiai 37 duotų skaitmenų. Lygiui Sunku reikia užrakintų kandidatų arba porų ir triadų. Lygiui Ekspertas reikia bent vienos pažangios schemos, pavyzdžiui X-Wing, Y-Wing, Skyscraper ar Unique Rectangle. Lygiui Meistras reikia grandinių, beveik užrakintų rinkinių arba priverstinių tinklų. Skaičius šalia lygio pavadinimo yra galvosūkio sunkumų vertinimas, nustatytas pagal sunkiausią žingsnį, kurio reikia."
           ],
           [
             "Ar geriau užpildyti užrašus visiems langeliams, ar tik kai kuriems?",
@@ -58981,7 +58983,7 @@
           ],
           [
             "Kāda ir atšķirība starp līmeņiem Viegli, Vidēji, Grūti, Eksperts un Meistars?",
-            "Līmeni nosaka paņēmieni, kādi mīklai nepieciešami. Līmeņus Viegli un Vidēji atrisina tikai ar vienu, un Viegli sāk ar vismaz 38 dotiem cipāriem. Līmenim Grūti nepieciešami bloķēti kandidāti vai pāri un trīskāršas. Līmenim Eksperts nepieciešams vismaz viens progresīvs modelis, piemēram X-Wing, Y-Wing, Skyscraper vai Unique Rectangle. Līmenim Meistars nepieciešamas ķēdes, gandrīz bloķētas kopas vai piespiedu tīkli. Numurs pie līmeņa nosaukuma ir mīklas grūtuma vērtējums, ko nosaka grūtākais solis, kāds nepieciešams."
+            "Līmeni nosaka paņēmieni, kādi mīklai nepieciešami. Līmeņus Viegli un Vidēji atrisina tikai ar vienu, un Viegli sāk ar vismaz 37 dotiem cipāriem. Līmenim Grūti nepieciešami bloķēti kandidāti vai pāri un trīskāršas. Līmenim Eksperts nepieciešams vismaz viens progresīvs modelis, piemēram X-Wing, Y-Wing, Skyscraper vai Unique Rectangle. Līmenim Meistars nepieciešamas ķēdes, gandrīz bloķētas kopas vai piespiedu tīkli. Numurs pie līmeņa nosaukuma ir mīklas grūtuma vērtējums, ko nosaka grūtākais solis, kāds nepieciešams."
           ],
           [
             "Vai labāk aizpildīt piezīmes visām rūtiņām vai tikai dažām?",
@@ -60319,7 +60321,7 @@
           ],
           [
             "Жеңил, Орточо, Кыйын, Эксперт жана Мастер деңгээлдеринин айырмасы эмнеде?",
-            "Деңгээлди табышмакка керек болгон ыкмалар аныктайт. Жеңил жана Орточо жалгыздар менен гана чечилет, мында Жеңил жок дегенде 38 берилген цифра менен башталат. Кыйын деңгээлге бекитилген талапкерлер же жуптар жана үчтүктөр керек. Эксперт деңгээлге жок дегенде бир татаал үлгү керек, мисалы, X-Wing, Y-Wing, Skyscraper же Unique Rectangle. Мастер деңгээлге чынжырлар, ALS-XZ же Forcing Net керек."
+            "Деңгээлди табышмакка керек болгон ыкмалар аныктайт. Жеңил жана Орточо жалгыздар менен гана чечилет, мында Жеңил жок дегенде 37 берилген цифра менен башталат. Кыйын деңгээлге бекитилген талапкерлер же жуптар жана үчтүктөр керек. Эксперт деңгээлге жок дегенде бир татаал үлгү керек, мисалы, X-Wing, Y-Wing, Skyscraper же Unique Rectangle. Мастер деңгээлге чынжырлар, ALS-XZ же Forcing Net керек."
           ],
           [
             "Белгилерди бардык уячаларга толтурган жакшыбы же айрымдарына гана?",
@@ -61657,7 +61659,7 @@
           ],
           [
             "Оңай, Орташа, Қиын, Сарапшы және Ұста деңгейлерінің айырмашылығы қандай?",
-            "Деңгейді жұмбаққа қажет тәсілдер анықтайды. Оңай мен Орташа тек жалғыздармен шешіледі, ал Оңай кемінде 38 берілген цифрмен басталады. Қиын деңгейге бекітілген үміткерлер немесе жұптар мен үштіктер керек. Сарапшы деңгейге кемінде бір күрделі үлгі керек, мысалы X-Wing, Y-Wing, Skyscraper немесе Unique Rectangle. Ұста деңгейге тізбектер, ALS-XZ немесе Forcing Net керек."
+            "Деңгейді жұмбаққа қажет тәсілдер анықтайды. Оңай мен Орташа тек жалғыздармен шешіледі, ал Оңай кемінде 37 берілген цифрмен басталады. Қиын деңгейге бекітілген үміткерлер немесе жұптар мен үштіктер керек. Сарапшы деңгейге кемінде бір күрделі үлгі керек, мысалы X-Wing, Y-Wing, Skyscraper немесе Unique Rectangle. Ұста деңгейге тізбектер, ALS-XZ немесе Forcing Net керек."
           ],
           [
             "Белгілерді барлық ұяшыққа толтырған дұрыс па, әлде кейбіріне ғана ма?",
@@ -62995,7 +62997,7 @@
           ],
           [
             "Oson, Oʻrtacha, Qiyin, Ekspert va Usta o'rtasidagi farq nima?",
-            "Darajani jumboq talab qilayotgan usullar belgilaydi. Oson va Oʻrtacha faqat birlar bilan hal qilinadi, va Oson kamida 38 berilgan raqam bilan boshlanadi. Qiyin qulflangan nomzodlar yoki juftliklar va uchlikalrini talab qiladi. Ekspert kamida X-Wing, Y-Wing, Skyscraper yoki Unique Rectangle kabi avvalgi naqshni talab qiladi. Usta zanjirlar, deyarli qulflangan to'plamlar yoki majburiy tarmoqlarni talab qiladi. Darajaning nomi yonidagi raqam jumboqning qiyinchilik reytingi bo'lib, unga kerak bo'lgan eng qiyin qadam bilan belgilanadi."
+            "Darajani jumboq talab qilayotgan usullar belgilaydi. Oson va Oʻrtacha faqat birlar bilan hal qilinadi, va Oson kamida 37 berilgan raqam bilan boshlanadi. Qiyin qulflangan nomzodlar yoki juftliklar va uchlikalrini talab qiladi. Ekspert kamida X-Wing, Y-Wing, Skyscraper yoki Unique Rectangle kabi avvalgi naqshni talab qiladi. Usta zanjirlar, deyarli qulflangan to'plamlar yoki majburiy tarmoqlarni talab qiladi. Darajaning nomi yonidagi raqam jumboqning qiyinchilik reytingi bo'lib, unga kerak bo'lgan eng qiyin qadam bilan belgilanadi."
           ],
           [
             "Belgilarni barcha kataklarga yozgan maʼqulmi yoki faqat baʼzilariga?",
@@ -64333,7 +64335,7 @@
           ],
           [
             "Aňsat, Orta, Kyn, Ekspert we Usta derejeleriniň tapawudy näme?",
-            "Derejäni tapmaçanyň talap edýän usullary kesgitleýär. Aňsat we Orta diňe ýekeler bilen çözülýär, Aňsat bolsa azyndan 38 berlen san bilen başlanýar. Kyn üçin gulplanan dalaşgärler ýa-da jübütler we üçlükler gerek. Ekspert üçin azyndan bir çylşyrymly nusga gerek, meselem, X-Wing, Y-Wing, Skyscraper ýa-da Unique Rectangle. Usta üçin zynjyrlar, diýen ýaly gulplanan toplumlar ýa-da mejbury torlar gerek."
+            "Derejäni tapmaçanyň talap edýän usullary kesgitleýär. Aňsat we Orta diňe ýekeler bilen çözülýär, Aňsat bolsa azyndan 37 berlen san bilen başlanýar. Kyn üçin gulplanan dalaşgärler ýa-da jübütler we üçlükler gerek. Ekspert üçin azyndan bir çylşyrymly nusga gerek, meselem, X-Wing, Y-Wing, Skyscraper ýa-da Unique Rectangle. Usta üçin zynjyrlar, diýen ýaly gulplanan toplumlar ýa-da mejbury torlar gerek."
           ],
           [
             "Bellikleri ähli öýjüklere ýazmak gowumy ýa-da diňe käbirine?",
@@ -65671,7 +65673,7 @@
           ],
           [
             "Җиңел, Уртача, Авыр, Эксперт һәм Мастар арасында нинди аерма бар?",
-            "Дәрәҗәне табышмакка кирәкле ысуллар билгели. Җиңел һәм Уртача бары бердәнберләр белән чишелә, ә Җиңел ким дигәндә 38 бирелгән сан белән башлана. Авырга бикләнгән кандидатлар яки парлар һәм өчлекләр кирәк. Экспертка ким дигәндә бер катлаулы калып кирәк, мәсәлән, X-Wing, Y-Wing, Skyscraper яки Unique Rectangle. Мастарга чылбырлар, ALS-XZ яки Forcing Net кирәк."
+            "Дәрәҗәне табышмакка кирәкле ысуллар билгели. Җиңел һәм Уртача бары бердәнберләр белән чишелә, ә Җиңел ким дигәндә 37 бирелгән сан белән башлана. Авырга бикләнгән кандидатлар яки парлар һәм өчлекләр кирәк. Экспертка ким дигәндә бер катлаулы калып кирәк, мәсәлән, X-Wing, Y-Wing, Skyscraper яки Unique Rectangle. Мастарга чылбырлар, ALS-XZ яки Forcing Net кирәк."
           ],
           [
             "Билгеләрне барлык күзәнәкләргә язу яхшыракмы, әллә кайберләренә генәме?",
@@ -67009,7 +67011,7 @@
           ],
           [
             "Еңел, Уртаса, Ауыр, Эксперт һәм Мастар кимәлдәренең айырмаһы нимәлә?",
-            "Кимәлде йомаҡҡа кәрәк булған ысулдар билдәләй. Еңел һәм Уртаса бары яңғыҙҙар менән сиселә, һәм Еңел кимәл иң кәмендә 38 бирелгән һан менән башлана. Ауыр кимәлгә бикләнгән кандидаттар йәки парҙар һәм өслөктәр кәрәк. Эксперт кимәленә иң кәмендә бер ҡатмарлы ҡалып кәрәк, мәҫәлән, X-Wing, Y-Wing, Skyscraper йәки Unique Rectangle. Мастар кимәленә сылбырҙар, ALS-XZ йәки Forcing Net кәрәк."
+            "Кимәлде йомаҡҡа кәрәк булған ысулдар билдәләй. Еңел һәм Уртаса бары яңғыҙҙар менән сиселә, һәм Еңел кимәл иң кәмендә 37 бирелгән һан менән башлана. Ауыр кимәлгә бикләнгән кандидаттар йәки парҙар һәм өслөктәр кәрәк. Эксперт кимәленә иң кәмендә бер ҡатмарлы ҡалып кәрәк, мәҫәлән, X-Wing, Y-Wing, Skyscraper йәки Unique Rectangle. Мастар кимәленә сылбырҙар, ALS-XZ йәки Forcing Net кәрәк."
           ],
           [
             "Билдәләрҙе бөтә күҙәнәктәргә тултырыу яҡшыраҡмы, әллә ҡайһы берҙәренә генәме?",
@@ -68347,7 +68349,7 @@
           ],
           [
             "ئاسان، ئوتتۇرا، قىيىن، مۇتەخەسسىس ۋە ئۇستا دەرىجىلىرىنىڭ پەرقى نېمە؟",
-            "دەرىجىنى تېپىشماققا لازىم بولغان ئۇسۇللار بەلگىلەيدۇ. ئاسان ۋە ئوتتۇرا پەقەت يالغۇزلار بىلەن يېشىلىدۇ، ئاسان دەرىجە ئەڭ ئاز دېگەندە 38 بېرىلگەن رەقەم بىلەن باشلىنىدۇ. قىيىن دەرىجىگە قۇلۇپلانغان نامزاتلار ياكى جۈپ ۋە ئۈچلۈكلەر لازىم. مۇتەخەسسىس دەرىجىسىگە ئەڭ ئاز دېگەندە بىر مۇرەككەپ شەكىل، مەسىلەن X-Wing، Y-Wing، Skyscraper ياكى Unique Rectangle لازىم. ئۇستا دەرىجىگە زەنجىرلەر، ALS-XZ ياكى Forcing Net لازىم."
+            "دەرىجىنى تېپىشماققا لازىم بولغان ئۇسۇللار بەلگىلەيدۇ. ئاسان ۋە ئوتتۇرا پەقەت يالغۇزلار بىلەن يېشىلىدۇ، ئاسان دەرىجە ئەڭ ئاز دېگەندە 37 بېرىلگەن رەقەم بىلەن باشلىنىدۇ. قىيىن دەرىجىگە قۇلۇپلانغان نامزاتلار ياكى جۈپ ۋە ئۈچلۈكلەر لازىم. مۇتەخەسسىس دەرىجىسىگە ئەڭ ئاز دېگەندە بىر مۇرەككەپ شەكىل، مەسىلەن X-Wing، Y-Wing، Skyscraper ياكى Unique Rectangle لازىم. ئۇستا دەرىجىگە زەنجىرلەر، ALS-XZ ياكى Forcing Net لازىم."
           ],
           [
             "بەلگىلەرنى ھەممە خانىغا تولدۇرغان ياخشىمۇ ياكى بەزىلىرىگىلا؟",
@@ -69685,7 +69687,7 @@
           ],
           [
             "Ańsat, Ortasha, Qıyın, Ekspert hám Usta dárejeleriniń parqı nede?",
-            "Dárejeni jumbaqqa kerek bolǵan usıllar belgileydi. Ańsat hám Ortasha tek jalǵızlar menen sheshiledi, al Ańsat dáreje keminde 38 berilgen san menen baslanadı. Qıyın dárejege qulıplanǵan talapkerler yamasa juplar hám úshlikler kerek. Ekspert dárejesine keminde bir quramalı úlgi kerek, máselen, X-Wing, Y-Wing, Skyscraper yamasa Unique Rectangle. Usta dárejesine shınjırlar, ALS-XZ yamasa Forcing Net kerek."
+            "Dárejeni jumbaqqa kerek bolǵan usıllar belgileydi. Ańsat hám Ortasha tek jalǵızlar menen sheshiledi, al Ańsat dáreje keminde 37 berilgen san menen baslanadı. Qıyın dárejege qulıplanǵan talapkerler yamasa juplar hám úshlikler kerek. Ekspert dárejesine keminde bir quramalı úlgi kerek, máselen, X-Wing, Y-Wing, Skyscraper yamasa Unique Rectangle. Usta dárejesine shınjırlar, ALS-XZ yamasa Forcing Net kerek."
           ],
           [
             "Belgilerdi barlıq kateklerge toltırǵan jaqsı ma yamasa ayırımlarına ǵana ma?",
@@ -71023,7 +71025,7 @@
           ],
           [
             "Qolay, Orta, Qıyın, Ekspert ve Usta arasında ne farq bar?",
-            "Seviyeni bilmeceniñ talap etken usulları belgiley. Qolay ve Orta yalıñız tekler ile çezile, Qolay ise eñ az 38 berilgen raqam ile başlay. Qıyın kilitli namzetler yaki çiftler ve üçlükler talap ete. Ekspert eñ az bir mürekkep şekil, meselâ X-Wing, Y-Wing, Skyscraper yaki Unique Rectangle talap ete. Usta zincirler, ALS-XZ yaki Forcing Net talap ete."
+            "Seviyeni bilmeceniñ talap etken usulları belgiley. Qolay ve Orta yalıñız tekler ile çezile, Qolay ise eñ az 37 berilgen raqam ile başlay. Qıyın kilitli namzetler yaki çiftler ve üçlükler talap ete. Ekspert eñ az bir mürekkep şekil, meselâ X-Wing, Y-Wing, Skyscraper yaki Unique Rectangle talap ete. Usta zincirler, ALS-XZ yaki Forcing Net talap ete."
           ],
           [
             "Notlarnı bütün hüceyrelerge yazmaq yahşımı, yoqsa yalıñız bazılarına?",
@@ -72361,7 +72363,7 @@
           ],
           [
             "Чэпчэки, Орто, Уустук, Эксперт уонна Мастар тугунан араастаһаллар?",
-            "Таһымы таабырыҥҥа наада ньымалар быһаараллар. Чэпчэки уонна Орто соҕотохторунан эрэ быһаарыллаллар, оттон Чэпчэки саатар 38 бэриллибит сыыппаранан саҕаланар. Уустукка хатанан кандидаттар эбэтэр паралар уонна үстэр наадалар. Эксперт таһымҥа саатар биир уустук ойуу наада, холобур, X-Wing, Y-Wing, Skyscraper эбэтэр Unique Rectangle. Мастарга X-Chain, ALS-XZ эбэтэр Forcing Net наада."
+            "Таһымы таабырыҥҥа наада ньымалар быһаараллар. Чэпчэки уонна Орто соҕотохторунан эрэ быһаарыллаллар, оттон Чэпчэки саатар 37 бэриллибит сыыппаранан саҕаланар. Уустукка хатанан кандидаттар эбэтэр паралар уонна үстэр наадалар. Эксперт таһымҥа саатар биир уустук ойуу наада, холобур, X-Wing, Y-Wing, Skyscraper эбэтэр Unique Rectangle. Мастарга X-Chain, ALS-XZ эбэтэр Forcing Net наада."
           ],
           [
             "Бэлиэлэри хас биирдии клеткаҕа суруйар ордук дуу, сорохторугар эрэ дуу?",
@@ -73699,7 +73701,7 @@
           ],
           [
             "Енгил, Орта, Къыйын, Эксперт ва Мастер даражаланы арасында не башгъалыкъ бар?",
-            "Даражаны табышмагъа тарыкъ усуллар белгилей. Енгил ва Орта тек ялгъызлар булан чечиле, Енгил буса энг аз да 38 берилген сан булан башлана. Къыйынгъа бегитилген кандидатлар яда экилер ва уьчлер тарыкъ. Экспертге X-Wing, Y-Wing, Skyscraper яда Unique Rectangle йимик энг аз да бир къыйын фигура тарыкъ. Мастергъа X-Chain, ALS-XZ яда Forcing Net тарыкъ."
+            "Даражаны табышмагъа тарыкъ усуллар белгилей. Енгил ва Орта тек ялгъызлар булан чечиле, Енгил буса энг аз да 37 берилген сан булан башлана. Къыйынгъа бегитилген кандидатлар яда экилер ва уьчлер тарыкъ. Экспертге X-Wing, Y-Wing, Skyscraper яда Unique Rectangle йимик энг аз да бир къыйын фигура тарыкъ. Мастергъа X-Chain, ALS-XZ яда Forcing Net тарыкъ."
           ],
           [
             "Белгилени гьар клеткагъа язмакъ яхшымы, яда тек бир-бирлерине?",
@@ -75037,7 +75039,7 @@
           ],
           [
             "آسان، اورتا، چتین، اوزمان و اوستا آراسیندا نه فرق وار؟",
-            "سویّه‌نی بولماجانین طلب ائتدیگی اوصوللار تعیین ائدیر. آسان و اورتا یالنیز تکلرله حل اولونور، آسان ایسه ان آزی 38 وئریلمیش رقمله باشلاییر. چتین، کیلیدلی نامیزدلر یا دا جوتلر و اوچلوکلر طلب ائدیر. اوزمان، ان آزی بیر قاباقجیل نقش طلب ائدیر، مثلاً X-Wing، Y-Wing، Skyscraper یا Unique Rectangle. اوستا، زنجیرلر، ALS-XZ یا Forcing Net طلب ائدیر."
+            "سویّه‌نی بولماجانین طلب ائتدیگی اوصوللار تعیین ائدیر. آسان و اورتا یالنیز تکلرله حل اولونور، آسان ایسه ان آزی 37 وئریلمیش رقمله باشلاییر. چتین، کیلیدلی نامیزدلر یا دا جوتلر و اوچلوکلر طلب ائدیر. اوزمان، ان آزی بیر قاباقجیل نقش طلب ائدیر، مثلاً X-Wing، Y-Wing، Skyscraper یا Unique Rectangle. اوستا، زنجیرلر، ALS-XZ یا Forcing Net طلب ائدیر."
           ],
           [
             "قئیدلری هر خانایا یوخسا یالنیز بعضیلرینه یازماق داها یاخشیدیر؟",
@@ -76375,7 +76377,7 @@
           ],
           [
             "Mis vahe on tasemetel Lihtne, Keskmine, Raske, Ekspert ja Meister?",
-            "Taseme määrab mõistatusele vajalik tehnika. Tasemeid Lihtne ja Keskmine lahendatakse vaid üksikutega ning Lihtne algab vähemalt 38 antud numbriga. Tase Raske nõuab lukustatud kandidaate või paare ja kolmikuid. Tase Ekspert nõuab vähemalt ühte arenenud mustrit, nagu X-Wing, Y-Wing, Skyscraper või Unique Rectangle. Tase Meister nõuab ahelaid, peaaegu lukustatud komplekte või sundtakistuse võrke. Taseme nime kõrval olev number on mõistatuse raskusastme hinnang, mille määrab raskeim samm, mida on vaja."
+            "Taseme määrab mõistatusele vajalik tehnika. Tasemeid Lihtne ja Keskmine lahendatakse vaid üksikutega ning Lihtne algab vähemalt 37 antud numbriga. Tase Raske nõuab lukustatud kandidaate või paare ja kolmikuid. Tase Ekspert nõuab vähemalt ühte arenenud mustrit, nagu X-Wing, Y-Wing, Skyscraper või Unique Rectangle. Tase Meister nõuab ahelaid, peaaegu lukustatud komplekte või sundtakistuse võrke. Taseme nime kõrval olev number on mõistatuse raskusastme hinnang, mille määrab raskeim samm, mida on vaja."
           ],
           [
             "Kas märkmed on parem täita kõigis lahtrites või ainult mõnes?",
@@ -77713,7 +77715,7 @@
           ],
           [
             "آسان، اورتا، چتین، اوستا و بزرگ آراسیندا نه فرق وار؟",
-            "درجه‌نی بولماجانین ایسته‌دیگی تکنیکلار بیلیرله‌یر. آسان و اورتا یالنیز تکلارلا حل آلونور؛ آسان ان آزی 38 وئریلمیش رقمله باشلاییر. چتین بستیل نامزدلار یا جؤت اوچلولار ایسته‌یر. اوستا X-Wing، Y-Wing، Skyscraper یا Unique Rectangle گیبی ان آزی بیر سخت ننه ایسته‌یر. بزرگ زنجیرلر، ALS-XZ یا Forcing Net ایسته‌یر."
+            "درجه‌نی بولماجانین ایسته‌دیگی تکنیکلار بیلیرله‌یر. آسان و اورتا یالنیز تکلارلا حل آلونور؛ آسان ان آزی 37 وئریلمیش رقمله باشلاییر. چتین بستیل نامزدلار یا جؤت اوچلولار ایسته‌یر. اوستا X-Wing، Y-Wing، Skyscraper یا Unique Rectangle گیبی ان آزی بیر سخت ننه ایسته‌یر. بزرگ زنجیرلر، ALS-XZ یا Forcing Net ایسته‌یر."
           ],
           [
             "قیدلری هر خانایا یازماق یاخشیدیر، یوخسا یالنیز بعضیسینه؟",
