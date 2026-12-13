@@ -538,6 +538,7 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en):
         "- Platforms: web browser, iPhone, iPad, Mac, Apple TV, Apple Vision Pro, Android, Windows, Meta Quest",
         "- Apple apps: free on the App Store for iPhone, iPad, Mac, Apple TV and Apple Vision Pro, no ads, no account, works offline, iOS 15 or newer",
         "- Android app: version %s, %d KB APK, no permissions, no internet access, Android 8 or newer" % (version, size),
+        "- Huawei: the Android APK uses no Google services and runs on Huawei phones that run Android apps",
         "- License: GPL-3.0, source on GitHub",
         "- Author: %s (alparslandev)" % AUTHOR,
         "- Updated: " + lastmod,
