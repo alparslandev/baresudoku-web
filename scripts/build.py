@@ -52,6 +52,8 @@ BOTS = [
 CONTENT_SIGNAL = "Content-Signal: search=yes, ai-input=yes, ai-train=yes"
 ROBOTS_DISALLOW = ["Disallow: /api/", "Disallow: /stats/"]
 TOPIC_CODES = {}
+ABOUT_CODES = []
+JOB_TITLE = "Software Team Lead"
 DAILY_FAQ_CODES = set()
 CSP = "default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'unsafe-inline'; img-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
 DISCOVERY_CACHE = "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
@@ -81,6 +83,14 @@ def privacy_path(code):
 
 def privacy_url(code):
     return SITE + privacy_path(code)
+
+
+def about_path(code):
+    return i18n.path(code) + "about/"
+
+
+def about_url(code):
+    return SITE + about_path(code)
 
 
 def daily_path(code):
@@ -189,8 +199,9 @@ def content(code, entry, languages, version, size, lastmod, web, learn, solver_c
     for question, answer in entry["faq"]:
         parts.append("<details><summary>%s</summary><p>%s</p></details>" % (f(question), f(answer)))
     author_links = "".join(' · <a href="%s" rel="me">%s</a>' % (TRACKED_LINKS.get(url, url), esc(label)) for label, url in AUTHOR_LINKS)
-    parts.append('<p class="meta">%s%s · Web %s · Android %s%s · <a href="%s">%s</a> · <a href="%s">%s</a> · <a href="%s">%s</a> · %s <time datetime="%s">%s</time></p>' % (
-        f(entry["madeBy"]), author_links, web, version, store_link(), WEB_REPO, f(entry["source"]), ANDROID_REPO, f(entry["androidSource"]), privacy_path(code), f(entry["privacyHeading"]), f(entry["updated"]), lastmod, lastmod))
+    about_link = '<a href="%s">%s</a> · ' % (about_path(code), f(entry["about"]["link"])) if code in ABOUT_CODES else ""
+    parts.append('<p class="meta">%s%s · Web %s · Android %s%s · <a href="%s">%s</a> · <a href="%s">%s</a> · %s<a href="%s">%s</a> · %s <time datetime="%s">%s</time></p>' % (
+        f(entry["madeBy"]), author_links, web, version, store_link(), WEB_REPO, f(entry["source"]), ANDROID_REPO, f(entry["androidSource"]), about_link, privacy_path(code), f(entry["privacyHeading"]), f(entry["updated"]), lastmod, lastmod))
     parts.append('<nav aria-label="%s">%s</nav>' % (f(entry["languagesLabel"]), language_links(languages)))
     parts.append("</section>")
     return "\n".join(parts)
@@ -215,7 +226,7 @@ def tool_jsonld(code, url, tool, lastmod):
     faq = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in tool["faq"]]
     graph = [
         {"@type": "WebSite", "@id": WEBSITE_ID, "url": SITE + "/", "name": NAME, "publisher": {"@id": PERSON_ID}},
-        {"@type": "Person", "@id": PERSON_ID, "name": AUTHOR, "alternateName": "alparslandev", "url": AUTHOR_URL, "sameAs": SAME_AS},
+        person_node(),
         {
             "@type": ["WebPage", "FAQPage"], "@id": url + "#webpage", "url": url, "name": tool["title"], "description": tool["description"],
             "inLanguage": code, "dateModified": lastmod, "isPartOf": {"@id": WEBSITE_ID}, "about": {"@id": GAME_ID}, "breadcrumb": {"@id": url + "#breadcrumb"},
@@ -328,7 +339,7 @@ def daily_jsonld(code, entry, lastmod):
     faq = daily_faq(code, entry)
     graph = [
         {"@type": "WebSite", "@id": WEBSITE_ID, "url": SITE + "/", "name": NAME, "publisher": {"@id": PERSON_ID}},
-        {"@type": "Person", "@id": PERSON_ID, "name": AUTHOR, "alternateName": "alparslandev", "url": AUTHOR_URL, "sameAs": SAME_AS},
+        person_node(),
         {
             "@type": ["WebPage", "FAQPage"] if faq else "WebPage", "@id": daily_url(code) + "#webpage", "url": daily_url(code), "name": entry["dailyTitle"], "description": entry["dailyDescription"],
             "inLanguage": code, "dateModified": lastmod, "isPartOf": {"@id": WEBSITE_ID}, "about": {"@id": GAME_ID},
@@ -351,7 +362,7 @@ def jsonld(code, entry, languages, version, size, lastmod, web):
     faq = [{"@type": "Question", "name": f(q), "acceptedAnswer": {"@type": "Answer", "text": f(a)}} for q, a in entry["faq"]]
     graph = [
         {"@type": "WebSite", "@id": WEBSITE_ID, "url": SITE + "/", "name": NAME, "inLanguage": codes, "publisher": {"@id": PERSON_ID}},
-        {"@type": "Person", "@id": PERSON_ID, "name": AUTHOR, "alternateName": "alparslandev", "url": AUTHOR_URL, "sameAs": SAME_AS},
+        person_node(),
         {
             "@type": ["WebApplication", "VideoGame"], "@id": GAME_ID, "name": NAME, "url": SITE + "/", "description": f(entry["description"]),
             "applicationCategory": "GameApplication", "genre": "Puzzle", "gamePlatform": "Web browser", "playMode": "SinglePlayer",
@@ -537,7 +548,7 @@ def urlset(codes, resolve, lastmod_of):
 
 
 def sitemap_files(languages, guide_languages, lastmod, guide_dates, daily_codes, solver_codes, print_codes, app_codes, topic_codes):
-    files = {"sitemap-play.xml": urlset(languages, i18n.path, lambda c: lastmod), "sitemap-daily.xml": urlset(list(daily_codes), daily_path, lambda c: lastmod), "sitemap-solver.xml": urlset(solver_codes, solver_path, lambda c: lastmod), "sitemap-print.xml": urlset(print_codes, print_path, lambda c: lastmod), "sitemap-privacy.xml": urlset(languages, privacy_path, lambda c: lastmod)}
+    files = {"sitemap-play.xml": urlset(languages, i18n.path, lambda c: lastmod), "sitemap-daily.xml": urlset(list(daily_codes), daily_path, lambda c: lastmod), "sitemap-solver.xml": urlset(solver_codes, solver_path, lambda c: lastmod), "sitemap-print.xml": urlset(print_codes, print_path, lambda c: lastmod), "sitemap-privacy.xml": urlset(languages, privacy_path, lambda c: lastmod), "sitemap-about.xml": urlset(ABOUT_CODES, about_path, lambda c: lastmod)}
     for slug in i18n.APP_SLUGS:
         files["sitemap-%s.xml" % slug] = urlset(app_codes, app_path(slug), lambda c: lastmod)
     for slug in i18n.TOPIC_SLUGS:
@@ -571,6 +582,56 @@ def privacy_page(template, css, code, entry, languages, lastmod):
         "{{LASTMOD}}": lastmod,
         "{{LANGUAGES_LABEL}}": f(entry["languagesLabel"]),
         "{{LANGUAGE_LINKS}}": "".join('<a href="%s" hreflang="%s" lang="%s">%s</a>' % (privacy_path(c), c, c, esc(languages[c][0])) for c in languages),
+    }
+    out = template
+    for key, value in values.items():
+        out = out.replace(key, value)
+    return out
+
+
+def person_node():
+    return {"@type": "Person", "@id": PERSON_ID, "name": AUTHOR, "alternateName": "alparslandev", "jobTitle": JOB_TITLE, "url": AUTHOR_URL, "sameAs": SAME_AS}
+
+
+def about_page(template, css, code, entry, codes, languages, version, size, lastmod):
+    def plain(text):
+        return fill(text, version, size)
+
+    def f(text):
+        return esc(plain(text))
+    texts = entry["about"]
+    url = about_url(code)
+    graph = [
+        {
+            "@type": "AboutPage", "@id": url + "#webpage", "url": url, "name": plain(texts["heading"]), "description": plain(texts["description"]),
+            "inLanguage": code, "dateModified": lastmod, "isPartOf": {"@id": WEBSITE_ID}, "about": {"@id": GAME_ID}, "mainEntity": {"@id": PERSON_ID}, "author": {"@id": PERSON_ID},
+        },
+        person_node(),
+        {
+            "@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": NAME, "item": url_of(code)},
+                {"@type": "ListItem", "position": 2, "name": plain(texts["link"]), "item": url},
+            ],
+        },
+    ]
+    body = ["<p>%s</p>" % f(paragraph) for paragraph in texts["text"]]
+    links = [(AUTHOR, AUTHOR_URL)] + [(label, link) for label, link in AUTHOR_LINKS] + [("GitHub", SAME_AS[0])]
+    body.append("<p>%s</p>" % " · ".join('<a href="%s" rel="me">%s</a>' % (TRACKED_LINKS.get(link, link), esc(label)) for label, link in links))
+    body.append('<script type="application/ld+json">%s</script>' % json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"))
+    values = {
+        "{{LANG}}": code,
+        "{{DIR}}": "rtl" if code in i18n.RTL else "ltr",
+        "{{TITLE}}": f(texts["heading"]) + " · " + f(texts["link"]),
+        "{{DESCRIPTION}}": f(texts["description"]),
+        "{{URL}}": url,
+        "{{ALTERNATES}}": "\n".join(alternate_links(codes, about_url, '<link rel="alternate" hreflang="%s" href="%s">')),
+        "{{CSS}}": css,
+        "{{HEADING}}": f(texts["heading"]),
+        "{{BODY}}": "\n".join(body),
+        "{{HOME}}": i18n.path(code),
+        "{{LASTMOD}}": lastmod,
+        "{{LANGUAGES_LABEL}}": esc(entry["languagesLabel"]),
+        "{{LANGUAGE_LINKS}}": "".join('<a href="%s" hreflang="%s" lang="%s">%s</a>' % (about_path(c), c, c, esc(languages[c][0])) for c in codes),
     }
     out = template
     for key, value in values.items():
@@ -687,7 +748,8 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en, strings_en
         "",
         "## Optional",
         "- [Full text](%s/llms-full.txt): the complete page text in English and Turkish, the guides in English, plus a one-line summary in every language" % SITE,
-        "- [Author](%s): %s" % (AUTHOR_URL, AUTHOR),
+        "- [About](%s): why Bare Sudoku exists, in the author's own words" % about_url("en"),
+        "- [Author](%s): %s, %s" % (AUTHOR_URL, AUTHOR, JOB_TITLE),
         "- [Privacy policy](%s): no personal data, no account, no cookies; anonymous play counters" % privacy_url("en"),
         "- [Stats](%s/stats/): the anonymous counters, public" % SITE,
     ]
@@ -701,6 +763,8 @@ def full_text(entry, version, size):
     lines += ["", "## " + entry["androidHeading"], fill(entry["android"], version, size) + " " + APK_URL, "", "## " + entry["privacyHeading"], entry["privacy"], "", "## " + entry["faqHeading"]]
     for question, answer in entry["faq"]:
         lines += ["", "### " + fill(question, version, size), fill(answer, version, size)]
+    if entry.get("about"):
+        lines += ["", "## " + entry["about"]["heading"]] + [fill(paragraph, version, size) for paragraph in entry["about"]["text"]]
     return lines
 
 
@@ -771,6 +835,7 @@ def main():
     solver_codes = [code for code in languages if i18n.has_solver(site[code]) and code in guides]
     print_codes = [code for code in languages if i18n.has_print(site[code]) and code in guides]
     topic_base = [code for code in languages if code in guides and code in daily_codes and code in solver_codes and code in print_codes]
+    ABOUT_CODES.extend(code for code in languages if i18n.has_about(code, site[code], site["en"]))
     TOPIC_CODES.update({slug: [code for code in topic_base if i18n.has_topic(code, site[code], site["en"], slug)] for slug in i18n.TOPIC_SLUGS})
     DAILY_FAQ_CODES.update(code for code in daily_codes if i18n.has_daily_faq(code, site[code], site["en"]))
     play_index = i18n.index_of(keys, "play")
@@ -805,6 +870,8 @@ def main():
     privacy_template = read("src", "privacy.html")
     for code in languages:
         write(dist, os.path.join(privacy_path(code).strip("/"), "index.html"), privacy_page(privacy_template, css, code, site[code], languages, lastmod))
+    for code in ABOUT_CODES:
+        write(dist, os.path.join(about_path(code).strip("/"), "index.html"), about_page(privacy_template, css, code, site[code], ABOUT_CODES, languages, version, size, lastmod))
     app_codes = [code for code in languages if i18n.has_apps(site[code])]
     for code in app_codes:
         for slug in i18n.APP_SLUGS:

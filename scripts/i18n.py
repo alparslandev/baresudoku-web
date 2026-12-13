@@ -126,6 +126,29 @@ def has_apps(entry):
     return True
 
 
+ABOUT_KEYS = ["link", "heading", "description", "text"]
+
+
+def has_about(code, entry, reference):
+    texts = entry.get("about")
+    if not texts:
+        return False
+    for k in ABOUT_KEYS:
+        if not texts.get(k):
+            fail(code, "about.%s eksik" % k)
+    low = DESCRIPTION_MIN_DENSE if code in DENSE else DESCRIPTION_MIN
+    n = len(texts["description"])
+    if n < low or n > DESCRIPTION_MAX:
+        fail(code, "about.description %d karakter, %d-%d olmali" % (n, low, DESCRIPTION_MAX))
+    source = reference["about"]["text"]
+    if not isinstance(texts["text"], list) or len(texts["text"]) != len(source):
+        fail(code, "about.text %d paragraf olmali" % len(source))
+    for i, (paragraph, original) in enumerate(zip(texts["text"], source)):
+        if not paragraph or placeholders(paragraph) != placeholders(original):
+            fail(code, "about.text[%d] yer tutuculari en ile ayni olmali" % i)
+    return True
+
+
 TOPIC_SLUGS = ["hints", "classroom", "levels", "times"]
 DATA_TOPICS = ("levels", "times")
 TOPIC_KEYS = ["title", "description", "h1", "link", "intro", "sections", "faq"]
