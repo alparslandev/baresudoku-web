@@ -139,7 +139,7 @@
       "dailyH1": "Daily Sudoku",
       "dailyIntro": "Every day brings one new puzzle per level, the same for every player in the world. Solve it, then share your time with friends. The daily puzzle is generated on your device from the date, so it works offline too, and yesterday's puzzle is gone at midnight.",
       "solver": {
-        "title": "Sudoku Solver: Step-by-Step Solution with Techniques",
+        "title": "Free Sudoku Solver with Step-by-Step Explanations",
         "description": "Paste or type any Sudoku and get the solution step by step. Each move names its technique, from singles to X-Wing and chains, with the difficulty rating.",
         "h1": "Sudoku solver, step by step",
         "intro": "Type the givens into the grid or paste 81 characters (digits, with 0 or a dot for empty cells). Next step shows one move at a time with the technique behind it; Solve lists every step and ends with the puzzle's level and rating. The solver runs in your browser, nothing is uploaded, and it uses the same logic as the game's hints, so every step is a deduction, never a guess.",
@@ -175,7 +175,7 @@
         ]
       },
       "print": {
-        "title": "Printable Sudoku: Free Puzzles to Print at Every Level",
+        "title": "Free Printable Sudoku with Solutions, Print or Save as PDF",
         "description": "Print free Sudoku puzzles: pick a level from Easy to Master and one to six puzzles per sheet, with the solutions on a separate page. No ads, no sign-up.",
         "h1": "Printable Sudoku puzzles",
         "intro": "Pick a level and how many puzzles you want on the sheet, then print. The puzzles come from the same generator as the game, so each one has exactly one solution, needs no guessing and shows its level and rating. The solutions print on a separate page, so you can leave them out, and the link at the bottom of the sheet brings back the same puzzles with their solutions.",
@@ -199,6 +199,10 @@
           [
             "Can I get the solutions later?",
             "Yes. The link printed at the bottom of the sheet opens the same puzzles with their solutions. For a step-by-step solution with the technique behind every move, type the givens into the solver."
+          ],
+          [
+            "Can I save the puzzles as a PDF?",
+            "Yes. Press Print and choose Save as PDF in your browser's print dialog. The puzzles and the solutions page are saved in one file that you can keep, send or print later."
           ]
         ]
       },
@@ -466,7 +470,7 @@
       "dailyH1": "Günlük Sudoku",
       "dailyIntro": "Her gün seviye başına bir yeni bulmaca gelir, dünyadaki her oyuncu için aynısı. Çöz, sonra süreni arkadaşlarınla paylaş. Günlük bulmaca cihazında tarihten üretilir; bu yüzden internetsiz de çalışır ve dünün bulmacası gece yarısı gider.",
       "solver": {
-        "title": "Sudoku Çözücü: Tekniklerle Adım Adım Çözüm",
+        "title": "Ücretsiz Sudoku Çözücü: Açıklamalı, Adım Adım Çözüm",
         "description": "Herhangi bir sudokuyu yapıştır ya da yaz, çözümünü adım adım al. Her hamle kullandığı tekniği söyler: tek adaydan X-Wing'e ve zincirlere, zorluk derecesiyle.",
         "h1": "Sudoku çözücü, adım adım",
         "intro": "Verili rakamları ızgaraya yaz ya da 81 karakter yapıştır (rakamlar; boş hücre için 0 ya da nokta). Sonraki adım, hamleleri arkasındaki teknikle birer birer gösterir; Çöz, bütün adımları listeler ve bulmacanın seviyesi ile derecesini verir. Çözücü tarayıcında çalışır, hiçbir şey yüklenmez; oyunun ipuçlarıyla aynı mantığı kullanır, yani her adım bir çıkarımdır, asla tahmin değildir.",
@@ -502,7 +506,7 @@
         ]
       },
       "print": {
-        "title": "Yazdırılabilir Sudoku: Her Seviyede Ücretsiz Bulmaca",
+        "title": "Yazdırılabilir Sudoku: Çözümlü, Ücretsiz, PDF Olarak da",
         "description": "Ücretsiz sudoku bulmacaları yazdır: Kolay'dan Usta'ya bir seviye ve sayfa başına bir ile altı bulmaca seç; çözümler ayrı sayfada basılır. Reklamsız, üyeliksiz.",
         "h1": "Yazdırılabilir sudoku bulmacaları",
         "intro": "Bir seviye ve sayfaya kaç bulmaca istediğini seç, sonra yazdır. Bulmacalar oyunla aynı üreteçten gelir; her birinin tam olarak tek çözümü vardır, tahmin gerektirmez, seviyesini ve derecesini gösterir. Çözümler ayrı sayfaya basılır, istersen dışarıda bırakırsın; sayfanın altındaki bağlantı aynı bulmacaları çözümleriyle geri getirir.",
@@ -526,6 +530,10 @@
           [
             "Çözümleri sonradan alabilir miyim?",
             "Evet. Sayfanın altına basılan bağlantı aynı bulmacaları çözümleriyle açar. Her hamlenin arkasındaki teknikle adım adım çözüm için verili rakamları çözücüye yaz."
+          ],
+          [
+            "Bulmacaları PDF olarak kaydedebilir miyim?",
+            "Evet. Yazdır'a bas ve tarayıcının yazdırma penceresinde PDF olarak kaydet'i seç. Bulmacalar ve çözüm sayfası tek dosyaya kaydedilir; saklayabilir, gönderebilir ya da sonra yazdırabilirsin."
           ]
         ]
       },
