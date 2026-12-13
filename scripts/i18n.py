@@ -65,7 +65,7 @@ def web(keys, languages):
     return {code: {"name": languages[code][0], "rtl": code in RTL, "s": table(keys, languages[code])} for code in order}
 
 
-SITE_KEYS = ["title", "description", "h1", "intro", "featuresHeading", "features", "androidHeading", "android", "androidLink", "privacyHeading", "privacy", "faqHeading", "faq", "madeBy", "source", "androidSource", "updated", "languagesLabel", "ogAlt"]
+SITE_KEYS = ["title", "description", "h1", "intro", "featuresHeading", "features", "appleHeading", "apple", "appleLink", "androidHeading", "android", "androidLink", "privacyHeading", "privacy", "faqHeading", "faq", "madeBy", "source", "androidSource", "updated", "languagesLabel", "ogAlt"]
 DAILY_KEYS = ["dailyTitle", "dailyDescription", "dailyH1", "dailyIntro"]
 
 

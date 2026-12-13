@@ -23,6 +23,12 @@ LICENSE_URL = WEB_REPO + "/blob/main/LICENSE"
 ANDROID_LICENSE_URL = ANDROID_REPO + "/blob/main/LICENSE"
 APK_FALLBACK = ("1.7", 53644)
 APP_STORE_URL = "https://apps.apple.com/app/id6817510508"
+APPLE_ID = SITE + "/#apple"
+APPLE_NAME = NAME + ": No Ads"
+APPLE_SYSTEMS = "iOS 15.0 or later, iPadOS 15.0 or later, macOS, tvOS, visionOS"
+MICROSOFT_STORE_URL = "https://apps.microsoft.com/detail/9N6PCVLPMQ4F"
+META_QUEST_URL = "https://www.meta.com/experiences/1531867130013993/"
+STORES = [("App Store", APP_STORE_URL), ("Microsoft Store", MICROSOFT_STORE_URL), ("Meta Quest", META_QUEST_URL)]
 BOTS = [
     "Googlebot", "Bingbot", "Applebot", "DuckDuckBot", "YandexBot", "Google-Extended", "GoogleOther", "GPTBot", "OAI-SearchBot",
     "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Perplexity-User",
@@ -86,7 +92,7 @@ def print_url(code):
 
 
 def store_link():
-    return ' · <a href="%s">App Store</a>' % APP_STORE_URL if APP_STORE_URL else ""
+    return "".join(' · <a href="%s">%s</a>' % (url, label) for label, url in STORES)
 
 
 def esc(text):
@@ -146,6 +152,8 @@ def content(code, entry, languages, version, size, lastmod, web, learn, solver_c
         if code in print_codes:
             extras.append((print_path(code), entry["print"]["link"]))
         parts.append(guide.learn_block(code, learn, extras))
+    parts.append("<h2>%s</h2>" % f(entry["appleHeading"]))
+    parts.append('<p>%s <a href="%s">%s</a></p>' % (f(entry["apple"]), APP_STORE_URL, f(entry["appleLink"])))
     parts.append("<h2>%s</h2>" % f(entry["androidHeading"]))
     parts.append('<p>%s <a href="%s">%s</a></p>' % (f(entry["android"]), APK_URL, f(entry["androidLink"])))
     parts.append("<h2>%s</h2>" % f(entry["privacyHeading"]))
@@ -314,6 +322,11 @@ def jsonld(code, entry, languages, version, size, lastmod, web):
             "isAccessibleForFree": True, "isFamilyFriendly": True, "offers": offer(), "inLanguage": codes, "softwareVersion": web,
             "featureList": [f(item) for item in entry["features"]], "image": OG_IMAGE, "dateModified": lastmod, "license": LICENSE_URL,
             "sameAs": [WEB_REPO, ALTERNATIVETO], "author": {"@id": PERSON_ID}, "publisher": {"@id": PERSON_ID},
+        },
+        {
+            "@type": "MobileApplication", "@id": APPLE_ID, "name": APPLE_NAME, "description": f(entry["apple"]), "url": APP_STORE_URL,
+            "applicationCategory": "GameApplication", "operatingSystem": APPLE_SYSTEMS, "installUrl": APP_STORE_URL,
+            "isAccessibleForFree": True, "offers": offer(), "sameAs": APP_STORE_URL, "author": {"@id": PERSON_ID},
         },
         {
             "@type": "MobileApplication", "@id": ANDROID_ID, "name": NAME + " for Android", "description": f(entry["android"]), "url": ANDROID_REPO,
@@ -522,6 +535,8 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en):
     lines += ["- " + fill(item, version, size) for item in en["features"]]
     lines += [
         "- Web version: %s" % web,
+        "- Platforms: web browser, iPhone, iPad, Mac, Apple TV, Apple Vision Pro, Android, Windows, Meta Quest",
+        "- Apple apps: free on the App Store for iPhone, iPad, Mac, Apple TV and Apple Vision Pro, no ads, no account, works offline, iOS 15 or newer",
         "- Android app: version %s, %d KB APK, no permissions, no internet access, Android 8 or newer" % (version, size),
         "- License: GPL-3.0, source on GitHub",
         "- Author: %s (alparslandev)" % AUTHOR,
@@ -532,6 +547,11 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en):
     lines += ["- [%s (%s)](%s): %s" % (NAME, languages[c][0], url_of(c), fill(site[c]["h1"], version, size)) for c in languages]
     lines += guide.llms_lines(guide_en)
     lines += [
+        "",
+        "## Apps",
+        "- [%s on the App Store](%s): %s" % (APPLE_NAME, APP_STORE_URL, fill(en["apple"], version, size)),
+        "- [Windows app on the Microsoft Store](%s): the same game for Windows, a paid app" % MICROSOFT_STORE_URL,
+        "- [Meta Quest app](%s): the same game for Meta Quest headsets" % META_QUEST_URL,
         "",
         "## Android app",
         "- [APK download](%s): version %s, %d KB, signed, installs on Android 8 or newer" % (APK_URL, version, size),
@@ -558,6 +578,7 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en):
 def full_text(entry, version, size):
     lines = ["# " + fill(entry["h1"], version, size), "", fill(entry["intro"], version, size), "", "## " + entry["featuresHeading"]]
     lines += ["- " + fill(item, version, size) for item in entry["features"]]
+    lines += ["", "## " + entry["appleHeading"], fill(entry["apple"], version, size) + " " + APP_STORE_URL]
     lines += ["", "## " + entry["androidHeading"], fill(entry["android"], version, size) + " " + APK_URL, "", "## " + entry["privacyHeading"], entry["privacy"], "", "## " + entry["faqHeading"]]
     for question, answer in entry["faq"]:
         lines += ["", "### " + fill(question, version, size), fill(answer, version, size)]
