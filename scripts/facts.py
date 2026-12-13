@@ -192,6 +192,28 @@ def times_file(modified):
     }
 
 
+def llms_lines(strings):
+    v = values("en")
+    n = SAMPLE["perLevel"]
+    advanced = ["%s (%s)" % (tech_name(strings, tech), percent("en", share)) for tech, share in shown_techniques(3) if tech > 2][:5]
+    master = SAMPLE["levels"][4]["used"]
+    times = ", ".join("%s %s" % (name, v[key + "Time"]) for name, key in zip(LEVEL_NAMES, LEVEL_KEYS))
+    return [
+        "",
+        "## Measured facts",
+        "- Sample: %s puzzles made by the generator of the game, %s per level, solved by the solver behind the hints" % (v["puzzles"], v["perLevel"]),
+        "- Given digits do not set the difficulty: the typical Medium, Hard, Expert and Master puzzles start with %d, %d, %d and %d given digits, Easy with %d" % (v["mediumGivens"], v["hardGivens"], v["expertGivens"], v["masterGivens"], v["easyGivens"]),
+        "- Hard puzzles: the solver uses locked candidates in %s and a pair or triple in %s" % (v["hardLocked"], v["hardPairs"]),
+        "- Expert puzzles: the most used advanced techniques are %s" % ", ".join(advanced),
+        "- Master puzzles: the hardest step is a chain in %s; XY-Chain appears in %s and AIC in %s" % (v["masterChain"], percent("en", master[28] / n), percent("en", master[30] / n)),
+        "- Ratings: Hard %s to %s, Expert %s to %s, Master %s to %s; the rating is that of the hardest step" % (v["hardRatingMin"], v["hardRatingMax"], v["expertRatingMin"], v["expertRatingMax"], v["masterRatingMin"], v["masterRatingMax"]),
+        "- Average solving time in %s finished games of the web game, %s to %s (minutes:seconds): %s" % (v["games"], v["from"], v["to"], times),
+        "- Finished games: %s of started games are finished (%s of %s)" % (v["completion"], v["games"], v["started"]),
+        "- [Difficulty data (JSON)](%s): givens, ratings and technique frequency by level" % (SITE + DATA_PATHS["levels"]),
+        "- [Solving time data (JSON)](%s): finished games and average time by level" % (SITE + DATA_PATHS["times"]),
+    ]
+
+
 def dataset(slug, url, title, description, modified):
     return {
         "@type": "Dataset", "@id": url + "#dataset", "name": title, "description": description, "url": url, "dateModified": modified,

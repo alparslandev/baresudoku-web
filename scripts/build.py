@@ -630,7 +630,7 @@ def app_page(template, css, code, entry, slug, codes, languages, version, size, 
     return out
 
 
-def llms_file(site, languages, version, size, lastmod, web, guide_en):
+def llms_file(site, languages, version, size, lastmod, web, guide_en, strings_en):
     en = site["en"]
     lines = ["# " + NAME, "", "> " + fill(en["description"], version, size), "", fill(en["intro"], version, size), "", "## Facts"]
     lines += ["- " + fill(item, version, size) for item in en["features"]]
@@ -647,10 +647,17 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en):
         "## Who it is for",
     ]
     lines += ["- " + line for line in AUDIENCES]
-    lines += ["", "## Play (%d languages)" % len(languages)]
-    lines += ["- [%s (%s)](%s): %s" % (NAME, languages[c][0], url_of(c), fill(site[c]["h1"], version, size)) for c in languages]
-    lines += guide.llms_lines(guide_en)
+    lines += facts.llms_lines(strings_en)
+    lines += [
+        "",
+        "## Tools",
+        "- [Play Sudoku](%s): %s" % (url_of("en"), fill(en["h1"], version, size)),
+        "- [Daily Sudoku](%s): %s" % (daily_url("en"), en["dailyDescription"]),
+        "- [Sudoku solver](%s): %s" % (solver_url("en"), en["solver"]["description"]),
+        "- [Printable puzzles](%s): %s" % (print_url("en"), en["print"]["description"]),
+    ]
     lines += topics.llms_lines(en)
+    lines += guide.llms_lines(guide_en)
     lines += [
         "",
         "## Apps",
@@ -670,10 +677,11 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en):
         "- [Android source code](%s): plain Java, GPL-3.0" % ANDROID_REPO,
         "- [Apple apps source code](%s): C engine and Objective-C interface for iPhone, iPad, Mac, Apple TV and Apple Vision Pro, GPL-3.0" % APPLE_SOURCE,
         "",
-        "## Tools",
-        "- [Daily Sudoku](%s): %s" % (daily_url("en"), en["dailyDescription"]),
-        "- [Sudoku solver](%s): %s" % (solver_url("en"), en["solver"]["description"]),
-        "- [Printable puzzles](%s): %s" % (print_url("en"), en["print"]["description"]),
+        "## Languages (%d)" % len(languages),
+        "- Every page exists in every language under the language's own path, for example %s for the game and %s for the techniques in German" % (url_of("de"), SITE + guide.index_path("de")),
+    ]
+    lines += ["- [%s (%s)](%s): %s" % (NAME, languages[c][0], url_of(c), fill(site[c]["h1"], version, size)) for c in languages]
+    lines += [
         "",
         "## Optional",
         "- [Full text](%s/llms-full.txt): the complete page text in English and Turkish, the guides in English, plus a one-line summary in every language" % SITE,
@@ -813,7 +821,7 @@ def main():
     write(dist, "robots.txt", robots_file())
     for name, text in sitemaps.items():
         write(dist, name, text)
-    write(dist, "llms.txt", llms_file(site, languages, version, size, lastmod, web, guides["en"]))
+    write(dist, "llms.txt", llms_file(site, languages, version, size, lastmod, web, guides["en"], table["en"]))
     write(dist, "llms-full.txt", llms_full_file(site, languages, version, size, lastmod, guides["en"], table["en"], examples))
     write(dist, "humans.txt", humans_file(lastmod, len(languages), web, version))
     write(dist, os.path.join(".well-known", "security.txt"), security_file(expires))
