@@ -471,6 +471,8 @@ def redirects_file(removed):
         for rel in removed["paths"]:
             static.append("%s%s /%s 301" % (base, rel, rel))
     dynamic += ["/:lang/%s/ /:lang/ 301" % page for page in RETIRED_PAGES]
+    static += ["/learn /techniques/ 301", "/learn/ /techniques/ 301", "/learn/how-to-play/ /how-to-play/ 301"]
+    dynamic += ["/learn/* /techniques/:splat 301", "/:lang/learn/* /:lang/techniques/:splat 301"]
     return "\n".join(static + dynamic) + "\n"
 
 
