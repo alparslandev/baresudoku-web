@@ -126,7 +126,7 @@ def has_apps(entry):
     return True
 
 
-TOPIC_SLUGS = ["hints"]
+TOPIC_SLUGS = ["hints", "classroom"]
 TOPIC_KEYS = ["title", "description", "h1", "link", "intro", "sections", "faq"]
 TOPIC_FIGURES = (None, "examples", "techniques")
 

@@ -415,6 +415,76 @@
               "The hint checks the board first. If a digit you entered is wrong, it points to that cell and says so, instead of building on the mistake."
             ]
           ]
+        },
+        "classroom": {
+          "title": "Sudoku for the Classroom: Free, No Ads, No Sign-Up",
+          "description": "Free Sudoku for schools: no ads, no accounts and no student data. Runs in the browser on Chromebooks, prints puzzles with solutions and explains every hint.",
+          "h1": "Sudoku for the classroom",
+          "link": "Sudoku for the classroom",
+          "intro": [
+            "Bare Sudoku is a free Sudoku that fits a classroom as it is. There are no ads, no accounts, no chat and nothing to install: students open baresudoku.com in the browser and play. Every puzzle has exactly one solution and can be solved by logic alone, so every move has a reason the class can discuss.",
+            "This page lists what teachers usually want to know before using a site in class, and a few ways to use the game, the daily puzzle and the printable sheets in a lesson."
+          ],
+          "sections": [
+            {
+              "h": "What teachers need to know",
+              "list": [
+                "No ads, and nothing to buy in the web game.",
+                "No accounts and no student data. The site stores no names, no email addresses, no cookies and no IP addresses; a game in progress is saved only in the browser of that device.",
+                "Nothing to install. The game is a web page that runs in the browser on a Chromebook, a laptop, a tablet or a phone, and it opens without a connection after the first visit.",
+                "No third-party code. The page loads no scripts, fonts or trackers from other sites, and the source code is public under the GPL-3.0 license.",
+                "Free printable puzzles. The [print page](print) puts one, two, four or six puzzles on a sheet at any of the five levels, with the solutions on a separate page.",
+                "59 languages, each on its own page, so students can play in the language they are learning or the one they speak at home."
+              ]
+            },
+            {
+              "h": "Ways to use it in class",
+              "list": [
+                "Warm-up: put today's [daily puzzle](daily) on the screen. Each level has one puzzle a day, the same for everyone, so the class can solve it together or compare times.",
+                "The same puzzle for every student: Share puzzle in the game menu copies a link to the puzzle you are playing. Send the link, and every student opens the same grid.",
+                "Paper and pencil: print a sheet at each level and let students choose. The link printed at the bottom of the sheet opens the same puzzles with their solutions.",
+                "Teaching the reasoning: ask for a [hint](hints) and discuss why it is true before placing the digit. Every hint names its rule or technique, and the [technique guides](techniques) show worked examples from singles to X-Wing.",
+                "First lesson: [How to play Sudoku](how-to-play) explains the rules and a first move, and Easy puzzles need only singles.",
+                "Checking work: type a finished or stuck grid into the [solver](solver) to see the solution step by step."
+              ]
+            },
+            {
+              "h": "On iPads and other devices",
+              "p": [
+                "On school iPads, Bare Sudoku is also a free app on the App Store, rated 4+, with no ads, no account and the privacy label Data Not Collected. For Android tablets there is a free, open source app that asks for no permissions and has no internet access. On every other device, the web game is the same game."
+              ]
+            }
+          ],
+          "faq": [
+            [
+              "Is Bare Sudoku free for schools?",
+              "Yes. The web game, the printable puzzles, the solver and the guides are free for everyone, with no ads, no license to request and no limit on the number of students."
+            ],
+            [
+              "Do students need an account or an email address?",
+              "No. There is no sign-up of any kind. Students open the page and play, and the game in progress is saved in the browser of the device they use."
+            ],
+            [
+              "Does it work on Chromebooks?",
+              "Yes. Bare Sudoku is a web page, so it runs in the Chrome browser on a Chromebook with nothing to install, and it works with both touch and the keyboard."
+            ],
+            [
+              "Does the site collect student data?",
+              "It collects no personal data. The site keeps only anonymous counters, such as how many games were started and finished at each level and in each language, and the totals are public at baresudoku.com/stats/."
+            ],
+            [
+              "Can I print Sudoku puzzles with an answer key?",
+              "Yes. On the print page, choose a level and the number of puzzles per sheet. The solutions print on a separate page, so you can hand out the puzzles and keep the answers."
+            ],
+            [
+              "Can the whole class solve the same puzzle?",
+              "Yes, in three ways: the daily puzzle is the same for everyone, Share puzzle copies a link to the puzzle you are playing, and every printed sheet carries a link that reopens the same puzzles."
+            ],
+            [
+              "What if the site is blocked on the school network?",
+              "School filters sometimes block game sites by category. Bare Sudoku has no ads, no chat and no third-party content, and its source code is public; that is what a network administrator needs to know to allow baresudoku.com."
+            ]
+          ]
         }
       }
     },
@@ -831,6 +901,76 @@
             [
               "İpucu istemeden önce hata yaptıysam ne olur?",
               "İpucu önce tahtayı denetler. Girdiğin bir rakam yanlışsa hatanın üstüne devam etmek yerine o hücreyi gösterir ve yanlış olduğunu söyler."
+            ]
+          ]
+        },
+        "classroom": {
+          "title": "Sınıf için Sudoku: Ücretsiz, Reklamsız, Üyeliksiz",
+          "description": "Okullar için ücretsiz sudoku: reklam, hesap ve öğrenci verisi yok. Chromebook'ta tarayıcıda çalışır, çözümlü bulmaca yazdırır, her ipucunu açıklar.",
+          "h1": "Sınıf için sudoku",
+          "link": "Sınıf için sudoku",
+          "intro": [
+            "Bare Sudoku, olduğu hâliyle sınıfa uyan ücretsiz bir sudokudur. Reklam, hesap, sohbet ve kurulum yoktur: öğrenciler baresudoku.com'u tarayıcıda açar ve oynar. Her bulmacanın tam olarak tek çözümü vardır ve yalnızca mantıkla çözülür; yani her hamlenin sınıfta konuşulabilecek bir gerekçesi olur.",
+            "Bu sayfa, bir siteyi derste kullanmadan önce öğretmenlerin bilmek istediklerini ve oyunu, günlük bulmacayı ve yazdırılabilir sayfaları derste kullanmanın birkaç yolunu sıralar."
+          ],
+          "sections": [
+            {
+              "h": "Öğretmenlerin bilmesi gerekenler",
+              "list": [
+                "Reklam yoktur; web oyununda satın alınacak bir şey de yoktur.",
+                "Hesap ve öğrenci verisi yoktur. Site ad, e-posta adresi, çerez ya da IP adresi saklamaz; devam eden oyun yalnızca o cihazın tarayıcısında durur.",
+                "Kurulum yoktur. Oyun bir web sayfasıdır; Chromebook'ta, dizüstü bilgisayarda, tablette ve telefonda tarayıcıda çalışır, ilk ziyaretten sonra bağlantı olmadan da açılır.",
+                "Üçüncü taraf kodu yoktur. Sayfa başka sitelerden betik, yazı tipi ya da izleyici yüklemez; kaynak kodu GPL-3.0 lisansıyla herkese açıktır.",
+                "Ücretsiz yazdırılabilir bulmacalar. [Yazdırma sayfası](print) beş seviyenin herhangi birinde bir sayfaya bir, iki, dört ya da altı bulmaca koyar; çözümler ayrı sayfaya basılır.",
+                "Her biri kendi sayfasında 59 dil: öğrenciler öğrendikleri dilde ya da evde konuştukları dilde oynayabilir."
+              ]
+            },
+            {
+              "h": "Derste kullanma yolları",
+              "list": [
+                "Isınma: günün [günlük bulmacasını](daily) ekrana yansıt. Her seviyede günde bir bulmaca vardır ve herkese aynısı çıkar; sınıf birlikte çözebilir ya da süreleri karşılaştırabilir.",
+                "Her öğrenciye aynı bulmaca: oyun menüsündeki Bulmacayı paylaş, oynadığın bulmacanın bağlantısını kopyalar. Bağlantıyı gönder, her öğrenci aynı ızgarayı açar.",
+                "Kâğıt kalem: her seviyeden bir sayfa yazdır, öğrenciler seçsin. Sayfanın altına basılan bağlantı aynı bulmacaları çözümleriyle açar.",
+                "Gerekçeyi öğretmek: bir [ipucu](hints) iste ve rakamı yerleştirmeden önce neden doğru olduğunu tartışın. Her ipucu kuralının ya da tekniğinin adını söyler; [teknik rehberleri](techniques) tek adaydan X-Wing'e kadar örnekli anlatım verir.",
+                "İlk ders: [Sudoku nasıl oynanır](how-to-play) kuralları ve ilk hamleyi anlatır; Kolay bulmacalar yalnızca tek adaylarla çözülür.",
+                "Kontrol: bitmiş ya da takılınan bir ızgarayı [çözücüye](solver) yazıp çözümü adım adım görün."
+              ]
+            },
+            {
+              "h": "iPad'lerde ve öbür cihazlarda",
+              "p": [
+                "Okul iPad'lerinde Bare Sudoku ayrıca App Store'da ücretsiz bir uygulamadır: yaş sınırı 4+, reklam ve hesap yok, gizlilik etiketi Veriler Toplanmaz. Android tabletler için izin istemeyen, internete erişmeyen ücretsiz ve açık kaynak bir uygulama vardır. Öbür bütün cihazlarda web oyunu aynı oyundur."
+              ]
+            }
+          ],
+          "faq": [
+            [
+              "Bare Sudoku okullar için ücretsiz mi?",
+              "Evet. Web oyunu, yazdırılabilir bulmacalar, çözücü ve rehberler herkese ücretsizdir; reklam yoktur, lisans istemek gerekmez ve öğrenci sayısında sınır yoktur."
+            ],
+            [
+              "Öğrencilere hesap ya da e-posta adresi gerekir mi?",
+              "Hayır. Hiçbir türde kayıt yoktur. Öğrenciler sayfayı açar ve oynar; devam eden oyun kullandıkları cihazın tarayıcısında saklanır."
+            ],
+            [
+              "Chromebook'ta çalışır mı?",
+              "Evet. Bare Sudoku bir web sayfasıdır; Chromebook'ta Chrome tarayıcısında hiçbir şey kurmadan çalışır, dokunmatik ekranla da klavyeyle de oynanır."
+            ],
+            [
+              "Site öğrenci verisi topluyor mu?",
+              "Kişisel veri toplamaz. Site yalnızca anonim sayaçlar tutar; örneğin her seviyede ve her dilde kaç oyunun başlayıp bittiği. Toplamlar baresudoku.com/stats/ adresinde herkese açıktır."
+            ],
+            [
+              "Cevap anahtarlı sudoku yazdırabilir miyim?",
+              "Evet. Yazdırma sayfasında bir seviye ve sayfa başına bulmaca sayısını seç. Çözümler ayrı sayfaya basılır; bulmacaları dağıtıp cevapları kendinde tutabilirsin."
+            ],
+            [
+              "Bütün sınıf aynı bulmacayı çözebilir mi?",
+              "Evet, üç yolla: günlük bulmaca herkese aynıdır, Bulmacayı paylaş oynadığın bulmacanın bağlantısını kopyalar ve yazdırılan her sayfada aynı bulmacaları yeniden açan bir bağlantı bulunur."
+            ],
+            [
+              "Site okul ağında engelliyse ne yapmalıyım?",
+              "Okul filtreleri oyun sitelerini bazen kategoriye göre engeller. Bare Sudoku'da reklam, sohbet ve üçüncü taraf içeriği yoktur, kaynak kodu da herkese açıktır; ağ yöneticisinin baresudoku.com'a izin vermesi için bilmesi gereken budur."
             ]
           ]
         }
