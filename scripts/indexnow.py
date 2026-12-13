@@ -15,6 +15,7 @@ ENDPOINT = "https://api.indexnow.org/indexnow"
 BASE = "https://" + HOST
 PAGES = "pages.json"
 PREVIOUS = os.path.join(ROOT, ".indexnow-previous.json")
+AGENT = "baresudoku-indexnow"
 
 
 def url_list(languages, guide_languages, daily_languages=(), solver_languages=(), print_languages=(), app_languages=(), topic_languages={}, about_languages=()):
@@ -61,7 +62,8 @@ def fingerprints(dist, urls, volatile):
 
 def live_fingerprints():
     try:
-        with urllib.request.urlopen("%s/%s" % (BASE, PAGES), timeout=20) as response:
+        request = urllib.request.Request("%s/%s" % (BASE, PAGES), headers={"User-Agent": AGENT})
+        with urllib.request.urlopen(request, timeout=20) as response:
             marks = json.loads(response.read().decode("utf-8"))
             return marks if isinstance(marks, dict) else None
     except Exception:
