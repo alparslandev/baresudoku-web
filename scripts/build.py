@@ -22,6 +22,7 @@ APK_URL = ANDROID_REPO + "/releases/latest/download/baresudoku.apk"
 SCREENSHOT = "https://raw.githubusercontent.com/alparslandev/baresudoku/main/screenshot.png"
 LICENSE_URL = WEB_REPO + "/blob/main/LICENSE"
 ANDROID_LICENSE_URL = ANDROID_REPO + "/blob/main/LICENSE"
+APPLE_SOURCE = ANDROID_REPO + "/tree/main/ios"
 APK_FALLBACK = ("1.7", 53644)
 APP_STORE_URL = "https://apps.apple.com/app/id6817510508"
 APPLE_ID = SITE + "/#apple"
@@ -371,6 +372,11 @@ def jsonld(code, entry, languages, version, size, lastmod, web):
             "author": {"@id": PERSON_ID},
         },
         {
+            "@type": "SoftwareSourceCode", "@id": SITE + "/#apple-source", "name": NAME + " Apple apps source code", "codeRepository": APPLE_SOURCE,
+            "programmingLanguage": ["C", "Objective-C"], "runtimePlatform": "iOS, iPadOS, macOS, tvOS, visionOS", "license": ANDROID_LICENSE_URL, "targetProduct": {"@id": APPLE_ID},
+            "author": {"@id": PERSON_ID},
+        },
+        {
             "@type": ["WebPage", "FAQPage"], "@id": url_of(code) + "#webpage", "url": url_of(code), "name": f(entry["title"]),
             "description": f(entry["description"]), "inLanguage": code, "dateModified": lastmod, "isPartOf": {"@id": WEBSITE_ID},
             "about": {"@id": GAME_ID}, "primaryImageOfPage": {"@type": "ImageObject", "contentUrl": OG_IMAGE, "width": 1200, "height": 630},
@@ -649,6 +655,7 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en):
         "## Source",
         "- [Web source code](%s): JavaScript, one HTML file, GPL-3.0" % WEB_REPO,
         "- [Android source code](%s): plain Java, GPL-3.0" % ANDROID_REPO,
+        "- [Apple apps source code](%s): C engine and Objective-C interface for iPhone, iPad, Mac, Apple TV and Apple Vision Pro, GPL-3.0" % APPLE_SOURCE,
         "",
         "## Tools",
         "- [Daily Sudoku](%s): %s" % (daily_url("en"), en["dailyDescription"]),

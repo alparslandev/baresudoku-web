@@ -64,7 +64,7 @@
         ],
         [
           "Why is the Android app not on Google Play?",
-          "The app is distributed as a signed APK from GitHub to stay tiny and free of store requirements. Updates are signed with the same key, so a new version installs over the old one."
+          "It is in closed testing on Google Play and not yet open to everyone. Until it opens, the signed APK on GitHub Releases is the official download. Updates are signed with the same key, so a new version installs over the old one."
         ],
         [
           "Does Bare Sudoku work on Huawei phones?",
@@ -80,7 +80,7 @@
         ],
         [
           "Where is the source code?",
-          "The web game and the Android app are open source under the GPL-3.0 license on GitHub: alparslandev/baresudoku-web and alparslandev/baresudoku."
+          "The web game and the apps for Android, iPhone, iPad and Mac are open source under the GPL-3.0 license on GitHub: alparslandev/baresudoku-web and alparslandev/baresudoku."
         ],
         [
           "How do you play Sudoku?",
@@ -552,7 +552,7 @@
         ],
         [
           "Android uygulaması neden Google Play'de değil?",
-          "Uygulama küçük kalmak ve mağaza gereksinimlerinden uzak durmak için GitHub'dan imzalı APK olarak dağıtılır. Güncellemeler aynı anahtarla imzalanır, yeni sürüm eskisinin üzerine kurulur."
+          "Google Play'de kapalı testte, henüz herkese açık değil. Açılana kadar resmî indirme GitHub Releases'teki imzalı APK'dır. Güncellemeler aynı anahtarla imzalanır, yeni sürüm eskisinin üzerine kurulur."
         ],
         [
           "Bare Sudoku Huawei telefonlarda çalışır mı?",
@@ -568,7 +568,7 @@
         ],
         [
           "Kaynak kodu nerede?",
-          "Web oyunu ve Android uygulaması GitHub'da GPL-3.0 lisansıyla açık kaynaktır: alparslandev/baresudoku-web ve alparslandev/baresudoku."
+          "Web oyunu ile Android, iPhone, iPad ve Mac uygulamaları GitHub'da GPL-3.0 lisansıyla açık kaynaktır: alparslandev/baresudoku-web ve alparslandev/baresudoku."
         ],
         [
           "Sudoku nasıl oynanır?",
