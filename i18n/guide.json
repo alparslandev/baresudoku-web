@@ -2710,7 +2710,8 @@
         "firstMove": "Tək namizəd: {cell} xanası yalnız {d} ola bilər",
         "breadcrumb": "Naviqasiya yolu",
         "practice": "Məşq tapmaçaları",
-        "practiceIntro": "{technique} bu tapmaçalarda sizin lazım olan ən çətin texnikadır. Hər bağlantı tapmaçanı oyunda açar; həlli bağlantısı hər addımı göstərir."
+        "practiceIntro": "{technique} bu tapmaçalarda sizin lazım olan ən çətin texnikadır. Hər bağlantı tapmaçanı oyunda açar; həlli bağlantısı hər addımı göstərir.",
+        "frequency": "Həlledicinin bu texnikadan istifadə tezliyi (hər səviyyə üçün {perLevel} yaradılmış tapmacada): {shares}."
       },
       "howTo": {
         "title": "Sudoku necə oynanılır: qaydalar, lövhə və ilk gedişlər",
@@ -4048,7 +4049,8 @@
         "firstMove": "Ein nackter Einer: In {cell} kann nur {d} stehen",
         "breadcrumb": "Navigationspfad",
         "practice": "Übungspuzzles",
-        "practiceIntro": "In diesen Puzzles ist {technique} die schwierigste Technik, die du brauchst. Jeder Link öffnet das Puzzle im Spiel; der Lösungs-Link zeigt jeden Schritt."
+        "practiceIntro": "In diesen Puzzles ist {technique} die schwierigste Technik, die du brauchst. Jeder Link öffnet das Puzzle im Spiel; der Lösungs-Link zeigt jeden Schritt.",
+        "frequency": "Wie oft der Löser sie nutzt, bei {perLevel} erzeugten Rätseln pro Stufe: {shares}."
       },
       "howTo": {
         "title": "Sudoku spielen: Regeln, Spielfeld und erste Züge",
@@ -5386,7 +5388,8 @@
         "firstMove": "Un singleton nu : {cell} ne peut être que {d}",
         "breadcrumb": "Fil d'Ariane",
         "practice": "Puzzles d'exercice",
-        "practiceIntro": "Dans ces puzzles, {technique} est la technique la plus difficile dont vous avez besoin. Chaque lien ouvre le puzzle dans le jeu; le lien du solveur affiche chaque étape."
+        "practiceIntro": "Dans ces puzzles, {technique} est la technique la plus difficile dont vous avez besoin. Chaque lien ouvre le puzzle dans le jeu; le lien du solveur affiche chaque étape.",
+        "frequency": "Fréquence d'utilisation par le solveur, sur {perLevel} grilles générées par niveau : {shares}."
       },
       "howTo": {
         "title": "Comment jouer au sudoku : règles, grille et premiers coups",
@@ -6724,7 +6727,8 @@
         "firstMove": "Un solitario desnudo: {cell} solo puede ser {d}",
         "breadcrumb": "Ruta de navegación",
         "practice": "Puzzles de práctica",
-        "practiceIntro": "En estos puzzles, {technique} es la técnica más difícil que necesitas. Cada enlace abre el puzzle en el juego; el enlace del solucionador muestra cada paso."
+        "practiceIntro": "En estos puzzles, {technique} es la técnica más difícil que necesitas. Cada enlace abre el puzzle en el juego; el enlace del solucionador muestra cada paso.",
+        "frequency": "Con qué frecuencia lo usa el resolvedor, en {perLevel} puzles generados por nivel: {shares}."
       },
       "howTo": {
         "title": "Cómo jugar al sudoku: reglas, tablero y primeros pasos",
@@ -8062,7 +8066,8 @@
         "firstMove": "Candidato único: {cell} só pode ser {d}",
         "breadcrumb": "Caminho de navegação",
         "practice": "Quebra-cabeças de prática",
-        "practiceIntro": "Nestes quebra-cabeças, {technique} é a técnica mais difícil que você precisa. Cada link abre o quebra-cabeça no jogo; o link do solucionador mostra cada passo."
+        "practiceIntro": "Nestes quebra-cabeças, {technique} é a técnica mais difícil que você precisa. Cada link abre o quebra-cabeça no jogo; o link do solucionador mostra cada passo.",
+        "frequency": "Com que frequência o resolvedor a usa, em {perLevel} puzzles gerados por nível: {shares}."
       },
       "howTo": {
         "title": "Como jogar Sudoku: regras, tabuleiro e primeiras jogadas",
@@ -9400,7 +9405,8 @@
         "firstMove": "Singolo nudo: {cell} può essere solo {d}",
         "breadcrumb": "Percorso di navigazione",
         "practice": "Puzzle di pratica",
-        "practiceIntro": "In questi puzzle, {technique} è la tecnica più difficile di cui hai bisogno. Ogni collegamento apre il puzzle nel gioco; il collegamento del risolutore mostra ogni passaggio."
+        "practiceIntro": "In questi puzzle, {technique} è la tecnica più difficile di cui hai bisogno. Ogni collegamento apre il puzzle nel gioco; il collegamento del risolutore mostra ogni passaggio.",
+        "frequency": "Quanto spesso lo usa il risolutore, su {perLevel} schemi generati per livello: {shares}."
       },
       "howTo": {
         "title": "Come si gioca a Sudoku: regole, griglia e prime mosse",
@@ -10738,7 +10744,8 @@
         "firstMove": "Een naakte single: {cell} kan alleen {d} zijn",
         "breadcrumb": "Kruimelpad",
         "practice": "Oefenpuzzels",
-        "practiceIntro": "In deze puzzels is {technique} de moeilijkste techniek die je nodig hebt. Elke link opent de puzzel in het spel; de oplossinglink toont elke stap."
+        "practiceIntro": "In deze puzzels is {technique} de moeilijkste techniek die je nodig hebt. Elke link opent de puzzel in het spel; de oplossinglink toont elke stap.",
+        "frequency": "Hoe vaak de oplosser hem gebruikt, in {perLevel} gegenereerde puzzels per niveau: {shares}."
       },
       "howTo": {
         "title": "Hoe speel je Sudoku: regels, speelveld en eerste zetten",
@@ -12076,7 +12083,8 @@
         "firstMove": "Nagi singiel: w {cell} pasuje tylko {d}",
         "breadcrumb": "Ścieżka nawigacji",
         "practice": "Puzzle do ćwiczenia",
-        "practiceIntro": "{technique} jest najtrudniejszą techniką, którą potrzebujesz w tych puzzlach. Każdy link otwiera puzzle w grze; link solvera pokazuje każdy krok."
+        "practiceIntro": "{technique} jest najtrudniejszą techniką, którą potrzebujesz w tych puzzlach. Każdy link otwiera puzzle w grze; link solvera pokazuje każdy krok.",
+        "frequency": "Jak często używa tego solwer, w {perLevel} wygenerowanych zagadkach na poziom: {shares}."
       },
       "howTo": {
         "title": "Jak grać w sudoku: zasady, plansza i pierwsze ruchy",
@@ -13414,7 +13422,8 @@
         "firstMove": "Nahý singl: v {cell} může být jen {d}",
         "breadcrumb": "Drobečková navigace",
         "practice": "Cvičné puzzle",
-        "practiceIntro": "V těchto puzzle je {technique} nejtěžší technikou, kterou potřebuješ. Každý odkaz otevře puzzle ve hře; odkaz na řešitele ukazuje každý krok."
+        "practiceIntro": "V těchto puzzle je {technique} nejtěžší technikou, kterou potřebuješ. Každý odkaz otevře puzzle ve hře; odkaz na řešitele ukazuje každý krok.",
+        "frequency": "Jak často ji řešitel používá, v {perLevel} vygenerovaných zadáních na úroveň: {shares}."
       },
       "howTo": {
         "title": "Jak hrát sudoku: pravidla, hrací plocha a první tahy",
@@ -14752,7 +14761,8 @@
         "firstMove": "Nahý singel: v {cell} môže byť len {d}",
         "breadcrumb": "Navigačná cesta",
         "practice": "Cvičné puzzle",
-        "practiceIntro": "V týchto puzzle je {technique} najtažšou technikou, ktorú potrebuješ. Každý odkaz otvorí puzzle v hre; odkaz na riešiteľa zobrazuje každý krok."
+        "practiceIntro": "V týchto puzzle je {technique} najtažšou technikou, ktorú potrebuješ. Každý odkaz otvorí puzzle v hre; odkaz na riešiteľa zobrazuje každý krok.",
+        "frequency": "Ako často ju riešiteľ používa, v {perLevel} vygenerovaných zadaniach na úroveň: {shares}."
       },
       "howTo": {
         "title": "Ako hrať sudoku: pravidlá, hracia plocha a prvé ťahy",
@@ -16090,7 +16100,8 @@
         "firstMove": "Csupasz single: az {cell} cellába csak {d} kerülhet",
         "breadcrumb": "Navigációs útvonal",
         "practice": "Gyakorló rejtvények",
-        "practiceIntro": "Ezekben a rejtvényekben {technique} a szükséges legnehezebb technika. Minden hivatkozás megnyitja a rejtvényt a játékban; a megoldó hivatkozás minden lépést mutat."
+        "practiceIntro": "Ezekben a rejtvényekben {technique} a szükséges legnehezebb technika. Minden hivatkozás megnyitja a rejtvényt a játékban; a megoldó hivatkozás minden lépést mutat.",
+        "frequency": "Milyen gyakran használja a megoldó, szintenként {perLevel} generált feladványban: {shares}."
       },
       "howTo": {
         "title": "Hogyan kell sudokut játszani: szabályok, tábla, első lépések",
@@ -17428,7 +17439,8 @@
         "firstMove": "Single evident: în {cell} poate fi doar {d}",
         "breadcrumb": "Cale de navigare",
         "practice": "Puzzle de practică",
-        "practiceIntro": "În aceste puzzle, {technique} este cea mai dificilă tehnică de care ai nevoie. Fiecare link deschide puzzle în joc; linkul rezolvitorului arată fiecare pas."
+        "practiceIntro": "În aceste puzzle, {technique} este cea mai dificilă tehnică de care ai nevoie. Fiecare link deschide puzzle în joc; linkul rezolvitorului arată fiecare pas.",
+        "frequency": "Cât de des îl folosește rezolvitorul, în {perLevel} de puzzle-uri generate pe nivel: {shares}."
       },
       "howTo": {
         "title": "Cum se joacă Sudoku: reguli, tabla de joc și primele mutări",
@@ -18766,7 +18778,8 @@
         "firstMove": "Φανερό μονό: το {cell} μπορεί να είναι μόνο {d}",
         "breadcrumb": "Διαδρομή πλοήγησης",
         "practice": "Ασκήσεις Sudoku",
-        "practiceIntro": "Σε αυτά τα puzzle, {technique} είναι η πιο δύσκολη τεχνική που χρειάζεσαι. Κάθε σύνδεσμος ανοίγει το puzzle στο παιχνίδι· ο σύνδεσμος εργαλείου επίλυσης δείχνει κάθε βήμα."
+        "practiceIntro": "Σε αυτά τα puzzle, {technique} είναι η πιο δύσκολη τεχνική που χρειάζεσαι. Κάθε σύνδεσμος ανοίγει το puzzle στο παιχνίδι· ο σύνδεσμος εργαλείου επίλυσης δείχνει κάθε βήμα.",
+        "frequency": "Πόσο συχνά το χρησιμοποιεί ο επιλυτής, σε {perLevel} παραγόμενους γρίφους ανά επίπεδο: {shares}."
       },
       "howTo": {
         "title": "Πώς παίζεται το Sudoku: κανόνες, πλέγμα, πρώτες κινήσεις",
@@ -20104,7 +20117,8 @@
         "firstMove": "En naken singel: {cell} kan bara vara {d}",
         "breadcrumb": "Brödsmulor",
         "practice": "Övningspussel",
-        "practiceIntro": "I dessa pussel är {technique} den svåraste tekniken du behöver. Varje länk öppnar pusslet i spelet; lösarlänken visar varje steg."
+        "practiceIntro": "I dessa pussel är {technique} den svåraste tekniken du behöver. Varje länk öppnar pusslet i spelet; lösarlänken visar varje steg.",
+        "frequency": "Hur ofta lösaren använder den, i {perLevel} genererade pussel per nivå: {shares}."
       },
       "howTo": {
         "title": "Så spelar du sudoku: regler, spelplan och första drag",
@@ -21442,7 +21456,8 @@
         "firstMove": "En nøgen single: {cell} kan kun være {d}",
         "breadcrumb": "Brødkrummesti",
         "practice": "Øvelsespuslespil",
-        "practiceIntro": "I disse puslespil er {technique} den sværeste teknik, du har brug for. Hvert link åbner puslespillet i spillet; løserlinket viser hvert trin."
+        "practiceIntro": "I disse puslespil er {technique} den sværeste teknik, du har brug for. Hvert link åbner puslespillet i spillet; løserlinket viser hvert trin.",
+        "frequency": "Hvor ofte løseren bruger den, i {perLevel} genererede opgaver pr. niveau: {shares}."
       },
       "howTo": {
         "title": "Sådan spiller du sudoku: regler, gitter og første træk",
@@ -22780,7 +22795,8 @@
         "firstMove": "En naken singel: {cell} kan bare være {d}",
         "breadcrumb": "Brødsmulesti",
         "practice": "Øvelsespuslespill",
-        "practiceIntro": "I disse puslespillene er {technique} den vanskeligste teknikken du trenger. Hver lenke åpner puslespillet i spillet; løserlenken viser hvert trinn."
+        "practiceIntro": "I disse puslespillene er {technique} den vanskeligste teknikken du trenger. Hver lenke åpner puslespillet i spillet; løserlenken viser hvert trinn.",
+        "frequency": "Hvor ofte løseren bruker den, i {perLevel} genererte brett per nivå: {shares}."
       },
       "howTo": {
         "title": "Slik spiller du sudoku: regler, rutenett og første trekk",
@@ -24118,7 +24134,8 @@
         "firstMove": "Ainoa ehdokas: ruutuun {cell} käy vain {d}",
         "breadcrumb": "Murupolku",
         "practice": "Harjoituspuzzlet",
-        "practiceIntro": "Näissä peleissä {technique} on vaikeain tekniikka, jota tarvitset. Jokainen linkki avaa pelin; ratkaisijan linkki näyttää jokaisen vaiheen."
+        "practiceIntro": "Näissä peleissä {technique} on vaikeain tekniikka, jota tarvitset. Jokainen linkki avaa pelin; ratkaisijan linkki näyttää jokaisen vaiheen.",
+        "frequency": "Kuinka usein ratkaisija käyttää sitä, {perLevel} luodussa tehtävässä tasoa kohden: {shares}."
       },
       "howTo": {
         "title": "Miten sudokua pelataan: säännöt, ruudukko ja ensisiirrot",
@@ -25456,7 +25473,8 @@
         "firstMove": "Открытая одиночка: в {cell} может стоять только {d}",
         "breadcrumb": "Навигационная цепочка",
         "practice": "Практические пазлы",
-        "practiceIntro": "В этих пазлах {technique} является самой сложной техникой, которая вам нужна. Каждая ссылка открывает пазл в игре; ссылка решателя показывает каждый шаг."
+        "practiceIntro": "В этих пазлах {technique} является самой сложной техникой, которая вам нужна. Каждая ссылка открывает пазл в игре; ссылка решателя показывает каждый шаг.",
+        "frequency": "Как часто его применяет решатель, в {perLevel} сгенерированных головоломок на каждый уровень: {shares}."
       },
       "howTo": {
         "title": "Как играть в судоку: правила, поле и первые ходы",
@@ -26794,7 +26812,8 @@
         "firstMove": "Відкритий одинак: у {cell} може стояти лише {d}",
         "breadcrumb": "Навігаційний ланцюжок",
         "practice": "Практичні головоломки",
-        "practiceIntro": "У цих головоломках {technique} є найскладнішою технікою, яка вам потрібна. Кожне посилання відкриває головоломку в грі; посилання розв'язувача показує кожен крок."
+        "practiceIntro": "У цих головоломках {technique} є найскладнішою технікою, яка вам потрібна. Кожне посилання відкриває головоломку в грі; посилання розв'язувача показує кожен крок.",
+        "frequency": "Як часто його застосовує розв'язувач, у {perLevel} згенерованих головоломок на кожен рівень: {shares}."
       },
       "howTo": {
         "title": "Як грати в судоку: правила, поле та перші ходи",
@@ -28132,7 +28151,8 @@
         "firstMove": "Открит единак: в {cell} може да стои само {d}",
         "breadcrumb": "Навигационна пътека",
         "practice": "Практически пъзели",
-        "practiceIntro": "В тези пъзели {technique} е най-трудната техника, която ти е необходима. Всяка връзка отваря пъзела в играта; връзката на решавача показва всяка стъпка."
+        "practiceIntro": "В тези пъзели {technique} е най-трудната техника, която ти е необходима. Всяка връзка отваря пъзела в играта; връзката на решавача показва всяка стъпка.",
+        "frequency": "Колко често го използва решавачът, в {perLevel} генерирани задачи на ниво: {shares}."
       },
       "howTo": {
         "title": "Как се играе судоку: правила, поле и първи ходове",
@@ -29470,7 +29490,8 @@
         "firstMove": "Goli singl: {cell} može biti samo {d}",
         "breadcrumb": "Putanja stranice",
         "practice": "Vežbanje zagonetki",
-        "practiceIntro": "U ovim zagonetkama, {technique} je najtežja teknika koja vam je potrebna. Svaki link otvara zagonetku u igri; link rešavača pokazuje svaki korak."
+        "practiceIntro": "U ovim zagonetkama, {technique} je najtežja teknika koja vam je potrebna. Svaki link otvara zagonetku u igri; link rešavača pokazuje svaki korak.",
+        "frequency": "Koliko često ga rešavač koristi, u {perLevel} generisanih zagonetki po nivou: {shares}."
       },
       "howTo": {
         "title": "Kako se igra sudoku: pravila, tabla i prvi potezi",
@@ -30808,7 +30829,8 @@
         "firstMove": "Goli singl: {cell} može biti samo {d}",
         "breadcrumb": "Putanja stranice",
         "practice": "Vježbanje zagnetki",
-        "practiceIntro": "U ovim zagonetkama, {technique} je najtežja tehnika koja vam je potrebna. Svaki link otvara zagonetku u igri; link rješavača pokazuje svaki korak."
+        "practiceIntro": "U ovim zagonetkama, {technique} je najtežja tehnika koja vam je potrebna. Svaki link otvara zagonetku u igri; link rješavača pokazuje svaki korak.",
+        "frequency": "Koliko ga često rješavač koristi, u {perLevel} generiranih zagonetki po razini: {shares}."
       },
       "howTo": {
         "title": "Kako se igra sudoku: pravila, ploča i prvi potezi",
@@ -32146,7 +32168,8 @@
         "firstMove": "مفرد مكشوف: الخلية {cell} لا تقبل إلا {d}",
         "breadcrumb": "مسار التنقل",
         "practice": "ألغاز الممارسة",
-        "practiceIntro": "في هذه الألغاز، {technique} هي أصعب تقنية تحتاجها. كل رابط يفتح اللغز في اللعبة؛ رابط الحل يعرض كل خطوة."
+        "practiceIntro": "في هذه الألغاز، {technique} هي أصعب تقنية تحتاجها. كل رابط يفتح اللغز في اللعبة؛ رابط الحل يعرض كل خطوة.",
+        "frequency": "عدد مرات استخدام الحلّال لها، في {perLevel} لغز مولَّد لكل مستوى: {shares}."
       },
       "howTo": {
         "title": "كيف تلعب السودوكو: القواعد واللوحة والنقلات الأولى",
@@ -33484,7 +33507,8 @@
         "firstMove": "تک‌گزینهٔ آشکار: {cell} فقط می‌تواند {d} باشد",
         "breadcrumb": "مسیر صفحه",
         "practice": "پازل های تمرین",
-        "practiceIntro": "در این پازل‌ها، {technique} سخت‌ترین تکنیکی است که نیاز دارید. هر پیوند پازل را در بازی باز می‌کند؛ پیوند حل‌کننده هر مرحله را نشان می‌دهد."
+        "practiceIntro": "در این پازل‌ها، {technique} سخت‌ترین تکنیکی است که نیاز دارید. هر پیوند پازل را در بازی باز می‌کند؛ پیوند حل‌کننده هر مرحله را نشان می‌دهد.",
+        "frequency": "حل‌کننده چقدر از آن استفاده می‌کند، در {perLevel} جدول ساخته‌شده برای هر سطح: {shares}."
       },
       "howTo": {
         "title": "سودوکو چطور بازی می‌شود: قوانین، صفحه و حرکت‌های اول",
@@ -34822,7 +34846,8 @@
         "firstMove": "יחיד גלוי: {cell} יכול להיות רק {d}",
         "breadcrumb": "נתיב ניווט",
         "practice": "חידות תרגול",
-        "practiceIntro": "בתוך החידות הללו, {technique} היא הטכניקה הקשה ביותר שאתה צריך. כל קישור פותח את החידה במשחק; קישור הפותר מציג כל שלב."
+        "practiceIntro": "בתוך החידות הללו, {technique} היא הטכניקה הקשה ביותר שאתה צריך. כל קישור פותח את החידה במשחק; קישור הפותר מציג כל שלב.",
+        "frequency": "באיזו תדירות הפותר משתמש בה, בקרב {perLevel} חידות שנוצרו לכל רמה: {shares}."
       },
       "howTo": {
         "title": "איך משחקים סודוקו: חוקים, לוח ומהלכים ראשונים",
@@ -36160,7 +36185,8 @@
         "firstMove": "खुला एकल: {cell} केवल {d} हो सकता है",
         "breadcrumb": "नेविगेशन पथ",
         "practice": "अभ्यास पहेलियाँ",
-        "practiceIntro": "इन पहेलियों में, {technique} सबसे कठिन तकनीक है जिसकी आपको आवश्यकता है। प्रत्येक लिंक खेल में पहेली खोलता है; सॉल्वर लिंक प्रत्येक चरण दिखाता है।"
+        "practiceIntro": "इन पहेलियों में, {technique} सबसे कठिन तकनीक है जिसकी आपको आवश्यकता है। प्रत्येक लिंक खेल में पहेली खोलता है; सॉल्वर लिंक प्रत्येक चरण दिखाता है।",
+        "frequency": "सॉल्वर इसे कितनी बार इस्तेमाल करता है, हर स्तर की {perLevel} बनाई गई पहेलियों में: {shares}।"
       },
       "howTo": {
         "title": "सुडोकू कैसे खेलें: नियम, बोर्ड और पहली चालें",
@@ -37498,7 +37524,8 @@
         "firstMove": "খোলা একক: {cell} শুধু {d} হতে পারে",
         "breadcrumb": "নেভিগেশন পথ",
         "practice": "অনুশীলন ধাঁধা",
-        "practiceIntro": "এই ধাঁধাগুলিতে, {technique} হল সবচেয়ে কঠিন কৌশল যা আপনার প্রয়োজন। প্রতিটি লিংক খেলায় ধাঁধাটি খোলে; সমাধানকারী লিংক প্রতিটি পদক্ষেপ দেখায়।"
+        "practiceIntro": "এই ধাঁধাগুলিতে, {technique} হল সবচেয়ে কঠিন কৌশল যা আপনার প্রয়োজন। প্রতিটি লিংক খেলায় ধাঁধাটি খোলে; সমাধানকারী লিংক প্রতিটি পদক্ষেপ দেখায়।",
+        "frequency": "সমাধানকারী এটি কতবার ব্যবহার করে, প্রতিটি স্তরে তৈরি করা {perLevel} ধাঁধায়: {shares}।"
       },
       "howTo": {
         "title": "সুডোকু কীভাবে খেলবেন: নিয়ম, বোর্ড ও প্রথম চাল",
@@ -38836,7 +38863,8 @@
         "firstMove": "Single terbuka: {cell} hanya bisa {d}",
         "breadcrumb": "Jejak navigasi",
         "practice": "Teka-teki latihan",
-        "practiceIntro": "Dalam teka-teki ini, {technique} adalah teknik paling sulit yang Anda butuhkan. Setiap tautan membuka teka-teki dalam permainan; tautan pemecah menampilkan setiap langkah."
+        "practiceIntro": "Dalam teka-teki ini, {technique} adalah teknik paling sulit yang Anda butuhkan. Setiap tautan membuka teka-teki dalam permainan; tautan pemecah menampilkan setiap langkah.",
+        "frequency": "Seberapa sering pemecah memakainya, dalam {perLevel} teka-teki buatan per level: {shares}."
       },
       "howTo": {
         "title": "Cara Bermain Sudoku: Aturan, Papan, dan Langkah Pertama",
@@ -40174,7 +40202,8 @@
         "firstMove": "Tunggal terdedah: {cell} hanya boleh jadi {d}",
         "breadcrumb": "Jejak navigasi",
         "practice": "Teka-teki latihan",
-        "practiceIntro": "Dalam teka-teki ini, {technique} adalah teknik paling sulit yang Anda perlukan. Setiap pautan membuka teka-teki dalam permainan; pautan pemecah menunjukkan setiap langkah."
+        "practiceIntro": "Dalam teka-teki ini, {technique} adalah teknik paling sulit yang Anda perlukan. Setiap pautan membuka teka-teki dalam permainan; pautan pemecah menunjukkan setiap langkah.",
+        "frequency": "Seberapa kerap penyelesai menggunakannya, dalam {perLevel} teka-teki dijana bagi setiap tahap: {shares}."
       },
       "howTo": {
         "title": "Cara Bermain Sudoku: Peraturan, Papan dan Langkah Pertama",
@@ -41512,7 +41541,8 @@
         "firstMove": "Ứng viên duy nhất: {cell} chỉ có thể là {d}",
         "breadcrumb": "Đường dẫn",
         "practice": "Câu đố thực hành",
-        "practiceIntro": "Trong những câu đố này, {technique} là kỹ thuật khó nhất mà bạn cần. Mỗi liên kết mở câu đố trong trò chơi; liên kết trình giải hiển thị từng bước."
+        "practiceIntro": "Trong những câu đố này, {technique} là kỹ thuật khó nhất mà bạn cần. Mỗi liên kết mở câu đố trong trò chơi; liên kết trình giải hiển thị từng bước.",
+        "frequency": "Mức độ bộ giải dùng nó, trong {perLevel} câu đố được tạo ra cho mỗi cấp độ: {shares}."
       },
       "howTo": {
         "title": "Cách chơi Sudoku: luật chơi, bảng và những nước đi đầu tiên",
@@ -42850,7 +42880,8 @@
         "firstMove": "ตัวเลือกเดียว: {cell} เป็นได้แค่ {d}",
         "breadcrumb": "เส้นทางนำทาง",
         "practice": "ปริศนาฝึกหัด",
-        "practiceIntro": "ในปริศนาเหล่านี้ {technique} เป็นเทคนิคที่ยากที่สุดที่คุณต้องการ ลิงก์แต่ละลิงก์เปิดปริศนาในเกม ลิงก์โปรแกรมแก้ไขแสดงแต่ละขั้นตอน"
+        "practiceIntro": "ในปริศนาเหล่านี้ {technique} เป็นเทคนิคที่ยากที่สุดที่คุณต้องการ ลิงก์แต่ละลิงก์เปิดปริศนาในเกม ลิงก์โปรแกรมแก้ไขแสดงแต่ละขั้นตอน",
+        "frequency": "ตัวแก้ใช้บ่อยแค่ไหน ในโจทย์ที่สร้างขึ้นระดับละ {perLevel} ข้อ: {shares}"
       },
       "howTo": {
         "title": "วิธีเล่นซูโดกุ: กติกา กระดาน และการเดินตาแรก",
@@ -44188,7 +44219,8 @@
         "firstMove": "ネイキッドシングル: {cell}には{d}しか入らない",
         "breadcrumb": "パンくずリスト",
         "practice": "練習パズル",
-        "practiceIntro": "これらのパズルでは、{technique}があなたが必要とする最も難しいテクニックです。各リンクはゲーム内でパズルを開きます。ソルバーリンクは各ステップを表示します。"
+        "practiceIntro": "これらのパズルでは、{technique}があなたが必要とする最も難しいテクニックです。各リンクはゲーム内でパズルを開きます。ソルバーリンクは各ステップを表示します。",
+        "frequency": "ソルバーが使う頻度（レベルごとに生成した{perLevel}問の中で）：{shares}。"
       },
       "howTo": {
         "title": "ナンプレの遊び方: ルール、盤面、最初の一手",
@@ -45526,7 +45558,8 @@
         "firstMove": "네이키드 싱글: {cell} 칸에는 {d}만 들어갈 수 있습니다",
         "breadcrumb": "현재 위치",
         "practice": "연습 퍼즐",
-        "practiceIntro": "이 퍼즐들에서 {technique}는 당신이 필요한 가장 어려운 기법입니다. 각 링크는 게임에서 퍼즐을 엽니다. 풀이 링크는 각 단계를 보여줍니다."
+        "practiceIntro": "이 퍼즐들에서 {technique}는 당신이 필요한 가장 어려운 기법입니다. 각 링크는 게임에서 퍼즐을 엽니다. 풀이 링크는 각 단계를 보여줍니다.",
+        "frequency": "풀이기가 사용하는 빈도(난이도마다 생성한 {perLevel}개 퍼즐 중): {shares}."
       },
       "howTo": {
         "title": "스도쿠 하는 법: 규칙, 판 구조, 첫 수",
@@ -46864,7 +46897,8 @@
         "firstMove": "显性唯一数：{cell} 只能是 {d}",
         "breadcrumb": "面包屑导航",
         "practice": "练习题",
-        "practiceIntro": "在这些题目中，{technique}是您需要的最难的技巧。每个链接都在游戏中打开题目；求解器链接显示每一步。"
+        "practiceIntro": "在这些题目中，{technique}是您需要的最难的技巧。每个链接都在游戏中打开题目；求解器链接显示每一步。",
+        "frequency": "求解器使用它的频率，在每个难度 {perLevel} 道生成题目中：{shares}。"
       },
       "howTo": {
         "title": "数独怎么玩：规则、盘面与第一步",
@@ -48202,7 +48236,8 @@
         "firstMove": "顯性唯一數：{cell} 只能是 {d}",
         "breadcrumb": "麵包屑導覽",
         "practice": "練習題",
-        "practiceIntro": "在這些題目中，{technique}是您需要的最難的技巧。每個鏈接都在遊戲中打開題目；求解器鏈接顯示每一步。"
+        "practiceIntro": "在這些題目中，{technique}是您需要的最難的技巧。每個鏈接都在遊戲中打開題目；求解器鏈接顯示每一步。",
+        "frequency": "求解器使用它的頻率，在每個難度 {perLevel} 道產生題目中：{shares}。"
       },
       "howTo": {
         "title": "數獨怎麼玩：規則、盤面與第一步",
@@ -49540,7 +49575,8 @@
         "firstMove": "ظاہر سنگل: {cell} میں صرف {d} آ سکتا ہے",
         "breadcrumb": "صفحے کا راستہ",
         "practice": "مشق کے پہیلیاں",
-        "practiceIntro": "ان پہیلیوں میں، {technique} سب سے مشکل تکنیک ہے جس کی آپ کو ضرورت ہے۔ ہر لنک گیم میں پہیلی کو کھولتا ہے؛ حل کار لنک ہر قدم دکھاتا ہے۔"
+        "practiceIntro": "ان پہیلیوں میں، {technique} سب سے مشکل تکنیک ہے جس کی آپ کو ضرورت ہے۔ ہر لنک گیم میں پہیلی کو کھولتا ہے؛ حل کار لنک ہر قدم دکھاتا ہے۔",
+        "frequency": "حل کار اسے کتنی بار استعمال کرتا ہے، ہر درجے کی {perLevel} بنائی گئی پہیلیوں میں: {shares}۔"
       },
       "howTo": {
         "title": "سوڈوکو کیسے کھیلیں: قواعد، بورڈ اور پہلی چالیں",
@@ -50878,7 +50914,8 @@
         "firstMove": "ஒரு வெளிப்படையான சிங்கிள்: {cell} கட்டம் {d} மட்டுமே ஆக முடியும்",
         "breadcrumb": "பக்க வழி",
         "practice": "பயிற்சி புதிர்கள்",
-        "practiceIntro": "இந்த புதிர்களில், {technique} என்பது உங்களுக்குத் தேவையான கடினமான நுட்பமாகும். ஒவ்வொரு இணைப்பும் விளையாட்டில் புதிரைத் திறக்கிறது; தீர்வு இணைப்பு ஒவ்வொரு படியையும் காட்டுகிறது।"
+        "practiceIntro": "இந்த புதிர்களில், {technique} என்பது உங்களுக்குத் தேவையான கடினமான நுட்பமாகும். ஒவ்வொரு இணைப்பும் விளையாட்டில் புதிரைத் திறக்கிறது; தீர்வு இணைப்பு ஒவ்வொரு படியையும் காட்டுகிறது।",
+        "frequency": "தீர்ப்பாளர் இதை எவ்வளவு அடிக்கடி பயன்படுத்துகிறது, ஒவ்வொரு நிலைக்கும் {perLevel} உருவாக்கிய புதிர்களில்: {shares}."
       },
       "howTo": {
         "title": "சுடோகு விளையாடுவது எப்படி: விதிகள், பலகை, முதல் நகர்வுகள்",
@@ -52216,7 +52253,8 @@
         "firstMove": "ఒక బహిర్గత సింగిల్: {cell} గడి {d} మాత్రమే కాగలదు",
         "breadcrumb": "పేజీ మార్గం",
         "practice": "ప్రాక్టీస్ పజిల్‌లు",
-        "practiceIntro": "ఈ పజిల్‌లలో, {technique} మీకు అవసరమైన కష్టతమ పద్ధతి. ప్రతిটి లింక్ గేమ్‌లో పజిల్‌ను తెరుస్తుంది; సమాధానదాత లింక్ ప్రతిটి దశను చూపుతుంది."
+        "practiceIntro": "ఈ పజిల్‌లలో, {technique} మీకు అవసరమైన కష్టతమ పద్ధతి. ప్రతిটి లింక్ గేమ్‌లో పజిల్‌ను తెరుస్తుంది; సమాధానదాత లింక్ ప్రతిটి దశను చూపుతుంది.",
+        "frequency": "సాల్వర్ దీన్ని ఎంత తరచుగా ఉపయోగిస్తుంది, ప్రతి స్థాయికి {perLevel} తయారుచేసిన పజిల్స్‌లో: {shares}."
       },
       "howTo": {
         "title": "సుడోకు ఎలా ఆడాలి: నియమాలు, గ్రిడ్, మొదటి ఎత్తులు",
@@ -53554,7 +53592,8 @@
         "firstMove": "Lantad na single: {d} lang ang puwede sa {cell}",
         "breadcrumb": "Landas ng pahina",
         "practice": "Mga puhunang pangpraktis",
-        "practiceIntro": "Sa mga puhunang ito, ang {technique} ay ang pinakamahirap na teknik na kailangan mo. Ang bawat link ay nagbubukas ng buhunan sa laro; ang link ng solver ay nagpapakita ng bawat hakbang."
+        "practiceIntro": "Sa mga puhunang ito, ang {technique} ay ang pinakamahirap na teknik na kailangan mo. Ang bawat link ay nagbubukas ng buhunan sa laro; ang link ng solver ay nagpapakita ng bawat hakbang.",
+        "frequency": "Gaano kadalas ito ginagamit ng solver, sa {perLevel} ginawang puzzle bawat antas: {shares}."
       },
       "howTo": {
         "title": "Paano Laruin ang Sudoku: Patakaran, Board at Unang Galaw",
@@ -54892,7 +54931,8 @@
         "firstMove": "Un candidat únic: {cell} només pot ser {d}",
         "breadcrumb": "Ruta de navegació",
         "practice": "Trencaclosques pràctiques",
-        "practiceIntro": "En aquests trencaclosques, {technique} és la tècnica més difícil que necessites. Cada enllaç obri el trencaclosques al joc; l'enllaç del solucionador mostra cada pas."
+        "practiceIntro": "En aquests trencaclosques, {technique} és la tècnica més difícil que necessites. Cada enllaç obri el trencaclosques al joc; l'enllaç del solucionador mostra cada pas.",
+        "frequency": "Amb quina freqüència el fa servir el solver, en {perLevel} trencaclosques generats per nivell: {shares}."
       },
       "howTo": {
         "title": "Com es juga al sudoku: regles, quadrícula i primers passos",
@@ -56230,7 +56270,8 @@
         "firstMove": "Edini kandidat: {cell} je lahko le {d}",
         "breadcrumb": "Drobtinice",
         "practice": "Vaje sestavljanke",
-        "practiceIntro": "V teh sestavljankah je {technique} najtežja tehnika, ki jo potrebuješ. Vsaka povezava odpre sestavljanko v igri; povezava reševalnika prikazuje vsak korak."
+        "practiceIntro": "V teh sestavljankah je {technique} najtežja tehnika, ki jo potrebuješ. Vsaka povezava odpre sestavljanko v igri; povezava reševalnika prikazuje vsak korak.",
+        "frequency": "Kako pogosto jo uporablja reševalnik, v {perLevel} ustvarjenih ugankah na raven: {shares}."
       },
       "howTo": {
         "title": "Kako igrati sudoku: pravila, mreža in prve poteze",
@@ -57568,7 +57609,8 @@
         "firstMove": "Vienintelis kandidatas: {cell} gali būti tik {d}",
         "breadcrumb": "Naršymo kelias",
         "practice": "Pratybų galvosūkiai",
-        "practiceIntro": "Šiuose galvosūkiuose {technique} yra sunkiausia technika, kurios tau reikia. Kiekvienas nuoroda atidaro galvosūkį žaidime; sprendiklio nuoroda rodo kiekvieną žingsnį."
+        "practiceIntro": "Šiuose galvosūkiuose {technique} yra sunkiausia technika, kurios tau reikia. Kiekvienas nuoroda atidaro galvosūkį žaidime; sprendiklio nuoroda rodo kiekvieną žingsnį.",
+        "frequency": "Kaip dažnai jį naudoja sprendėjas, iš {perLevel} sugeneruotų galvosūkių kiekviename lygyje: {shares}."
       },
       "howTo": {
         "title": "Kaip žaisti sudoku: taisyklės, tinklelis ir pirmi ėjimai",
@@ -58906,7 +58948,8 @@
         "firstMove": "Vienīgais kandidāts: {cell} var būt tikai {d}",
         "breadcrumb": "Navigācijas ceļš",
         "practice": "Prakses mīklas",
-        "practiceIntro": "Šajos mīklajos {technique} ir grūtākā paņēmiens, kas tev nepieciešams. Katra saite atver mīklu spēlē; atrisinātāja saite rāda katru soli."
+        "practiceIntro": "Šajos mīklajos {technique} ir grūtākā paņēmiens, kas tev nepieciešams. Katra saite atver mīklu spēlē; atrisinātāja saite rāda katru soli.",
+        "frequency": "Cik bieži risinātājs to izmanto, {perLevel} ģenerētās mīklās katrā līmenī: {shares}."
       },
       "howTo": {
         "title": "Kā spēlēt sudoku: noteikumi, režģis un pirmie gājieni",
@@ -60244,7 +60287,8 @@
         "firstMove": "Жалгыз талапкер: {cell} уячасы {d} гана боло алат",
         "breadcrumb": "Навигация жолу",
         "practice": "Жээдик чечемелер",
-        "practiceIntro": "Бул чечемелерде {technique} сизге керек болгон эң кыйын техника. Ар бир шилтеме оюндагы чечемени ачат; чечүүчү шилтемеси ар бир кадамды көрсөтөт."
+        "practiceIntro": "Бул чечемелерде {technique} сизге керек болгон эң кыйын техника. Ар бир шилтеме оюндагы чечемени ачат; чечүүчү шилтемеси ар бир кадамды көрсөтөт.",
+        "frequency": "Чешүүчү аны канчалык көп колдонот, ар бир деңгээлде түзүлгөн {perLevel} табышмакта: {shares}."
       },
       "howTo": {
         "title": "Судоку кантип ойнолот: эрежелер, торчо жана алгачкы жүрүштөр",
@@ -61582,7 +61626,8 @@
         "firstMove": "Жалғыз үміткер: {cell} ұяшығы тек {d} бола алады",
         "breadcrumb": "Бет жолы",
         "practice": "Жаттығу басқыштары",
-        "practiceIntro": "{technique} осы басқыштарда сізге қажет болатын ең қиын техника болып табылады. Әр сілтеме ойындағы басқышты ашады; шешуші сілтемесі әр қадамды көрсетеді."
+        "practiceIntro": "{technique} осы басқыштарда сізге қажет болатын ең қиын техника болып табылады. Әр сілтеме ойындағы басқышты ашады; шешуші сілтемесі әр қадамды көрсетеді.",
+        "frequency": "Шешуші оны қаншалықты жиі қолданады, әр деңгейде жасалған {perLevel} жұмбақта: {shares}."
       },
       "howTo": {
         "title": "Судоку қалай ойналады: ережелер, тақта, алғашқы жүрістер",
@@ -62920,7 +62965,8 @@
         "firstMove": "Yagona nomzod: {cell} katagi faqat {d} boʻlishi mumkin",
         "breadcrumb": "Sahifa yoʻli",
         "practice": "Mashq muammolari",
-        "practiceIntro": "Bu muammolarda {technique} sizga kerak bo'lgan eng qiyin usul hisoblanadi. Har bir havola o'yinda muammoni ochadi; yechuvchi havolasi har bir qadamni ko'rsatadi."
+        "practiceIntro": "Bu muammolarda {technique} sizga kerak bo'lgan eng qiyin usul hisoblanadi. Har bir havola o'yinda muammoni ochadi; yechuvchi havolasi har bir qadamni ko'rsatadi.",
+        "frequency": "Yechuvchi uni qanchalik tez-tez ishlatadi, har bir darajada yaratilgan {perLevel} boshqotirmada: {shares}."
       },
       "howTo": {
         "title": "Sudoku qanday oʻynaladi: qoidalar, maydon va ilk yurishlar",
@@ -64258,7 +64304,8 @@
         "firstMove": "Ýeke dalaşgär: {cell} öýjügi diňe {d} bolup biler",
         "breadcrumb": "Sahypa ýoly",
         "practice": "Maşk aňlatmalary",
-        "practiceIntro": "{technique} bu aňlatmalarda size zerur bolan iň kyn usuldyr. Her bir baglaňa oýunda aňlatmany açýar; çyşyrylan baglaňasy her bir ädimi görkezýär."
+        "practiceIntro": "{technique} bu aňlatmalarda size zerur bolan iň kyn usuldyr. Her bir baglaňa oýunda aňlatmany açýar; çyşyrylan baglaňasy her bir ädimi görkezýär.",
+        "frequency": "Çözüjiniň ony näçe ýygy ulanýandygy, her derejede döredilen {perLevel} tapmaçada: {shares}."
       },
       "howTo": {
         "title": "Sudoku nähili oýnalýar: düzgünler, meýdan, ilkinji ýörişler",
@@ -65596,7 +65643,8 @@
         "firstMove": "Бердәнбер кандидат: {cell} күзәнәге бары тик {d} була ала",
         "breadcrumb": "Бит юлы",
         "practice": "Тәҗрибәлекне мисалнар",
-        "practiceIntro": "{technique} бу мисалнарда сезгә кирәк булган иң авыр техникадыр. Хәр бер сылтама уендагы мисалны асыйцы; чишүче сылтамасы хәр бер адымны күрсәтә."
+        "practiceIntro": "{technique} бу мисалнарда сезгә кирәк булган иң авыр техникадыр. Хәр бер сылтама уендагы мисалны асыйцы; чишүче сылтамасы хәр бер адымны күрсәтә.",
+        "frequency": "Чишүче аны никадәр еш куллана, һәр дәрәҗәдә төзелгән {perLevel} табышмакта: {shares}."
       },
       "howTo": {
         "title": "Судоку ничек уйнала: кагыйдәләр, мәйдан, беренче йөрешләр",
@@ -66934,7 +66982,8 @@
         "firstMove": "Берҙән-бер кандидат: {cell} күҙәнәге тик {d} була ала",
         "breadcrumb": "Бит юлы",
         "practice": "Өндәштерелгән есеп",
-        "practiceIntro": "{technique} бындай есептәрҙә сеңә кәрәк булған иң ауыр техника. Һәр бер силтәмә уында есепне асыйласы; чишүче силтәмәсе һәр адымын күрсәтә."
+        "practiceIntro": "{technique} бындай есептәрҙә сеңә кәрәк булған иң ауыр техника. Һәр бер силтәмә уында есепне асыйласы; чишүче силтәмәсе һәр адымын күрсәтә.",
+        "frequency": "Сисеүсе уны ни тиклем йыш ҡуллана, һәр кимәлдә яһалған {perLevel} йомаҡта: {shares}."
       },
       "howTo": {
         "title": "Судокуны нисек уйнарға: ҡағиҙәләр, таҡта һәм тәүге йөрөштәр",
@@ -68272,7 +68321,8 @@
         "firstMove": "يالغۇز نامزات: {cell} خانىسى پەقەت {d} بولالايدۇ",
         "breadcrumb": "بەت يولى",
         "practice": "مەشق مەسىلىلەري",
-        "practiceIntro": "بۇ مەسىلىلەردە {technique} سىزگە كېرەك بولغان ئىڭ قىين تېخنىكا. ھەربىر ئۇلانما ئويۇندا مەسىلە ئاچسا؛ ھەل قىلغۇچى ئۇلانمىسى ھەربىر قەدەمنى كۆرسىتىدۇ."
+        "practiceIntro": "بۇ مەسىلىلەردە {technique} سىزگە كېرەك بولغان ئىڭ قىين تېخنىكا. ھەربىر ئۇلانما ئويۇندا مەسىلە ئاچسا؛ ھەل قىلغۇچى ئۇلانمىسى ھەربىر قەدەمنى كۆرسىتىدۇ.",
+        "frequency": "يېشىۋەرنىڭ بۇ ئۇسۇلنى ئىشلىتىش دەرىجىسى، ھەر دەرىجىدە {perLevel} ھاسىل قىلىنغان تېپىشماقتا: {shares}."
       },
       "howTo": {
         "title": "سۇدوكۇ قانداق ئوينىلىدۇ: قائىدىلەر، تاختا ۋە تۇنجى قەدەملەر",
@@ -69610,7 +69660,8 @@
         "firstMove": "Jalǵız talapker: {cell} kategi tek {d} bola aladı",
         "breadcrumb": "Bet jolı",
         "practice": "Maşk maseleleri",
-        "practiceIntro": "{technique} bu maselelerde siziń kerek bolatyn eng qiyn usul. Her bir bağlama oyında masele açady; şeshiwshi bağlamasy har bir qadam körsetedi."
+        "practiceIntro": "{technique} bu maselelerde siziń kerek bolatyn eng qiyn usul. Her bir bağlama oyında masele açady; şeshiwshi bağlamasy har bir qadam körsetedi.",
+        "frequency": "Sheshiwshiniń bul usıldı qollanıw jiyiligi, hár dárejede {perLevel} jaratılǵan jumbaqta: {shares}."
       },
       "howTo": {
         "title": "Sudoku qalay oynaladı: qaǵıydalar, taqta, dáslepki júrisler",
@@ -70948,7 +70999,8 @@
         "firstMove": "Tek namzet: {cell} hüceyresi yalıñız {d} ola bile",
         "breadcrumb": "Saife yolu",
         "practice": "Maşq meseleleri",
-        "practiceIntro": "{technique} bu meselelerde siz üçün kerektü en qıyın usuldır. Her bir bağlantı oyunda mesele açar; çözvüçü bağlantısı her bir adımı körseder."
+        "practiceIntro": "{technique} bu meselelerde siz üçün kerektü en qıyın usuldır. Her bir bağlantı oyunda mesele açar; çözvüçü bağlantısı her bir adımı körseder.",
+        "frequency": "Çözücüniñ bu usulnı qullanuv sıqlığı, er seviyede {perLevel} yaratılğan bilmecede: {shares}."
       },
       "howTo": {
         "title": "Sudoku Nasıl Oynala: Qaideler, Taqta ve İlk Adımlar",
@@ -72286,7 +72338,8 @@
         "firstMove": "Биир кандидат: {cell} клетка {d} эрэ буолуон сөп",
         "breadcrumb": "Сирэй суола",
         "practice": "Үндүрүү толкуйдара",
-        "practiceIntro": "Биһи толкуйдарыга {technique} киһи кэрэтэ, иҥэ аһын ыйынньаҕа. Хоһоон сүрэҕэ холкота толкуйну асыйыа; сыһыптыырчы сүрэҕэ хоһоон адымын сэрэ сүнэрэ."
+        "practiceIntro": "Биһи толкуйдарыга {technique} киһи кэрэтэ, иҥэ аһын ыйынньаҕа. Хоһоон сүрэҕэ холкота толкуйну асыйыа; сыһыптыырчы сүрэҕэ хоһоон адымын сэрэ сүнэрэ.",
+        "frequency": "Чэпсиһэ бу ньыманы хас төгүл туттарын, хас таһым аайы {perLevel} айыллыбыт таабырыҥҥа: {shares}."
       },
       "howTo": {
         "title": "Судоку оонньуута: быраабылалар, дуоска, бастакы хардыылар",
@@ -73624,7 +73677,8 @@
         "firstMove": "Ялгъыз кандидат: {cell} клетка тек {d} болуп бола",
         "breadcrumb": "Бетни ёлу",
         "practice": "Машт мягънялар",
-        "practiceIntro": "{technique} бу мягънялында сизге кяряк болан иң авур техника. Хаьр бир линк уйында мягъня ачар; чешкичи линки хаьр бир адымы кёрстетер."
+        "practiceIntro": "{technique} бу мягънялында сизге кяряк болан иң авур техника. Хаьр бир линк уйында мягъня ачар; чешкичи линки хаьр бир адымы кёрстетер.",
+        "frequency": "Чечювджи бу усулну къоллайгъан гезиги, гьар даражада {perLevel} къурулгъан табышмада: {shares}."
       },
       "howTo": {
         "title": "Судокуну нечик ойнайлар: къайдалар, майдан, юрюшлер",
@@ -74962,7 +75016,8 @@
         "firstMove": "تک نامیزد: {cell} یالنیز {d} اولا بیلر",
         "breadcrumb": "صحیفه یولو",
         "practice": "تمرین معماها",
-        "practiceIntro": "{technique} این معماها میں سب سے مشکل تکنیک است که شما نیاز دارید. هر پیوند معما را در بازی باز میکند؛ پیوند حل کننده هر مرحله را نشان میدهد."
+        "practiceIntro": "{technique} این معماها میں سب سے مشکل تکنیک است که شما نیاز دارید. هر پیوند معما را در بازی باز میکند؛ پیوند حل کننده هر مرحله را نشان میدهد.",
+        "frequency": "حل ائدیجی بو اوصولو نه قدر ایشلدیر، هر سویّه‌ده {perLevel} یارادیلمیش بولماجادا: {shares}."
       },
       "howTo": {
         "title": "سودوکو نئجه اوینانیر: قایدالار، جدول و ایلک گدیشلر",
@@ -76300,7 +76355,8 @@
         "firstMove": "Üksik kandidaat: {cell} saab olla ainult {d}",
         "breadcrumb": "Navigeerimisrada",
         "practice": "Harjutuspuzzled",
-        "practiceIntro": "Nendes puzzletes on {technique} kõige keerulisem tehnika, mida sa vajad. Iga link avab mängu puzle; lahendaja link näitab iga sammu."
+        "practiceIntro": "Nendes puzzletes on {technique} kõige keerulisem tehnika, mida sa vajad. Iga link avab mängu puzle; lahendaja link näitab iga sammu.",
+        "frequency": "Kui sageli lahendaja seda kasutab, {perLevel} genereeritud pusle seas iga taseme kohta: {shares}."
       },
       "howTo": {
         "title": "Kuidas sudokut mängida: reeglid, ruudustik, esimesed käigud",
@@ -77638,7 +77694,8 @@
         "firstMove": "تک نامزد: {cell} یالنیز {d} اولا بیلر",
         "breadcrumb": "صفحه یولو",
         "practice": "سوال پرتی ها",
-        "practiceIntro": "در این سوال پرتی ها، {technique} سخت ترین تکنیک است که شما نیاز دارید. هر پیوند معما را در بازی باز میکند؛ پیوند حل کننده هر مرحله را نشان میدهد."
+        "practiceIntro": "در این سوال پرتی ها، {technique} سخت ترین تکنیک است که شما نیاز دارید. هر پیوند معما را در بازی باز میکند؛ پیوند حل کننده هر مرحله را نشان میدهد.",
+        "frequency": "حل کننده بو تکنیکی نه قدر ایشلدیر، هر درجه‌ده {perLevel} یارادیلمیش بولماجادا: {shares}."
       },
       "howTo": {
         "title": "سودوکو نئجه اوینانیر: قایدالار، جدول و ایلک حرکتلر",
