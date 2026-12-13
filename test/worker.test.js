@@ -1,5 +1,5 @@
 import { test, expect } from "bun:test";
-import worker, { dayOf, parseEvent, summarize, renderStats, automated, timeBucket, weekMonday, puzzleKey, puzzleSummary } from "../worker/index.js";
+import worker, { dayOf, parseEvent, summarize, renderStats, automated, timeBucket, weekMonday, puzzleKey, puzzleSummary, sourceGroup } from "../worker/index.js";
 
 const NOW = Date.UTC(2026, 8, 29, 12, 0, 0);
 const DAY = 86400e3;
@@ -11,12 +11,12 @@ test("days follow Istanbul time", () => {
 
 test("open events become counters", () => {
   const rows = parseEvent(JSON.stringify({ e: "open", l: "tr", d: "m", r: "google.com", v: 1 }), NOW);
-  expect(rows.map(r => r.dim + "/" + r.name)).toEqual(["open/tr", "dev/m", "ref/google.com", "visit/-"]);
+  expect(rows.map(r => r.dim + "/" + r.name)).toEqual(["open/tr", "dev/m", "src/search", "ref/google.com", "visit/-"]);
   expect(rows.every(r => r.day === "2026-09-29" && r.n === 1)).toBe(true);
-  expect(parseEvent(JSON.stringify({ e: "open", l: "zh-Hans" }), NOW).map(r => r.dim + "/" + r.name)).toEqual(["open/zh-Hans", "dev/d"]);
-  expect(parseEvent(JSON.stringify({ e: "open", l: "tr", r: "Google.com" }), NOW).length).toBe(2);
-  expect(parseEvent(JSON.stringify({ e: "open", l: "tr", r: "localhost" }), NOW).length).toBe(2);
-  expect(parseEvent(JSON.stringify({ e: "open", l: "tr", v: "1" }), NOW).length).toBe(2);
+  expect(parseEvent(JSON.stringify({ e: "open", l: "zh-Hans" }), NOW).map(r => r.dim + "/" + r.name)).toEqual(["open/zh-Hans", "dev/d", "src/direct"]);
+  expect(parseEvent(JSON.stringify({ e: "open", l: "tr", r: "Google.com" }), NOW).length).toBe(3);
+  expect(parseEvent(JSON.stringify({ e: "open", l: "tr", r: "localhost" }), NOW).length).toBe(3);
+  expect(parseEvent(JSON.stringify({ e: "open", l: "tr", v: "1" }), NOW).length).toBe(3);
   expect(parseEvent(JSON.stringify({ e: "open", l: "x" }), NOW)).toBeNull();
   expect(parseEvent(JSON.stringify({ e: "open", l: "tr-Latn-TR" }), NOW)).toBeNull();
   expect(parseEvent(JSON.stringify({ e: "open" }), NOW)).toBeNull();
@@ -40,6 +40,37 @@ test("start and done events become counters", () => {
   expect(parseEvent("[1]", NOW)).toBeNull();
 });
 
+test("sources are grouped", () => {
+  expect(sourceGroup("")).toBe("direct");
+  expect(sourceGroup("chatgpt.com")).toBe("ai");
+  expect(sourceGroup("chat.deepseek.com")).toBe("ai");
+  expect(sourceGroup("gemini.google.com")).toBe("ai");
+  expect(sourceGroup("google.com.tr")).toBe("search");
+  expect(sourceGroup("cn.bing.com")).toBe("search");
+  expect(sourceGroup("com.google.android.googlequicksearchbox")).toBe("search");
+  expect(sourceGroup("youtube.com")).toBe("social");
+  expect(sourceGroup("brooke.schoology.com")).toBe("other");
+  expect(sourceGroup("notchatgpt.com")).toBe("other");
+  const names = ev => parseEvent(JSON.stringify(ev), NOW).map(r => r.dim + "/" + r.name);
+  expect(names({ e: "open", l: "en", r: "chatgpt.com", p: "daily" })).toEqual(["open/en", "dev/d", "src/ai", "ref/chatgpt.com", "ail/daily"]);
+  expect(names({ e: "open", l: "en", u: "chatgpt.com" })).toEqual(["open/en", "dev/d", "src/ai", "ref/chatgpt.com", "ail/play"]);
+  expect(names({ e: "open", l: "en", u: "newsletter" })).toEqual(["open/en", "dev/d", "src/direct"]);
+  expect(names({ e: "open", l: "en", i: 1 })).toEqual(["open/en", "dev/d", "src/internal"]);
+  expect(names({ e: "open", l: "en", p: "nope" })).toEqual(["open/en", "dev/d", "src/direct"]);
+});
+
+test("page events become counters", () => {
+  const names = ev => parseEvent(JSON.stringify(ev), NOW).map(r => r.dim + "/" + r.name);
+  expect(names({ e: "page", k: "techniques/x-wing", l: "de", r: "perplexity.ai" })).toEqual(["page/techniques/x-wing", "pagel/de", "src/ai", "ref/perplexity.ai", "ail/techniques/x-wing"]);
+  expect(names({ e: "page", k: "solver", l: "zh-Hans", i: 1 })).toEqual(["page/solver", "pagel/zh-Hans", "src/internal"]);
+  expect(names({ e: "page", k: "levels", l: "en", r: "bing.com" })).toEqual(["page/levels", "pagel/en", "src/search", "ref/bing.com"]);
+  expect(parseEvent(JSON.stringify({ e: "page", k: "play", l: "en" }), NOW)).toBeNull();
+  expect(parseEvent(JSON.stringify({ e: "page", k: "a/b/c", l: "en" }), NOW)).toBeNull();
+  expect(parseEvent(JSON.stringify({ e: "page", k: "<b>", l: "en" }), NOW)).toBeNull();
+  expect(parseEvent(JSON.stringify({ e: "page", k: "solver" }), NOW)).toBeNull();
+  expect(parseEvent(JSON.stringify({ e: "page", l: "en" }), NOW)).toBeNull();
+});
+
 test("summary and page", () => {
   const rows = [
     { day: "2026-09-28", dim: "visit", name: "-", n: 3 }, { day: "2026-09-28", dim: "open", name: "tr", n: 5 },
@@ -49,8 +80,16 @@ test("summary and page", () => {
     { day: "2026-09-29", dim: "time", name: "2", n: 1200 }, { day: "2026-09-29", dim: "timed", name: "2", n: 4 },
     { day: "2026-09-29", dim: "start", name: "4", n: 2 }, { day: "2026-09-29", dim: "done", name: "4", n: 1 },
     { day: "2026-09-29", dim: "start", name: "9", n: 1 }, { day: "2026-09-29", dim: "junk", name: "0", n: 1 },
+    { day: "2026-09-29", dim: "ref", name: "chatgpt.com", n: 3 }, { day: "2026-09-29", dim: "src", name: "ai", n: 3 }, { day: "2026-09-29", dim: "src", name: "search", n: 2 },
+    { day: "2026-09-29", dim: "ail", name: "techniques/x-wing", n: 2 }, { day: "2026-09-29", dim: "ail", name: "play", n: 1 },
+    { day: "2026-09-29", dim: "page", name: "techniques/x-wing", n: 7 }, { day: "2026-09-29", dim: "pagel", name: "en", n: 7 },
   ];
   const s = summarize(rows);
+  expect(s.first).toBe("2026-09-28");
+  expect(s.sources).toEqual([["ai", 3], ["search", 2], ["social", 0], ["other", 0], ["direct", 0], ["internal", 0]]);
+  expect(s.assistants).toEqual([["chatgpt.com", 3]]);
+  expect(s.landings).toEqual([["techniques/x-wing", 2], ["play", 1]]);
+  expect(s.pages).toEqual([["techniques/x-wing", 7]]);
   expect(s.total).toEqual({ visit: 3, open: 9, start: 12, done: 5 });
   expect(s.levels[2]).toEqual({ start: 10, done: 4, time: 1200, timed: 4 });
   expect(s.levels[4]).toEqual({ start: 2, done: 1, time: 0, timed: 0 });
@@ -65,6 +104,8 @@ test("summary and page", () => {
   expect(html).toContain("&lt;b&gt;x&lt;/b&gt;.com");
   expect(html).not.toContain("<b>x</b>");
   expect(html).toContain('name="robots" content="noindex"');
+  expect(html).toContain("AI assistants");
+  expect(html).toContain("Pages reached from AI assistants");
   expect(renderStats(summarize([]), 0, "2026-09-29")).toContain("No data yet");
 });
 
@@ -122,6 +163,9 @@ test("routing", async () => {
   expect(stats.headers.get("X-Robots-Tag")).toBe("noindex");
   expect(stats.headers.get("Content-Type")).toBe("text/html; charset=utf-8");
   expect(await stats.text()).toContain("No data yet");
+  const json = await get("/stats/?days=all&format=json");
+  expect(json.headers.get("Content-Type")).toBe("application/json; charset=utf-8");
+  expect(Object.keys(await json.json())).toEqual(["days", "today", "first", "total", "levels", "sources", "assistants", "landings", "pages"]);
   expect((await get("/stats?days=constructor")).status).toBe(200);
   expect((await get("/stats/?days=all")).status).toBe(200);
 });

@@ -155,6 +155,10 @@ function openEvent(lang) {
   const ev = { e: 'open', l: lang, d: matchMedia('(pointer: coarse)').matches ? 'm' : 'd' };
   const r = refHost(ref || document.referrer);
   if (r) ev.r = r;
+  else if (ref || document.referrer) ev.i = 1;
+  const source = QUERY.get('utm_source');
+  if (source) ev.u = source.toLowerCase().slice(0, 60);
+  if (DAILY) ev.p = 'daily';
   const day = today();
   if (fetchStored(KEY + '.day') !== day) ev.v = 1;
   if (beacon(ev) && ev.v) store(KEY + '.day', day);

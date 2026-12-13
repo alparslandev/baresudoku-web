@@ -3,6 +3,13 @@ const ISTANBUL = 3 * 3600e3;
 const BODY_LIMIT = 300;
 const LANG = /^[a-z]{2,3}(-[A-Za-z]{2,4})?$/;
 const HOST = /^[a-z0-9-]{1,63}(\.[a-z0-9-]{1,63})+$/;
+const PAGE = /^[a-z0-9-]{2,24}(\/[a-z0-9-]{2,32})?$/;
+const GAME_PAGES = new Set(['play', 'daily']);
+const AI_HOSTS = ['chatgpt.com', 'chat.openai.com', 'openai.com', 'perplexity.ai', 'claude.ai', 'gemini.google.com', 'bard.google.com', 'copilot.microsoft.com', 'copilot.com', 'you.com', 'phind.com', 'poe.com', 'grok.com', 'deepseek.com', 'mistral.ai', 'meta.ai', 'duck.ai', 'doubao.com', 'kimi.com', 'moonshot.cn', 'yuanbao.tencent.com', 'yiyan.baidu.com', 'chat.baidu.com', 'tongyi.com', 'qianwen.com', 'metaso.cn'];
+const SEARCH_HOSTS = ['bing.com', 'duckduckgo.com', 'baidu.com', 'ecosia.org', 'search.brave.com', 'startpage.com', 'qwant.com', 'naver.com', 'sogou.com', 'so.com', 'seznam.cz', 'kagi.com', 'com.google.android.googlequicksearchbox'];
+const SEARCH_BRANDS = /^(.+\.)?(google|yandex|yahoo)\.[a-z.]{2,6}$/;
+const SOCIAL_HOSTS = ['facebook.com', 'instagram.com', 't.co', 'x.com', 'twitter.com', 'reddit.com', 'linkedin.com', 'lnkd.in', 'youtube.com', 'youtu.be', 'tiktok.com', 'pinterest.com', 'vk.com', 't.me', 'telegram.org', 'whatsapp.com', 'discord.com', 'threads.net', 'threads.com', 'bsky.app', 'news.ycombinator.com', 'weibo.com', 'zhihu.com', 'douyin.com', 'xiaohongshu.com'];
+const SOURCES = [['ai', 'AI assistants'], ['search', 'Search engines'], ['social', 'Social and video'], ['other', 'Other sites'], ['direct', 'Direct'], ['internal', 'From another page of the site']];
 const BOT = /bot|crawl|spider|slurp|headless|lighthouse|preview|fetch|python|curl|wget/i;
 const DESKTOP_CHROME = /Chrome\/\d/;
 const DESKTOP_OS = /Windows NT|Macintosh|X11|CrOS/;
@@ -84,6 +91,31 @@ export function puzzleSummary(rows, kind) {
   return { levels };
 }
 
+function within(host, list) {
+  return list.some(h => host === h || host.endsWith('.' + h));
+}
+
+export function sourceGroup(host) {
+  if (!host) return 'direct';
+  if (within(host, AI_HOSTS)) return 'ai';
+  if (within(host, SEARCH_HOSTS) || SEARCH_BRANDS.test(host)) return 'search';
+  if (within(host, SOCIAL_HOSTS)) return 'social';
+  return 'other';
+}
+
+function hostOf(value) {
+  return typeof value === 'string' && value.length <= 60 && HOST.test(value) ? value : '';
+}
+
+function sourceRows(ev, today, page) {
+  const host = hostOf(ev.r) || hostOf(ev.u);
+  const group = ev.i === 1 && !host ? 'internal' : sourceGroup(host);
+  const rows = [row(today, 'src', group, 1)];
+  if (host) rows.push(row(today, 'ref', host, 1));
+  if (group === 'ai') rows.push(row(today, 'ail', page, 1));
+  return rows;
+}
+
 export function parseEvent(raw, nowMs) {
   let ev;
   try { ev = JSON.parse(raw); } catch (e) { return null; }
@@ -92,9 +124,14 @@ export function parseEvent(raw, nowMs) {
   if (ev.e === 'open') {
     if (typeof ev.l !== 'string' || ev.l.length > 8 || !LANG.test(ev.l)) return null;
     const rows = [row(today, 'open', ev.l, 1), row(today, 'dev', ev.d === 'm' ? 'm' : 'd', 1)];
-    if (typeof ev.r === 'string' && ev.r.length <= 60 && HOST.test(ev.r)) rows.push(row(today, 'ref', ev.r, 1));
+    rows.push(...sourceRows(ev, today, GAME_PAGES.has(ev.p) ? ev.p : 'play'));
     if (ev.v === 1) rows.push(row(today, 'visit', '-', 1));
     return rows;
+  }
+  if (ev.e === 'page') {
+    if (typeof ev.k !== 'string' || !PAGE.test(ev.k) || GAME_PAGES.has(ev.k)) return null;
+    if (typeof ev.l !== 'string' || ev.l.length > 8 || !LANG.test(ev.l)) return null;
+    return [row(today, 'page', ev.k, 1), row(today, 'pagel', ev.l, 1), ...sourceRows(ev, today, ev.k)];
   }
   if (ev.e !== 'start' && ev.e !== 'done') return null;
   if (!Number.isInteger(ev.k) || ev.k < 0 || ev.k >= LEVELS.length) return null;
@@ -146,7 +183,7 @@ export function summarize(rows) {
   const total = { visit: 0, open: 0, start: 0, done: 0 };
   const levels = LEVELS.map(() => ({ start: 0, done: 0, time: 0, timed: 0 }));
   const byDay = new Map();
-  const langs = new Map(), refs = new Map(), devs = new Map();
+  const langs = new Map(), refs = new Map(), devs = new Map(), pages = new Map(), sources = new Map(), landings = new Map();
   for (const r of rows) {
     if (PUZZLE_DIMS.has(r.dim)) continue;
     const n = +r.n || 0;
@@ -158,6 +195,9 @@ export function summarize(rows) {
       if (r.dim === 'open') bump(langs, r.name, n);
     } else if (r.dim === 'dev') bump(devs, r.name, n);
     else if (r.dim === 'ref') bump(refs, r.name, n);
+    else if (r.dim === 'page') bump(pages, r.name, n);
+    else if (r.dim === 'src') bump(sources, r.name, n);
+    else if (r.dim === 'ail') bump(landings, r.name, n);
     else if (r.dim in levels[0] && LEVELS[+r.name]) {
       levels[+r.name][r.dim] += n;
       if (r.dim === 'start' || r.dim === 'done') {
@@ -167,7 +207,9 @@ export function summarize(rows) {
     }
   }
   const days = [...byDay.entries()].sort((a, b) => (a[0] < b[0] ? 1 : -1)).map(([day, d]) => ({ day, ...d }));
-  return { total, levels, days, langs: top(langs, 10), refs: top(refs, 10), devs: [devs.get('m') || 0, devs.get('d') || 0] };
+  const first = days.length ? days[days.length - 1].day : '';
+  const assistants = top(new Map([...refs.entries()].filter(([host]) => sourceGroup(host) === 'ai')), 15);
+  return { total, levels, days, first, langs: top(langs, 10), refs: top(refs, 25), devs: [devs.get('m') || 0, devs.get('d') || 0], pages: top(pages, 40), sources: SOURCES.map(([key]) => [key, sources.get(key) || 0]), assistants, landings: top(landings, 25) };
 }
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -195,11 +237,16 @@ export function renderStats(s, days, today) {
   const daily = table(['Day', 'Visitors', 'Opens', 'Started', 'Completed'], s.days.slice(0, 90).map(d => [d.day, num(d.visit), num(d.open), num(d.start), num(d.done)]));
   const langs = table(['Language', 'Opens', 'Share'], s.langs.map(([k, v]) => [k, num(v), pct(v, t.open)]));
   const refs = table(['Referring site', 'Opens'], s.refs.map(([k, v]) => [k, num(v)]));
+  const sourceTotal = s.sources.reduce((sum, [, v]) => sum + v, 0);
+  const sources = table(['Source', 'Opens', 'Share'], s.sources.map(([k, v]) => [SOURCES.find(([key]) => key === k)[1], num(v), pct(v, sourceTotal)]));
+  const assistants = table(['AI assistant', 'Opens'], s.assistants.map(([k, v]) => [k, num(v)]));
+  const landings = table(['Page reached from an AI assistant', 'Opens'], s.landings.map(([k, v]) => [k, num(v)]));
+  const pages = table(['Guide or tool page', 'Opens'], s.pages.map(([k, v]) => [k, num(v)]));
   const devTotal = s.devs[0] + s.devs[1];
   const devs = table(['Device', 'Opens', 'Share'], [['Touch screen', num(s.devs[0]), pct(s.devs[0], devTotal)], ['Mouse or trackpad', num(s.devs[1]), pct(s.devs[1], devTotal)]]);
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Bare Sudoku stats</title><style>' + CSS + '</style></head><body>' +
     '<h1>Bare Sudoku stats</h1><p>' + nav + '</p><div class="big">' + cards + '</div>' +
-    '<h2>Levels</h2>' + levels + '<h2>Days</h2>' + daily + '<h2>Languages</h2>' + langs + '<h2>Referring sites</h2>' + refs + '<h2>Devices</h2>' + devs +
+    '<h2>Levels</h2>' + levels + '<h2>Days</h2>' + daily + '<h2>Languages</h2>' + langs + '<h2>Sources</h2>' + sources + '<h2>AI assistants</h2>' + assistants + '<h2>Pages reached from AI assistants</h2>' + landings + '<h2>Referring sites</h2>' + refs + '<h2>Guide and tool pages</h2>' + pages + '<h2>Devices</h2>' + devs +
     '<p class="foot">Anonymous counters only: no cookies, no IP addresses, no identifiers. Days follow Europe/Istanbul; today is ' + esc(today) + '. <a href="/">Play</a> · <a href="https://github.com/alparslandev/baresudoku-web">Source</a></p></body></html>';
 }
 
@@ -210,13 +257,20 @@ async function puzzleStats(env, id) {
   return new Response(JSON.stringify(puzzleSummary(results, key.kind)), { headers: JSON_HEADERS });
 }
 
-async function stats(env, param) {
+function statsJson(s, days, today) {
+  const levels = s.levels.map((l, i) => ({ level: LEVELS[i], started: l.start, finished: l.done, timed: l.timed, seconds: l.time }));
+  return JSON.stringify({ days: days || 'all', today, first: s.first, total: s.total, levels, sources: s.sources, assistants: s.assistants, landings: s.landings, pages: s.pages });
+}
+
+async function stats(env, param, format) {
   const days = Object.hasOwn(RANGES, param) ? RANGES[param] : 30;
   const now = Date.now();
   const sql = 'SELECT day, dim, name, n FROM counts' + (days ? ' WHERE day >= ?1' : '') + ' ORDER BY day';
   const stmt = days ? env.DB.prepare(sql).bind(dayOf(now - (days - 1) * DAY)) : env.DB.prepare(sql);
   const { results } = await stmt.all();
-  return new Response(renderStats(summarize(results), days, dayOf(now)), { headers: STATS_HEADERS });
+  const summary = summarize(results);
+  if (format === 'json') return new Response(statsJson(summary, days, dayOf(now)), { headers: { ...JSON_HEADERS, 'Cache-Control': 'public, max-age=60', 'Access-Control-Allow-Origin': '*' } });
+  return new Response(renderStats(summary, days, dayOf(now)), { headers: STATS_HEADERS });
 }
 
 export default {
@@ -235,7 +289,7 @@ export default {
     }
     if ((url.pathname === '/stats' || url.pathname === '/stats/') && (request.method === 'GET' || request.method === 'HEAD')) {
       try {
-        return await stats(env, url.searchParams.get('days'));
+        return await stats(env, url.searchParams.get('days'), url.searchParams.get('format'));
       } catch (e) {
         return new Response('Stats unavailable', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' } });
       }

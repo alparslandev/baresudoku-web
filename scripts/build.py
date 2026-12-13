@@ -772,6 +772,7 @@ def main():
     os.makedirs(dist)
     digest = hashlib.sha1(script.encode("utf-8"))
     write(dist, "app.js", script)
+    write(dist, "c.js", read("src", "c.js"))
     weekly = json.dumps(weekly_puzzles(), separators=(",", ":"))
     digest.update(weekly.encode("utf-8"))
     write(dist, "weekly.json", weekly + "\n")
