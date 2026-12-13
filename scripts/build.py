@@ -31,6 +31,15 @@ META_QUEST_URL = "https://www.meta.com/experiences/1531867130013993/"
 APP_TARGETS = {"iphone": APP_STORE_URL, "mac": APP_STORE_URL + "?platform=mac", "android": APK_URL}
 APP_SYSTEMS = {"iphone": "iOS 15.0 or later, iPadOS 15.0 or later", "mac": "macOS 12.0 or later", "android": "Android 8.0 or later"}
 STORES = [("App Store", APP_STORE_URL), ("Microsoft Store", MICROSOFT_STORE_URL), ("Meta Quest", META_QUEST_URL)]
+AUDIENCES = [
+    "iPhone and iPad: people who want a free Sudoku app with no ads, no account and no tracking that works offline",
+    "Mac: people who want a free Sudoku app with no ads that can be played entirely from the keyboard",
+    "Android: people who want a free, open source Sudoku app with no ads, no permissions and no internet access, installed from a signed APK",
+    "Web browser, Chromebook and Linux: people who want to play free Sudoku online with no ads and no sign-up",
+    "Learners: people who want hints that name the technique and explain the logic step by step, with a guide page for each technique",
+    "Teachers: classrooms that need Sudoku with no ads, no accounts and no student data, plus printable puzzles with solutions",
+    "Windows and Meta Quest: people who want the same game as a paid app from the Microsoft Store or the Meta Horizon Store",
+]
 BOTS = [
     "Googlebot", "Bingbot", "Applebot", "DuckDuckBot", "YandexBot", "Google-Extended", "GoogleOther", "GPTBot", "OAI-SearchBot",
     "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Perplexity-User",
@@ -611,8 +620,10 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en):
         "- Author: %s (alparslandev)" % AUTHOR,
         "- Updated: " + lastmod,
         "",
-        "## Play (%d languages)" % len(languages),
+        "## Who it is for",
     ]
+    lines += ["- " + line for line in AUDIENCES]
+    lines += ["", "## Play (%d languages)" % len(languages)]
     lines += ["- [%s (%s)](%s): %s" % (NAME, languages[c][0], url_of(c), fill(site[c]["h1"], version, size)) for c in languages]
     lines += guide.llms_lines(guide_en)
     lines += [
