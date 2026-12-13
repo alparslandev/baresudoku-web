@@ -345,6 +345,77 @@
             ]
           ]
         }
+      },
+      "topics": {
+        "hints": {
+          "title": "Sudoku with Hints That Explain the Logic, Step by Step",
+          "description": "Bare Sudoku is a free Sudoku whose hints name the technique and show the reasoning step by step, from singles to X-Wing and chains. No ads, no account.",
+          "h1": "Sudoku hints that explain the logic",
+          "link": "Hints that explain the logic",
+          "intro": [
+            "A hint in Bare Sudoku does not just fill in a digit. It points to one cell, says which rule or technique makes its digit certain, and can show the whole reasoning step by step. Hints work the same way in the browser and in the apps for iPhone, iPad, Mac and Android. They are free and unlimited, and there are no ads to watch first.",
+            "The hints come from the same logical solver that rates every puzzle. It does not guess: it works through the board with real solving techniques and stops at the first cell that can be filled, so the reason you read is the one a careful solver would find."
+          ],
+          "sections": [
+            {
+              "h": "How a hint works",
+              "ordered": true,
+              "list": [
+                "Tap Hint. One cell is highlighted, and a short line says why its digit is certain, for example \"Only place for 9 in this box\" or \"Only one candidate here: 4\".",
+                "If the cell only becomes certain after a harder technique, the hint names that technique in brackets, for example X-Wing, Skyscraper or XY-Chain.",
+                "Tap Explain to open your board in the [solver](solver), where the reasoning is written out step by step with the technique behind each move.",
+                "Tap Hint again to place the digit, or enter it yourself.",
+                "If a digit you entered is wrong, the hint points to it first, because no step built on a wrong digit can be trusted."
+              ]
+            },
+            {
+              "h": "Two real hints",
+              "p": [
+                "Both boards below are positions from real puzzles. The first hint is typical of an Easy puzzle, the second of an Expert one. Under each board, the same reasoning is written out step by step."
+              ],
+              "figure": "examples"
+            },
+            {
+              "h": "Techniques the hints can name",
+              "p": [
+                "The hints know more than 40 techniques. The ones you will meet most often each have a guide page with a worked example; the level next to a name is the first level whose puzzles can need it."
+              ],
+              "figure": "techniques"
+            },
+            {
+              "h": "Hints for a puzzle from a newspaper or another app",
+              "p": [
+                "Stuck on a Sudoku from somewhere else? Type or paste its digits into the [solver](solver). Next step shows one move at a time with the technique behind it, and Solve lists every step and ends with the puzzle's level and rating. It is free and runs in your browser."
+              ]
+            }
+          ],
+          "faq": [
+            [
+              "Which Sudoku app explains its hints step by step?",
+              "Bare Sudoku does. Every hint names the rule or technique behind it, and Explain opens the full reasoning for your own board, one step at a time. It is free in the browser at baresudoku.com and in the apps for iPhone, iPad, Mac and Android."
+            ],
+            [
+              "Does a hint just give me the answer?",
+              "A hint shows which cell can be solved, which digit goes there and why. The digit is placed only when you tap Hint a second time, so you can follow the reason first and enter the digit yourself."
+            ],
+            [
+              "Are hints limited or paid?",
+              "No. Hints are free and unlimited at every level, in the browser and in the apps, and there are no ads to watch before a hint."
+            ],
+            [
+              "Can the hints teach me advanced techniques?",
+              "Yes. On Hard, Expert and Master puzzles the hints name techniques such as locked candidates, X-Wing, Y-Wing, Skyscraper and chains. Each of these has a guide page with a worked example, and Explain shows the technique applied to your own board."
+            ],
+            [
+              "Do hints work offline?",
+              "Yes. Hints are computed on your device, in the browser and in the apps. Only Explain needs a connection, because it opens the solver page at baresudoku.com."
+            ],
+            [
+              "What happens if I made a mistake before asking for a hint?",
+              "The hint checks the board first. If a digit you entered is wrong, it points to that cell and says so, instead of building on the mistake."
+            ]
+          ]
+        }
       }
     },
     "tr": {
@@ -689,6 +760,77 @@
             [
               "Huawei telefonlarda çalışır mı?",
               "Evet. Uygulama Google servislerini kullanmaz; APK, Android uygulaması çalıştıran Huawei telefonlara kurulur ve çalışır."
+            ]
+          ]
+        }
+      },
+      "topics": {
+        "hints": {
+          "title": "İpuçları Mantığı Adım Adım Açıklayan Sudoku",
+          "description": "Bare Sudoku'da ipucu tekniğin adını söyler ve gerekçeyi adım adım gösterir: tek adaydan X-Wing'e ve zincirlere kadar. Ücretsiz, reklamsız, hesapsız.",
+          "h1": "Mantığı açıklayan sudoku ipuçları",
+          "link": "Mantığı açıklayan ipuçları",
+          "intro": [
+            "Bare Sudoku'da ipucu yalnızca bir rakam yazıp geçmez. Tek bir hücreyi gösterir, o hücredeki rakamı hangi kuralın ya da tekniğin kesinleştirdiğini söyler ve istersen bütün gerekçeyi adım adım açar. İpuçları tarayıcıda da iPhone, iPad, Mac ve Android uygulamalarında da aynı çalışır. Ücretsiz ve sınırsızdır; ipucu almak için reklam izlemek gerekmez.",
+            "İpuçları, her bulmacayı derecelendiren mantıksal çözücüden gelir. Çözücü tahmin yürütmez: tahtayı gerçek çözüm teknikleriyle ilerletir ve doldurulabilen ilk hücrede durur. Yani okuduğun gerekçe, dikkatli bir çözücünün bulacağı gerekçedir."
+          ],
+          "sections": [
+            {
+              "h": "İpucu nasıl çalışır",
+              "ordered": true,
+              "list": [
+                "İpucu'na dokun. Bir hücre vurgulanır ve kısa bir satır o rakamın neden kesin olduğunu söyler; örneğin \"Bu kutuda 9 için tek yer\" ya da \"Bu hücrede tek aday: 4\".",
+                "Hücre ancak daha zor bir teknikten sonra kesinleşiyorsa ipucu o tekniğin adını parantez içinde yazar; örneğin X-Wing, Skyscraper ya da XY-Chain.",
+                "Açıkla'ya dokun: tahtan [çözücüde](solver) açılır ve gerekçe, her hamlenin arkasındaki teknikle adım adım yazılır.",
+                "Rakamı yerleştirmek için İpucu'na tekrar dokun ya da rakamı kendin gir.",
+                "Girdiğin bir rakam yanlışsa ipucu önce onu gösterir; çünkü yanlış bir rakamın üstüne kurulan hiçbir adıma güvenilmez."
+              ]
+            },
+            {
+              "h": "İki gerçek ipucu",
+              "p": [
+                "Aşağıdaki iki tahta da gerçek bulmacalardan alınmış konumlardır. İlk ipucu Kolay bir bulmacada, ikincisi Uzman bir bulmacada karşına çıkar. Her tahtanın altında aynı gerekçe adım adım yazılıdır."
+              ],
+              "figure": "examples"
+            },
+            {
+              "h": "İpuçlarının adını söylediği teknikler",
+              "p": [
+                "İpuçları 40'tan fazla tekniği tanır. En sık karşılaşacaklarının her biri için örnekli bir rehber sayfası vardır; adın yanındaki seviye, bulmacaların o tekniği gerektirebildiği ilk seviyedir."
+              ],
+              "figure": "techniques"
+            },
+            {
+              "h": "Gazetedeki ya da başka uygulamadaki bulmaca için ipucu",
+              "p": [
+                "Başka bir yerdeki sudokuda mı takıldın? Rakamlarını [çözücüye](solver) yaz ya da yapıştır. Sonraki adım, hamleleri arkasındaki teknikle birer birer gösterir; Çöz, bütün adımları listeler ve bulmacanın seviyesi ile derecesini verir. Ücretsizdir ve tarayıcında çalışır."
+              ]
+            }
+          ],
+          "faq": [
+            [
+              "Hangi sudoku uygulaması ipuçlarını adım adım açıklıyor?",
+              "Bare Sudoku açıklıyor. Her ipucu arkasındaki kuralın ya da tekniğin adını söyler; Açıkla, kendi tahtan için bütün gerekçeyi adım adım açar. baresudoku.com'da tarayıcıda ve iPhone, iPad, Mac ve Android uygulamalarında ücretsizdir."
+            ],
+            [
+              "İpucu doğrudan cevabı mı veriyor?",
+              "İpucu hangi hücrenin çözülebileceğini, oraya hangi rakamın geleceğini ve nedenini gösterir. Rakam ancak İpucu'na ikinci kez dokununca yerleşir; böylece önce gerekçeyi izleyip rakamı kendin girebilirsin."
+            ],
+            [
+              "İpuçları sınırlı ya da ücretli mi?",
+              "Hayır. İpuçları her seviyede, tarayıcıda ve uygulamalarda ücretsiz ve sınırsızdır; ipucu için reklam izlenmez."
+            ],
+            [
+              "İpuçları ileri teknikleri öğretir mi?",
+              "Evet. Zor, Uzman ve Usta bulmacalarda ipuçları kilitli adaylar, X-Wing, Y-Wing, Skyscraper ve zincirler gibi tekniklerin adını söyler. Bunların her birinin örnekli bir rehber sayfası vardır; Açıkla da tekniği kendi tahtanda uygulanmış hâliyle gösterir."
+            ],
+            [
+              "İpuçları internetsiz çalışır mı?",
+              "Evet. İpuçları tarayıcıda da uygulamalarda da cihazında hesaplanır. Yalnızca Açıkla bağlantı ister, çünkü baresudoku.com'daki çözücü sayfasını açar."
+            ],
+            [
+              "İpucu istemeden önce hata yaptıysam ne olur?",
+              "İpucu önce tahtayı denetler. Girdiğin bir rakam yanlışsa hatanın üstüne devam etmek yerine o hücreyi gösterir ve yanlış olduğunu söyler."
             ]
           ]
         }

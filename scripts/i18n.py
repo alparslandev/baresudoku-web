@@ -126,6 +126,65 @@ def has_apps(entry):
     return True
 
 
+TOPIC_SLUGS = ["hints"]
+TOPIC_KEYS = ["title", "description", "h1", "link", "intro", "sections", "faq"]
+TOPIC_FIGURES = (None, "examples", "techniques")
+
+
+def topic_strings(texts):
+    out = [texts["title"], texts["description"], texts["h1"], texts["link"]] + list(texts["intro"])
+    for section in texts["sections"]:
+        out += [section["h"]] + list(section.get("p", [])) + list(section.get("list", []))
+    for pair in texts["faq"]:
+        out += list(pair)
+    return out
+
+
+def link_keys(text):
+    return sorted(key for _, key in LINK.findall(text))
+
+
+def has_topics(code, entry, reference):
+    topics = entry.get("topics")
+    if not topics:
+        return False
+    allowed = {"play", "how-to-play", "techniques", "solver", "print", "daily"} | set(TOPIC_SLUGS) | set(TECHNIQUES)
+    for slug in TOPIC_SLUGS:
+        texts = topics.get(slug) or {}
+        ref = reference["topics"][slug]
+        where = "topics." + slug
+        check_page(code, where, texts, TOPIC_KEYS, code in DENSE)
+        check_text_list(code, where + ".intro", texts["intro"], len(ref["intro"]))
+        check_faq(code, where, texts["faq"], len(ref["faq"]), len(ref["faq"]))
+        if not isinstance(texts["sections"], list) or len(texts["sections"]) != len(ref["sections"]):
+            fail(code, "%s.sections %d bolum olmali" % (where, len(ref["sections"])))
+        for i, (section, ref_section) in enumerate(zip(texts["sections"], ref["sections"])):
+            at = "%s.sections[%d]" % (where, i)
+            if not section.get("h"):
+                fail(code, at + ".h eksik")
+            for k in ("p", "list"):
+                if k in ref_section:
+                    check_text_list(code, "%s.%s" % (at, k), section.get(k), len(ref_section[k]))
+                if len(section.get(k, [])) != len(ref_section.get(k, [])):
+                    fail(code, "%s.%s %d metin olmali" % (at, k, len(ref_section.get(k, []))))
+            if section.get("figure") not in TOPIC_FIGURES or section.get("figure") != ref_section.get("figure"):
+                fail(code, "%s.figure %s olmali" % (at, ref_section.get("figure")))
+            if bool(section.get("ordered")) != bool(ref_section.get("ordered")):
+                fail(code, "%s.ordered %s olmali" % (at, bool(ref_section.get("ordered"))))
+        if len(texts["intro"]) != len(ref["intro"]):
+            fail(code, "%s.intro %d paragraf olmali" % (where, len(ref["intro"])))
+        for text, ref_text in zip(topic_strings(texts), topic_strings(ref)):
+            if any(ch in text for ch in DASHES):
+                fail(code, "%s uzun cizgi var: %s" % (where, text[:60]))
+            if "{" in text or "}" in text:
+                fail(code, "%s suslu parantez var: %s" % (where, text[:60]))
+            if link_keys(text) != link_keys(ref_text):
+                fail(code, "%s baglantilar %s olmali: %s" % (where, link_keys(ref_text), text[:60]))
+            if set(link_keys(text)) - allowed:
+                fail(code, "%s bilinmeyen baglanti: %s" % (where, text[:60]))
+    return True
+
+
 def has_daily(entry):
     present = [k for k in DAILY_KEYS if entry.get(k)]
     if present and len(present) != len(DAILY_KEYS):

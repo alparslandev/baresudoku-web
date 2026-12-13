@@ -13,6 +13,7 @@ import i18n
 import icons
 import indexnow
 import guide
+import topics
 from consts import SITE, NAME, AUTHOR, AUTHOR_URL, AUTHOR_LINKS, PERSON_ID, WEBSITE_ID, GAME_ID, WEB_REPO, ANDROID_REPO, TEST_GROUP, TEST_OPTIN, OG_IMAGE, SAME_AS, og_locale
 
 TRACKED_LINKS = {"https://yarisradari.com": "https://yarisradari.com/?utm_source=baresudoku"}
@@ -170,6 +171,8 @@ def content(code, entry, languages, version, size, lastmod, web, learn, solver_c
             extras.append((solver_path(code), entry["solver"]["link"]))
         if code in print_codes:
             extras.append((print_path(code), entry["print"]["link"]))
+        if entry.get("topics"):
+            extras += topics.home_links(code, entry)
         parts.append(guide.learn_block(code, learn, extras))
     parts.append("<h2>%s</h2>" % f(entry["appleHeading"]))
     parts.append('<p>%s <a href="%s">%s</a></p>' % (f(entry["apple"]), APP_STORE_URL, f(entry["appleLink"])))
@@ -469,7 +472,7 @@ def headers_file(sitemaps):
         "/404",
         "  X-Robots-Tag: noindex",
     ]
-    for path in guide.header_paths():
+    for path in guide.header_paths() + topics.header_paths():
         lines += [path, "  Content-Type: text/html; charset=utf-8", "  Cache-Control: " + PAGE_CACHE]
     for path, content_type in (
         ("/robots.txt", "text/plain; charset=utf-8"),
@@ -512,10 +515,12 @@ def urlset(codes, resolve, lastmod_of):
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n%s</urlset>\n' % "".join(urls)
 
 
-def sitemap_files(languages, guide_languages, lastmod, guide_dates, daily_codes, solver_codes, print_codes, app_codes):
+def sitemap_files(languages, guide_languages, lastmod, guide_dates, daily_codes, solver_codes, print_codes, app_codes, topic_codes):
     files = {"sitemap-play.xml": urlset(languages, i18n.path, lambda c: lastmod), "sitemap-daily.xml": urlset(list(daily_codes), daily_path, lambda c: lastmod), "sitemap-solver.xml": urlset(solver_codes, solver_path, lambda c: lastmod), "sitemap-print.xml": urlset(print_codes, print_path, lambda c: lastmod), "sitemap-privacy.xml": urlset(languages, privacy_path, lambda c: lastmod)}
     for slug in i18n.APP_SLUGS:
         files["sitemap-%s.xml" % slug] = urlset(app_codes, app_path(slug), lambda c: lastmod)
+    for slug in i18n.TOPIC_SLUGS:
+        files["sitemap-%s.xml" % slug] = urlset(topic_codes, topics.path(slug), lambda c: lastmod)
     for name, resolve, codes in guide.sitemap_groups(guide_languages):
         files["sitemap-%s.xml" % name] = urlset(codes, resolve, lambda c: guide_dates[c][1])
     newest = max([lastmod] + [d[1] for d in guide_dates.values()])
@@ -626,6 +631,7 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en):
     lines += ["", "## Play (%d languages)" % len(languages)]
     lines += ["- [%s (%s)](%s): %s" % (NAME, languages[c][0], url_of(c), fill(site[c]["h1"], version, size)) for c in languages]
     lines += guide.llms_lines(guide_en)
+    lines += topics.llms_lines(en)
     lines += [
         "",
         "## Apps",
@@ -674,6 +680,7 @@ def llms_full_file(site, languages, version, size, lastmod, guide_en, strings_en
     lines += full_text(site["tr"], version, size)
     lines += ["", "---", ""]
     lines += guide.full_text_lines(guide_en, site["en"], strings_en, examples)
+    lines += topics.full_text_lines(site["en"])
     lines += ["", "---", "", "## Other languages"]
     for code in languages:
         if code in ("en", "tr"):
@@ -770,12 +777,14 @@ def main():
             write(dist, os.path.join(app_path(slug)(code).strip("/"), "index.html"), app_page(privacy_template, css, code, site[code], slug, app_codes, languages, version, size, lastmod))
     names = {code: languages[code][0] for code in languages}
     guide_count, guide_dates = guide.write_all(write, dist, read("src", "guide.html"), css, guides, site, table, examples, names)
+    topic_codes = [code for code in languages if code in guides and code in daily_codes and code in solver_codes and code in print_codes and i18n.has_topics(code, site[code], site["en"])]
+    topic_count = topics.write_all(write, dist, read("src", "guide.html"), css, topic_codes, site, guides, table, examples, names, lastmod)
     not_found = read("src", "404.html").replace("{{CSS}}", css).replace("{{LANGUAGE_LINKS}}", language_links(languages))
     write(dist, "404.html", not_found)
     write(dist, "sw.js", read("src", "sw.js").replace("{{HASH}}", digest.hexdigest()[:10]))
     shutil.copytree(os.path.join(ROOT, "static"), dist, dirs_exist_ok=True)
     icons.write(dist)
-    sitemaps = sitemap_files(languages, guides, lastmod, guide_dates, daily_codes, solver_codes, print_codes, app_codes)
+    sitemaps = sitemap_files(languages, guides, lastmod, guide_dates, daily_codes, solver_codes, print_codes, app_codes, topic_codes)
     write(dist, "_headers", headers_file([name for name in sitemaps if name != "sitemap.xml"]))
     write(dist, "_redirects", redirects_file(removed_languages()))
     write(dist, "robots.txt", robots_file())
@@ -787,7 +796,7 @@ def main():
     write(dist, os.path.join(".well-known", "security.txt"), security_file(expires))
     write(dist, indexnow.KEY + ".txt", indexnow.KEY)
     check_placeholders(dist)
-    print("dist hazir: %d dil sayfasi + %d gunluk sayfa + %d cozucu sayfasi + %d yazdirma sayfasi + gizlilik sayfalari + %d rehber sayfasi (%d dil), sayfa basina ~%d bayt, web %s, Android %s (%d KB), guncelleme %s" % (len(languages), len(daily_codes), len(solver_codes), len(print_codes), guide_count, len(guides), total // len(languages), web, version, size, lastmod))
+    print("dist hazir: %d dil sayfasi + %d gunluk sayfa + %d cozucu sayfasi + %d yazdirma sayfasi + gizlilik sayfalari + %d rehber sayfasi (%d dil) + %d konu sayfasi, sayfa basina ~%d bayt, web %s, Android %s (%d KB), guncelleme %s" % (len(languages), len(daily_codes), len(solver_codes), len(print_codes), guide_count, len(guides), topic_count, total // len(languages), web, version, size, lastmod))
     if i18n.PADDED:
         print("Ingilizce ile doldurulan oyun metinleri: %d dil, anahtarlar %s" % (len(i18n.PADDED), ", ".join(sorted(set(k for keys_ in i18n.PADDED.values() for k in keys_)))))
 
