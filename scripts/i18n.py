@@ -102,6 +102,30 @@ def has_print(entry):
     return True
 
 
+APP_SLUGS = ["iphone", "mac", "android"]
+APP_KEYS = ["title", "description", "h1", "intro", "facts", "link", "faq"]
+MIN_APP_FACTS = 6
+
+
+def has_apps(entry):
+    apps = entry.get("apps")
+    if not apps:
+        return False
+    for slug in APP_SLUGS:
+        texts = apps.get(slug) or {}
+        where = "apps." + slug
+        for k in APP_KEYS:
+            if not texts.get(k):
+                fail("site", "%s.%s eksik" % (where, k))
+        if len(texts["title"]) > TITLE_MAX:
+            fail("site", "%s.title %d karakter, en fazla %d" % (where, len(texts["title"]), TITLE_MAX))
+        if len(texts["description"]) > DESCRIPTION_MAX:
+            fail("site", "%s.description %d karakter, en fazla %d" % (where, len(texts["description"]), DESCRIPTION_MAX))
+        check_text_list("site", where + ".facts", texts["facts"], MIN_APP_FACTS)
+        check_faq("site", where, texts["faq"], 3, 6)
+    return True
+
+
 def has_daily(entry):
     present = [k for k in DAILY_KEYS if entry.get(k)]
     if present and len(present) != len(DAILY_KEYS):

@@ -28,6 +28,8 @@ APPLE_NAME = NAME + ": No Ads"
 APPLE_SYSTEMS = "iOS 15.0 or later, iPadOS 15.0 or later, macOS, tvOS, visionOS"
 MICROSOFT_STORE_URL = "https://apps.microsoft.com/detail/9N6PCVLPMQ4F"
 META_QUEST_URL = "https://www.meta.com/experiences/1531867130013993/"
+APP_TARGETS = {"iphone": APP_STORE_URL, "mac": APP_STORE_URL + "?platform=mac", "android": APK_URL}
+APP_SYSTEMS = {"iphone": "iOS 15.0 or later, iPadOS 15.0 or later", "mac": "macOS 12.0 or later", "android": "Android 8.0 or later"}
 STORES = [("App Store", APP_STORE_URL), ("Microsoft Store", MICROSOFT_STORE_URL), ("Meta Quest", META_QUEST_URL)]
 BOTS = [
     "Googlebot", "Bingbot", "Applebot", "DuckDuckBot", "YandexBot", "Google-Extended", "GoogleOther", "GPTBot", "OAI-SearchBot",
@@ -89,6 +91,14 @@ def print_path(code):
 
 def print_url(code):
     return SITE + print_path(code)
+
+
+def app_path(slug):
+    return lambda code: i18n.path(code) + slug + "/"
+
+
+def app_links(code, entry, skip=None):
+    return " · ".join('<a href="%s">%s</a>' % (app_path(slug)(code), esc(entry["apps"][slug]["h1"])) for slug in i18n.APP_SLUGS if slug != skip)
 
 
 def store_link():
@@ -156,6 +166,8 @@ def content(code, entry, languages, version, size, lastmod, web, learn, solver_c
     parts.append('<p>%s <a href="%s">%s</a></p>' % (f(entry["apple"]), APP_STORE_URL, f(entry["appleLink"])))
     parts.append("<h2>%s</h2>" % f(entry["androidHeading"]))
     parts.append('<p>%s <a href="%s">%s</a></p>' % (f(entry["android"]), APK_URL, f(entry["androidLink"])))
+    if entry.get("apps"):
+        parts.append("<p>%s</p>" % app_links(code, entry))
     parts.append("<h2>%s</h2>" % f(entry["privacyHeading"]))
     parts.append("<p>%s</p>" % f(entry["privacy"]))
     parts.append("<h2>%s</h2>" % f(entry["faqHeading"]))
@@ -491,8 +503,10 @@ def urlset(codes, resolve, lastmod_of):
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n%s</urlset>\n' % "".join(urls)
 
 
-def sitemap_files(languages, guide_languages, lastmod, guide_dates, daily_codes, solver_codes, print_codes):
+def sitemap_files(languages, guide_languages, lastmod, guide_dates, daily_codes, solver_codes, print_codes, app_codes):
     files = {"sitemap-play.xml": urlset(languages, i18n.path, lambda c: lastmod), "sitemap-daily.xml": urlset(list(daily_codes), daily_path, lambda c: lastmod), "sitemap-solver.xml": urlset(solver_codes, solver_path, lambda c: lastmod), "sitemap-print.xml": urlset(print_codes, print_path, lambda c: lastmod), "sitemap-privacy.xml": urlset(languages, privacy_path, lambda c: lastmod)}
+    for slug in i18n.APP_SLUGS:
+        files["sitemap-%s.xml" % slug] = urlset(app_codes, app_path(slug), lambda c: lastmod)
     for name, resolve, codes in guide.sitemap_groups(guide_languages):
         files["sitemap-%s.xml" % name] = urlset(codes, resolve, lambda c: guide_dates[c][1])
     newest = max([lastmod] + [d[1] for d in guide_dates.values()])
@@ -529,6 +543,60 @@ def privacy_page(template, css, code, entry, languages, lastmod):
     return out
 
 
+def app_page(template, css, code, entry, slug, codes, languages, version, size, lastmod):
+    def plain(text):
+        return fill(text, version, size)
+
+    def f(text):
+        return esc(plain(text))
+    texts = entry["apps"][slug]
+    resolve = app_path(slug)
+    url = SITE + resolve(code)
+    target = APP_TARGETS[slug]
+    faq = [{"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in texts["faq"]]
+    graph = [
+        {
+            "@type": ["WebPage", "FAQPage"], "@id": url + "#webpage", "url": url, "name": plain(texts["title"]), "description": plain(texts["description"]),
+            "inLanguage": code, "dateModified": lastmod, "isPartOf": {"@id": WEBSITE_ID}, "about": {"@id": url + "#app"}, "mainEntity": faq,
+        },
+        {
+            "@type": "SoftwareApplication" if slug == "mac" else "MobileApplication", "@id": url + "#app", "name": NAME, "url": target, "installUrl": target,
+            "applicationCategory": "GameApplication", "operatingSystem": APP_SYSTEMS[slug], "isAccessibleForFree": True, "offers": offer(),
+            "author": {"@id": PERSON_ID},
+        },
+        {
+            "@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": NAME, "item": url_of(code)},
+                {"@type": "ListItem", "position": 2, "name": plain(texts["h1"]), "item": url},
+            ],
+        },
+    ]
+    get = '<p><a href="%s">%s</a></p>' % (target, f(texts["link"]))
+    body = ["<p>%s</p>" % f(texts["intro"]), get, "<ul>%s</ul>" % "".join("<li>%s</li>" % f(item) for item in texts["facts"]), "<h2>%s</h2>" % f(entry["faqHeading"])]
+    body += ["<details><summary>%s</summary><p>%s</p></details>" % (f(q), f(a)) for q, a in texts["faq"]]
+    body += [get, "<p>%s</p>" % app_links(code, entry, slug)]
+    body.append('<script type="application/ld+json">%s</script>' % json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"))
+    values = {
+        "{{LANG}}": code,
+        "{{DIR}}": "rtl" if code in i18n.RTL else "ltr",
+        "{{TITLE}}": f(texts["title"]),
+        "{{DESCRIPTION}}": f(texts["description"]),
+        "{{URL}}": url,
+        "{{ALTERNATES}}": "\n".join(alternate_links(codes, lambda c: SITE + resolve(c), '<link rel="alternate" hreflang="%s" href="%s">')),
+        "{{CSS}}": css,
+        "{{HEADING}}": f(texts["h1"]),
+        "{{BODY}}": "\n".join(body),
+        "{{HOME}}": i18n.path(code),
+        "{{LASTMOD}}": lastmod,
+        "{{LANGUAGES_LABEL}}": esc(entry["languagesLabel"]),
+        "{{LANGUAGE_LINKS}}": "".join('<a href="%s" hreflang="%s" lang="%s">%s</a>' % (resolve(c), c, c, esc(languages[c][0])) for c in codes),
+    }
+    out = template
+    for key, value in values.items():
+        out = out.replace(key, value)
+    return out
+
+
 def llms_file(site, languages, version, size, lastmod, web, guide_en):
     en = site["en"]
     lines = ["# " + NAME, "", "> " + fill(en["description"], version, size), "", fill(en["intro"], version, size), "", "## Facts"]
@@ -550,6 +618,9 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en):
     lines += [
         "",
         "## Apps",
+    ]
+    lines += ["- [%s](%s): %s" % (fill(en["apps"][slug]["h1"], version, size), SITE + app_path(slug)("en"), fill(en["apps"][slug]["description"], version, size)) for slug in i18n.APP_SLUGS]
+    lines += [
         "- [%s on the App Store](%s): %s" % (APPLE_NAME, APP_STORE_URL, fill(en["apple"], version, size)),
         "- [Windows app on the Microsoft Store](%s): the same game for Windows, a paid app" % MICROSOFT_STORE_URL,
         "- [Meta Quest app](%s): the same game for Meta Quest headsets" % META_QUEST_URL,
@@ -682,6 +753,10 @@ def main():
     privacy_template = read("src", "privacy.html")
     for code in languages:
         write(dist, os.path.join(privacy_path(code).strip("/"), "index.html"), privacy_page(privacy_template, css, code, site[code], languages, lastmod))
+    app_codes = [code for code in languages if i18n.has_apps(site[code])]
+    for code in app_codes:
+        for slug in i18n.APP_SLUGS:
+            write(dist, os.path.join(app_path(slug)(code).strip("/"), "index.html"), app_page(privacy_template, css, code, site[code], slug, app_codes, languages, version, size, lastmod))
     names = {code: languages[code][0] for code in languages}
     guide_count, guide_dates = guide.write_all(write, dist, read("src", "guide.html"), css, guides, site, table, examples, names)
     not_found = read("src", "404.html").replace("{{CSS}}", css).replace("{{LANGUAGE_LINKS}}", language_links(languages))
@@ -689,7 +764,7 @@ def main():
     write(dist, "sw.js", read("src", "sw.js").replace("{{HASH}}", digest.hexdigest()[:10]))
     shutil.copytree(os.path.join(ROOT, "static"), dist, dirs_exist_ok=True)
     icons.write(dist)
-    sitemaps = sitemap_files(languages, guides, lastmod, guide_dates, daily_codes, solver_codes, print_codes)
+    sitemaps = sitemap_files(languages, guides, lastmod, guide_dates, daily_codes, solver_codes, print_codes, app_codes)
     write(dist, "_headers", headers_file([name for name in sitemaps if name != "sitemap.xml"]))
     write(dist, "_redirects", redirects_file(removed_languages()))
     write(dist, "robots.txt", robots_file())

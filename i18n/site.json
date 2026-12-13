@@ -207,6 +207,124 @@
         "join": "1. Join the group",
         "install": "2. Install from Play",
         "close": "Close"
+      },
+      "apps": {
+        "iphone": {
+          "title": "Free Sudoku App for iPhone and iPad, No Ads | Bare Sudoku",
+          "description": "Bare Sudoku is a free Sudoku app for iPhone and iPad with no ads, no account and no tracking. It works offline, explains every hint and runs on iOS 15 or newer.",
+          "h1": "Free Sudoku app for iPhone and iPad with no ads",
+          "intro": "Bare Sudoku is a free classic Sudoku app for iPhone and iPad. It shows no ads, asks for no account, collects no data and never connects to the internet. Every puzzle has exactly one solution and can be solved by logic alone, and every hint names the technique and explains it.",
+          "facts": [
+            "Price: free. No ads and no subscription. An optional one-time Supporter purchase adds the Killer, Diagonal and Mini 6×6 variants, extra themes and the daily archive.",
+            "Privacy: the App Store privacy label is Data Not Collected. No account, no tracking, no third-party code.",
+            "Offline: the app never uses the internet, so it works on a plane or with mobile data off.",
+            "Five levels from Easy to Master; every puzzle has one solution, never needs guessing and shows its difficulty rating.",
+            "Hints that teach: from singles and pairs to X-Wing, Y-Wing and chains, each hint names the technique it used and explains it.",
+            "Notes and corner notes, six cell colors, undo, fill all notes with one tap, a digit lock for fast entry and mistake marking you can turn off.",
+            "A daily puzzle, statistics for every level and a daily streak.",
+            "59 languages, dark mode, landscape, VoiceOver and Voice Control.",
+            "Requirements: iOS 15 or iPadOS 15 or newer. The download is under 1 MB.",
+            "The same download also covers Mac, Apple TV and Apple Vision Pro."
+          ],
+          "link": "Get Bare Sudoku on the App Store",
+          "faq": [
+            [
+              "Is Bare Sudoku really free on iPhone?",
+              "Yes. Every classic puzzle at all five levels is free, with no ads and no time limit. The only purchases are optional: a one-time Supporter upgrade and tips."
+            ],
+            [
+              "Does it work without an internet connection?",
+              "Yes. The app has no network code at all. Puzzles are generated on the device and your game is saved on the device."
+            ],
+            [
+              "Does the app collect any data?",
+              "No. There is no account, no analytics and no advertising identifier. The App Store privacy label for Bare Sudoku is Data Not Collected."
+            ],
+            [
+              "Which iPhone and iPad models does it run on?",
+              "Any iPhone or iPad that runs iOS 15, iPadOS 15 or newer."
+            ],
+            [
+              "Can I try it before installing?",
+              "Yes. The same game runs in the browser at baresudoku.com, with the same levels and the same hints."
+            ]
+          ]
+        },
+        "mac": {
+          "title": "Free Sudoku App for Mac, No Ads, Offline | Bare Sudoku",
+          "description": "Bare Sudoku is a free Sudoku app for Mac with no ads, no account and no tracking. Keyboard control, offline play and hints that explain the logic. macOS 12+.",
+          "h1": "Free Sudoku app for Mac with no ads",
+          "intro": "Bare Sudoku is a free classic Sudoku app for Mac, available on the Mac App Store. It shows no ads, asks for no account, collects no data and never connects to the internet. You can play the whole game from the keyboard, and every hint names the technique and explains it.",
+          "facts": [
+            "Price: free. No ads and no subscription. An optional one-time Supporter purchase adds the Killer, Diagonal and Mini 6×6 variants, extra themes and the daily archive.",
+            "Privacy: the App Store privacy label is Data Not Collected. No account, no tracking, no third-party code.",
+            "Keyboard: arrow keys move, 1 to 9 enter a digit, Backspace erases, N notes, U undo, F fill notes, H hint, Esc opens the menu.",
+            "Offline: the app never uses the internet.",
+            "Five levels from Easy to Master; every puzzle has one solution, never needs guessing and shows its difficulty rating.",
+            "Hints that teach: from singles and pairs to X-Wing, Y-Wing and chains, each hint names the technique it used and explains it.",
+            "Notes and corner notes, six cell colors, undo, fill all notes with one tap, a digit lock for fast entry and mistake marking you can turn off.",
+            "A daily puzzle, statistics for every level and a daily streak.",
+            "59 languages and dark mode.",
+            "Requirements: macOS 12 or newer. The download is under 1 MB.",
+            "The same download also covers iPhone, iPad, Apple TV and Apple Vision Pro."
+          ],
+          "link": "Get Bare Sudoku on the Mac App Store",
+          "faq": [
+            [
+              "Is Bare Sudoku free on Mac?",
+              "Yes. Every classic puzzle at all five levels is free, with no ads and no time limit. The only purchases are optional: a one-time Supporter upgrade and tips."
+            ],
+            [
+              "Can I play with the keyboard only?",
+              "Yes. Arrow keys move the selection, 1 to 9 enter a digit, Backspace erases, N switches notes, U is undo, F fills all notes, H gives a hint and Esc opens the menu."
+            ],
+            [
+              "Does it need an internet connection or an account?",
+              "No. The app has no network code and no sign-in. Puzzles are generated on the Mac and your game is saved on the Mac."
+            ],
+            [
+              "Which Macs does it run on?",
+              "Any Mac that runs macOS 12 Monterey or newer."
+            ]
+          ]
+        },
+        "android": {
+          "title": "Free Sudoku App for Android, No Ads, Open Source | Bare Sudoku",
+          "description": "Bare Sudoku is a free, open source Sudoku app for Android: no ads, no permissions, no internet access, about {size} KB. Hints explain the logic. Android 8+.",
+          "h1": "Free open source Sudoku app for Android with no ads",
+          "intro": "Bare Sudoku is a free, open source Sudoku app for Android. It shows no ads, requests no permissions and has no internet access. The whole app is about {size} KB of plain Java with zero libraries, and every hint names the technique and explains it.",
+          "facts": [
+            "Price: free, with no ads.",
+            "Permissions: none. The app cannot reach the internet, your contacts, your files or anything else on the phone.",
+            "Size: version {version} is about {size} KB. No libraries, no trackers, no analytics.",
+            "Open source: the code is on GitHub under the GPL-3.0 license, and the APK is signed with the developer's key.",
+            "Five levels from Easy to Master; every puzzle has one solution, never needs guessing and shows its difficulty rating.",
+            "Hints that teach: from singles and pairs to X-Wing, Y-Wing and chains, each hint names the technique it used and explains it.",
+            "Notes and corner notes, six cell colors, undo, fill all notes with one tap, a digit lock for fast entry and mistake marking you can turn off.",
+            "A daily puzzle, statistics for every level and a daily streak.",
+            "Requirements: Android 8 or newer. It uses no Google services, so it also runs on Huawei phones that run Android apps.",
+            "Google Play: the app is in closed testing there. Until it opens to everyone, the signed APK on GitHub is the official download."
+          ],
+          "link": "Download the APK",
+          "faq": [
+            [
+              "Is the APK safe to install?",
+              "The APK is signed with the developer's key, requests no permissions, has no internet access and contains no libraries. The source code is public on GitHub, so anyone can check what it does."
+            ],
+            [
+              "How do I install the APK?",
+              "Download baresudoku.apk, open the file and allow the installation when Android asks about apps from that source. To update, install the new APK over the old one; the signature is the same."
+            ],
+            [
+              "Is Bare Sudoku on Google Play?",
+              "It is in closed testing on Google Play and not yet open to everyone. Until then, download the signed APK from GitHub Releases."
+            ],
+            [
+              "Does it work on Huawei phones?",
+              "Yes. The app uses no Google services, so the APK installs and runs on Huawei phones that run Android apps."
+            ]
+          ]
+        }
       }
     },
     "tr": {
@@ -416,6 +534,124 @@
         "join": "1. Gruba katıl",
         "install": "2. Play'den indir",
         "close": "Kapat"
+      },
+      "apps": {
+        "iphone": {
+          "title": "iPhone ve iPad için reklamsız ücretsiz sudoku | Bare Sudoku",
+          "description": "Bare Sudoku, iPhone ve iPad için reklamsız, hesapsız, takipsiz ücretsiz sudoku uygulamasıdır. İnternetsiz çalışır, her ipucunu açıklar. iOS 15 ve üstü.",
+          "h1": "iPhone ve iPad için reklamsız ücretsiz sudoku uygulaması",
+          "intro": "Bare Sudoku, iPhone ve iPad için ücretsiz bir klasik sudoku uygulamasıdır. Reklam göstermez, hesap istemez, veri toplamaz ve internete hiç bağlanmaz. Her bulmacanın tek çözümü vardır ve yalnız mantıkla çözülür; her ipucu kullandığı tekniğin adını söyler ve açıklar.",
+          "facts": [
+            "Fiyat: ücretsiz. Reklam ve abonelik yok. İsteyen tek seferlik Destekçi satın almasıyla Killer, Diagonal ve Mini 6×6 varyantlarını, ek temaları ve günlük arşivi açar.",
+            "Gizlilik: App Store gizlilik etiketi Veri Toplanmıyor. Hesap yok, takip yok, üçüncü taraf kodu yok.",
+            "İnternetsiz: uygulama interneti hiç kullanmaz; uçakta ya da mobil veri kapalıyken de çalışır.",
+            "Kolay'dan Usta'ya beş seviye; her bulmacanın tek çözümü vardır, tahmin gerektirmez ve zorluk derecesi görünür.",
+            "Öğreten ipuçları: teklilerden ve çiftlerden X-Wing, Y-Wing ve zincirlere kadar her ipucu kullandığı tekniğin adını söyler ve açıklar.",
+            "Notlar ve köşe notları, altı kare rengi, geri al, tek dokunuşla bütün notları doldurma, hızlı giriş için rakam kilidi ve kapatılabilen hata işareti.",
+            "Günlük bulmaca, her seviye için istatistik ve günlük seri.",
+            "59 dil, koyu mod, yatay ekran, VoiceOver ve Sesle Denetim.",
+            "Gereksinim: iOS 15, iPadOS 15 ya da üstü. İndirme boyutu 1 MB'ın altında.",
+            "Aynı indirme Mac, Apple TV ve Apple Vision Pro'da da geçerlidir."
+          ],
+          "link": "Bare Sudoku'yu App Store'dan indir",
+          "faq": [
+            [
+              "Bare Sudoku iPhone'da gerçekten ücretsiz mi?",
+              "Evet. Beş seviyedeki bütün klasik bulmacalar ücretsizdir; reklam ve süre sınırı yoktur. Satın almalar isteğe bağlıdır: tek seferlik Destekçi yükseltmesi ve bahşişler."
+            ],
+            [
+              "İnternet olmadan çalışır mı?",
+              "Evet. Uygulamada ağ kodu hiç yoktur. Bulmacalar cihazda üretilir, oyunun cihazda saklanır."
+            ],
+            [
+              "Uygulama veri topluyor mu?",
+              "Hayır. Hesap, analitik ve reklam kimliği yoktur. Bare Sudoku'nun App Store gizlilik etiketi Veri Toplanmıyor'dur."
+            ],
+            [
+              "Hangi iPhone ve iPad modellerinde çalışır?",
+              "iOS 15, iPadOS 15 ya da üstünü çalıştıran her iPhone ve iPad'de."
+            ],
+            [
+              "Kurmadan önce deneyebilir miyim?",
+              "Evet. Aynı oyun baresudoku.com adresinde tarayıcıda çalışır; seviyeler ve ipuçları aynıdır."
+            ]
+          ]
+        },
+        "mac": {
+          "title": "Mac için reklamsız ücretsiz sudoku uygulaması | Bare Sudoku",
+          "description": "Bare Sudoku, Mac için reklamsız, hesapsız, takipsiz ücretsiz sudoku uygulamasıdır. Klavyeyle oynanır, internetsiz çalışır, ipuçları açıklamalıdır. macOS 12+.",
+          "h1": "Mac için reklamsız ücretsiz sudoku uygulaması",
+          "intro": "Bare Sudoku, Mac App Store'da bulunan ücretsiz bir klasik sudoku uygulamasıdır. Reklam göstermez, hesap istemez, veri toplamaz ve internete hiç bağlanmaz. Oyunun tamamı klavyeyle oynanabilir; her ipucu kullandığı tekniğin adını söyler ve açıklar.",
+          "facts": [
+            "Fiyat: ücretsiz. Reklam ve abonelik yok. İsteyen tek seferlik Destekçi satın almasıyla Killer, Diagonal ve Mini 6×6 varyantlarını, ek temaları ve günlük arşivi açar.",
+            "Gizlilik: App Store gizlilik etiketi Veri Toplanmıyor. Hesap yok, takip yok, üçüncü taraf kodu yok.",
+            "Klavye: ok tuşları gezdirir, 1-9 rakam yazar, Backspace siler, N not, U geri al, F notları doldur, H ipucu, Esc menüyü açar.",
+            "İnternetsiz: uygulama interneti hiç kullanmaz.",
+            "Kolay'dan Usta'ya beş seviye; her bulmacanın tek çözümü vardır, tahmin gerektirmez ve zorluk derecesi görünür.",
+            "Öğreten ipuçları: teklilerden ve çiftlerden X-Wing, Y-Wing ve zincirlere kadar her ipucu kullandığı tekniğin adını söyler ve açıklar.",
+            "Notlar ve köşe notları, altı kare rengi, geri al, tek dokunuşla bütün notları doldurma, hızlı giriş için rakam kilidi ve kapatılabilen hata işareti.",
+            "Günlük bulmaca, her seviye için istatistik ve günlük seri.",
+            "59 dil ve koyu mod.",
+            "Gereksinim: macOS 12 ya da üstü. İndirme boyutu 1 MB'ın altında.",
+            "Aynı indirme iPhone, iPad, Apple TV ve Apple Vision Pro'da da geçerlidir."
+          ],
+          "link": "Bare Sudoku'yu Mac App Store'dan indir",
+          "faq": [
+            [
+              "Bare Sudoku Mac'te ücretsiz mi?",
+              "Evet. Beş seviyedeki bütün klasik bulmacalar ücretsizdir; reklam ve süre sınırı yoktur. Satın almalar isteğe bağlıdır: tek seferlik Destekçi yükseltmesi ve bahşişler."
+            ],
+            [
+              "Yalnız klavyeyle oynayabilir miyim?",
+              "Evet. Ok tuşları seçimi gezdirir, 1-9 rakam yazar, Backspace siler, N notu değiştirir, U geri alır, F bütün notları doldurur, H ipucu verir, Esc menüyü açar."
+            ],
+            [
+              "İnternet ya da hesap gerekir mi?",
+              "Hayır. Uygulamada ağ kodu ve giriş yoktur. Bulmacalar Mac'te üretilir, oyunun Mac'te saklanır."
+            ],
+            [
+              "Hangi Mac'lerde çalışır?",
+              "macOS 12 Monterey ya da üstünü çalıştıran her Mac'te."
+            ]
+          ]
+        },
+        "android": {
+          "title": "Android için reklamsız, açık kaynak ücretsiz sudoku | Bare Sudoku",
+          "description": "Bare Sudoku, Android için ücretsiz ve açık kaynak sudoku uygulamasıdır: reklam yok, izin yok, internet erişimi yok, yaklaşık {size} KB. Android 8 ve üstü.",
+          "h1": "Android için reklamsız, açık kaynak ücretsiz sudoku uygulaması",
+          "intro": "Bare Sudoku, Android için ücretsiz ve açık kaynak bir sudoku uygulamasıdır. Reklam göstermez, hiçbir izin istemez ve internete erişemez. Uygulamanın tamamı yaklaşık {size} KB'tır; sıfır kütüphaneyle düz Java'dır ve her ipucu kullandığı tekniğin adını söyler ve açıklar.",
+          "facts": [
+            "Fiyat: ücretsiz, reklamsız.",
+            "İzin: yok. Uygulama internete, rehberine, dosyalarına ya da telefondaki başka hiçbir şeye erişemez.",
+            "Boyut: {version} sürümü yaklaşık {size} KB. Kütüphane, izleyici ve analitik yok.",
+            "Açık kaynak: kod GitHub'da GPL-3.0 lisansıyla durur, APK geliştiricinin anahtarıyla imzalıdır.",
+            "Kolay'dan Usta'ya beş seviye; her bulmacanın tek çözümü vardır, tahmin gerektirmez ve zorluk derecesi görünür.",
+            "Öğreten ipuçları: teklilerden ve çiftlerden X-Wing, Y-Wing ve zincirlere kadar her ipucu kullandığı tekniğin adını söyler ve açıklar.",
+            "Notlar ve köşe notları, altı kare rengi, geri al, tek dokunuşla bütün notları doldurma, hızlı giriş için rakam kilidi ve kapatılabilen hata işareti.",
+            "Günlük bulmaca, her seviye için istatistik ve günlük seri.",
+            "Gereksinim: Android 8 ya da üstü. Google servislerini kullanmaz; Android uygulaması çalıştıran Huawei telefonlarda da çalışır.",
+            "Google Play: uygulama orada kapalı testte. Herkese açılana kadar resmî indirme GitHub'daki imzalı APK'dır."
+          ],
+          "link": "APK'yı indir",
+          "faq": [
+            [
+              "APK'yı kurmak güvenli mi?",
+              "APK geliştiricinin anahtarıyla imzalıdır, izin istemez, internete erişemez ve kütüphane içermez. Kaynak kodu GitHub'da açıktır; ne yaptığını herkes inceleyebilir."
+            ],
+            [
+              "APK nasıl kurulur?",
+              "baresudoku.apk dosyasını indir, aç ve Android bu kaynaktan uygulama kurmayı sorduğunda izin ver. Güncellemek için yeni APK'yı eskisinin üzerine kur; imza aynıdır."
+            ],
+            [
+              "Bare Sudoku Google Play'de var mı?",
+              "Google Play'de kapalı testte, henüz herkese açık değil. O zamana kadar imzalı APK'yı GitHub Releases'ten indirebilirsin."
+            ],
+            [
+              "Huawei telefonlarda çalışır mı?",
+              "Evet. Uygulama Google servislerini kullanmaz; APK, Android uygulaması çalıştıran Huawei telefonlara kurulur ve çalışır."
+            ]
+          ]
+        }
       }
     },
     "az": {
