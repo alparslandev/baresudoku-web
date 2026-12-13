@@ -2389,10 +2389,9 @@ class Game {
       return this.commit();
     }
     this.touch(c);
-    if (this.value[c] === d) {
-      this.value[c] = 0;
-      return this.commit();
-    }
+    const was = this.value[c];
+    if (was) this.lift(c);
+    if (was === d) return this.commit();
     this.value[c] = d;
     this.notes[c] = 0;
     this.corner[c] = 0;
@@ -2436,9 +2435,11 @@ class Game {
   erase() {
     if (!this.canEdit() || (!this.value[this.selected] && !this.notes[this.selected] && !this.corner[this.selected])) return false;
     this.touch(this.selected);
-    this.value[this.selected] = 0;
-    this.notes[this.selected] = 0;
-    this.corner[this.selected] = 0;
+    if (this.value[this.selected]) this.lift(this.selected);
+    else {
+      this.notes[this.selected] = 0;
+      this.corner[this.selected] = 0;
+    }
     return this.commit();
   }
 
@@ -2460,6 +2461,35 @@ class Game {
     const c = this.selected;
     this.color[c] = this.color[c] === k ? 0 : k;
     return true;
+  }
+
+  entryOf(cell, fromEmpty) {
+    for (let k = this.history.length - 1; k >= 0; k--) {
+      const r = this.history[k];
+      if (r[0] === cell && !(fromEmpty && r[1])) return r;
+    }
+    return null;
+  }
+
+  lift(c) {
+    const b = bit(this.value[c]);
+    const r = this.entryOf(c, false);
+    this.value[c] = 0;
+    for (let i = 4; r && i < r.length; i += 4) {
+      const p = r[i];
+      const notes = r[i + 2] & b & ~this.notes[p];
+      const corner = r[i + 3] & b & ~this.corner[p];
+      if (!(notes | corner) || this.value[p] || !(candidates(this.value, p) & b)) continue;
+      this.touch(p);
+      this.notes[p] |= notes;
+      this.corner[p] |= corner;
+    }
+    const own = this.entryOf(c, true);
+    if (own) {
+      const open = candidates(this.value, c);
+      this.notes[c] = own[2] & open;
+      this.corner[c] = own[3] & open;
+    }
   }
 
   touch(cell) {
