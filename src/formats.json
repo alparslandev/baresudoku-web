@@ -17,7 +17,8 @@
    "October {d}, {y}",
    "November {d}, {y}",
    "December {d}, {y}"
-  ]
+  ],
+  "list": ", "
  },
  "tr": {
   "group": ".",
@@ -37,7 +38,8 @@
    "{d} Ekim {y}",
    "{d} Kasım {y}",
    "{d} Aralık {y}"
-  ]
+  ],
+  "list": ", "
  },
  "az": {
   "group": ".",
@@ -57,7 +59,8 @@
    "{d} oktyabr {y}",
    "{d} noyabr {y}",
    "{d} dekabr {y}"
-  ]
+  ],
+  "list": ", "
  },
  "de": {
   "group": ".",
@@ -77,7 +80,8 @@
    "{d}. Oktober {y}",
    "{d}. November {y}",
    "{d}. Dezember {y}"
-  ]
+  ],
+  "list": ", "
  },
  "fr": {
   "group": " ",
@@ -97,7 +101,8 @@
    "{d} octobre {y}",
    "{d} novembre {y}",
    "{d} décembre {y}"
-  ]
+  ],
+  "list": ", "
  },
  "es": {
   "group": ".",
@@ -117,7 +122,8 @@
    "{d} de octubre de {y}",
    "{d} de noviembre de {y}",
    "{d} de diciembre de {y}"
-  ]
+  ],
+  "list": ", "
  },
  "pt": {
   "group": ".",
@@ -137,7 +143,8 @@
    "{d} de outubro de {y}",
    "{d} de novembro de {y}",
    "{d} de dezembro de {y}"
-  ]
+  ],
+  "list": ", "
  },
  "it": {
   "group": ".",
@@ -157,7 +164,8 @@
    "{d} ottobre {y}",
    "{d} novembre {y}",
    "{d} dicembre {y}"
-  ]
+  ],
+  "list": ", "
  },
  "nl": {
   "group": ".",
@@ -177,7 +185,8 @@
    "{d} oktober {y}",
    "{d} november {y}",
    "{d} december {y}"
-  ]
+  ],
+  "list": ", "
  },
  "pl": {
   "group": " ",
@@ -197,7 +206,8 @@
    "{d} października {y}",
    "{d} listopada {y}",
    "{d} grudnia {y}"
-  ]
+  ],
+  "list": ", "
  },
  "cs": {
   "group": " ",
@@ -217,7 +227,8 @@
    "{d}. října {y}",
    "{d}. listopadu {y}",
    "{d}. prosince {y}"
-  ]
+  ],
+  "list": ", "
  },
  "sk": {
   "group": " ",
@@ -237,7 +248,8 @@
    "{d}. októbra {y}",
    "{d}. novembra {y}",
    "{d}. decembra {y}"
-  ]
+  ],
+  "list": ", "
  },
  "hu": {
   "group": " ",
@@ -257,7 +269,8 @@
    "{y}. október {d}.",
    "{y}. november {d}.",
    "{y}. december {d}."
-  ]
+  ],
+  "list": ", "
  },
  "ro": {
   "group": ".",
@@ -277,7 +290,8 @@
    "{d} octombrie {y}",
    "{d} noiembrie {y}",
    "{d} decembrie {y}"
-  ]
+  ],
+  "list": ", "
  },
  "el": {
   "group": ".",
@@ -297,7 +311,8 @@
    "{d} Οκτωβρίου {y}",
    "{d} Νοεμβρίου {y}",
    "{d} Δεκεμβρίου {y}"
-  ]
+  ],
+  "list": ", "
  },
  "sv": {
   "group": " ",
@@ -317,7 +332,8 @@
    "{d} oktober {y}",
    "{d} november {y}",
    "{d} december {y}"
-  ]
+  ],
+  "list": ", "
  },
  "da": {
   "group": ".",
@@ -337,7 +353,8 @@
    "{d}. oktober {y}",
    "{d}. november {y}",
    "{d}. december {y}"
-  ]
+  ],
+  "list": ", "
  },
  "nb": {
   "group": " ",
@@ -357,7 +374,8 @@
    "{d}. oktober {y}",
    "{d}. november {y}",
    "{d}. desember {y}"
-  ]
+  ],
+  "list": ", "
  },
  "fi": {
   "group": " ",
@@ -377,7 +395,8 @@
    "{d}. lokakuuta {y}",
    "{d}. marraskuuta {y}",
    "{d}. joulukuuta {y}"
-  ]
+  ],
+  "list": ", "
  },
  "ru": {
   "group": " ",
@@ -397,7 +416,8 @@
    "{d} октября {y} г.",
    "{d} ноября {y} г.",
    "{d} декабря {y} г."
-  ]
+  ],
+  "list": ", "
  },
  "uk": {
   "group": " ",
@@ -417,7 +437,8 @@
    "{d} жовтня {y} р.",
    "{d} листопада {y} р.",
    "{d} грудня {y} р."
-  ]
+  ],
+  "list": ", "
  },
  "bg": {
   "group": " ",
@@ -437,7 +458,8 @@
    "{d} октомври {y} г.",
    "{d} ноември {y} г.",
    "{d} декември {y} г."
-  ]
+  ],
+  "list": ", "
  },
  "sr": {
   "group": ".",
@@ -457,7 +479,8 @@
    "{d}. октобар {y}.",
    "{d}. новембар {y}.",
    "{d}. децембар {y}."
-  ]
+  ],
+  "list": ", "
  },
  "hr": {
   "group": ".",
@@ -477,7 +500,8 @@
    "{d}. listopada {y}.",
    "{d}. studenoga {y}.",
    "{d}. prosinca {y}."
-  ]
+  ],
+  "list": ", "
  },
  "ar": {
   "group": ",",
@@ -497,7 +521,8 @@
    "{d} أكتوبر، {y}",
    "{d} نوفمبر، {y}",
    "{d} ديسمبر، {y}"
-  ]
+  ],
+  "list": " و"
  },
  "fa": {
   "group": ",",
@@ -517,7 +542,8 @@
    "{d} اکتبر {y}",
    "{d} نوامبر {y}",
    "{d} دسامبر {y}"
-  ]
+  ],
+  "list": "،‏ "
  },
  "he": {
   "group": ",",
@@ -537,7 +563,8 @@
    "{d} באוקטובר {y}",
    "{d} בנובמבר {y}",
    "{d} בדצמבר {y}"
-  ]
+  ],
+  "list": ", "
  },
  "hi": {
   "group": ",",
@@ -557,7 +584,8 @@
    "{d} अक्तूबर {y}",
    "{d} नवंबर {y}",
    "{d} दिसंबर {y}"
-  ]
+  ],
+  "list": ", "
  },
  "bn": {
   "group": ",",
@@ -577,7 +605,8 @@
    "{d} অক্টোবর, {y}",
    "{d} নভেম্বর, {y}",
    "{d} ডিসেম্বর, {y}"
-  ]
+  ],
+  "list": ", "
  },
  "id": {
   "group": ".",
@@ -597,7 +626,8 @@
    "{d} Oktober {y}",
    "{d} November {y}",
    "{d} Desember {y}"
-  ]
+  ],
+  "list": ", "
  },
  "ms": {
   "group": ",",
@@ -617,7 +647,8 @@
    "{d} Oktober {y}",
    "{d} November {y}",
    "{d} Disember {y}"
-  ]
+  ],
+  "list": ", "
  },
  "vi": {
   "group": ".",
@@ -637,7 +668,8 @@
    "ngày {d} tháng 10, {y}",
    "ngày {d} tháng 11, {y}",
    "ngày {d} tháng 12, {y}"
-  ]
+  ],
+  "list": ", "
  },
  "th": {
   "group": ",",
@@ -657,7 +689,8 @@
    "{d} ตุลาคม ค.ศ. {y}",
    "{d} พฤศจิกายน ค.ศ. {y}",
    "{d} ธันวาคม ค.ศ. {y}"
-  ]
+  ],
+  "list": " "
  },
  "ja": {
   "group": ",",
@@ -677,7 +710,8 @@
    "{y}年10月{d}日",
    "{y}年11月{d}日",
    "{y}年12月{d}日"
-  ]
+  ],
+  "list": "、"
  },
  "ko": {
   "group": ",",
@@ -697,7 +731,8 @@
    "{y}년 10월 {d}일",
    "{y}년 11월 {d}일",
    "{y}년 12월 {d}일"
-  ]
+  ],
+  "list": ", "
  },
  "zh-Hans": {
   "group": ",",
@@ -717,7 +752,8 @@
    "{y}年10月{d}日",
    "{y}年11月{d}日",
    "{y}年12月{d}日"
-  ]
+  ],
+  "list": "、"
  },
  "zh-Hant": {
   "group": ",",
@@ -737,7 +773,8 @@
    "{y}年10月{d}日",
    "{y}年11月{d}日",
    "{y}年12月{d}日"
-  ]
+  ],
+  "list": "、"
  },
  "ur": {
   "group": ",",
@@ -757,7 +794,8 @@
    "{d} اکتوبر، {y}",
    "{d} نومبر، {y}",
    "{d} دسمبر، {y}"
-  ]
+  ],
+  "list": "، "
  },
  "ta": {
   "group": ",",
@@ -777,7 +815,8 @@
    "{d} அக்டோபர், {y}",
    "{d} நவம்பர், {y}",
    "{d} டிசம்பர், {y}"
-  ]
+  ],
+  "list": ", "
  },
  "te": {
   "group": ",",
@@ -797,7 +836,8 @@
    "{d} అక్టోబర్ {y}",
    "{d} నవంబర్ {y}",
    "{d} డిసెంబర్ {y}"
-  ]
+  ],
+  "list": ", "
  },
  "tl": {
   "group": ",",
@@ -817,7 +857,8 @@
    "Oktubre {d}, {y}",
    "Nobyembre {d}, {y}",
    "Disyembre {d}, {y}"
-  ]
+  ],
+  "list": ", "
  },
  "ca": {
   "group": ".",
@@ -837,7 +878,8 @@
    "{d} d’octubre del {y}",
    "{d} de novembre del {y}",
    "{d} de desembre del {y}"
-  ]
+  ],
+  "list": ", "
  },
  "sl": {
   "group": ".",
@@ -857,7 +899,8 @@
    "{d}. oktober {y}",
    "{d}. november {y}",
    "{d}. december {y}"
-  ]
+  ],
+  "list": ", "
  },
  "lt": {
   "group": " ",
@@ -877,7 +920,8 @@
    "{y} m. spalio {d} d.",
    "{y} m. lapkričio {d} d.",
    "{y} m. gruodžio {d} d."
-  ]
+  ],
+  "list": ", "
  },
  "lv": {
   "group": " ",
@@ -897,7 +941,8 @@
    "{y}. gada {d}. oktobris",
    "{y}. gada {d}. novembris",
    "{y}. gada {d}. decembris"
-  ]
+  ],
+  "list": ", "
  },
  "ky": {
   "group": " ",
@@ -917,7 +962,8 @@
    "{y}-ж., {d}-октябрь",
    "{y}-ж., {d}-ноябрь",
    "{y}-ж., {d}-декабрь"
-  ]
+  ],
+  "list": ", "
  },
  "kk": {
   "group": " ",
@@ -937,7 +983,8 @@
    "{y} ж. {d} қазан",
    "{y} ж. {d} қараша",
    "{y} ж. {d} желтоқсан"
-  ]
+  ],
+  "list": ", "
  },
  "uz": {
   "group": " ",
@@ -957,7 +1004,8 @@
    "{d}-oktabr, {y}",
    "{d}-noyabr, {y}",
    "{d}-dekabr, {y}"
-  ]
+  ],
+  "list": ", "
  },
  "tk": {
   "group": " ",
@@ -977,7 +1025,8 @@
    "{d} oktýabr {y}",
    "{d} noýabr {y}",
    "{d} dekabr {y}"
-  ]
+  ],
+  "list": ", "
  },
  "tt": {
   "group": " ",
@@ -997,7 +1046,8 @@
    "{d} октябрь, {y} ел",
    "{d} ноябрь, {y} ел",
    "{d} декабрь, {y} ел"
-  ]
+  ],
+  "list": ", "
  },
  "ba": {
   "group": " ",
@@ -1017,7 +1067,8 @@
    "{d} октябрь, {y} й.",
    "{d} ноябрь, {y} й.",
    "{d} декабрь, {y} й."
-  ]
+  ],
+  "list": ", "
  },
  "ug": {
   "group": ",",
@@ -1037,21 +1088,24 @@
    "{d}-ئۆكتەبىر، {y}",
    "{d}-نويابىر، {y}",
    "{d}-دېكابىر، {y}"
-  ]
+  ],
+  "list": "، "
  },
  "kaa": {
   "group": " ",
   "groupFrom": 4,
   "decimal": ",",
   "percent": "#%",
-  "dates": "dmy"
+  "dates": "dmy",
+  "list": ", "
  },
  "crh": {
   "group": ".",
   "groupFrom": 4,
   "decimal": ",",
   "percent": "%#",
-  "dates": "dmy"
+  "dates": "dmy",
+  "list": ", "
  },
  "sah": {
   "group": " ",
@@ -1071,21 +1125,24 @@
    "{y}, Алтынньы {d}",
    "{y}, Сэтинньи {d}",
    "{y}, ахсынньы {d}"
-  ]
+  ],
+  "list": ", "
  },
  "kum": {
   "group": " ",
   "groupFrom": 4,
   "decimal": ",",
   "percent": "# %",
-  "dates": "dmy"
+  "dates": "dmy",
+  "list": ", "
  },
  "azb": {
   "group": ",",
   "groupFrom": 4,
   "decimal": ".",
   "percent": "#%",
-  "dates": "iso"
+  "dates": "iso",
+  "list": "،‏ "
  },
  "et": {
   "group": " ",
@@ -1105,13 +1162,15 @@
    "{d}. oktoober {y}",
    "{d}. november {y}",
    "{d}. detsember {y}"
-  ]
+  ],
+  "list": ", "
  },
  "qxq": {
   "group": ",",
   "groupFrom": 4,
   "decimal": ".",
   "percent": "#%",
-  "dates": "iso"
+  "dates": "iso",
+  "list": "،‏ "
  }
 }

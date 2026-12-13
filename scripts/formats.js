@@ -5,6 +5,7 @@ const path = require('path');
 const OUT = path.join(__dirname, '..', 'src', 'formats.json');
 const FALLBACK = { tl: 'fil', kaa: 'kk', crh: 'tr', kum: 'ru', azb: 'fa', qxq: 'fa' };
 const NUMERIC_DATES = { kaa: 'dmy', crh: 'dmy', kum: 'dmy', azb: 'iso', qxq: 'iso' };
+const LIST_SEPARATORS = { ug: '، ' };
 const LATIN = { numberingSystem: 'latn' };
 
 function part(parts, type) {
@@ -35,5 +36,6 @@ for (const code of codes) {
   if (!Intl.NumberFormat.supportedLocalesOf([locale]).length) throw new Error('no locale data for ' + code);
   out[code] = numberFormat(locale);
   out[code].dates = NUMERIC_DATES[code] || monthNames(locale);
+  out[code].list = LIST_SEPARATORS[code] || part(new Intl.ListFormat(locale, { type: 'conjunction', style: 'narrow' }).formatToParts(['1', '2', '3']), 'literal');
 }
 fs.writeFileSync(OUT, JSON.stringify(out, null, 1) + '\n');

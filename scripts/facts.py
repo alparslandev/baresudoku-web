@@ -160,7 +160,7 @@ def frequency(code, slug, strings):
     tech = next((t for t in range(1, len(SAMPLE["base"])) if tech_slug(t) == slug), 0)
     n = SAMPLE["perLevel"]
     shares = [(k, level["used"][tech] / n) for k, level in enumerate(SAMPLE["levels"]) if level["used"][tech]]
-    return ", ".join("%s %s" % (guide.level_name(strings, k), percent(code, share)) for k, share in shares)
+    return FORMATS[code]["list"].join("%s %s" % (guide.level_name(strings, k), percent(code, share)) for k, share in shares)
 
 
 def english_technique(tech):
