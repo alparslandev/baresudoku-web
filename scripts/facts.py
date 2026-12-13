@@ -11,6 +11,10 @@ CHAIN_IDS = (27, 28, 29, 30, 31)
 SHOWN_SHARE = 0.05
 S_TECH = guide.S_LOCKED
 DATA_PATHS = {"levels": "/data/levels.json", "times": "/data/times.json"}
+DATA_LICENSE = "https://creativecommons.org/licenses/by/4.0/"
+DATA_LICENSE_NAME = "CC BY 4.0"
+DATA_ATTRIBUTION = "Bare Sudoku, " + SITE
+SAMPLE_SOURCE = WEB_REPO + "/blob/main/scripts/sample.js"
 
 
 def load(name):
@@ -152,8 +156,8 @@ def times_table(code, strings, labels):
 
 
 def data_links(slug, labels):
-    source = WEB_REPO if slug == "levels" else "/stats/"
-    return '<p class="facts"><a href="%s">%s</a> · <a href="%s">%s</a></p>' % (DATA_PATHS[slug], guide.esc(labels["data"]), source, guide.esc(labels["source"]))
+    source = SAMPLE_SOURCE if slug == "levels" else "/stats/"
+    return '<p class="facts"><a href="%s">%s</a> · <a href="%s">%s</a> · <a href="%s" rel="license">%s</a></p>' % (DATA_PATHS[slug], guide.esc(labels["data"]), source, guide.esc(labels["source"]), DATA_LICENSE, DATA_LICENSE_NAME)
 
 
 def frequency(code, slug, strings):
@@ -179,7 +183,7 @@ def levels_file(modified):
     return {
         "name": "Bare Sudoku difficulty levels: givens, ratings and technique frequency",
         "description": "Sample of %d puzzles (%d per level) made by the Bare Sudoku generator with a fixed seed and solved by its solver. A technique counts for a puzzle when the solver used it at least once; hardestStepIn counts the puzzles whose hardest step it was." % (n * len(levels), n),
-        "page": SITE + "/levels/", "source": WEB_REPO, "seed": SAMPLE["seed"], "updated": modified, "levels": levels,
+        "page": SITE + "/levels/", "source": SAMPLE_SOURCE, "license": DATA_LICENSE, "attribution": DATA_ATTRIBUTION, "seed": SAMPLE["seed"], "updated": modified, "levels": levels,
     }
 
 
@@ -188,7 +192,7 @@ def times_file(modified):
     return {
         "name": "Bare Sudoku solving times by level",
         "description": "Finished games and average solving time by level in the Bare Sudoku web game, from anonymous counters. Only finished games are timed; games longer than three hours are left out of the averages.",
-        "page": SITE + "/times/", "source": SITE + "/stats/", "from": TIMES["from"], "to": TIMES["to"], "updated": modified, "levels": levels,
+        "page": SITE + "/times/", "source": SITE + "/stats/", "license": DATA_LICENSE, "attribution": DATA_ATTRIBUTION, "from": TIMES["from"], "to": TIMES["to"], "updated": modified, "levels": levels,
     }
 
 
@@ -211,12 +215,13 @@ def llms_lines(strings):
         "- Finished games: %s of started games are finished (%s of %s)" % (v["completion"], v["games"], v["started"]),
         "- [Difficulty data (JSON)](%s): givens, ratings and technique frequency by level" % (SITE + DATA_PATHS["levels"]),
         "- [Solving time data (JSON)](%s): finished games and average time by level" % (SITE + DATA_PATHS["times"]),
+        "- Data license: %s (%s), free to reuse with attribution to %s" % (DATA_LICENSE_NAME, DATA_LICENSE, DATA_ATTRIBUTION),
     ]
 
 
 def dataset(slug, url, title, description, modified):
     return {
         "@type": "Dataset", "@id": url + "#dataset", "name": title, "description": description, "url": url, "dateModified": modified,
-        "creator": {"@id": SITE + "/#person"}, "isAccessibleForFree": True,
+        "creator": {"@id": SITE + "/#person"}, "isAccessibleForFree": True, "license": DATA_LICENSE,
         "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": SITE + DATA_PATHS[slug]},
     }
