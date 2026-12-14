@@ -217,6 +217,7 @@ def daily_content(code, entry, daily_codes, play_label):
     faq = daily_faq(code, entry)
     if faq:
         parts += guide.faq_html(entry["faqHeading"], faq)
+    parts.append(SITE_LINKS)
     parts.append('<nav aria-label="%s">%s</nav>' % (esc(entry["languagesLabel"]), "".join('<a href="%s" hreflang="%s" lang="%s">%s</a>' % (daily_path(c), c, c, esc(daily_codes[c])) for c in daily_codes)))
     parts.append("</section>")
     return "\n".join(parts)
@@ -809,6 +810,48 @@ def security_file(expires):
     ]) + "\n"
 
 
+SITE_LINKS = "{{SITE_LINKS}}"
+
+
+def site_links(code, entry, guide_entry, daily_codes, solver_codes, print_codes, app_codes):
+    links = []
+    if code in app_codes:
+        links += [(app_path(slug)(code), entry["apps"][slug]["h1"]) for slug in i18n.APP_SLUGS]
+    if code in daily_codes:
+        links.append((daily_path(code), entry["dailyH1"]))
+    if guide_entry:
+        links += [(guide.howto_path(code), guide_entry["howToLink"]), (guide.index_path(code), guide_entry["techniquesLink"])]
+    if code in solver_codes:
+        links.append((solver_path(code), entry["solver"]["link"]))
+    if code in print_codes:
+        links.append((print_path(code), entry["print"]["link"]))
+    links += topics.home_links(code, entry, TOPIC_CODES)
+    if code in ABOUT_CODES:
+        links.append((about_path(code), entry["about"]["link"]))
+    return links
+
+
+def page_language(own, links_by_code):
+    matches = [code for code in links_by_code if own.startswith(i18n.path(code))]
+    return max(matches, key=lambda code: len(i18n.path(code)))
+
+
+def fill_site_links(dist, links_by_code):
+    for folder, names, files in os.walk(dist):
+        if "index.html" not in files:
+            continue
+        target = os.path.join(folder, "index.html")
+        with open(target, encoding="utf-8") as f:
+            text = f.read()
+        if SITE_LINKS not in text:
+            continue
+        rel = os.path.relpath(folder, dist).replace(os.sep, "/")
+        own = "/" if rel == "." else "/" + rel + "/"
+        links = "".join('<a href="%s">%s</a>' % (href, esc(label)) for href, label in links_by_code[page_language(own, links_by_code)] if href != own)
+        with open(target, "w", encoding="utf-8") as f:
+            f.write(text.replace(SITE_LINKS, '<nav class="site" aria-label="%s">%s</nav>' % (NAME, links)))
+
+
 def check_placeholders(dist):
     for folder, names, files in os.walk(dist):
         for name in files:
@@ -897,6 +940,7 @@ def main():
     write(dist, indexnow.KEY + ".txt", indexnow.KEY)
     pages = indexnow.url_list(languages, guides, list(daily_codes), solver_codes, print_codes, app_codes, TOPIC_CODES, ABOUT_CODES)
     write(dist, indexnow.PAGES, json.dumps(indexnow.fingerprints(dist, pages, [lastmod, web]), separators=(",", ":")) + "\n")
+    fill_site_links(dist, {code: site_links(code, site[code], guides.get(code), daily_codes, solver_codes, print_codes, app_codes) for code in languages})
     check_placeholders(dist)
     print("dist hazir: %d dil sayfasi + %d gunluk sayfa + %d cozucu sayfasi + %d yazdirma sayfasi + gizlilik sayfalari + %d rehber sayfasi (%d dil) + %d konu sayfasi, sayfa basina ~%d bayt, web %s, Android %s (%d KB), guncelleme %s" % (len(languages), len(daily_codes), len(solver_codes), len(print_codes), guide_count, len(guides), topic_count, total // len(languages), web, version, size, lastmod))
     if i18n.PADDED:
