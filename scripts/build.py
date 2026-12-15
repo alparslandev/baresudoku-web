@@ -15,6 +15,7 @@ import indexnow
 import guide
 import facts
 import topics
+import faq
 from consts import SITE, NAME, AUTHOR, AUTHOR_URL, AUTHOR_LINKS, PERSON_ID, WEBSITE_ID, GAME_ID, WEB_REPO, ANDROID_REPO, ALTERNATIVETO, TEST_GROUP, TEST_OPTIN, OG_IMAGE, SAME_AS, og_locale
 
 TRACKED_LINKS = {"https://yarisradari.com": "https://yarisradari.com/?utm_source=baresudoku"}
@@ -52,6 +53,7 @@ BOTS = [
 CONTENT_SIGNAL = "Content-Signal: search=yes, ai-input=yes, ai-train=yes"
 ROBOTS_DISALLOW = ["Disallow: /api/", "Disallow: /stats/"]
 TOPIC_CODES = {}
+FAQS = {}
 ABOUT_CODES = []
 JOB_TITLE = "Software Team Lead"
 DAILY_FAQ_CODES = set()
@@ -186,6 +188,8 @@ def content(code, entry, languages, version, size, lastmod, web, learn, solver_c
         if code in print_codes:
             extras.append((print_path(code), entry["print"]["link"]))
         extras += topics.home_links(code, entry, TOPIC_CODES)
+        if code in FAQS:
+            extras.append((faq.hub_path(code), FAQS[code]["link"]))
         parts.append(guide.learn_block(code, learn, extras))
     parts.append("<h2>%s</h2>" % f(entry["appleHeading"]))
     parts.append('<p>%s <a href="%s">%s</a></p>' % (f(entry["apple"]), APP_STORE_URL, f(entry["appleLink"])))
@@ -504,7 +508,7 @@ def headers_file(sitemaps):
         "/404",
         "  X-Robots-Tag: noindex",
     ]
-    for path in guide.header_paths() + topics.header_paths():
+    for path in guide.header_paths() + topics.header_paths() + faq.header_paths():
         lines += [path, "  Content-Type: text/html; charset=utf-8", "  Cache-Control: " + PAGE_CACHE]
     for path, content_type in (
         ("/robots.txt", "text/plain; charset=utf-8"),
@@ -540,12 +544,20 @@ def alternate_links(languages, resolve, tag):
     return links
 
 
-def urlset(codes, resolve, lastmod_of):
+def url_entries(codes, resolve, lastmod_of):
     urls = []
     for c in codes:
         links = "".join('<xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (h, SITE + resolve(c2)) for c2, h in [(x, x) for x in codes] + [("en", "x-default")])
         urls.append("<url><loc>%s</loc><lastmod>%s</lastmod>%s</url>\n" % (SITE + resolve(c), lastmod_of(c), links))
+    return urls
+
+
+def urlset_of(urls):
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n%s</urlset>\n' % "".join(urls)
+
+
+def urlset(codes, resolve, lastmod_of):
+    return urlset_of(url_entries(codes, resolve, lastmod_of))
 
 
 def sitemap_files(languages, guide_languages, lastmod, guide_dates, daily_codes, solver_codes, print_codes, app_codes, topic_codes):
@@ -556,6 +568,8 @@ def sitemap_files(languages, guide_languages, lastmod, guide_dates, daily_codes,
         files["sitemap-%s.xml" % slug] = urlset(topic_codes[slug], topics.path(slug), lambda c: lastmod)
     for name, resolve, codes in guide.sitemap_groups(guide_languages):
         files["sitemap-%s.xml" % name] = urlset(codes, resolve, lambda c: guide_dates[c][1])
+    if FAQS:
+        files["sitemap-%s.xml" % faq.HUB] = urlset_of([url for resolve, codes in faq.sitemap_groups(FAQS) for url in url_entries(codes, resolve, lambda c: lastmod)])
     newest = max([lastmod] + [d[1] for d in guide_dates.values()])
     entries = "".join("<sitemap><loc>%s/%s</loc><lastmod>%s</lastmod></sitemap>\n" % (SITE, name, newest) for name in files)
     files["sitemap.xml"] = '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</sitemapindex>\n' % entries
@@ -721,6 +735,7 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en, strings_en
         "- [Printable puzzles](%s): %s" % (print_url("en"), en["print"]["description"]),
     ]
     lines += topics.llms_lines(en)
+    lines += faq.llms_lines(FAQS)
     lines += guide.llms_lines(guide_en)
     lines += [
         "",
@@ -776,6 +791,7 @@ def llms_full_file(site, languages, version, size, lastmod, guide_en, strings_en
     lines += ["", "---", ""]
     lines += guide.full_text_lines(guide_en, site["en"], strings_en, examples)
     lines += topics.full_text_lines(site["en"], strings_en)
+    lines += faq.full_text_lines(FAQS)
     lines += ["", "---", "", "## Other languages"]
     for code in languages:
         if code in ("en", "tr"):
@@ -817,6 +833,8 @@ def site_links(code, entry, guide_entry, daily_codes, solver_codes, print_codes,
     links = []
     if code in app_codes:
         links += [(app_path(slug)(code), entry["apps"][slug]["h1"]) for slug in i18n.APP_SLUGS]
+    if code in FAQS:
+        links.append((faq.hub_path(code), FAQS[code]["link"]))
     if code in daily_codes:
         links.append((daily_path(code), entry["dailyH1"]))
     if guide_entry:
@@ -881,6 +899,7 @@ def main():
     ABOUT_CODES.extend(code for code in languages if i18n.has_about(code, site[code], site["en"]))
     TOPIC_CODES.update({slug: [code for code in topic_base if i18n.has_topic(code, site[code], site["en"], slug)] for slug in i18n.TOPIC_SLUGS})
     DAILY_FAQ_CODES.update(code for code in daily_codes if i18n.has_daily_faq(code, site[code], site["en"]))
+    FAQS.update({code: entry for code, entry in faq.load(languages).items() if code in guides})
     play_index = i18n.index_of(keys, "play")
     script = "%s\n%s\n" % (read("src", "engine.js").strip(), read("src", "app.js").strip())
     css = read("src", "style.css").strip()
@@ -922,6 +941,7 @@ def main():
     names = {code: languages[code][0] for code in languages}
     guide_count, guide_dates = guide.write_all(write, dist, read("src", "guide.html"), css, guides, site, table, examples, names)
     topic_count = topics.write_all(write, dist, read("src", "guide.html"), css, TOPIC_CODES, site, guides, table, examples, names, lastmod)
+    faq_count = faq.write_all(write, dist, read("src", "guide.html"), css, FAQS, site, guides, names, lastmod)
     not_found = read("src", "404.html").replace("{{CSS}}", css).replace("{{LANGUAGE_LINKS}}", language_links(languages))
     write(dist, "404.html", not_found)
     write(dist, "sw.js", read("src", "sw.js").replace("{{HASH}}", digest.hexdigest()[:10]))
@@ -938,11 +958,11 @@ def main():
     write(dist, "humans.txt", humans_file(lastmod, len(languages), web, version))
     write(dist, os.path.join(".well-known", "security.txt"), security_file(expires))
     write(dist, indexnow.KEY + ".txt", indexnow.KEY)
-    pages = indexnow.url_list(languages, guides, list(daily_codes), solver_codes, print_codes, app_codes, TOPIC_CODES, ABOUT_CODES)
+    pages = indexnow.url_list(languages, guides, list(daily_codes), solver_codes, print_codes, app_codes, TOPIC_CODES, ABOUT_CODES) + [SITE + href for href in faq.urls(FAQS)]
     write(dist, indexnow.PAGES, json.dumps(indexnow.fingerprints(dist, pages, [lastmod, web]), separators=(",", ":")) + "\n")
     fill_site_links(dist, {code: site_links(code, site[code], guides.get(code), daily_codes, solver_codes, print_codes, app_codes) for code in languages})
     check_placeholders(dist)
-    print("dist hazir: %d dil sayfasi + %d gunluk sayfa + %d cozucu sayfasi + %d yazdirma sayfasi + gizlilik sayfalari + %d rehber sayfasi (%d dil) + %d konu sayfasi, sayfa basina ~%d bayt, web %s, Android %s (%d KB), guncelleme %s" % (len(languages), len(daily_codes), len(solver_codes), len(print_codes), guide_count, len(guides), topic_count, total // len(languages), web, version, size, lastmod))
+    print("dist hazir: %d dil sayfasi + %d gunluk sayfa + %d cozucu sayfasi + %d yazdirma sayfasi + gizlilik sayfalari + %d rehber sayfasi (%d dil) + %d konu sayfasi + %d SSS sayfasi, sayfa basina ~%d bayt, web %s, Android %s (%d KB), guncelleme %s" % (len(languages), len(daily_codes), len(solver_codes), len(print_codes), guide_count, len(guides), topic_count, faq_count, total // len(languages), web, version, size, lastmod))
     if i18n.PADDED:
         print("Ingilizce ile doldurulan oyun metinleri: %d dil, anahtarlar %s" % (len(i18n.PADDED), ", ".join(sorted(set(k for keys_ in i18n.PADDED.values() for k in keys_)))))
 
