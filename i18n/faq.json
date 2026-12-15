@@ -2,8 +2,8 @@
  "languages": {
   "en": {
    "link": "Sudoku FAQ",
-   "title": "Sudoku FAQ: 356 Sudoku Questions Answered",
-   "description": "Answers to 356 sudoku questions: rules, first moves, notes, techniques, getting unstuck, checking a finished grid, difficulty, history and math.",
+   "title": "Sudoku FAQ: 394 Sudoku Questions Answered",
+   "description": "Answers to 394 sudoku questions: rules, first moves, notes, techniques, getting unstuck, checking a finished grid, difficulty, history and math.",
    "h1": "Sudoku questions and answers",
    "intro": [
     "Short, direct answers to the questions people ask about sudoku, from the basic rules and the first move to the last cell and how you know the grid is solved correctly.",
@@ -12,7 +12,7 @@
    "categories": {
     "rules": {
      "link": "Sudoku rules",
-     "title": "Sudoku Rules: 34 Questions Answered | Bare Sudoku",
+     "title": "Sudoku Rules: 39 Questions Answered | Bare Sudoku",
      "description": "The rules of Sudoku in plain words: rows, columns and 3×3 boxes, givens and candidates, one solution, diagonals, variants and what you need to play.",
      "h1": "Sudoku rules: questions and answers",
      "intro": [
@@ -53,10 +53,6 @@
        "No. A row, column or box only has to contain each digit from 1 to 9 once, in any order. The digits are labels, not a sequence, so a 7 next to a 2 is as valid as a 1 next to a 2. You do not fill the grid in a set order either: you place a digit wherever you can prove it, anywhere on the board."
       ],
       [
-       "What does each row in Sudoku add up to?",
-       "Every completed row, column and box adds up to 45, because 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 45. The sum is a result of the rule, not the rule itself, and it cannot prove a row is right: 2, 2, 3, 4, 5, 6, 7, 8, 8 also adds up to 45 but repeats 2 and 8. Check for repeated and missing digits instead. Sums matter only in variants such as Killer Sudoku."
-      ],
-      [
        "Why does Sudoku use the numbers 1 to 9?",
        "Because each row, column and box has 9 cells and needs 9 different symbols, and the digits 1 to 9 are the nine symbols everyone knows. Their values never matter: there is no adding and no comparing, and swapping every 3 with every 8 in a puzzle gives an equally valid puzzle. A 9×9 Sudoku does not use 0, and 9 is the highest digit."
       ],
@@ -67,10 +63,6 @@
       [
        "Do you need to be good at math to play Sudoku?",
        "No. Sudoku uses no arithmetic: you never add, subtract or multiply, and the digits could be replaced by any nine symbols. What it takes is careful logic, such as noticing that a 5 already in a row means no other cell of that row can be 5. Many people who dislike math enjoy Sudoku for exactly that reason. Only some variants, such as Killer Sudoku, involve sums."
-      ],
-      [
-       "Is Sudoku a math game?",
-       "Sudoku is a logic puzzle rather than a math exercise, but mathematicians do study it. A finished grid is a Latin square with an extra box rule, the possible grids have been counted, and it has been proved that a 9×9 puzzle with a unique solution needs at least 17 givens. Solving one is like writing a proof: if a digit cannot go anywhere else, it must go here. More in the [Sudoku and math FAQ](faq-math)."
       ],
       [
        "What is a given in Sudoku?",
@@ -99,10 +91,6 @@
       [
        "Can a Sudoku have no solution?",
        "Yes, if its givens contradict each other, for example when they leave a cell with no possible digit or a row with no place for a 6. Such a grid is not a valid puzzle and usually comes from a printing or typing error. If you meet a contradiction in a puzzle from a trusted source, the mistake is far more likely in your own entries, so recheck them first, as the [checking FAQ](faq-checking) explains."
-      ],
-      [
-       "Do you ever have to guess in Sudoku?",
-       "Not in a proper puzzle. Because it has exactly one solution, every digit follows logically from the givens. Easy puzzles need only scanning, harder ones need candidate techniques, and the very hardest need long chains of reasoning that can feel like trial and error but are still proofs. Guessing breaks no rule, but it is never necessary, and on paper one wrong guess can spoil the whole grid."
       ],
       [
        "Is there only one way to solve a Sudoku?",
@@ -141,26 +129,58 @@
        "Classic Sudoku has no score: a puzzle is either solved or not. Points appear only in apps and competitions, where they usually reward harder puzzles and faster times. Many solvers simply track their own time at each difficulty level. Bare Sudoku keeps no points and no leaderboards; when you finish, it shows the level and your time, and Statistics keeps your best and average time for each level."
       ],
       [
-       "What does the word Sudoku mean?",
-       "Sudoku is Japanese, short for Sūji wa dokushin ni kagiru, which roughly means that the digits must stay single: each appears only once. The Japanese publisher Nikoli gave the puzzle this name in 1984, after it had first appeared in the United States in 1979 as Number Place. In English it is usually pronounced soo-DOH-koo. The [history FAQ](faq-history) tells the full story."
-      ],
-      [
        "What is the difference between Sudoku and a crossword?",
        "A crossword tests vocabulary and general knowledge: you answer clues with words that must cross each other correctly. Sudoku tests only logic: there is nothing to know in advance, just digits to place so that no row, column or box repeats one. That makes Sudoku independent of language, so the same puzzle works anywhere, while a crossword belongs to one language. Both are classic pencil puzzles in newspapers."
       ],
       [
-       "What age can children start Sudoku?",
-       "There is no minimum age; what matters is the size of the grid. Young children can start with 4×4 puzzles using 1 to 4, or with pictures or colors instead of digits, then move to 6×6 and finally to 9×9 once they can check a row, a column and a box. Easy 9×9 puzzles need only the basic rule and patience. Teachers can find ideas on the [classroom page](classroom)."
-      ],
-      [
        "Do you need a pencil to play Sudoku?",
        "No. Easy puzzles can be solved in pen, or with nothing written but the answers, because each digit is found by scanning. A pencil helps on harder puzzles, where you write small candidate notes and erase them as you go. In an app, notes and an undo button replace the pencil and the eraser, so all you need is the screen."
+      ],
+      [
+       "What types of Sudoku are there?",
+       "Besides classic 9×9 Sudoku, there are three broad kinds of variants: other sizes, other layouts and extra rules. Sizes run from 4×4 and 6×6 Mini Sudoku to 16×16 and larger. Jigsaw Sudoku swaps the 3×3 boxes for irregular regions, and Samurai Sudoku joins five overlapping 9×9 grids. Rule variants keep the classic grid and add a constraint, as in Killer, Diagonal, Hyper, Consecutive, Kropki, Thermo, Arrow, Sandwich and Skyscraper Sudoku. Classic Sudoku is still by far the most common."
+      ],
+      [
+       "What is Jigsaw Sudoku, and how do you play it?",
+       "Jigsaw Sudoku is Sudoku with irregular regions: the nine 3×3 boxes are replaced by nine regions of nine cells each, in varied shapes outlined by thick lines. The rule stays the same, so every row, column and region holds 1 to 9 once, and the usual singles and candidate techniques work. One extra trick, the law of leftovers, helps: when three regions almost fill three rows, the cells that stick out of those rows hold exactly the same digits as the row cells the regions leave uncovered."
+      ],
+      [
+       "How do you play and solve Samurai Sudoku?",
+       "You play Samurai Sudoku as five classic 9×9 Sudokus joined in an X: a center grid plus four corner grids that each share one 3×3 box with it, 369 cells in all. Solve it grid by grid with the usual techniques, and watch the shared boxes: a cell there lies in two rows and two columns at once, so each digit you place there helps two grids. A line across the whole puzzle is not one row, so a digit may appear on it more than once."
+      ],
+      [
+       "What games are similar to Sudoku?",
+       "The puzzles most like Sudoku are Futoshiki, Calcudoku, Skyscrapers and Kakuro. In the first three, each digit appears once in every row and column, and the extra information is greater-than signs between cells, cages that show a result and an operation, or the number of buildings visible from the edge. Kakuro is a crossword of sums in which no digit repeats within a sum. Hitori, Nonograms, Star Battle and binary puzzles use the same step-by-step logic, and Killer Sudoku sits between Sudoku and Kakuro."
+      ],
+      [
+       "How do you play Consecutive and Kropki Sudoku?",
+       "You play both like classic Sudoku, with extra marks between neighboring cells. In Consecutive Sudoku, a bar between two cells means their digits differ by 1. Kropki Sudoku uses dots: white when the digits differ by 1, black when one is double the other. A black dot can only join 1 and 2, 2 and 4, 3 and 6 or 4 and 8, so 5, 7 and 9 never touch one. If the rules say every mark is given, an unmarked pair is neither consecutive nor, in Kropki, double."
+      ],
+      [
+       "What are Thermo, Arrow and Sandwich Sudoku?",
+       "They are Sudoku variants that keep the classic rule and add one kind of clue each. In Thermo Sudoku, the digits on a thermometer increase from the bulb to the tip. In Arrow Sudoku, the digits along an arrow add up to the digit in its circle. In Sandwich Sudoku, a number outside the grid gives the sum of the digits between the 1 and the 9 of that row or column: 0 means the 1 and 9 are neighbors, and 35 means they sit at the two ends."
+      ],
+      [
+       "What is Skyscraper Sudoku, and is it the same as the Skyscraper technique?",
+       "Skyscraper Sudoku is a variant with clues outside the grid, and it shares nothing with the Skyscraper technique but the name. In the variant, each digit is the height of a building, and a clue counts the buildings you see from that side, as a taller one hides every shorter one behind it: a 1 means the 9 stands at the edge. The [Skyscraper technique](skyscraper) is a pattern of one digit in two rows or columns of a classic Sudoku, an Expert technique in Bare Sudoku."
+      ],
+      [
+       "What is a Sudoku cube, and how do you solve it?",
+       "A Sudoku cube is usually a Rubik's Cube-style puzzle with the digits 1 to 9 on each face instead of colors. It is solved when every face shows each digit once, with all digits facing the same way. You solve it with Rubik's Cube methods rather than Sudoku logic, plus one extra step: the center pieces carry digits too, so each must also be turned the right way up, which takes a few extra move sequences. The layout of the digits differs between models."
+      ],
+      [
+       "Why is Sudoku 9×9?",
+       "Sudoku is 9×9 because that grid divides exactly into nine 3×3 boxes, so every row, column and box has 9 cells and takes the digits 1 to 9 once. With square boxes, the side of the grid must be a square number, so the neighbors of 9×9 are 4×4, with just 16 cells, and 16×16, with 256 cells and 16 symbols. 9×9 sits between them, and it has been the standard size since the first Number Place puzzles in 1979. Other sizes are covered in the [Sudoku math FAQ](faq-math)."
+      ],
+      [
+       "What does it mean when two cells see each other in Sudoku?",
+       "Two cells see each other when they share a row, a column or a box, so they can never hold the same digit. For example, r1c1 sees r1c9 in its row, r9c1 in its column and r3c3 in its box, but not r2c4. Each cell sees 20 others, its peers. Many [solving techniques](techniques) prove that one of two cells must hold a digit, then remove it from every cell that sees both. In Bare Sudoku, selecting a cell shades its row, column and box: exactly the cells it sees."
       ]
      ]
     },
     "start": {
      "link": "How to start a Sudoku",
-     "title": "How to Start a Sudoku: 26 Beginner Questions | Bare Sudoku",
+     "title": "How to Start a Sudoku: 29 Beginner Questions | Bare Sudoku",
      "description": "How to start and play a Sudoku step by step: where to look first, scanning and cross-hatching, when to write notes, and playing on paper, online or a phone.",
      "h1": "How to start a Sudoku: questions and answers",
      "intro": [
@@ -183,10 +203,6 @@
       [
        "How do you scan a Sudoku grid?",
        "Scan one digit at a time. Take a digit, visit each box that does not have it yet, and rule out the filled cells and the cells whose row or column already contains it; if one empty cell is left, write the digit there. Go through all nine boxes, then check the rows and columns the same way, and move on to the next digit. A full pass through 1 to 9 is the backbone of every solve."
-      ],
-      [
-       "What is cross-hatching in Sudoku?",
-       "Cross-hatching is the classic way to find a digit's only place in a box. Imagine lines through every row and column that already contains the digit; the lines that cross the box cover cells where it cannot go. Say a box lacks 4: the 4s in the two boxes beside it cover two of its rows, and the 4s in the boxes above and below cover two of its columns, so one cell is left and it must be 4. This finds a [hidden single](hidden-single)."
       ],
       [
        "How does counting digits help in Sudoku?",
@@ -241,18 +257,6 @@
        "One or two a day is enough for steady progress, and more is fine if you enjoy it. A simple routine is one puzzle at your comfortable level to keep your scanning fast and, a few times a week, one at the next level to stretch yourself. A daily puzzle that is the same for everyone gives the routine a fixed point and lets you compare your time with other players."
       ],
       [
-       "What are common beginner mistakes in Sudoku?",
-       "Checking only one or two of a cell's three units is the most common: the digit fits the row but clashes with the column or box. Others are guessing when stuck, writing in pen, forgetting to update notes after placing a digit, and scanning at random so that easy singles are missed. The cure for all of them is the same: write a digit only when you can prove it."
-      ],
-      [
-       "What do I do when the easy numbers run out?",
-       "First make sure they really have: run through the digits 1 to 9 once more and recheck every row, column and box with six or more digits. If nothing is left, write candidate notes and look for a digit confined to one row or column inside a box, or for two cells in a unit whose only candidates are the same two digits. Each elimination usually unlocks new singles. More ideas are in the [stuck FAQ](faq-stuck)."
-      ],
-      [
-       "Is it okay to use hints when learning Sudoku?",
-       "Yes, as long as the hint teaches you something rather than just filling a cell. A good hint shows which cell can be solved and why, so next time you can spot the same step yourself. In Bare Sudoku a hint points to the next cell and names the technique, and it places the digit only when you tap Hint again, so you can follow the reason first. See [how the hints work](hints)."
-      ],
-      [
        "How do I play Sudoku online in a browser?",
        "Open a Sudoku site, choose a level and play. [Bare Sudoku](play) needs no account and no download: the game opens at baresudoku.com, saves itself in the browser so you can close the tab and continue later, and works offline after the first visit. Tap or click a cell, then a digit, and use the Notes, Erase, Undo and Hint buttons as you go."
       ],
@@ -271,12 +275,40 @@
       [
        "How do you start a Sudoku that has very few numbers?",
        "The same way as any other: find the most common digits and the most crowded rows, columns and boxes, and scan for singles. Fewer givens means fewer singles at the start, so you may reach the point of writing notes sooner. The number of givens says less about difficulty than it seems: what matters is which techniques the puzzle needs, so a sparse grid can still be easy."
+      ],
+      [
+       "How do you play Sudoku?",
+       "You fill the empty cells of a 9×9 grid with the digits 1 to 9 so that no digit repeats in any row, column or 3×3 box. The digits given at the start stay fixed. Each move is a deduction: find a cell where only one digit fits, or a digit with only one possible cell in a row, column or box, and write it in. Harder puzzles also need small notes of each cell's possible digits. The [how to play guide](how-to-play) explains the first moves."
+      ],
+      [
+       "What makes a good Sudoku app?",
+       "A good Sudoku app combines well-made puzzles, tools that do the bookkeeping and nothing that gets in the way. Every puzzle should have exactly one solution, be solvable by logic and carry a level based on the techniques it needs. Notes should be quick to fill and update themselves, with undo, mistake marking you can turn off and hints that explain the reasoning instead of just filling a cell. The game should save itself, work offline and never interrupt play with ads or ask for an account."
+      ],
+      [
+       "What should I look for in a Sudoku book?",
+       "Look for a level that suits you, room to write and a reliable answer key. Level names differ between publishers, so look at a sample page before you buy, or choose a book that says which techniques each level needs. Cells should be big enough for small candidate notes and the print easy to read. A good book also states that every puzzle has exactly one solution and prints the solutions at the back, where you will not see them by accident."
+      ],
+      [
+       "How do you draw a blank Sudoku grid?",
+       "With a ruler, draw a square, divide each side into nine equal parts and join the marks with 8 horizontal and 8 vertical lines, which gives 81 cells. Then go over the lines after the 3rd and 6th cell in each direction, and the outer border, with a thicker line so the nine 3×3 boxes stand out. Squared paper makes it easier: count out 9 by 9 squares, or 18 by 18 if each cell should be two by two squares with room for notes."
+      ],
+      [
+       "How long does it take to get good at Sudoku?",
+       "There is no fixed time, because it depends on how often you play and on what you call good. Progress is easier to count in techniques than in weeks: singles solve easy puzzles, harder ones need notes plus locked candidates and pairs, then patterns such as the X-Wing, and the hardest need chains. A fair test at each stage is finishing several puzzles in a row without a hint. The [levels page](levels) shows which techniques each Bare Sudoku level needs."
+      ],
+      [
+       "Can you play Sudoku on an e-reader?",
+       "Yes, depending on the device, in one of three ways. Some models come with a simple Sudoku built in, and e-ink tablets that run Android can install Sudoku apps like any Android tablet. If your device has a stylus, you can also solve on a PDF: on Bare Sudoku's [print page](print), choose Save as PDF in the print dialog and copy the file to the device. E-ink screens redraw more slowly than phone screens, so each move takes a moment longer to appear."
+      ],
+      [
+       "How do you play a Sudoku board game or wooden set?",
+       "Like a Sudoku on paper: each piece stands for a digit, or a color or picture on children's sets, and no symbol may repeat in a row, column or box. Copy a puzzle's givens onto the board from a card, book or printed sheet, then add only pieces you can prove. A full 9×9 board takes 81 pieces, nine of each. Since a set has no room for notes, easy puzzles suit it best, and games for several players add their own rules for turns and scoring."
       ]
      ]
     },
     "notes": {
      "link": "Notes and pencil marks",
-     "title": "Sudoku Notes and Pencil Marks: 21 Questions | Bare Sudoku",
+     "title": "Sudoku Notes and Pencil Marks: 20 Questions | Bare Sudoku",
      "description": "Sudoku notes explained: pencil marks and candidates, corner and center notes, Snyder notation, auto notes, erasing, coloring and finding pairs with notes.",
      "h1": "Sudoku notes and pencil marks: questions and answers",
      "intro": [
@@ -287,10 +319,6 @@
       [
        "What are notes or pencil marks in sudoku?",
        "Notes, also called pencil marks, are the small digits you write in an empty cell to record which digits could still go there. A note is not an answer, only a record of what has not been ruled out yet. On paper they are written small in pencil so they can be erased; in apps a notes mode lets you enter them as small digits. In hard puzzles most techniques work on notes rather than on placed digits, as the [how to play](how-to-play) guide explains."
-      ],
-      [
-       "What does candidate mean in sudoku?",
-       "A candidate is a digit that can still go in an empty cell because its row, column and box do not contain it yet. For example, if a cell's row holds 1, 2 and 5, its column holds 3 and 7 and its box holds 9, its candidates are 4, 6 and 8. Each note you write is a candidate, and a cell is solved when only one candidate is left in it or when a digit has no other possible cell in its row, column or box."
       ],
       [
        "How do you write candidates in a sudoku cell?",
@@ -372,7 +400,7 @@
     },
     "solving": {
      "link": "Solving techniques",
-     "title": "Sudoku Solving Techniques: 48 Questions | Bare Sudoku",
+     "title": "Sudoku Solving Techniques: 61 Questions | Bare Sudoku",
      "description": "Sudoku solving techniques in plain words, from naked singles to X-Wing, Y-Wing, Unique Rectangle and chains, plus the order to try them and how to get faster.",
      "h1": "Sudoku solving techniques and strategy: questions and answers",
      "intro": [
@@ -571,12 +599,64 @@
       [
        "How do you practice a sudoku technique like the X-Wing?",
        "Solve puzzles in which that technique is the hardest step, so you know it will come up, and check each find before you make the elimination. On Bare Sudoku every [technique page](techniques) lists practice puzzles of exactly that kind, each opening in the game, with a solver link that shows every step. When you get stuck in an ordinary game, a hint also names the technique it used, so you can look it up."
+      ],
+      [
+       "How do you solve Killer Sudoku?",
+       "Killer Sudoku is solved by combining the cage sums with ordinary sudoku logic. Start with cages that allow only one set of digits: two cells adding up to 3 must be 1 and 2, and three cells adding up to 24 must be 7, 8 and 9. Then use the rule of 45: every row, column and box adds up to 45, so if the cages lying wholly inside a box cover all but one of its cells and add up to 38, that last cell is 7."
+      ],
+      [
+       "How do you solve Diagonal Sudoku (Sudoku X)?",
+       "Diagonal Sudoku is solved like classic sudoku, with the two long diagonals treated as two extra units that must each hold 1 to 9 once. Scan each diagonal for hidden singles as you would a row, and remember that a cell on a diagonal also sees the rest of that diagonal: the center cell, on both diagonals, sees 32 cells instead of 20. Locked candidates work too: if a digit's candidates on a diagonal all lie in one box, it can be removed from the rest of that box."
+      ],
+      [
+       "How do you solve a 16×16 sudoku?",
+       "A 16×16 sudoku is solved with the same techniques as a 9×9: singles, locked candidates, pairs and fish all work unchanged on its 16 rows, 16 columns and 16 boxes of 4×4 cells. What changes is the amount of work, since each cell has 39 peers instead of 20 and can start with up to 16 candidates. So begin by cross-hatching one symbol at a time for hidden singles, and write full notes only when scanning stops giving results."
+      ],
+      [
+       "How do you spot a Y-Wing in sudoku?",
+       "Look only at cells with exactly two candidates and try each one as the pivot. For a pivot with 4 and 7, search its row, column and box for one two-candidate cell with 4 and another digit, say 9, and one with 7 and 9. These are the wings, and they need not see each other. Then remove 9 from every cell that sees both wings. Check that your notes are complete first: a forgotten candidate can make a cell seem to have only two and fake a [Y-Wing](y-wing)."
+      ],
+      [
+       "How do you spot a Swordfish in sudoku?",
+       "Pick a digit and note, for each row, the columns where it can still go, keeping only rows with two or three places. If three of those rows together use just three columns, you have a [Swordfish](swordfish), even when no row uses all three, as with columns 2 and 5, 5 and 8, and 2 and 8. The digit can then be removed from every other cell of those three columns. Repeat with columns as the base, and check for X-Wings first: they are the same search with two lines."
+      ],
+      [
+       "What is a forcing net in sudoku, and how is it different from a forcing chain?",
+       "A forcing net follows all the consequences of an assumption at once, while a forcing chain follows a single line of them. In a chain each step follows from the one before it alone; in a net a step may combine several earlier results, such as a cell left with one candidate after two branches each removed one. Both prove something only through a contradiction or a result that every option reaches. Bare Sudoku's solver uses forcing nets only as a last resort and rates them 9.0 and higher."
+      ],
+      [
+       "What is a nice loop in sudoku?",
+       "A nice loop is a chain of alternating strong and weak links that closes on itself. If the alternation never breaks, the loop is continuous and every weak link in it becomes strong: the digit of a weak link between two cells can be removed from other cells that see both, and a cell with a weak link between two of its digits loses its other candidates. If it breaks at one candidate, that candidate is true when two strong links meet there and false when two weak links do."
+      ],
+      [
+       "What is a Sashimi X-Wing in sudoku?",
+       "A Sashimi X-Wing is a [Finned X-Wing](finned-x-wing) with one corner missing. In one of its two rows the digit has only one candidate in the X-Wing's columns, plus fins in the box of the missing corner, so without the fins there would be no X-Wing at all. Still, either a fin holds the digit or the other row must place it in the missing corner's column, and either way the digit can be removed from the cells of that column inside the fin's box, outside the two rows."
+      ],
+      [
+       "What is a Turbot Fish in sudoku?",
+       "A Turbot Fish is a single-digit pattern of four candidates: two strong links, each joining the only two places of the digit in a row, column or box, where one end of the first sees one end of the second. Those two ends cannot both hold the digit, so at least one far end does, and the digit can be removed from every cell that sees both far ends. It is an X-Chain of three links; the [Skyscraper](skyscraper) and the 2-String Kite are two of its forms."
+      ],
+      [
+       "What is Sue de Coq in sudoku?",
+       "Sue de Coq is a pattern where a box crosses a row or column, named after the forum alias of the player who introduced it. Say two crossing cells hold 1, 2, 3 and 4 between them, the row has another cell with only 1 and 2, and the box another with only 3 and 4. The crossing cells must then take one digit from each pair, so 1 and 2 can be removed from the rest of the row, and 3 and 4 from the rest of the box."
+      ],
+      [
+       "What is a Death Blossom in sudoku?",
+       "A Death Blossom is built from a stem cell and one petal for each of its candidates. Each petal is an [almost locked set](als-xz), N cells of one unit holding N + 1 candidates, that contains that candidate's digit, every copy of which sees the stem; all petals also share a digit Z that the stem lacks. Whatever digit the stem takes is ruled out of its petal, which is locked and must contain Z, so Z can be removed from every cell that sees all the petals' Z candidates."
+      ],
+      [
+       "What is 3D Medusa in sudoku?",
+       "3D Medusa is simple coloring extended to several digits at once. Candidates joined by strong links get two alternating colors, following both a digit's only two places in a unit and a cell's only two candidates, so one color is entirely true and the other entirely false. A color that puts two candidates in one cell, or one digit twice in a unit, is false. An uncolored candidate that sees the same digit in both colors, or shares a cell with both colors, can be removed."
+      ],
+      [
+       "What is a Franken fish in sudoku?",
+       "A Franken fish is a fish in which boxes replace some of the rows or columns. The logic is unchanged: if a digit's candidates in N non-overlapping base units all fall within N cover units, each cover unit must take its copy of the digit from the base, so the digit is removed from cover cells outside the base. For example, two columns and a box outside them, covered by three rows, form a Franken [Swordfish](swordfish). Mixing rows and columns in the base or cover makes it a Mutant fish."
       ]
      ]
     },
     "stuck": {
      "link": "Stuck, guessing and hints",
-     "title": "Stuck on a Sudoku? 25 Questions Answered | Bare Sudoku",
+     "title": "Stuck on a Sudoku? 23 Questions Answered | Bare Sudoku",
      "description": "What to do when you are stuck on a sudoku: finding the next move, re-checking notes, guessing safely, and using hints and a solver to learn each step.",
      "h1": "Stuck on a sudoku: questions and answers",
      "intro": [
@@ -603,10 +683,6 @@
       [
        "Why do I get stuck on hard sudokus but not on medium ones?",
        "Usually because a hard puzzle needs at least one step that removes candidates instead of placing a digit, while a medium one can often be finished with singles alone. At some point a hard puzzle has no single left until a technique such as locked candidates or a naked pair removes a candidate somewhere. These techniques work on notes, so from this level on, write down every candidate."
-      ],
-      [
-       "Which techniques should I try when singles run out?",
-       "Try them in order of difficulty, simplest first: locked candidates, then naked and hidden pairs and triples, then patterns such as X-Wing, Skyscraper and Y-Wing, and only then chains. After every elimination, go back to singles, because one removed candidate often unlocks several placements. The [technique guides](techniques) explain each one with a real example."
       ],
       [
        "How do I re-check my candidates when I am stuck?",
@@ -679,10 +755,6 @@
       [
        "How do I stop getting stuck so often?",
        "Learn the techniques one at a time, in order of difficulty, and practise each until you spot it without help. Notice which technique stops you most often, for example from the names your hints give, and make it the next one you study. From hard puzzles upward, keep your notes complete, and after every elimination return to singles."
-      ],
-      [
-       "Can coloring help when I am stuck?",
-       "Yes, for one digit at a time. Find rows, columns and boxes where the digit has exactly two places, and color the cells along a chain of such pairs in two alternating colors: one color is true, the other false. If two cells of the same color share a row, column or box, that color is false, and any cell that sees both colors cannot hold the digit. Cell colors in an app make this easier than on paper."
       ]
      ]
     },
@@ -808,8 +880,8 @@
     },
     "difficulty": {
      "link": "Difficulty and solving times",
-     "title": "Sudoku Difficulty and Times: 30 Questions | Bare Sudoku",
-     "description": "How hard is sudoku, what makes a puzzle Expert or Master, what the rating number means and how long each level takes: 30 short, direct answers.",
+     "title": "Sudoku Difficulty and Times: 28 Questions | Bare Sudoku",
+     "description": "How hard is sudoku, what makes a puzzle Expert or Master, what the rating number means and how long each level takes: 28 short, direct answers.",
      "h1": "Sudoku difficulty and solving times: questions and answers",
      "intro": [
       "What makes one sudoku harder than another, how the five levels of Bare Sudoku differ, what the rating next to the level means and how long a puzzle usually takes. Each answer is short and can be read on its own.",
@@ -921,27 +993,19 @@
        "Because each level is played by different people. In Bare Sudoku's averages, beginners mostly play Easy, experienced solvers play Master, and a game that is given up is not timed, so the average describes the players as much as the puzzles. A Master puzzle needs harder techniques than an Expert one, but the people who finish it are fast. For one person, a harder level takes longer."
       ],
       [
-       "What is the sudoku world record?",
-       "Any record time belongs to one particular puzzle, because an easy grid and a very hard one cannot be compared, so there is no single time that counts for every sudoku. The fastest solvers are compared at competitions such as the World Sudoku Championship, held since 2006, where everyone solves the same puzzles against the clock. Their speed comes from spotting singles and patterns at a glance."
-      ],
-      [
-       "How can I solve sudoku faster?",
-       "Scan for singles systematically and let notes do the bookkeeping. Take one digit at a time and check every box that still misses it, because hidden singles do most of the work at every level. After each placed digit, look at the cells it affects. From Hard upward, fill in all candidates at once instead of by hand, and when you get stuck, learn the technique you were missing."
-      ],
-      [
        "Does the timer matter in sudoku?",
        "No. Time is not part of the rules: a puzzle is solved when every row, column and box holds 1 to 9, however long it took. A timer only helps you follow your own progress or compare with friends on the same puzzle. If a running clock makes you rush and make mistakes, hide it or ignore it: the puzzle and its solution stay exactly the same."
       ],
       [
-       "Can I hide the timer in Bare Sudoku?",
-       "Yes. Turn off Show timer in the menu and the clock disappears from the board; turn it on again to bring it back. In the web game the time is still measured and shown when you solve the puzzle, so your statistics stay complete. The clock also pauses on its own while the menu is open, while the game is in the background and after one minute without activity."
+       "Is Killer Sudoku harder than regular sudoku?",
+       "Not necessarily: Killer puzzles range from easy to very hard, like classic ones, so an easy Killer can be simpler than a hard classic sudoku. A Killer starts differently, though: it often has few or no given digits, so the first moves come from the [cage sums](faq-rules). That takes two skills classic sudoku never needs: knowing which digits can make a sum (a two-cell cage of 3 can only hold 1 and 2) and using the fact that every row, column and box adds up to 45."
       ]
      ]
     },
     "daily": {
      "link": "Daily sudoku and streaks",
-     "title": "Daily Sudoku: 23 Questions Answered | Bare Sudoku",
-     "description": "When the daily sudoku changes, why it is the same for everyone, and how the archive, the puzzle of the week, streaks and sharing work: 23 short answers.",
+     "title": "Daily Sudoku: 22 Questions Answered | Bare Sudoku",
+     "description": "When the daily sudoku changes, why it is the same for everyone, and how the archive, the puzzle of the week, streaks and sharing work: 22 short answers.",
      "h1": "Daily sudoku: questions and answers",
      "intro": [
       "A daily sudoku is one new puzzle a day that everyone shares. These answers explain how it works in general and on Bare Sudoku: when it changes, why it is the same for everyone, how to play earlier days, what the puzzle of the week is, how streaks count and how to share a result without spoilers.",
@@ -1005,10 +1069,6 @@
        "Yes. The streak counts consecutive days ending today or yesterday, so if you solved yesterday you still have until midnight today to keep it going. Once a whole day passes without a solved daily puzzle, the streak starts again from zero. Puzzles solved later from the archive do not repair it."
       ],
       [
-       "Does my daily streak carry over to another phone or browser?",
-       "No. Bare Sudoku has no account and no cloud, so the streak, the statistics and the saved game live only in the browser or app where you played. Each device keeps its own streak, and clearing a browser's site data deletes what that browser stored. If you play on two devices, each one counts its own streak."
-      ],
-      [
        "Can I compare my daily sudoku time with other players?",
        "Yes, on the website, without a leaderboard. When you solve a daily puzzle, the game shows how many players solved it, their average time and what share of them was slower than you. The comparison uses anonymous counters, with no account and no name, so nobody is ranked by name. The apps do not connect to these counters, so they do not show it."
       ],
@@ -1044,7 +1104,7 @@
     },
     "math": {
      "link": "Sudoku math",
-     "title": "Sudoku Math: 26 Questions Answered | Bare Sudoku",
+     "title": "Sudoku Math: 32 Questions Answered | Bare Sudoku",
      "description": "How many sudoku grids exist, the 17-clue minimum, Latin squares, NP-completeness, symmetry, seeds and how puzzles are made and solved, in plain words.",
      "h1": "Sudoku math: questions and answers",
      "intro": [
@@ -1073,10 +1133,6 @@
        "Not arithmetic, but it is mathematics. Solving one is a chain of logical deductions, and mathematicians study the puzzle itself: combinatorics counts its grids, group theory describes its symmetries and complexity theory asks how hard it is in general. Graph theory treats it as a coloring problem: 81 points, each linked to the 20 cells that share its row, column or box, colored with 9 colors so that no two linked points match."
       ],
       [
-       "Do you need to be good at math to play sudoku?",
-       "No. Sudoku uses no arithmetic: the digits are nine different symbols, and the puzzle would work the same with letters, colors or shapes. What it takes is logic and attention, noticing which digits a row, column or box already has and ruling out the rest. If you can tell nine symbols apart, you can play sudoku."
-      ],
-      [
        "What does each row in a sudoku add up to?",
        "45. Every row, column and box holds the digits 1 to 9 once, and 1 + 2 + 3 + ... + 9 = 45, so the whole grid adds up to 405. Classic sudoku never needs these sums, since the digits could just as well be letters. In Killer sudoku, where groups of cells show their total, the fact that every row, column and box makes 45 is a standard solving trick."
       ],
@@ -1099,10 +1155,6 @@
       [
        "How can you tell if a sudoku has only one solution?",
        "Run a program that counts solutions and stops at two: if it finds exactly one, the puzzle is proper. By hand, you have shown it once you finish the grid with deductions alone, without guessing and without techniques that assume uniqueness, because then every digit was forced by the givens. A typical generator runs this check after removing each digit and puts the digit back if a second solution appears."
-      ],
-      [
-       "Can a sudoku have no solution?",
-       "Yes, if its givens contradict each other, even when no digit is repeated anywhere. For example, if the first eight cells of row 1 hold 1 to 8 and column 9 already has a 9 lower down, the last cell of row 1 can take no digit at all. A proper puzzle never does this, but a mistyped one can, and a solver program will report that no solution exists."
       ],
       [
        "What is a minimal sudoku puzzle?",
@@ -1133,10 +1185,6 @@
        "A seed is the starting number of a pseudo-random number generator: the same seed always produces the same sequence of choices, so the generator builds the same puzzle. Bare Sudoku makes its [daily puzzle](daily) from a seed built from the date and the level, so every player gets the same five puzzles for a given date without downloading anything, even offline, and the web game and the apps build the same puzzle for the same date."
       ],
       [
-       "Is there any luck in sudoku?",
-       "No. Once the givens are set, every digit follows from them by logic, so two careful solvers always reach the same grid. Chance plays a part only when a puzzle is made, as the generator picks random digits and cells. If a step seems to need a guess, a deduction has not been found yet, or the puzzle has more than one solution."
-      ],
-      [
        "Why do some sudoku puzzles look symmetric?",
        "Because their givens sit in a symmetric pattern, usually one where turning the grid half a turn around its center lands every given cell on another given cell. Only the positions match, not the digits. It is a design tradition: Nikoli made symmetric givens a rule for its puzzles in 1986, and puzzles published in Japan usually follow it. The symmetry does not change the rules."
       ],
@@ -1149,18 +1197,54 @@
        "28,200,960. A 6×6 sudoku has six rows, six columns and six boxes of 2×3 cells, each holding the digits 1 to 6 once. Any first row can be completed in exactly 39,168 ways, and there are 720 possible first rows, which gives the total."
       ],
       [
-       "What sizes can a sudoku be?",
-       "Any size whose boxes tile the grid: 4×4 with 2×2 boxes, 6×6 with 2×3 boxes, 9×9 with 3×3 boxes, 12×12 with 3×4 boxes, 16×16 with 4×4 boxes and 25×25 with 5×5 boxes. In each, every row, column and box holds every symbol once, and grids larger than 9×9 add letters or two-digit numbers. The classic 9×9 is by far the most common size."
-      ],
-      [
        "How do you write a sudoku as a line of 81 digits?",
        "Read the grid row by row from the top left and write one character per cell: the digit for a given, and 0 or a dot for an empty cell. The result is an 81-character line, a common format for sharing and solving puzzles. Bare Sudoku's solver accepts this format, and on the website, Share puzzle in the game menu shares or copies a link that ends with ?p= and the puzzle's 81 digits."
+      ],
+      [
+       "How can I make my own sudoku puzzle?",
+       "Take a complete, valid grid, such as the solution of a puzzle you have solved, and erase digits a few at a time, checking after each round that only one solution remains. Or start from an empty grid: place a few givens, solve as far as logic allows and add a given wherever you get stuck. To check, type at least 17 givens into the Bare Sudoku [solver](solver): it reports a puzzle with no solution or several, and when it solves a proper one it shows the level and rating."
+      ],
+      [
+       "Are handmade sudoku puzzles better than computer-generated ones?",
+       "Not automatically: both methods can produce puzzles with exactly one solution that logic alone can solve. A human setter can plan the order of the deductions and build the puzzle around one surprising step, and some publishers, Nikoli among them, make their puzzles by hand. A generator can make unlimited puzzles and check each one by computer for a single solution and its difficulty, though its solving path is usually a by-product of random choices. Which you enjoy more is a matter of taste."
+      ],
+      [
+       "What is constraint propagation in sudoku?",
+       "Constraint propagation means following the consequences of every placed digit until nothing changes: the digit is removed from the candidates of the 20 cells that share its row, column or box, and any cell left with one candidate, or any digit left with one place in a row, column or box, is filled, which starts the next round. Propagation alone solves puzzles that need only singles; solver programs add stronger rules or a search for harder ones. In Bare Sudoku, placing a digit removes it from those cells' notes automatically."
+      ],
+      [
+       "Why is sudoku an exact cover problem?",
+       "Because each sudoku rule asks for something exactly once. There are 324 such conditions in four groups of 81: every cell holds one digit, and every digit occurs once in each row, column and box. Each of the 729 possible placements, such as a 5 in row 2, column 7, meets exactly four conditions, and a solution is a set of 81 placements meeting all 324 exactly once: an exact cover. Donald Knuth's Algorithm X, with his Dancing Links technique, is the classic way to find one."
+      ],
+      [
+       "Can you solve a sudoku in Excel?",
+       "Yes, but you build the method yourself. The dependable way is a VBA macro that runs a backtracking search and fills in the whole grid. Formulas alone, such as COUNTIF over a cell's row, column and box, can list the candidates of every empty cell, which helps when you solve by hand. Excel's Solver add-in is a poor fit: its standard version accepts at most 200 variable cells, while the usual optimization model of sudoku needs 729 yes-or-no cells, one for each possible placement."
+      ],
+      [
+       "How does a zero-knowledge proof for sudoku work?",
+       "It proves you know a sudoku's solution without revealing any of it. In a card protocol published in 2007 by Ronen Gradwohl, Moni Naor, Benny Pinkas and Guy Rothblum, each cell gets three cards bearing its digit, face down, or face up on a given. The verifier randomly sends one card of each cell to its row, one to its column and one to its box; you shuffle the 27 packets, and each must hold 1 to 9. A false solution is caught at least 8 times in 9."
+      ],
+      [
+       "What is the Phistomefel ring in sudoku?",
+       "The Phistomefel ring is the ring of 16 cells around the center box: rows 3 and 7 from column 3 to 7, plus columns 3 and 7 in rows 4 to 6. In every solved sudoku, the ring holds exactly the same digits as the 2×2 squares in the four corners of the grid, repeats included: if the corners contain two 5s and no 8, so does the ring. It follows from the basic rules alone and is named after Phistomefel, the puzzle setter who made it popular."
+      ],
+      [
+       "What is the difference between a sudoku and a magic square?",
+       "A magic square is about sums, a sudoku about placement. In a magic square the numbers are all different, usually 1 up to the number of cells, and every row, every column and both main diagonals add up to the same total: in the 3×3 square made from 1 to 9, each of them makes 15. In a sudoku each digit appears nine times, once in every row, column and box, and no adding is needed. French newspapers of the 1890s printed puzzles mixing both ideas; see [sudoku history](faq-history)."
+      ],
+      [
+       "Can a sudoku start with a digit missing from the givens?",
+       "Yes, one digit can be missing, but never two. If two digits, say 4 and 7, are both absent from the givens, swapping every 4 and 7 in a solution gives a second solution that fits the same givens, so the puzzle cannot be proper. With only one digit absent, the other eight can still pin down every cell, and once they are placed, the nine cells left over all take the missing digit. A proper puzzle therefore always shows at least eight different digits."
+      ],
+      [
+       "What are the odds that a row of a solved sudoku reads 1 to 9 in order?",
+       "1 in 362,880 for any particular row of a randomly chosen solved grid. Relabeling the digits turns every valid grid into another valid grid, so all 362,880 orders of 1 to 9 (9 factorial) are equally common in that row. Two rows can never both read 1 to 9, because every column would repeat a digit, so the chance that some row does is 9 in 362,880, or 1 in 40,320. Exactly 18,383,222,420,692,992 grids have 1 to 9 in order in the top row."
       ]
      ]
     },
     "history": {
      "link": "Sudoku history",
-     "title": "Sudoku History: 18 Questions Answered | Bare Sudoku",
+     "title": "Sudoku History: 26 Questions Answered | Bare Sudoku",
      "description": "Who invented sudoku, what the name means in Japanese, Number Place and Nikoli, the 1890s French puzzles, the 2004 boom in Britain and the world championships.",
      "h1": "Sudoku history: questions and answers",
      "intro": [
@@ -1239,6 +1323,38 @@
       [
        "Is sudoku still popular?",
        "Yes. More than twenty years after the boom that began in Britain in late 2004, sudoku is still printed in newspapers, sold in puzzle books and played in apps around the world, and the World Sudoku Championship is still held. Bare Sudoku's [daily puzzle](daily) gives every player the same five puzzles for each date, and the web game's anonymous counts of games started and finished are public at baresudoku.com/stats/."
+      ],
+      [
+       "How do you spell sudoku, and is it capitalized?",
+       "It is one word, spelled s-u-d-o-k-u, and it is not capitalized in running text: English dictionaries list it in lowercase, as a common noun like chess or crossword. It takes a capital letter only at the start of a sentence, in titles and in names such as the World Sudoku Championship. The vowels go u, o, u, so soduku and suduko are misspellings. The plural is sudokus, and sudoku is also used."
+      ],
+      [
+       "Is sudoku a sport?",
+       "Not in the usual sense: sudoku is a logic puzzle, and unlike chess and bridge it is not recognized as a sport by the International Olympic Committee. It is counted among the mind sports, games of skill decided by thinking rather than physical effort. Solvers compete at national championships and at the World Sudoku Championship, where everyone solves the same puzzles against the clock for points, and the Mind Sports Olympiad in England has included sudoku events."
+      ],
+      [
+       "Who is the best sudoku player in the world?",
+       "No one holds an official title of best player, but the World Sudoku Championship comes closest: Japan's Kota Morinishi holds the record with four titles, and the 2026 champion is China's Ming Letian. Ming won in Kolkata, India, in October 2026, his second title after 2024, with Morinishi third. Dai Tantan of China won in 2023 and 2025. The World Puzzle Federation also ranks solvers through its online Sudoku Grand Prix."
+      ],
+      [
+       "How can I take part in a sudoku competition?",
+       "The easiest way is online: the World Puzzle Federation's Sudoku Grand Prix is open to every solver who registers on its website. Each round lasts 90 minutes: you print the puzzles, solve them on paper and enter your answers online, and the results count toward the federation's rankings. For the World Sudoku Championship, each country's team is chosen by its member organization of the federation, and if your country has no team, you can take part as an individual."
+      ],
+      [
+       "Is there an International Sudoku Day?",
+       "Yes, informally: holiday calendars list International Sudoku Day on 9 September each year, a date that echoes the 9×9 grid. It is not a public holiday, and accounts of who started it differ, so it is best seen as a day for fans to solve, share and teach the puzzle. An easy way to join in is Bare Sudoku's [daily puzzle](daily), which gives everyone the same five puzzles for the date."
+      ],
+      [
+       "Who owns sudoku, and is it copyrighted?",
+       "No one owns sudoku, and the game itself cannot be copyrighted: copyright protects a particular book, newspaper page or app, not the idea of a puzzle or the method of playing it. Anyone may therefore make and publish their own sudoku puzzles. In Japan, though, the name Sudoku is a trademark of the publisher Nikoli; elsewhere it is the everyday name of the puzzle. Bare Sudoku, for example, makes its own: each new game is generated on your device."
+      ],
+      [
+       "Who invented Killer Sudoku?",
+       "Its origin is poorly documented. One puzzle publisher credits the idea to Miyuki Nisawa, a student of the Japanese puzzle setter Tetsuya Nishio, and the puzzle was already established in Japan by the mid-1990s as samunamupure, from sum number place. The Times introduced it to most of the English-speaking world in 2005, and it is now a regular feature of newspapers and puzzle books. How its cages and sums work is explained in the [sudoku rules FAQ](faq-rules)."
+      ],
+      [
+       "Is playing sudoku haram or a sin?",
+       "Generally not: sudoku is a logic puzzle with no betting, no luck and no objectionable content. In a December 2024 ruling, Diyanet, Turkey's official religious authority, called digital games permissible (mubah) when they are free of religious and moral harm and build skills such as attention and strategy, as long as they cause no addiction or wasted time and no neglect of prayer, fasting, work or family. For a ruling on your own situation, ask a scholar you trust."
       ]
      ]
     },
@@ -1317,16 +1433,8 @@
        "Sudoku can become a strong habit, because every placed digit gives a small feeling of progress and there is always one more puzzle. For most people that is harmless. It becomes a problem only if it pushes out sleep, work or time with other people; a simple rule, such as one or two puzzles a day or none after a set hour, keeps it a hobby."
       ],
       [
-       "How long should you play sudoku a day?",
-       "There is no recommended amount; research has not found an ideal dose. One puzzle a day at a level that makes you think is a common routine, and how long it takes depends on the level and on you. Stopping when you feel tired also avoids careless mistakes. A [daily puzzle](daily) gives a natural one-a-day rhythm."
-      ],
-      [
        "Is it good to do sudoku before bed?",
        "It can be, if it calms you rather than keeps you thinking. A familiar Easy or Medium puzzle is a quiet way to end the day, while a hard puzzle you cannot put down may keep you awake. If screens make it harder for you to fall asleep, solve on paper or turn the brightness down; Bare Sudoku follows your device's dark mode, and its print page makes paper puzzles."
-      ],
-      [
-       "Is it better to do sudoku on paper or on a screen?",
-       "Both work; it is a matter of taste. Paper has no screen, lets you write notes your own way and suits classrooms and travel. A screen takes over the bookkeeping: notes can be filled in and updated automatically, mistakes can be marked, moves can be undone and a hint is there when you are stuck. You can also mix them, for example printing puzzles for a trip and playing on your phone at home."
       ],
       [
        "Is sudoku good for your eyes?",
@@ -1361,8 +1469,36 @@
        "As a warm-up, a reasoning exercise or a quiet activity: project the daily puzzle and solve it together, hand out printed puzzles at different levels, or ask the class why a hint's digit must be right before placing it. Bare Sudoku suits schools because it has no ads, no sign-up and no student data, runs in the browser on Chromebooks with nothing to install and prints puzzles with an answer key. More ideas are on [sudoku for the classroom](classroom)."
       ],
       [
-       "Can sudoku be played with friends or as a family?",
-       "Sudoku is a one-player puzzle, but it works well as a shared activity: solve one grid together, take turns placing digits, or each solve the same puzzle and compare times. Talking through why a digit must go somewhere is a good way to learn from each other. A daily puzzle that is the same for everyone on a given day lets friends in different places race on the same grid."
+       "Where can I find easy sudoku for kids to play or print?",
+       "Children's puzzle books have 4x4 and 6x6 grids for younger children, and Easy 9x9 puzzles are free to play and print on Bare Sudoku, with no ads or sign-up. Easy puzzles there start with at least 37 givens and need only singles, so there is always a next move to find. For paper, choose Easy on the [print page](print) with one or two puzzles per sheet for large grids, and add the solutions on a separate page if you want them."
+      ],
+      [
+       "Where can I find large-print sudoku?",
+       "Large-print sudoku books are sold in bookshops and online, and you can also print your own. On Bare Sudoku's [print page](print), pick any of the five levels and choose one puzzle per sheet for the biggest grid; two per sheet still gives large grids. On a screen the digits grow with the grid, so a tablet or computer shows them larger than a phone."
+      ],
+      [
+       "Does sudoku burn calories?",
+       "Sudoku burns barely more calories than sitting quietly. Your brain uses about a fifth of the energy your body burns at rest, whether you are solving a puzzle or not, and research on mental effort finds that hard concentration raises this only slightly. So sudoku will not help you lose weight; for that, physical activity such as walking is what counts. If you solve for long stretches, get up and move between puzzles."
+      ],
+      [
+       "What kind of intelligence does sudoku develop?",
+       "Sudoku mainly exercises logical reasoning, which Howard Gardner's multiple intelligences model, popular in education, places under logical-mathematical intelligence, even though sudoku needs no arithmetic. Scanning rows, columns and boxes for patterns also draws on visual-spatial skills, which the same model calls spatial intelligence, while keeping candidates in mind uses working memory. Unlike a crossword, it depends on reasoning rather than knowledge or vocabulary. Practice builds sudoku skill, but there is little evidence that it raises general intelligence."
+      ],
+      [
+       "Which part of the brain does sudoku use?",
+       "No single part: sudoku uses a network of areas working together. A 2026 review of six brain-imaging studies found it consistently activates the prefrontal cortex behind the forehead, used for planning and working memory; the parietal lobes toward the top and back of the head, used for spatial processing; and the anterior cingulate cortex, which keeps track of how well a task is going. The evidence comes from only a few studies, and five of the six used simplified 4x4 puzzles, so it shows which areas work during solving, not that sudoku strengthens them."
+      ],
+      [
+       "Can sudoku help with recovery after a stroke or brain injury?",
+       "There is no good evidence that sudoku helps recovery after a stroke or brain injury, and it is no substitute for rehabilitation. Reviews of cognitive rehabilitation after stroke, including computer and paper exercises, have found small and uncertain benefits at best. If the care team agrees, a puzzle can still be an enjoyable activity: start with short sessions, an Easy puzzle and no time pressure, because tiredness is common after a stroke or brain injury and can come on quickly."
+      ],
+      [
+       "Is sudoku good for people with autism, dyslexia or dyscalculia?",
+       "It can be a good fit, although it is not a therapy for any of them and there is little research on it. Sudoku has no words to read, which sidesteps the main difficulty of dyslexia, and no arithmetic, because the digits are only symbols, so it does not test the calculation skills that dyscalculia affects. Some autistic people like its fixed rules and single certain answer; interests differ, as with anyone. Bare Sudoku has no ads, sounds or animations, so nothing flashes or beeps while you think."
+      ],
+      [
+       "Can sudoku give you a headache?",
+       "It can, though usually because of how you play rather than the puzzle itself. Long stretches of close-up focus strain the eyes, and eye strain can bring on a headache; leaning over a phone tenses the neck and shoulders, and the stress of being stuck adds to it. Short breaks, good light, a comfortable screen distance and setting a stuck puzzle aside help. If headaches keep coming back, have your eyes tested, and see a doctor if one is severe or comes with changes in your vision."
       ]
      ]
     },
@@ -1545,10 +1681,6 @@
        "Every day there is one new puzzle per level, and everyone gets the same puzzles for the same date. It is made from the date on your device, changes at midnight on its clock and works offline, and solving on consecutive days builds your daily streak. On the website you also see how many players solved it, and the daily page has a Master puzzle of the week. Play today's on the [daily page](daily)."
       ],
       [
-       "Can I play earlier daily puzzles in Bare Sudoku?",
-       "Yes. On the website, Archive in the menu opens a calendar with every day since 1 January 2025; pick a day and a level and play that puzzle. In the Apple apps the daily archive comes with the optional Supporter purchase, and the Windows version includes it. Puzzles from the archive do not count toward your daily streak; more answers are on the [daily sudoku questions](faq-daily) page."
-      ],
-      [
        "Can I share a puzzle with a friend?",
        "Yes. On the website, Share puzzle in the game menu gives you a link to the puzzle you are playing, so a friend opens exactly the same grid. It is not offered on the daily page, because the daily puzzle is the same for everyone anyway. On the website and in the apps, Share after a solved puzzle passes on your level and time with a link. Sharing is not available on Apple TV."
       ],
@@ -1575,6 +1707,26 @@
       [
        "Where can I report a bug or suggest a feature for Bare Sudoku?",
        "Open an issue on GitHub, in alparslandev/baresudoku for the apps or alparslandev/baresudoku-web for the website. Questions, bug reports and ideas all go there. Describe the device, the version and what happened, and add a screenshot if you can; opening an issue needs a free GitHub account."
+      ],
+      [
+       "Does Bare Sudoku have a two-player or multiplayer mode?",
+       "No. Bare Sudoku is a single-player game, with no matches against other players, no chat and no accounts. You can still play with friends, because the [daily puzzle](daily) is the same for every player on the same date: each of you solves the same grid on your own device, and you compare times afterwards. On the website, a solved daily puzzle also shows how many players solved it and what share of them were slower."
+      ],
+      [
+       "Why is sudoku blocked at school?",
+       "Usually because the school's web filter blocks sites in a games category, and sudoku sites fall into it. Filters sort websites into categories such as games, social media or video, and whoever runs the school network decides which ones to block. To use sudoku at school, ask a teacher or the network administrator to allow the site. Bare Sudoku has no ads, no chat and no third-party content, and the [classroom page](classroom) sums up what an administrator needs to know."
+      ],
+      [
+       "Can I solve a sudoku from a photo?",
+       "Not with Bare Sudoku: it cannot read a photo or scan a grid with the camera, so you enter the puzzle yourself. In the [solver](solver), type the givens cell by cell, or paste them as one line of 81 characters with 0 or a dot for each empty cell. Next step then shows one move at a time with its technique, and Solve lists every step. If the solver reports no solution or more than one, check the grid against the photo for a mistyped or missing given."
+      ],
+      [
+       "Does Bare Sudoku highlight the same numbers?",
+       "Yes, on the website and in the apps. Select a cell with a digit and every cell holding the same digit is highlighted, as are empty cells that have it as a note, with the note shown in bold. The row, column and box of the selected cell are shaded too. If you lock a digit by tapping its key while no cell is selected, the highlight follows that digit, so you can see at once which boxes still need it."
+      ],
+      [
+       "Can I play Bare Sudoku in landscape mode?",
+       "Yes. On a phone turned sideways, the website and the apps switch to a landscape layout: the board on one side, the tools and a 3x3 block of digit keys on the other. The apps use the same layout on iPad and Android tablets, while the website on larger screens keeps the board above the tools and keys, scaled to fit the window. If the screen does not turn, check that rotation lock is off."
       ]
      ]
     }
@@ -1582,8 +1734,8 @@
   },
   "tr": {
    "link": "Sudoku SSS",
-   "title": "Sudoku SSS: 356 Soru ve Cevap",
-   "description": "Sudoku hakkında 356 sorunun cevabı: kurallar, ilk hamle, notlar, teknikler, takılınca ne yapılır, bitince kontrol, zorluk, tarih ve matematik.",
+   "title": "Sudoku SSS: 394 Soru ve Cevap",
+   "description": "Sudoku hakkında 394 sorunun cevabı: kurallar, ilk hamle, notlar, teknikler, takılınca ne yapılır, bitince kontrol, zorluk, tarih ve matematik.",
    "h1": "Sudoku soruları ve cevapları",
    "intro": [
     "Sudoku hakkında en çok sorulan soruların kısa ve net cevapları: temel kurallardan ve ilk hamleden son hücreye, tablonun doğru çözüldüğünü nasıl anlayacağına kadar.",
@@ -1592,7 +1744,7 @@
    "categories": {
     "rules": {
      "link": "Sudoku kuralları",
-     "title": "Sudoku Kuralları: 34 Soru ve Cevap | Bare Sudoku",
+     "title": "Sudoku Kuralları: 39 Soru ve Cevap | Bare Sudoku",
      "description": "Sudoku kuralları sade bir dille: satır, sütun ve 3×3 kutular, verili rakamlar ve adaylar, tek çözüm, çaprazlar, varyantlar ve oynamak için gerekenler.",
      "h1": "Sudoku kuralları: sorular ve cevaplar",
      "intro": [
@@ -1633,10 +1785,6 @@
        "Hayır. Bir satır, sütun ya da kutu 1'den 9'a her rakamı bir kez, herhangi bir sırayla içermelidir. Rakamlar bir dizi değil etikettir; 2'nin yanında 7 olması, 1 olması kadar geçerlidir. Izgarayı belli bir sırayla doldurman da gerekmez: bir rakamı kanıtlayabildiğin her yere, tahtanın neresinde olursa olsun yazarsın."
       ],
       [
-       "Sudokuda her satırın toplamı kaç eder?",
-       "Bitmiş her satır, sütun ve kutunun toplamı 45'tir, çünkü 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 45. Bu toplam kuralın sonucudur, kuralın kendisi değildir ve bir satırın doğru olduğunu kanıtlamaz: 2, 2, 3, 4, 5, 6, 7, 8, 8 de 45 eder ama 2 ile 8'i tekrar eder. Bunun yerine tekrar eden ve eksik rakamlara bak. Toplamlar yalnızca Killer Sudoku gibi varyantlarda önemlidir."
-      ],
-      [
        "Sudoku neden 1'den 9'a kadar rakamlarla oynanır?",
        "Çünkü her satır, sütun ve kutuda 9 hücre vardır ve 9 farklı simge gerekir; 1'den 9'a rakamlar da herkesin bildiği dokuz simgedir. Rakamların değeri hiç önemli değildir: toplama ya da karşılaştırma yoktur ve bir bulmacada bütün 3'lerle bütün 8'lerin yerini değiştirmek yine geçerli bir bulmaca verir. 9×9 sudokuda 0 kullanılmaz; en büyük rakam 9'dur."
       ],
@@ -1647,10 +1795,6 @@
       [
        "Sudoku için matematik bilmek gerekir mi?",
        "Hayır. Sudokuda aritmetik yoktur: toplama, çıkarma ya da çarpma yapmazsın ve rakamların yerine herhangi dokuz simge konabilir. Gereken şey dikkatli mantıktır; örneğin bir satırda zaten 5 varsa o satırın başka hiçbir hücresinin 5 olamayacağını fark etmek. Matematikten hoşlanmayan birçok kişi sudokuyu tam da bu yüzden sever. Yalnızca Killer Sudoku gibi bazı varyantlarda toplama vardır."
-      ],
-      [
-       "Sudoku bir matematik oyunu mu?",
-       "Sudoku bir matematik alıştırmasından çok bir mantık bulmacasıdır, ama matematikçiler onu inceler. Bitmiş bir ızgara, ek kutu kuralı olan bir Latin karesidir; olası ızgaralar sayılmıştır ve tek çözümlü bir 9×9 bulmacanın en az 17 verili rakam gerektirdiği kanıtlanmıştır. Çözmek bir ispat yazmaya benzer: bir rakam başka hiçbir yere gidemiyorsa buraya gitmek zorundadır. Ayrıntılar [sudoku ve matematik SSS'sinde](faq-math)."
       ],
       [
        "Sudokuda verili rakam nedir?",
@@ -1679,10 +1823,6 @@
       [
        "Çözümü olmayan sudoku olur mu?",
        "Evet, verili rakamlar birbiriyle çelişiyorsa olur; örneğin bir hücreye hiçbir rakam kalmıyorsa ya da bir satırda 6'ya yer yoksa. Böyle bir ızgara geçerli bir bulmaca değildir ve genellikle bir baskı ya da yazım hatasından doğar. Güvenilir bir kaynaktan gelen bulmacada çelişkiye rastlarsan hata büyük olasılıkla kendi girdiğin rakamlardadır; [kontrol SSS'sinde](faq-checking) anlatıldığı gibi önce onları gözden geçir."
-      ],
-      [
-       "Sudokuda tahmin etmek gerekir mi?",
-       "Düzgün bir bulmacada gerekmez. Tam olarak tek çözüm olduğu için her rakam verili rakamlardan mantıkla çıkar. Kolay bulmacalar yalnızca tarama ister, daha zorları aday teknikleri ister, en zorları ise deneme yanılma gibi hissettiren ama yine de ispat olan uzun akıl yürütme zincirleri ister. Tahmin etmek hiçbir kuralı çiğnemez ama hiçbir zaman gerekli değildir ve kâğıtta tek bir yanlış tahmin bütün ızgarayı bozabilir."
       ],
       [
        "Bir sudokuyu çözmenin tek yolu mu vardır?",
@@ -1721,26 +1861,58 @@
        "Klasik sudokuda puan yoktur: bulmaca ya çözülmüştür ya da çözülmemiştir. Puanlar yalnızca uygulamalarda ve yarışmalarda çıkar ve genellikle daha zor bulmacaları ve daha hızlı süreleri ödüllendirir. Birçok oyuncu bunun yerine her zorluk seviyesindeki kendi süresini izler. Bare Sudoku puan ve liderlik tablosu tutmaz; bitirince seviyeyi ve süreni gösterir, İstatistik de her seviye için en iyi ve ortalama süreni saklar."
       ],
       [
-       "Sudoku ne demek?",
-       "Sudoku Japonca bir addır; Sūji wa dokushin ni kagiru ifadesinin kısaltmasıdır ve kabaca rakamlar tek kalmalı, yani her rakam yalnızca bir kez bulunur demektir. Japon yayıncı Nikoli bulmacaya bu adı 1984'te verdi; bulmaca ondan önce, 1979'da ABD'de Number Place adıyla yayımlanmıştı. Türkçede yazıldığı gibi okunur. Hikâyenin tamamı [tarih SSS'sinde](faq-history)."
-      ],
-      [
        "Sudoku ile çengel bulmaca arasındaki fark nedir?",
        "Çengel bulmaca kelime bilgisini ve genel kültürü sınar: soruları birbirini doğru kesen kelimelerle cevaplarsın. Sudoku yalnızca mantığı sınar: bilinmesi gereken bir soru yoktur, yalnızca hiçbir satırda, sütunda ya da kutuda tekrar etmeyecek şekilde yerleştirilecek rakamlar vardır. Bu yüzden sudoku dilden bağımsızdır ve aynı bulmaca her yerde çalışır; çengel bulmaca ise tek bir dile aittir. İkisi de gazetelerin klasik kalem kâğıt bulmacalarıdır."
       ],
       [
-       "Sudoku kaç yaşında oynanabilir?",
-       "Bir alt yaş sınırı yoktur; önemli olan ızgaranın boyutudur. Küçük çocuklar 1'den 4'e rakamlı 4×4 bulmacalarla ya da rakam yerine resim veya renklerle başlayabilir, sonra 6×6'ya, bir satırı, sütunu ve kutuyu kontrol edebilecek hale gelince de 9×9'a geçebilir. Kolay 9×9 bulmacalar yalnızca temel kuralı ve sabrı ister. Öğretmenler için fikirler [sınıf sayfasında](classroom)."
-      ],
-      [
        "Sudoku oynamak için kurşun kalem gerekir mi?",
        "Hayır. Kolay bulmacalar tükenmez kalemle, hatta cevaplar dışında hiçbir şey yazmadan çözülebilir, çünkü her rakam taramayla bulunur. Kurşun kalem zor bulmacalarda işe yarar: küçük aday notları yazar ve ilerledikçe silersin. Bir uygulamada notlar ve geri al düğmesi kalemle silginin yerini tutar; sana yalnızca ekran yeter."
+      ],
+      [
+       "Sudoku çeşitleri nelerdir?",
+       "Klasik 9×9 sudokunun yanında üç ana varyant grubu vardır: başka boyutlar, başka yerleşimler ve ek kurallar. Boyutlar 4×4 ve 6×6 mini sudokudan 16×16 ve daha büyük ızgaralara kadar uzanır. Parçalı (jigsaw) sudoku 3×3 kutuların yerine düzensiz bölgeler kullanır, samuray sudoku ise üst üste binen beş 9×9 ızgarayı birleştirir. Kural varyantları klasik ızgarayı korur ve bir kısıt ekler: Killer, çapraz, Hyper, ardışık, Kropki, termometre, ok, sandviç ve apartman sudoku gibi. En yaygını açık ara yine klasik sudokudur."
+      ],
+      [
+       "Parçalı (jigsaw) sudoku nedir, nasıl oynanır?",
+       "Parçalı sudoku, düzensiz bölgeli sudokudur: dokuz 3×3 kutunun yerini, kalın çizgilerle çevrili, farklı şekillerde ve dokuzar hücreli dokuz bölge alır. Kural aynı kalır; her satır, sütun ve bölge 1'den 9'a rakamları birer kez içerir ve bilinen tekler ile aday teknikleri burada da işler. İngilizcede law of leftovers (artanlar kuralı) denen bir püf noktası da işe yarar: üç bölge üç satırı neredeyse dolduruyorsa, bu satırların dışına taşan hücreler, satırlarda bölgelerin kapsamadığı hücrelerle tam olarak aynı rakamları taşır."
+      ],
+      [
+       "Samuray sudoku nasıl oynanır, nasıl çözülür?",
+       "Samuray sudoku, X biçiminde birleştirilmiş beş klasik 9×9 sudoku gibi oynanır: bir orta ızgara ve her biri ortadakiyle bir 3×3 kutuyu paylaşan dört köşe ızgarası, toplam 369 hücre. Bulmacayı bilinen tekniklerle ızgara ızgara çöz ve paylaşılan kutulara dikkat et: oradaki bir hücre aynı anda iki satırda ve iki sütunda durur, bu yüzden oraya yazdığın her rakam iki ızgaraya birden yarar. Bulmacayı boydan boya geçen bir çizgi tek bir satır değildir; bir rakam bu çizgide birden fazla kez görünebilir."
+      ],
+      [
+       "Sudoku benzeri oyunlar nelerdir?",
+       "Sudokuya en çok benzeyen bulmacalar Futoshiki, Calcudoku, apartman (Skyscrapers) ve Kakuro'dur. İlk üçünde her rakam her satırda ve sütunda bir kez bulunur; ek bilgi sırasıyla hücreler arasındaki büyüktür işaretleri, bir sonuç ve bir işlem gösteren kafesler ya da kenardan görünen bina sayısıdır. Kakuro toplamlardan oluşan bir çengel bulmacadır ve bir toplamın içinde rakam tekrar etmez. Hitori, Nonogram, Star Battle ve ikili (0 ve 1'li) bulmacalar da aynı adım adım mantığı ister; Killer Sudoku ise sudoku ile Kakuro'nun arasında durur."
+      ],
+      [
+       "Ardışık ve Kropki sudoku nasıl oynanır?",
+       "İkisi de klasik sudoku gibi oynanır; ek olarak komşu hücreler arasında işaretler bulunur. Ardışık sudokuda iki hücre arasındaki çubuk, rakamların ardışık olduğunu, yani farklarının 1 olduğunu gösterir. Kropki sudoku nokta kullanır: rakamların farkı 1 ise beyaz, biri öbürünün iki katıysa siyah nokta. Siyah nokta yalnızca 1 ile 2'yi, 2 ile 4'ü, 3 ile 6'yı ya da 4 ile 8'i birleştirebilir; bu yüzden 5, 7 ve 9 hiçbir siyah noktaya değmez. Kurallar bütün işaretlerin verildiğini söylüyorsa, işaretsiz iki komşu hücrenin rakamları ne ardışıktır ne de, Kropki'de, biri öbürünün iki katıdır."
+      ],
+      [
+       "Termometre, ok ve sandviç sudoku nedir?",
+       "Üçü de klasik kuralı koruyan ve her biri bir tür ek bilgi ekleyen sudoku varyantlarıdır. Termometre sudokuda bir termometrenin üzerindeki rakamlar hazneden uca doğru büyür. Ok sudokuda bir okun üzerindeki rakamların toplamı, okun çıktığı dairedeki rakama eşittir. Sandviç sudokuda ızgaranın dışındaki sayı, o satırda ya da sütunda 1 ile 9'un arasında kalan rakamların toplamıdır: 0, 1 ile 9'un yan yana olduğunu, 35 ise ikisinin iki uçta durduğunu gösterir."
+      ],
+      [
+       "Apartman sudoku nedir, Skyscraper tekniğiyle aynı şey mi?",
+       "Apartman sudoku (İngilizcesiyle Skyscraper Sudoku), ızgaranın dışında sayılar bulunan bir varyanttır ve Skyscraper tekniğiyle addan başka ortak yanı yoktur. Varyantta her rakam bir binanın kat sayısıdır ve dışarıdaki sayı o yönden kaç bina göründüğünü söyler, çünkü yüksek bina arkasındaki bütün alçak binaları gizler: 1 yazıyorsa 9 en baştadır. [Skyscraper tekniği](skyscraper) ise klasik bir sudokuda bir rakamın iki satıra ya da iki sütuna yayılan örüntüsüdür ve Bare Sudoku'da bir Uzman tekniğidir."
+      ],
+      [
+       "Sudoku küpü nedir, nasıl çözülür?",
+       "Sudoku küpü genellikle renkler yerine her yüzünde 1'den 9'a rakamlar bulunan, Rubik küpü tarzı bir zekâ küpüdür. Her yüzde her rakam bir kez bulunduğunda ve bütün rakamlar aynı yöne baktığında çözülmüş olur. Sudoku mantığıyla değil, Rubik küpü yöntemleriyle çözülür; tek fark bir ek adımdır: orta parçalarda da rakam olduğu için her birini ayrıca doğru yöne çevirmen gerekir, bu da birkaç ek hamle dizisi ister. Rakamların yerleşimi modelden modele değişir."
+      ],
+      [
+       "Sudoku neden 9×9?",
+       "Sudoku 9×9'dur, çünkü bu ızgara tam olarak dokuz 3×3 kutuya bölünür; böylece her satır, sütun ve kutu 9 hücrelidir ve 1'den 9'a rakamları birer kez alır. Kutular kare olunca ızgaranın kenarı bir kare sayı olmak zorundadır; bu yüzden 9×9'un komşuları yalnızca 16 hücreli 4×4 ile 256 hücreli ve 16 simgeli 16×16'dır. 9×9 ikisinin arasında durur ve 1979'daki ilk Number Place bulmacalarından beri standart boyuttur. Diğer boyutlar [sudoku matematiği SSS'sinde](faq-math) anlatılır."
+      ],
+      [
+       "Sudokuda iki hücrenin birbirini görmesi ne demek?",
+       "İki hücre aynı satırı, sütunu ya da kutuyu paylaşıyorsa birbirini görür ve bu yüzden asla aynı rakamı alamaz. Örneğin r1c1, satırındaki r1c9'u, sütunundaki r9c1'i ve kutusundaki r3c3'ü görür, ama r2c4'ü görmez. Her hücre 20 hücreyi görür; bunlara komşuları denir. Birçok [çözüm tekniği](techniques), iki hücreden birinin bir rakamı almak zorunda olduğunu kanıtlar ve o rakamı ikisini de gören her hücreden siler. Bare Sudoku'da bir hücreyi seçince satırı, sütunu ve kutusu vurgulanır: tam olarak gördüğü hücreler."
       ]
      ]
     },
     "start": {
      "link": "Sudokuya nasıl başlanır",
-     "title": "Sudokuya Nasıl Başlanır: 26 Soru ve Cevap | Bare Sudoku",
+     "title": "Sudokuya Nasıl Başlanır: 29 Soru ve Cevap | Bare Sudoku",
      "description": "Sudokuya nasıl başlanır, adım adım nasıl oynanır: önce nereye bakılır, tarama ve çapraz tarama, notlara ne zaman geçilir, kâğıtta, internette ve telefonda oyun.",
      "h1": "Sudokuya nasıl başlanır: sorular ve cevaplar",
      "intro": [
@@ -1763,10 +1935,6 @@
       [
        "Sudoku nasıl taranır?",
        "Her seferinde tek bir rakamı tara. Bir rakam al, onu henüz içermeyen her kutuya bak; dolu hücreleri ve satırı ya da sütunu o rakamı zaten içeren hücreleri ele, tek boş hücre kalırsa rakamı oraya yaz. Dokuz kutunun hepsini dolaş, sonra satırları ve sütunları aynı şekilde kontrol et ve bir sonraki rakama geç. 1'den 9'a tam bir tur, her çözümün belkemiğidir."
-      ],
-      [
-       "Sudokuda çapraz tarama (cross-hatching) nedir?",
-       "Çapraz tarama, bir rakamın bir kutudaki tek yerini bulmanın klasik yoludur. O rakamı zaten içeren her satırdan ve sütundan geçen çizgiler hayal et; kutuyu kesen çizgiler rakamın gidemeyeceği hücreleri kapatır. Diyelim bir kutuda 4 eksik: yanındaki iki kutudaki 4'ler onun iki satırını, üstündeki ve altındaki kutulardaki 4'ler iki sütununu kapatır; geriye tek hücre kalır ve orası 4 olmak zorundadır. Bu yolla bir [gizli tek](hidden-single) bulunur."
       ],
       [
        "Rakamları saymak sudokuda nasıl yardımcı olur?",
@@ -1821,18 +1989,6 @@
        "Düzenli ilerleme için günde bir ya da iki bulmaca yeter, hoşuna gidiyorsa fazlası da olur. Basit bir düzen: taramanı hızlı tutmak için rahat olduğun seviyede bir bulmaca ve haftada birkaç kez kendini zorlamak için bir üst seviyede bir bulmaca. Herkese aynı çıkan bir günlük bulmaca bu düzene sabit bir nokta verir ve süreni başka oyuncularınkiyle karşılaştırmanı sağlar."
       ],
       [
-       "Sudokuda yeni başlayanların sık yaptığı hatalar nelerdir?",
-       "En yaygını, bir hücrenin üç biriminden yalnızca bir ya da ikisini kontrol etmektir: rakam satıra uyar ama sütunla ya da kutuyla çakışır. Ötekiler takılınca tahmin etmek, tükenmez kalemle yazmak, bir rakamı yerleştirdikten sonra notları güncellemeyi unutmak ve rastgele tarayıp kolay tekleri kaçırmaktır. Hepsinin çaresi aynıdır: bir rakamı yalnızca kanıtlayabildiğinde yaz."
-      ],
-      [
-       "Kolay rakamlar bitince ne yapmalıyım?",
-       "Önce gerçekten bittiklerinden emin ol: 1'den 9'a rakamları bir kez daha tara ve altı ya da daha çok rakamı olan her satırı, sütunu ve kutuyu yeniden kontrol et. Bir şey kalmadıysa aday notlarını yaz; bir kutunun içinde tek bir satıra ya da sütuna sıkışmış bir rakam ya da bir birimde adayları yalnızca aynı iki rakam olan iki hücre ara. Her eleme genellikle yeni teklerin yolunu açar. Daha fazla fikir [takılınca SSS'sinde](faq-stuck)."
-      ],
-      [
-       "Sudoku öğrenirken ipucu kullanmak doğru mu?",
-       "Evet, yeter ki ipucu yalnızca bir hücreyi doldurmakla kalmayıp sana bir şey öğretsin. İyi bir ipucu hangi hücrenin çözülebileceğini ve nedenini gösterir; böylece bir dahaki sefere aynı adımı kendin fark edersin. Bare Sudoku'da ipucu bir sonraki hücreyi gösterir ve tekniğin adını söyler; rakamı ancak İpucu'na tekrar dokununca yerleştirir, böylece önce gerekçeyi izleyebilirsin. Ayrıntılar [ipuçları sayfasında](hints)."
-      ],
-      [
        "Sudoku tarayıcıda online nasıl oynanır?",
        "Bir sudoku sitesi aç, seviye seç ve oyna. [Bare Sudoku](play) hesap ve indirme istemez: oyun baresudoku.com'da açılır, kendini tarayıcıya kaydeder, böylece sekmeyi kapatıp sonra devam edebilirsin, ve ilk ziyaretten sonra internetsiz çalışır. Bir hücreye dokun ya da tıkla, sonra bir rakama; ilerlerken Not, Sil, Geri al ve İpucu düğmelerini kullan."
       ],
@@ -1851,12 +2007,40 @@
       [
        "Çok az rakam verilmiş bir sudokuya nasıl başlanır?",
        "Her bulmacaya başladığın gibi: en sık görünen rakamları ve en kalabalık satır, sütun ve kutuları bul ve tekleri tara. Daha az verili rakam, başta daha az tek demektir; bu yüzden not yazma noktasına daha erken gelebilirsin. Verili rakam sayısı zorluk hakkında göründüğünden az şey söyler: önemli olan bulmacanın hangi teknikleri gerektirdiğidir, bu yüzden seyrek bir ızgara da kolay olabilir."
+      ],
+      [
+       "Sudoku nasıl oynanır?",
+       "9×9'luk bir ızgaranın boş hücrelerini 1'den 9'a rakamlarla doldurursun; hiçbir rakam bir satırda, sütunda ya da 3×3 kutuda tekrar edemez. Verili rakamlar, yani başta yazılı olanlar, sabit kalır. Her hamle bir çıkarımdır: yalnızca tek bir rakamın uyduğu bir hücre ya da bir satırda, sütunda veya kutuda yalnızca tek bir hücreye gidebilen bir rakam bul ve onu yaz. Zor bulmacalarda her hücrenin olası rakamlarını küçük notlar olarak da yazman gerekir. [Nasıl oynanır rehberi](how-to-play) ilk hamleleri anlatır."
+      ],
+      [
+       "İyi bir sudoku uygulamasında neler olmalı?",
+       "İyi bir sudoku uygulamasında özenle hazırlanmış bulmacalar ve aday takibini kolaylaştıran araçlar olur, oyunun önüne geçen hiçbir şey olmaz. Her bulmacanın tek çözümü olmalı, mantıkla çözülebilmeli ve seviyesi gerektirdiği tekniklere göre belirlenmeli. Notlar hızlıca doldurulabilmeli ve kendiliğinden güncellenmeli; geri al, kapatılabilen hata işareti ve yalnızca hücreyi doldurmak yerine gerekçeyi açıklayan ipucu da olmalı. Oyun kendini kaydetmeli, internetsiz çalışmalı, reklamla bölünmemeli ve hesap istememeli."
+      ],
+      [
+       "Sudoku kitabı seçerken nelere dikkat edilmeli?",
+       "Sana uyan bir seviyeye, not yazmaya yetecek alana ve güvenilir bir cevap anahtarına bak. Seviye adları yayıncıdan yayıncıya değişir; bu yüzden almadan önce bir örnek sayfaya göz at ya da her seviyenin hangi teknikleri gerektirdiğini söyleyen bir kitap seç. Hücreler küçük aday notlarına yetecek kadar büyük, baskı da rahat okunur olmalı. İyi bir kitap her bulmacanın tek çözümü olduğunu da belirtir ve çözümleri arkaya, yanlışlıkla görmeyeceğin bir yere koyar."
+      ],
+      [
+       "Boş sudoku tablosu nasıl çizilir?",
+       "Cetvelle bir kare çiz, her kenarını dokuz eşit parçaya böl ve işaretleri 8 yatay ve 8 dikey çizgiyle birleştir; böylece 81 hücre olur. Sonra her yönde 3. ve 6. hücreden sonraki çizgilerin ve dış çerçevenin üzerinden kalın kalemle geç ki dokuz 3×3 kutu belirgin olsun. Kareli kâğıtta iş daha kolaydır: 9'a 9 kare say ya da not yazmaya yer kalsın diye her hücre ikiye iki kare olsun istiyorsan 18'e 18 kare say."
+      ],
+      [
+       "Sudokuda iyi olmak ne kadar sürer?",
+       "Belirli bir süresi yoktur, çünkü ne sıklıkla oynadığına ve iyi derken neyi kastettiğine bağlıdır. İlerlemeyi haftalarla değil tekniklerle ölçmek daha kolaydır: kolay bulmacaları tekler çözer, daha zorları notlarla birlikte kilitli adayları ve çiftleri, sonra X-Wing gibi örüntüleri, en zorları da zincirleri ister. Her aşamada iyi bir ölçü, art arda birkaç bulmacayı ipucu almadan bitirmektir. Bare Sudoku'da her seviyenin hangi teknikleri istediğini [seviyeler sayfası](levels) gösterir."
+      ],
+      [
+       "E-kitap okuyucuda sudoku oynanır mı?",
+       "Cihaza bağlı olarak evet; bunun üç yolu var. Bazı modellerde basit bir sudoku yerleşik gelir; Android çalıştıran e-mürekkep tabletlere de her Android tablette olduğu gibi sudoku uygulaması kurulabilir. Cihazının kalemi varsa PDF üzerinde de çözebilirsin: Bare Sudoku'nun [yazdırma sayfasında](print) yazdırma penceresinden PDF olarak kaydet'i seç ve dosyayı cihaza kopyala. E-mürekkep ekranlar telefon ekranından yavaş yenilendiği için her hamle ekranda biraz daha geç belirir."
+      ],
+      [
+       "Sudoku kutu oyunu ya da ahşap sudoku seti nasıl oynanır?",
+       "Kâğıttaki sudoku gibi oynanır: her parça bir rakamı, çocuk setlerinde bir rengi ya da resmi temsil eder ve hiçbir simge bir satırda, sütunda ya da kutuda tekrar edemez. Bir bulmacanın verili rakamlarını bir karttan, kitaptan ya da yazdırılmış bir sayfadan tahtaya diz, sonra yalnızca kanıtlayabildiğin parçaları ekle. Dolu bir 9×9 tahta 81 parça ister, her simgeden dokuz tane. Sette not almaya yer olmadığı için en çok kolay bulmacalar uyar; birkaç kişilik oyunların ise sıra ve puan için kendi kuralları vardır."
       ]
      ]
     },
     "notes": {
      "link": "Notlar ve adaylar",
-     "title": "Sudoku Notları ve Adaylar: 21 Soru | Bare Sudoku",
+     "title": "Sudoku Notları ve Adaylar: 20 Soru | Bare Sudoku",
      "description": "Sudoku notları: kalem işaretleri ve adaylar, köşe ve orta notlar, Snyder gösterimi, otomatik not, silme, renklendirme ve notlarla çift bulma.",
      "h1": "Sudoku notları ve adaylar: sorular ve cevaplar",
      "intro": [
@@ -1867,10 +2051,6 @@
       [
        "Sudokuda not (kalem işareti) nedir?",
        "Notlar (kalem işaretleri de denir), boş bir hücreye orada hâlâ hangi rakamların olabileceğini kaydetmek için yazdığın küçük rakamlardır. Not bir cevap değildir; yalnızca henüz elenmemiş olanın kaydıdır. Kâğıtta silinebilsin diye kurşun kalemle küçük yazılır, uygulamalarda not modu onları küçük rakamlar olarak girmeni sağlar. Zor bulmacalarda tekniklerin çoğu yerleşmiş rakamlarla değil notlarla çalışır; [nasıl oynanır](how-to-play) rehberi bunu anlatır."
-      ],
-      [
-       "Sudokuda aday ne demek?",
-       "Aday, satırında, sütununda ve kutusunda henüz bulunmadığı için boş bir hücreye hâlâ gidebilecek rakamdır. Örneğin bir hücrenin satırında 1, 2 ve 5, sütununda 3 ve 7, kutusunda 9 varsa adayları 4, 6 ve 8'dir. Yazdığın her not bir adaydır; bir hücre, içinde tek aday kaldığında ya da bir rakamın satırında, sütununda veya kutusunda gidebileceği başka hücre kalmadığında çözülür."
       ],
       [
        "Sudokuda adaylar hücreye nasıl yazılır?",
@@ -1952,7 +2132,7 @@
     },
     "solving": {
      "link": "Çözüm teknikleri",
-     "title": "Sudoku Çözüm Teknikleri: 48 Soru | Bare Sudoku",
+     "title": "Sudoku Çözüm Teknikleri: 61 Soru | Bare Sudoku",
      "description": "Tek adaydan X-Wing, Y-Wing, Unique Rectangle ve zincirlere kadar sudoku çözüm teknikleri: hangi sırayla denenir, nasıl hızlanılır, neden tahmin gerekmez.",
      "h1": "Sudoku çözüm teknikleri ve strateji: sorular ve cevaplar",
      "intro": [
@@ -2151,12 +2331,64 @@
       [
        "X-Wing gibi bir sudoku tekniği için nasıl alıştırma yapılır?",
        "O tekniğin en zor adım olduğu bulmacaları çöz ki tekniğin karşına çıkacağını bil; her bulduğunu elemeyi yapmadan önce kontrol et. Bare Sudoku'da her [teknik sayfası](techniques) tam olarak böyle alıştırma bulmacalarını listeler; her biri oyunda açılır ve çözücü bağlantısı her adımı gösterir. Sıradan bir oyunda takıldığında ipucu da kullandığı tekniğin adını söyler; böylece onu araştırabilirsin."
+      ],
+      [
+       "Killer sudoku (toplamlı sudoku) nasıl çözülür?",
+       "Killer sudoku, kafes toplamlarını sıradan sudoku mantığıyla birleştirerek çözülür. Yalnızca tek bir rakam kombinasyonuna izin veren kafeslerle başla: toplamı 3 olan iki hücre 1 ve 2, toplamı 24 olan üç hücre 7, 8 ve 9 olmak zorundadır. Sonra 45 kuralını kullan: her satırın, sütunun ve kutunun toplamı 45'tir; bu yüzden bir kutunun tamamen içinde kalan kafesler kutunun bir hücresi dışında hepsini kaplıyorsa ve toplamları 38 ise geriye kalan o hücre 7'dir."
+      ],
+      [
+       "Çapraz (köşegen) sudoku nasıl çözülür?",
+       "Çapraz sudoku klasik sudoku gibi çözülür; tek fark, iki uzun çaprazın da 1'den 9'a rakamları birer kez içermesi gereken iki ek birim sayılmasıdır. Her çaprazı, bir satırı tarar gibi gizli tekler için tara ve çapraz üzerindeki bir hücrenin o çaprazın geri kalanını da gördüğünü unutma: iki çaprazın kesiştiği orta hücre 20 yerine 32 hücre görür. Kilitli adaylar da işe yarar: bir rakamın bir çaprazdaki bütün adayları tek bir kutudaysa rakam o kutunun geri kalanından silinebilir."
+      ],
+      [
+       "16×16 sudoku nasıl çözülür?",
+       "16×16 sudoku, 9×9 ile aynı tekniklerle çözülür: tekler, kilitli adaylar, çiftler ve balıklar 16 satır, 16 sütun ve 4×4 hücrelik 16 kutuda hiç değişmeden işler. Değişen iş miktarıdır: her hücrenin 20 yerine 39 komşusu vardır ve boş bir hücrede başta 16'ya kadar aday olabilir. Bu yüzden önce her seferinde tek bir simge seçip gizli tekler için çapraz tarama yap; bütün notları ancak tarama sonuç vermez olunca yaz."
+      ],
+      [
+       "Sudokuda Y-Wing nasıl bulunur?",
+       "Yalnızca tam olarak iki adayı olan hücrelere bak ve her birini eksen olarak dene. Adayları 4 ve 7 olan bir eksen için satırında, sütununda ve kutusunda iki adaylı iki hücre ara: biri 4 ile başka bir rakamı, örneğin 9'u, öbürü 7 ile 9'u taşısın. Bunlar kanatlardır ve birbirini görmeleri gerekmez. Sonra iki kanadı da gören her hücreden 9'u sil. Önce notlarının eksiksiz olduğundan emin ol: unutulmuş bir aday bir hücreyi yalnızca iki adaylıymış gibi gösterip sahte bir [Y-Wing](y-wing) yaratabilir."
+      ],
+      [
+       "Sudokuda Swordfish nasıl bulunur?",
+       "Bir rakam seç ve her satır için rakamın hâlâ gidebileceği sütunları belirle; yalnızca iki ya da üç yeri olan satırları tut. Bu satırlardan üçü birlikte yalnızca üç sütun kullanıyorsa bir [Swordfish](swordfish) bulmuşsundur; hiçbir satırın üç sütunu birden kullanması gerekmez, örneğin adaylar sırasıyla 2. ve 5., 5. ve 8., 2. ve 8. sütunlarda olabilir. Rakam o zaman bu üç sütunun diğer her hücresinden silinebilir. Aynısını sütunları taban alarak tekrarla ve önce X-Wing'lere bak: aynı arama, yalnızca iki çizgiyle yapılır."
+      ],
+      [
+       "Sudokuda zorlama ağı (forcing net) nedir, zorlama zincirinden farkı ne?",
+       "Zorlama ağı bir varsayımın bütün sonuçlarını aynı anda izler; zorlama zinciri ise bu sonuçları tek bir çizgi boyunca izler. Zincirde her adım yalnızca bir önceki adımdan çıkar; ağda ise bir adım daha önceki birkaç sonucu birleştirebilir, örneğin iki ayrı dalın birer adayını sildiği için tek adayı kalan bir hücre. İkisi de bir şeyi yalnızca bir çelişkiyle ya da her seçeneğin vardığı ortak bir sonuçla kanıtlar. Bare Sudoku çözücüsü zorlama ağlarını yalnızca son çare olarak kullanır ve onlara 9,0 ve üstü derece verir."
+      ],
+      [
+       "Sudokuda nice loop (kapalı döngü) nedir?",
+       "Nice loop (kapalı döngü), güçlü ve zayıf bağları dönüşümlü kullanan ve kendi üstüne kapanan bir zincirdir. Güçlü ve zayıf bağlar döngünün her yerinde sırayla birbirini izliyorsa döngü süreklidir ve içindeki her zayıf bağ güçlü bağa dönüşür: iki hücre arasındaki zayıf bağın rakamı, ikisini de gören diğer hücrelerden silinebilir; iki rakamı arasında zayıf bağ olan bir hücre de diğer adaylarını kaybeder. Sıra tek bir adayda bozuluyorsa o aday, orada iki güçlü bağ buluşuyorsa doğru, iki zayıf bağ buluşuyorsa yanlıştır."
+      ],
+      [
+       "Sudokuda Sashimi X-Wing nedir?",
+       "Sashimi X-Wing, bir köşesi eksik olan bir [Finned X-Wing](finned-x-wing)'dir. İki satırından birinde rakamın X-Wing sütunlarında yalnızca bir adayı, bir de eksik köşenin kutusunda yüzgeçleri vardır; yani yüzgeçler olmasa ortada hiç X-Wing olmazdı. Yine de ya yüzgeçlerden biri rakamı alır ya da öbür satır rakamı eksik köşenin sütununa koymak zorunda kalır; her iki durumda da rakam o sütunun, yüzgeç kutusunun içinde ve iki satırın dışında kalan hücrelerinden silinebilir."
+      ],
+      [
+       "Sudokuda Turbot Fish nedir?",
+       "Turbot Fish, dört adaydan oluşan tek rakamlı bir örüntüdür: her biri rakamın bir satırda, sütunda ya da kutuda gidebileceği yalnızca iki yeri birleştiren iki güçlü bağ; birincinin bir ucu ikincinin bir ucunu görür. Bu iki uç rakamı birlikte alamaz, bu yüzden uzak uçlardan en az biri alır ve rakam iki uzak ucu da gören her hücreden silinebilir. Üç bağlı bir X-Chain'dir; [Skyscraper](skyscraper) ve 2-String Kite onun iki biçimidir."
+      ],
+      [
+       "Sudokuda Sue de Coq nedir?",
+       "Sue de Coq, bir kutunun bir satır ya da sütunla kesiştiği yerde işleyen bir örüntüdür; adını onu tanıtan oyuncunun forumdaki takma adından alır. Diyelim ki kesişimdeki iki hücrede birlikte 1, 2, 3 ve 4 var, satırda yalnızca 1 ve 2 taşıyan başka bir hücre, kutuda da yalnızca 3 ve 4 taşıyan başka bir hücre bulunuyor. O zaman kesişimdeki hücreler her çiftten birer rakam almak zorundadır; bu yüzden 1 ve 2 satırın geri kalanından, 3 ve 4 de kutunun geri kalanından silinebilir."
+      ],
+      [
+       "Sudokuda Death Blossom nedir?",
+       "Death Blossom, bir gövde hücresinden (stem) ve bu hücrenin her adayı için birer yapraktan (petal) oluşur. Her yaprak bir [neredeyse kilitli küme](als-xz), yani bir birimde N + 1 aday taşıyan N hücredir; o adayın rakamını içerir ve bu rakamın her kopyası gövdeyi görür. Bütün yapraklar ayrıca gövdede olmayan bir Z rakamını paylaşır. Gövde hangi rakamı alırsa o rakam kendi yaprağından düşer; bu yaprak kilitlenir ve Z'yi içermek zorunda kalır. Bu yüzden Z, yapraklardaki bütün Z adaylarını gören her hücreden silinebilir."
+      ],
+      [
+       "Sudokuda 3D Medusa nedir?",
+       "3D Medusa, basit boyamanın aynı anda birden çok rakama genişletilmiş hâlidir. Güçlü bağlarla birleşen adaylara dönüşümlü iki renk verilir; hem bir rakamın bir birimdeki yalnızca iki yeri hem de bir hücrenin yalnızca iki adayı izlenir, bu yüzden renklerden biri tamamen doğru, öbürü tamamen yanlıştır. Bir hücreye iki aday ya da bir birime aynı rakamı iki kez koyan renk yanlıştır. Aynı rakamın iki rengini de gören ya da iki rengin birlikte bulunduğu bir hücrede duran boyanmamış bir aday silinebilir."
+      ],
+      [
+       "Sudokuda Franken balık (Franken fish) nedir?",
+       "Franken balık, bazı satır ya da sütunlarının yerini kutuların aldığı bir balıktır. Mantık değişmez: bir rakamın birbiriyle çakışmayan N taban birimindeki adaylarının hepsi N örtü birimine düşüyorsa her örtü birimi rakamını tabandan almak zorundadır; bu yüzden rakam, taban dışında kalan örtü hücrelerinden silinir. Örneğin iki sütun ve onların dışında kalan bir kutu, üç satırla örtülünce bir Franken [Swordfish](swordfish) oluşturur. Taban ya da örtüde satırlar ile sütunlar karışırsa örüntüye Mutant balık denir."
       ]
      ]
     },
     "stuck": {
      "link": "Takılınca, tahmin ve ipucu",
-     "title": "Sudokuda Takıldın mı? 25 Soru ve Cevap | Bare Sudoku",
+     "title": "Sudokuda Takıldın mı? 23 Soru ve Cevap | Bare Sudoku",
      "description": "Sudokuda takılınca ne yapmalı: sonraki hamleyi bulmak, notları yeniden kontrol etmek, güvenle tahmin etmek, ipucu ve çözücüyle adımı öğrenmek.",
      "h1": "Sudokuda takılınca: sorular ve cevaplar",
      "intro": [
@@ -2183,10 +2415,6 @@
       [
        "Orta seviyeyi çözebiliyorum, zor sudokuda neden takılıyorum?",
        "Çoğu zaman zor bir bulmaca en az bir kez rakam yerleştirmek yerine aday silen bir adım istediği için; orta bir bulmaca ise çoğu zaman yalnızca teklerle biter. Zor bir bulmaca bir noktada, kilitli adaylar ya da açık çift gibi bir teknik bir yerden aday silene kadar hiç tek bulunmayan bir duruma gelir. Bu teknikler notlar üzerinde çalışır; bu yüzden bu seviyeden itibaren bütün adayları yaz."
-      ],
-      [
-       "Tekler bitince hangi teknikleri denemeliyim?",
-       "Zorluk sırasıyla, en basitinden başlayarak: kilitli adaylar, sonra açık ve gizli çift ve üçlüler, sonra X-Wing, Skyscraper ve Y-Wing gibi örüntüler, en son da zincirler. Her elemeden sonra teklere dön, çünkü silinen tek bir aday çoğu zaman birkaç yerleştirmenin yolunu açar. [Teknik rehberleri](techniques) her birini gerçek bir örnekle anlatır."
       ],
       [
        "Takılınca adaylarımı nasıl yeniden kontrol ederim?",
@@ -2259,10 +2487,6 @@
       [
        "Bu kadar sık takılmamak için ne yapmalıyım?",
        "Teknikleri zorluk sırasıyla birer birer öğren ve her birini yardımsız fark edene kadar çalış. Seni en sık hangi tekniğin durdurduğuna dikkat et, örneğin ipuçlarının verdiği adlardan, ve sıradaki çalışacağın teknik o olsun. Zor bulmacalardan itibaren notlarını eksiksiz tut ve her elemeden sonra teklere dön."
-      ],
-      [
-       "Takılınca renklendirme işe yarar mı?",
-       "Evet, her seferinde tek bir rakam için. Rakamın tam olarak iki yeri olduğu satır, sütun ve kutuları bul ve bu çiftlerden oluşan bir zincir boyunca hücreleri sırayla iki renge boya: renklerden biri doğru, öbürü yanlıştır. Aynı renkteki iki hücre aynı satırı, sütunu ya da kutuyu paylaşıyorsa o renk yanlıştır; iki rengi birden gören bir hücre o rakamı alamaz. Uygulamadaki hücre renkleri bunu kâğıttan daha kolay yapar."
       ]
      ]
     },
@@ -2388,8 +2612,8 @@
     },
     "difficulty": {
      "link": "Zorluk ve çözüm süreleri",
-     "title": "Sudoku Zorluğu ve Çözüm Süreleri: 30 Soru | Bare Sudoku",
-     "description": "Sudoku zor mu, bir bulmacayı Uzman ya da Usta yapan ne, seviyenin yanındaki derece ne demek ve her seviye ne kadar sürer: 30 kısa ve net cevap.",
+     "title": "Sudoku Zorluğu ve Çözüm Süreleri: 28 Soru | Bare Sudoku",
+     "description": "Sudoku zor mu, bir bulmacayı Uzman ya da Usta yapan ne, seviyenin yanındaki derece ne demek ve her seviye ne kadar sürer: 28 kısa ve net cevap.",
      "h1": "Sudoku zorluğu ve çözüm süreleri: sorular ve cevaplar",
      "intro": [
       "Bir sudokuyu diğerinden zor yapan ne, Bare Sudoku'nun beş seviyesi nasıl ayrılır, seviyenin yanındaki derece ne anlama gelir ve bir bulmaca genellikle ne kadar sürer. Her cevap kısadır ve tek başına okunabilir.",
@@ -2501,27 +2725,19 @@
        "Çünkü her seviyeyi farklı insanlar oynar. Bare Sudoku'nun ortalamalarında yeni başlayanlar çoğunlukla Kolay, deneyimli çözücüler Usta oynar ve yarıda bırakılan oyunun süresi sayılmaz; bu yüzden ortalama bulmacalar kadar oyuncuları da anlatır. Usta bir bulmaca Uzman bir bulmacadan daha zor teknikler ister, ama onu bitirenler hızlıdır. Tek bir kişi için daha zor seviye daha uzun sürer."
       ],
       [
-       "Sudoku dünya rekoru nedir?",
-       "Her rekor süre belirli bir bulmacaya aittir, çünkü kolay bir tablo ile çok zor bir tablo karşılaştırılamaz; bu yüzden her sudoku için geçerli tek bir süre yoktur. En hızlı çözücüler, 2006'dan beri düzenlenen Dünya Sudoku Şampiyonası gibi yarışmalarda, herkesin aynı bulmacaları süreye karşı çözdüğü turlarda karşılaştırılır. Hızları, tekleri ve örüntüleri bir bakışta görmelerinden gelir."
-      ],
-      [
-       "Sudoku nasıl daha hızlı çözülür?",
-       "Tekleri sistemli tara ve hesap işini notlara bırak. Rakamları tek tek ele al ve o rakamı hâlâ içermeyen her kutuya bak, çünkü her seviyede işin çoğunu gizli tekler yapar. Yerleştirdiğin her rakamdan sonra etkilediği hücrelere bak. Zor seviyeden itibaren adayları elle yazmak yerine hepsini bir kerede doldur; takıldığında da eksik kalan tekniği öğren."
-      ],
-      [
        "Sudokuda süre önemli mi?",
        "Hayır. Süre kuralların parçası değildir: her satır, sütun ve kutu 1'den 9'a rakamları içerdiğinde bulmaca, ne kadar sürdüğünden bağımsız olarak çözülmüş olur. Zamanlayıcı yalnızca kendi gelişimini izlemene ya da aynı bulmacada arkadaşlarınla karşılaştırmana yarar. İşleyen saat seni aceleye getirip hata yaptırıyorsa onu gizle ya da görmezden gel: bulmaca ve çözümü aynen kalır."
       ],
       [
-       "Bare Sudoku'da zamanlayıcıyı gizleyebilir miyim?",
-       "Evet. Menüdeki Zamanlayıcıyı göster seçeneğini kapat; saat tahtadan kalkar, yeniden açınca geri gelir. Web oyununda süre yine ölçülür ve bulmacayı çözdüğünde gösterilir; bu yüzden istatistiklerin eksik kalmaz. Saat ayrıca menü açıkken, oyun arka plandayken ve bir dakika hiçbir işlem yapılmadığında kendiliğinden durur."
+       "Killer Sudoku klasik sudokudan daha mı zor?",
+       "Her zaman değil: Killer bulmacaların zorluğu da klasik sudokuda olduğu gibi kolaydan çok zora kadar değişir; yani kolay bir Killer, zor bir klasik sudokudan daha basit olabilir. Ama Killer farklı başlar: çoğu zaman ya az sayıda verili rakamı vardır ya da hiç yoktur; bu yüzden ilk hamleler [kafes toplamlarından](faq-rules) çıkar. Bu da klasik sudokunun hiç istemediği iki beceri ister: hangi rakamların bir toplamı verebileceğini bilmek (toplamı 3 olan iki hücreli bir kafeste yalnızca 1 ve 2 olabilir) ve her satırın, sütunun ve kutunun toplamının 45 olduğunu kullanmak."
       ]
      ]
     },
     "daily": {
      "link": "Günlük sudoku ve seri",
-     "title": "Günlük Sudoku: 23 Soru ve Cevap | Bare Sudoku",
-     "description": "Günlük sudoku ne zaman yenilenir, neden herkes için aynıdır; arşiv, haftanın bulmacası, günlük seri ve sonucu paylaşmak nasıl çalışır: 23 kısa cevap.",
+     "title": "Günlük Sudoku: 22 Soru ve Cevap | Bare Sudoku",
+     "description": "Günlük sudoku ne zaman yenilenir, neden herkes için aynıdır; arşiv, haftanın bulmacası, günlük seri ve sonucu paylaşmak nasıl çalışır: 22 kısa cevap.",
      "h1": "Günlük sudoku: sorular ve cevaplar",
      "intro": [
       "Günlük sudoku, herkesin paylaştığı ve her gün yenilenen bir bulmacadır. Bu cevaplar onun genel olarak ve Bare Sudoku'da nasıl işlediğini anlatır: ne zaman değiştiğini, neden herkes için aynı olduğunu, önceki günlerin nasıl oynandığını, haftanın bulmacasının ne olduğunu, serinin nasıl sayıldığını ve bir sonucun çözümü ele vermeden nasıl paylaşılacağını.",
@@ -2585,10 +2801,6 @@
        "Evet. Seri bugün ya da dün biten ardışık günleri sayar; dün çözdüysen seriyi sürdürmek için bu gece yarısına kadar vaktin vardır. Bütün bir gün çözülmüş günlük bulmaca olmadan geçerse seri sıfırdan başlar. Sonradan arşivden çözülen bulmacalar onu onarmaz."
       ],
       [
-       "Günlük serim başka telefona ya da tarayıcıya taşınır mı?",
-       "Hayır. Bare Sudoku'da hesap ve bulut yoktur; seri, istatistikler ve kayıtlı oyun yalnızca oynadığın tarayıcıda ya da uygulamada durur. Her cihaz kendi serisini tutar ve bir tarayıcının site verilerini temizlemek o tarayıcının sakladıklarını siler. İki cihazda oynarsan her biri kendi serisini sayar."
-      ],
-      [
        "Günlük sudoku süremi başka oyuncularla karşılaştırabilir miyim?",
        "Evet, web sitesinde, liderlik tablosu olmadan. Günlük bir bulmacayı çözdüğünde oyun, onu kaç oyuncunun çözdüğünü, ortalama sürelerini ve yüzde kaçının senden yavaş olduğunu gösterir. Karşılaştırma anonim sayaçlarla yapılır; hesap ve ad yoktur, kimse adıyla sıralanmaz. Uygulamalar bu sayaçlara bağlanmadığı için bu karşılaştırmayı göstermez."
       ],
@@ -2624,7 +2836,7 @@
     },
     "math": {
      "link": "Sudoku matematiği",
-     "title": "Sudoku Matematiği: 26 Soru ve Cevap | Bare Sudoku",
+     "title": "Sudoku Matematiği: 32 Soru ve Cevap | Bare Sudoku",
      "description": "Kaç sudoku ızgarası olduğu, en az 17 verili rakam, Latin kareleri, NP-tamlık, simetri, tohum ve bulmacaların nasıl üretilip çözüldüğü, sade bir dille.",
      "h1": "Sudoku matematiği: sorular ve cevaplar",
      "intro": [
@@ -2653,10 +2865,6 @@
        "Aritmetik değil, ama matematiktir. Bir sudokuyu çözmek mantıksal çıkarımlar zinciridir ve matematikçiler bulmacanın kendisini inceler: kombinatorik ızgaralarını sayar, grup teorisi simetrilerini anlatır, karmaşıklık teorisi genel hâlinin ne kadar zor olduğunu sorar. Çizge teorisi onu bir boyama problemi olarak görür: her biri satırını, sütununu ya da kutusunu paylaşan 20 hücreye bağlı 81 nokta, bağlı iki nokta aynı renkte olmayacak şekilde 9 renkle boyanır."
       ],
       [
-       "Sudoku oynamak için matematik bilmek gerekir mi?",
-       "Hayır. Sudokuda aritmetik yoktur: rakamlar dokuz farklı simgedir ve bulmaca harflerle, renklerle ya da şekillerle de aynı şekilde işlerdi. Gereken şey mantık ve dikkattir: bir satırda, sütunda ya da kutuda hangi rakamların zaten bulunduğunu görüp gerisini elemek. Dokuz simgeyi birbirinden ayırabiliyorsan sudoku oynayabilirsin."
-      ],
-      [
        "Sudokuda her satırın toplamı kaçtır?",
        "45. Her satır, sütun ve kutu 1'den 9'a kadar rakamları birer kez içerir ve 1 + 2 + 3 + ... + 9 = 45 olduğundan ızgaranın tamamının toplamı 405'tir. Klasik sudokuda bu toplamlar hiç gerekmez, çünkü rakamların yerine harf de kullanılabilirdi. Hücre gruplarının toplamını gösteren Killer sudokuda ise her satırın, sütunun ve kutunun 45 ettiğini bilmek yaygın bir çözüm yöntemidir."
       ],
@@ -2679,10 +2887,6 @@
       [
        "Bir sudokunun tek çözümü olduğu nasıl anlaşılır?",
        "Çözümleri sayan ve ikide duran bir program çalıştır: tam olarak bir çözüm bulursa bulmaca düzgündür. Elle ise ızgarayı yalnızca çıkarımlarla, tahmin etmeden ve tek çözümü varsayan tekniklere başvurmadan bitirdiğinde bunu göstermiş olursun, çünkü o zaman her rakamı verili rakamlar zorunlu kılmıştır. Tipik bir üreteç her rakamı sildikten sonra bu denetimi yapar ve ikinci bir çözüm çıkarsa rakamı geri koyar."
-      ],
-      [
-       "Çözümü olmayan sudoku olur mu?",
-       "Evet, verili rakamlar birbiriyle çelişirse, hiçbir rakam tekrar etmese bile. Örneğin 1. satırın ilk sekiz hücresinde 1'den 8'e kadar rakamlar varsa ve 9. sütunun aşağısında zaten bir 9 bulunuyorsa, 1. satırın son hücresine hiçbir rakam yazılamaz. Düzgün bir bulmacada bu olmaz, ama yanlış girilmiş bir bulmacada olabilir; bir çözücü program çözüm olmadığını bildirir."
       ],
       [
        "Minimal sudoku ne demek?",
@@ -2713,10 +2917,6 @@
        "Tohum, sözde rastgele sayı üretecinin başlangıç sayısıdır: aynı tohum her zaman aynı seçimler dizisini verir, böylece üreteç aynı bulmacayı kurar. Bare Sudoku [günlük bulmacayı](daily) tarih ve seviyeden oluşan bir tohumla üretir; bu yüzden her oyuncu belli bir tarih için hiçbir şey indirmeden, internetsiz bile aynı beş bulmacayı alır ve web oyunu ile uygulamalar aynı tarih için aynı bulmacayı kurar."
       ],
       [
-       "Sudokuda şans var mı?",
-       "Hayır. Verili rakamlar belli olunca her rakam onlardan mantıkla çıkar; bu yüzden dikkatli iki oyuncu her zaman aynı ızgaraya ulaşır. Şans yalnızca bulmaca yapılırken rol oynar, çünkü üreteç rakamları ve hücreleri rastgele seçer. Bir adım tahmin gerektiriyor gibi görünüyorsa ya henüz bulunmamış bir çıkarım vardır ya da bulmacanın birden fazla çözümü vardır."
-      ],
-      [
        "Bazı sudokular neden simetrik görünür?",
        "Çünkü verili rakamları simetrik bir desende durur; çoğunlukla ızgara merkezi etrafında yarım tur döndürülünce her verili hücre yine verili bir hücrenin üstüne gelir. Yalnızca konumlar eşleşir, rakamlar değil. Bu bir tasarım geleneğidir: Nikoli 1986'da bulmacaları için simetrik verili rakamları kural yaptı ve Japonya'da yayımlanan bulmacalar çoğunlukla buna uyar. Simetri kuralları değiştirmez."
       ],
@@ -2729,18 +2929,54 @@
        "28.200.960. 6×6 sudokuda altı satır, altı sütun ve 2×3 hücrelik altı kutu vardır; her biri 1'den 6'ya kadar rakamları birer kez içerir. Herhangi bir ilk satır tam olarak 39.168 biçimde tamamlanabilir ve 720 olası ilk satır vardır; bu iki sayının çarpımı toplam ızgara sayısını verir."
       ],
       [
-       "Sudoku hangi boyutlarda olabilir?",
-       "Kutuları ızgarayı tam dolduran her boyutta: 2×2 kutulu 4×4, 2×3 kutulu 6×6, 3×3 kutulu 9×9, 3×4 kutulu 12×12, 4×4 kutulu 16×16 ve 5×5 kutulu 25×25. Hepsinde her satır, sütun ve kutu her simgeyi bir kez içerir; 9×9'dan büyük ızgaralar harf ya da iki basamaklı sayı kullanır. En yaygın boyut açık ara klasik 9×9'dur."
-      ],
-      [
        "Bir sudoku 81 rakamlık tek satır olarak nasıl yazılır?",
        "Izgarayı sol üstten başlayarak satır satır oku ve her hücre için bir karakter yaz: verili rakam için rakamın kendisi, boş hücre için 0 ya da nokta. Sonuç, bulmacaları paylaşmak ve çözmek için yaygın bir biçim olan 81 karakterlik bir satırdır. Bare Sudoku çözücüsü bu biçimi kabul eder; web sitesinde oyun menüsündeki Bulmacayı paylaş da sonunda ?p= ve bulmacanın 81 rakamı olan bir bağlantıyı paylaşır ya da kopyalar."
+      ],
+      [
+       "Kendi sudokumu nasıl hazırlarım?",
+       "Çözdüğün bir bulmacanın çözümü gibi tam ve geçerli bir ızgara al ve rakamları birkaçar birkaçar sil; her turdan sonra yalnızca tek çözüm kaldığını kontrol et. Ya da boş bir ızgaradan başla: birkaç verili rakam koy, mantıkla gidebildiğin yere kadar çöz ve takıldığın her yerde yeni bir verili rakam ekle. Kontrol için en az 17 verili rakamı Bare Sudoku [çözücüsüne](solver) yaz: çözümü olmayan ya da birden fazla çözümü olan bulmacayı bildirir, düzgün bir bulmacayı çözdüğünde ise seviyesini ve derecesini gösterir."
+      ],
+      [
+       "Elle hazırlanan sudokular bilgisayarın ürettiklerinden daha mı iyi?",
+       "Sırf elle yapıldıkları için daha iyi değildir: iki yol da tam olarak tek çözümü olan ve yalnızca mantıkla çözülebilen bulmacalar verebilir. Bulmacayı elle hazırlayan biri çıkarımların sırasını planlayabilir ve bulmacayı şaşırtıcı tek bir adımın çevresinde kurabilir; Nikoli gibi bazı yayıncılar bulmacalarını elle hazırlar. Bir üreteç sınırsız bulmaca üretebilir ve her birinin tek çözümünü ve zorluğunu bilgisayarla denetleyebilir, ama çözüm yolu çoğunlukla rastgele seçimlerin yan ürünüdür. Hangisinden daha çok keyif alacağın bir zevk meselesidir."
+      ],
+      [
+       "Sudokuda kısıt yayılımı (constraint propagation) nedir?",
+       "Kısıt yayılımı, yerleştirilen her rakamın sonuçlarını hiçbir şey değişmeyene kadar izlemektir: rakam, satırını, sütununu ya da kutusunu paylaşan 20 hücrenin adaylarından silinir; tek adayı kalan bir hücre ya da bir satırda, sütunda veya kutuda tek yeri kalan bir rakam yerleştirilir ve yeni tur başlar. Yalnızca tekler gerektiren bulmacalar tek başına yayılımla çözülür; daha zorları için çözücü programlar daha güçlü kurallar ya da arama ekler. Bare Sudoku'da bir rakam yerleştirdiğinde o rakam bu hücrelerin notlarından kendiliğinden silinir."
+      ],
+      [
+       "Sudoku neden bir tam örtü (exact cover) problemidir?",
+       "Çünkü sudokunun her kuralı bir şeyin tam bir kez olmasını ister. 81'erlik dört grupta 324 böyle koşul vardır: her hücrede tek rakam bulunur, her rakam her satırda, her sütunda ve her kutuda birer kez geçer. 729 olası yerleşimin her biri, örneğin 2. satır, 7. sütundaki bir 5, tam dört koşulu karşılar; çözüm ise 324 koşulun hepsini tam birer kez karşılayan 81 yerleşimdir, yani bir tam örtü. Donald Knuth'un X Algoritması, onun Dancing Links tekniğiyle birlikte, böyle bir örtüyü bulmanın klasik yoludur."
+      ],
+      [
+       "Sudoku Excel'de çözülebilir mi?",
+       "Evet, ama yöntemi kendin kurarsın. Güvenilir yol, geri izleme (backtracking) araması yapıp ızgaranın tamamını dolduran bir VBA makrosudur. Yalnızca formüllerle, örneğin bir hücrenin satırı, sütunu ve kutusu üzerinde EĞERSAY (COUNTIF) kullanarak, her boş hücrenin adaylarını listeleyebilirsin; bu, bulmacayı elle çözerken işe yarar. Excel'in Çözücü (Solver) eklentisi pek uygun değildir: standart sürümü en fazla 200 değişken hücre kabul eder, sudokunun alışılmış optimizasyon modeli ise her olası yerleşim için bir tane olmak üzere 729 evet-hayır hücresi ister."
+      ],
+      [
+       "Sudoku için sıfır bilgi ispatı nasıl çalışır?",
+       "Bir sudokunun çözümünü bildiğini, çözümden hiçbir şey göstermeden kanıtlamanı sağlar. Ronen Gradwohl, Moni Naor, Benny Pinkas ve Guy Rothblum'un 2007'de yayımladığı kartlı bir protokolde her hücreye kendi rakamını taşıyan üç kart konur; kartlar kapalı durur, verili rakamlarda ise açık. Doğrulayıcı her hücrenin kartlarından birini rastgele satırına, birini sütununa, birini kutusuna gönderir; sen 27 desteyi ayrı ayrı karıştırırsın ve her destede 1'den 9'a bütün rakamlar bulunmalıdır. Yanlış bir çözüm en az 9'da 8 olasılıkla yakalanır."
+      ],
+      [
+       "Sudokuda Phistomefel halkası nedir?",
+       "Phistomefel halkası, merkez kutunun çevresindeki 16 hücrelik halkadır: 3. ve 7. satırların 3. sütundan 7. sütuna kadarki hücreleri ile 3. ve 7. sütunların 4., 5. ve 6. satırlardaki hücreleri. Çözülmüş her sudokuda halka, ızgaranın dört köşesindeki 2×2 karelerle, tekrarlar dahil, tam olarak aynı rakamları içerir: köşelerde iki 5 olup hiç 8 yoksa halkada da iki 5 vardır ve 8 yoktur. Bu sonuç yalnızca temel kurallardan çıkar; adını, onu yaygınlaştıran bulmaca yazarı Phistomefel'den alır."
+      ],
+      [
+       "Sudoku ile sihirli kare arasındaki fark nedir?",
+       "Sihirli kare toplamlarla, sudoku yerleşimle ilgilidir. Sihirli karede sayıların hepsi farklıdır (genellikle 1'den hücre sayısına kadar) ve her satır, her sütun ve iki ana köşegen aynı toplamı verir: 1'den 9'a sayılarla kurulan 3×3 karede bunların her biri 15 eder. Sudokuda ise her rakam dokuz kez, her satırda, her sütunda ve her kutuda birer kez bulunur ve hiç toplama gerekmez. 1890'larda Fransız gazeteleri iki fikri karıştıran bulmacalar bastı; ayrıntısı [sudoku tarihi](faq-history) sayfasında."
+      ],
+      [
+       "Bir sudokuda bir rakam başta hiç verilmemiş olabilir mi?",
+       "Evet, bir rakam hiç verilmemiş olabilir, ama iki rakam asla. İki rakam, örneğin 4 ile 7, verili rakamlar arasında hiç yoksa, bir çözümdeki bütün 4'lerle 7'lerin yerini değiştirmek aynı verili rakamlara uyan ikinci bir çözüm verir; yani bulmaca düzgün olamaz. Yalnızca bir rakam eksikse diğer sekizi yine her hücreyi belirleyebilir; onlar yerleşince geriye kalan dokuz hücrenin hepsine eksik rakam gelir. Bu yüzden düzgün bir bulmacanın verili rakamlarında her zaman en az sekiz farklı rakam bulunur."
+      ],
+      [
+       "Çözülmüş bir sudokuda bir satırın 1'den 9'a sıralı çıkma ihtimali nedir?",
+       "Rastgele seçilmiş çözülmüş bir ızgaranın belirli bir satırı için ihtimal 362.880'de 1'dir. Rakamları yeniden adlandırmak her geçerli ızgarayı başka bir geçerli ızgaraya çevirir; bu yüzden 1'den 9'a rakamların 362.880 dizilişinin (9 faktöriyel) hepsi o satırda eşit sıklıkta görülür. İki satır aynı anda 1'den 9'a sıralı olamaz, çünkü her sütunda bir rakam tekrar ederdi; dolayısıyla satırlardan birinin sıralı çıkma ihtimali 362.880'de 9, yani 40.320'de 1'dir. Üst satırı 1'den 9'a sıralı olan tam 18.383.222.420.692.992 ızgara vardır."
       ]
      ]
     },
     "history": {
      "link": "Sudoku tarihi",
-     "title": "Sudoku Tarihi: 18 Soru ve Cevap | Bare Sudoku",
+     "title": "Sudoku Tarihi: 26 Soru ve Cevap | Bare Sudoku",
      "description": "Sudokuyu kim icat etti, adı Japoncada ne demek, Number Place ve Nikoli, 1890'ların Fransız bulmacaları, 2004'te İngiltere'deki patlama ve dünya şampiyonaları.",
      "h1": "Sudoku tarihi: sorular ve cevaplar",
      "intro": [
@@ -2819,6 +3055,38 @@
       [
        "Sudoku hâlâ popüler mi?",
        "Evet. 2004 sonunda İngiltere'de başlayan patlamadan yirmi yılı aşkın süre sonra sudoku dünyanın her yerinde gazetelerde basılıyor, bulmaca kitaplarında satılıyor ve uygulamalarda oynanıyor; Dünya Sudoku Şampiyonası da düzenlenmeye devam ediyor. Bare Sudoku'nun [günlük bulmacası](daily) her tarih için her oyuncuya aynı beş bulmacayı verir; web oyununda başlanan ve bitirilen oyunların anonim sayıları baresudoku.com/stats/ adresinde herkese açıktır."
+      ],
+      [
+       "Sudoku nasıl yazılır, büyük harfle mi başlar?",
+       "Tek sözcük olarak ve cümle içinde küçük harfle yazılır: sudoku. Türk Dil Kurumunun Güncel Türkçe Sözlük'ü onu satranç ya da bulmaca gibi bir cins isim olarak küçük harfle verir. Büyük harf yalnızca cümle başında, başlıklarda ve Dünya Sudoku Şampiyonası gibi özel adlarda kullanılır. Ünlüler u, o, u sırasıyla gelir; soduku ya da suduko yanlış yazımdır. Cins isim olduğu için ekler kesme işareti olmadan bitişik yazılır: sudokuyu, sudokuda, sudokular."
+      ],
+      [
+       "Sudoku bir spor mu?",
+       "Alışılmış anlamda değil: sudoku bir mantık bulmacasıdır ve satranç ile briçten farklı olarak Uluslararası Olimpiyat Komitesi tarafından spor olarak tanınmaz. Yine de akıl sporları arasında sayılır; bunlar sonucu fiziksel çaba değil düşünme becerisi belirleyen oyunlardır. Oyuncular ulusal şampiyonalarda ve herkesin aynı bulmacaları süreye karşı puan için çözdüğü Dünya Sudoku Şampiyonası'nda yarışır; İngiltere'de düzenlenen Akıl Sporları Olimpiyatı (Mind Sports Olympiad) da sudoku dallarına yer verdi."
+      ],
+      [
+       "Dünyanın en iyi sudoku oyuncusu kim?",
+       "Resmî olarak en iyi oyuncu unvanını taşıyan kimse yoktur, ama buna en yakın ölçü Dünya Sudoku Şampiyonası'dır: rekor, dört şampiyonlukla Japon Kota Morinishi'nindir; 2026 şampiyonu ise Çinli Ming Letian'dır. Ming, Ekim 2026'da Hindistan'ın Kalküta kentinde 2024'ten sonraki ikinci şampiyonluğunu kazandı; Morinishi üçüncü oldu. Çinli Dai Tantan da 2023 ve 2025'te kazandı. Dünya Bulmaca Federasyonu ayrıca oyuncuları çevrim içi Sudoku Grand Prix'si üzerinden sıralar."
+      ],
+      [
+       "Sudoku yarışmalarına nasıl katılabilirim?",
+       "En kolay yol çevrim içidir: Dünya Bulmaca Federasyonu'nun Sudoku Grand Prix'si, sitesine kaydolan her oyuncuya açıktır. Her tur 90 dakika sürer: bulmacaları yazdırır, kâğıtta çözer ve cevaplarını internetten girersin; sonuçlar federasyonun sıralamalarına sayılır. Dünya Sudoku Şampiyonası'nda ise her ülkenin takımını o ülkenin federasyona üye kuruluşu belirler; ülkenin takımı yoksa bireysel olarak katılabilirsin."
+      ],
+      [
+       "Uluslararası Sudoku Günü var mı?",
+       "Evet, ama resmî değil: özel gün takvimleri her yıl 9 Eylül'ü Uluslararası Sudoku Günü olarak gösterir; tarih 9×9 ızgarayı çağrıştırır. Tatil günü değildir ve kimin başlattığına dair anlatılar birbirini tutmaz; bu yüzden onu meraklıların bulmaca çözdüğü, paylaştığı ve başkalarına öğrettiği bir gün olarak görmek en doğrusudur. Katılmanın kolay bir yolu, o tarih için herkese aynı beş bulmacayı veren Bare Sudoku'nun [günlük bulmacası](daily)."
+      ],
+      [
+       "Sudoku kime ait, telif hakkı var mı?",
+       "Sudoku kimseye ait değildir ve oyunun kendisi telif hakkıyla korunamaz: telif hakkı belirli bir kitabı, gazete sayfasını ya da uygulamayı korur, bir bulmacanın fikrini ya da oynanış yöntemini korumaz. Bu yüzden herkes kendi sudoku bulmacalarını hazırlayıp yayımlayabilir. Japonya'da ise Sudoku adı Nikoli yayınevinin markasıdır; başka yerlerde bulmacanın gündelik adıdır. Örneğin Bare Sudoku kendi bulmacalarını yapar: her yeni oyun cihazında üretilir."
+      ],
+      [
+       "Killer Sudoku'yu kim icat etti?",
+       "Kökeni iyi belgelenmemiştir. Bir bulmaca yayıncısı fikri, Japon bulmaca yazarı Tetsuya Nishio'nun öğrencisi Miyuki Nisawa'ya atfeder; bulmaca 1990'ların ortasında Japonya'da sum number place (toplamlı Number Place) ifadesinden gelen samunamupure adıyla zaten yerleşmişti. İngilizce konuşulan dünyanın büyük bölümüne 2005'te The Times gazetesiyle ulaştı ve bugün gazetelerde ve bulmaca kitaplarında düzenli olarak yer alır. Kafeslerin ve toplamların nasıl işlediği [sudoku kuralları SSS'sinde](faq-rules) anlatılıyor."
+      ],
+      [
+       "Sudoku oynamak günah mı, haram mı?",
+       "Genel olarak hayır: sudoku bahis, şans ya da sakıncalı içerik barındırmayan bir mantık bulmacasıdır. Diyanet'in Din İşleri Yüksek Kurulu Aralık 2024'te, dinî ve ahlaki açıdan mahzur taşımayan, dikkat ve strateji gibi yönlerden kişiyi geliştiren dijital oyunları oynamanın mubah olduğunu açıkladı; yeter ki bağımlılığa ve vakit israfına yol açmasın, namaz, oruç, iş ya da aile sorumlulukları ihmal edilmesin. Kendi durumun için güvendiğin bir din âlimine danış."
       ]
      ]
     },
@@ -2897,16 +3165,8 @@
        "Sudoku güçlü bir alışkanlığa dönüşebilir, çünkü yerleştirilen her rakam küçük bir ilerleme hissi verir ve her zaman bir bulmaca daha vardır. Çoğu insan için bu zararsızdır. Ancak uykunun, işin ya da insanlarla geçen zamanın yerini almaya başlarsa sorun olur; günde bir iki bulmaca ya da belli bir saatten sonra hiç gibi basit bir kural onu hobi olarak tutar."
       ],
       [
-       "Günde ne kadar sudoku çözülmeli?",
-       "Önerilen bir miktar yoktur; araştırmalar ideal bir süre bulmamıştır. Seni düşündüren bir seviyede günde bir bulmaca yaygın bir alışkanlıktır; ne kadar süreceği seviyeye ve sana bağlıdır. Yorulduğunu hissettiğinde bırakmak dikkatsiz hataları da önler. [Günlük bulmaca](daily) her güne bir bulmacalık doğal bir düzen verir."
-      ],
-      [
        "Yatmadan önce sudoku çözmek iyi mi?",
        "Seni düşünceye boğmak yerine sakinleştiriyorsa evet. Alışık olduğun Kolay ya da Orta bir bulmaca günü sakin kapatmanın bir yoludur; bırakamadığın zor bir bulmaca ise uykunu kaçırabilir. Ekranlar uykuya dalmanı zorlaştırıyorsa kâğıtta çöz ya da parlaklığı kıs; Bare Sudoku cihazının koyu modunu izler, yazdırma sayfası da kâğıt bulmaca hazırlar."
-      ],
-      [
-       "Sudoku kâğıtta mı, ekranda mı çözülmeli?",
-       "İkisi de olur; zevk meselesidir. Kâğıtta ekran yoktur, notlarını istediğin gibi yazarsın; sınıfa ve yolculuğa da uyar. Ekran hesap kitap işini üstlenir: notlar otomatik doldurulup kendiliğinden güncellenebilir, hatalar işaretlenebilir, hamleler geri alınabilir ve takıldığında bir ipucu hazırdır. İkisini karıştırabilirsin de; örneğin yolculuk için bulmaca yazdırıp evde telefonda oynayabilirsin."
       ],
       [
        "Sudoku gözlere iyi gelir mi?",
@@ -2941,8 +3201,36 @@
        "Isınma, akıl yürütme alıştırması ya da sessiz bir etkinlik olarak: günlük bulmacayı tahtaya yansıtıp birlikte çözün, farklı seviyelerde basılmış bulmacalar dağıtın ya da bir ipucunun rakamını yerleştirmeden önce sınıfa neden doğru olduğunu sorun. Bare Sudoku okullara uyar: reklam, kayıt ve öğrenci verisi yoktur, Chromebook'ta tarayıcıda hiçbir şey kurmadan çalışır ve cevap anahtarlı bulmaca yazdırır. Başka fikirler [sınıf için sudoku](classroom) sayfasında."
       ],
       [
-       "Sudoku kaç kişiyle oynanır, birlikte çözülebilir mi?",
-       "Sudoku tek kişilik bir bulmacadır, ama birlikte de güzel çözülür: bir ızgarayı beraber çözebilir, rakamları sırayla yerleştirebilir ya da herkes aynı bulmacayı çözüp süreleri karşılaştırabilir. Bir rakamın neden oraya gitmesi gerektiğini konuşmak birbirinden öğrenmenin iyi bir yoludur. O gün herkese aynı çıkan bir günlük bulmaca, farklı yerlerdeki arkadaşların aynı ızgarada yarışmasını sağlar."
+       "Çocuklar için kolay sudoku nerede bulunur, yazdırılabilir mi?",
+       "Daha küçük çocuklara uyan 4x4 ve 6x6 ızgaralar çocuk bulmaca kitaplarında bulunur; Kolay 9x9 bulmacalar ise Bare Sudoku'da reklamsız ve üyeliksiz, ücretsiz oynanır ve yazdırılır. Oradaki Kolay bulmacalar en az 37 verili rakamla başlar ve yalnızca teklerle çözülür, bu yüzden her zaman bulunacak bir sonraki hamle vardır. Kâğıt için [yazdırma sayfasında](print) Kolay'ı ve büyük ızgaralar için sayfa başına bir ya da iki bulmacayı seç; istersen çözümleri de ayrı bir sayfaya ekle."
+      ],
+      [
+       "Büyük puntolu sudoku nerede bulunur?",
+       "Büyük puntolu sudoku kitapları kitapçılarda ve internette satılır; kendi bulmacalarını da yazdırabilirsin. Bare Sudoku'nun [yazdırma sayfasında](print) beş seviyenin herhangi birini seç ve en büyük ızgara için sayfa başına bir bulmaca al; sayfa başına iki bulmacada da ızgaralar büyük olur. Ekranda rakamlar ızgarayla birlikte büyür, bu yüzden tablet ya da bilgisayar onları telefondan daha büyük gösterir."
+      ],
+      [
+       "Sudoku kalori yaktırır mı?",
+       "Sudoku çözmek sessizce oturmaktan neredeyse hiç fazla kalori yaktırmaz. Beynin, bulmaca çözsen de çözmesen de vücudunun dinlenirken harcadığı enerjinin yaklaşık beşte birini kullanır; zihinsel çaba üzerine yapılan araştırmalar yoğun düşünmenin bunu yalnızca biraz artırdığını gösterir. Bu yüzden sudoku kilo vermene yardım etmez; bunun için yürüyüş gibi fiziksel etkinlik gerekir. Uzun süre çözüyorsan bulmacalar arasında kalkıp biraz hareket et."
+      ],
+      [
+       "Sudoku hangi zekâ türünü geliştirir?",
+       "Sudoku en çok mantıksal akıl yürütmeyi çalıştırır; Howard Gardner'ın eğitimde yaygın olan çoklu zekâ kuramı bunu mantıksal-matematiksel zekâya dahil eder, ama sudoku hiç aritmetik gerektirmez. Satırları, sütunları ve kutuları örüntü arayarak taramak, aynı kuramın uzamsal zekâ dediği görsel-uzamsal becerileri de kullanır; adayları akılda tutmak ise çalışma belleğini çalıştırır. Kare bulmacanın aksine bilgiye ya da kelime dağarcığına değil, akıl yürütmeye dayanır. Düzenli oynamak sudoku becerisini geliştirir, ama genel zekâyı artırdığına dair pek kanıt yoktur."
+      ],
+      [
+       "Sudoku beynin hangi bölümünü çalıştırır?",
+       "Tek bir bölümünü değil, birlikte çalışan bir bölgeler ağını çalıştırır. Altı beyin görüntüleme araştırmasını inceleyen 2026 tarihli bir derlemeye göre sudoku tutarlı biçimde şunları etkinleştirir: alnın arkasındaki, plan yapma ve çalışma belleğinde görev alan prefrontal korteks; başın üst ve arka kısmındaki, uzamsal işlemede görev alan parietal loblar; işin ne kadar iyi gittiğini izleyen ön singulat korteks. Kanıt yalnızca birkaç araştırmaya dayanıyor ve altı araştırmanın beşinde basitleştirilmiş 4x4 bulmacalar kullanıldı; bu sonuçlar çözerken hangi bölgelerin çalıştığını gösterir, sudokunun onları güçlendirdiğini değil."
+      ],
+      [
+       "Sudoku inme (felç) ya da beyin hasarından sonra iyileşmeye yardımcı olur mu?",
+       "Sudokunun inme ya da beyin hasarından sonra iyileşmeye yardım ettiğine dair sağlam bir kanıt yoktur ve rehabilitasyonun yerini tutmaz. İnme sonrası bilişsel rehabilitasyonu, bilgisayarda ve kâğıtta yapılan alıştırmalar dahil, inceleyen derlemeler en iyi ihtimalle küçük ve belirsiz faydalar bulmuştur. Bakım ekibi uygun görürse bulmaca yine de keyifli bir uğraş olabilir: kısa oturumlarla, Kolay bir bulmacayla ve süre baskısı olmadan başla, çünkü inme ya da beyin hasarından sonra yorgunluk sık görülür ve çabuk gelebilir."
+      ],
+      [
+       "Sudoku otizm, disleksi ya da diskalkulisi olanlar için faydalı mı?",
+       "Uygun olabilir, ama hiçbiri için bir tedavi değildir ve bu konuda çok az araştırma vardır. Sudokuda okunacak kelime yoktur, bu da disleksinin asıl zorluğu olan okumayı devre dışı bırakır; aritmetik de yoktur, çünkü rakamlar yalnızca simgedir, yani diskalkulinin etkilediği hesap becerilerini sınamaz. Bazı otizmli kişiler sabit kurallarını ve tek, kesin cevabını sever; ilgi alanları herkeste olduğu gibi farklıdır. Bare Sudoku'da reklam, ses ve animasyon yoktur; düşünürken hiçbir şey yanıp sönmez ya da bip sesi çıkarmaz."
+      ],
+      [
+       "Sudoku baş ağrısı yapar mı?",
+       "Yapabilir, ama çoğu zaman sebebi bulmacanın kendisi değil, nasıl oynadığındır. Uzun süre yakına odaklanmak gözleri yorar ve göz yorgunluğu baş ağrısına yol açabilir; telefona eğilmek boynu ve omuzları gerer, takılı kalmanın stresi de buna eklenir. Kısa molalar, iyi ışık, ekranı rahat bir uzaklıkta tutmak ve takıldığın bulmacayı bir kenara bırakmak yardımcı olur. Baş ağrıları tekrarlıyorsa gözlerini muayene ettir; ağrı şiddetliyse ya da görmende değişiklikle birlikte geliyorsa bir hekime başvur."
       ]
      ]
     },
@@ -3125,10 +3413,6 @@
        "Her gün seviye başına bir yeni bulmaca gelir; aynı tarihte herkese aynı bulmacalar çıkar. Cihazındaki tarihten üretilir, cihazının saatine göre gece yarısı değişir ve internetsiz çalışır; art arda günlerde çözmek günlük serini büyütür. Web sitesinde ayrıca bulmacayı kaç oyuncunun çözdüğünü görürsün; günlük sayfada her haftanın bir Usta bulmacası da vardır. Bugünün bulmacası [günlük sayfada](daily)."
       ],
       [
-       "Bare Sudoku'da önceki günlerin bulmacaları oynanabilir mi?",
-       "Evet. Web sitesinde menüdeki Arşiv, 1 Ocak 2025'ten bu yana her günü içeren bir takvim açar; bir gün ve bir seviye seçip o bulmacayı oyna. Apple uygulamalarında günlük arşiv isteğe bağlı Destekçi satın almasıyla gelir, Windows sürümünde ise hazır vardır. Arşivden çözülen bulmacalar günlük seriye sayılmaz; başka cevaplar [günlük sudoku soruları](faq-daily) sayfasında."
-      ],
-      [
        "Bir bulmacayı arkadaşımla paylaşabilir miyim?",
        "Evet. Web sitesinde oyun menüsündeki Bulmacayı paylaş, oynadığın bulmacanın bağlantısını verir; arkadaşın tam olarak aynı ızgarayı açar. Günlük sayfada bu seçenek yoktur, çünkü günlük bulmaca zaten herkese aynıdır. Web sitesinde de uygulamalarda de bir bulmacayı çözünce Paylaş, seviyeni ve süreni bir bağlantıyla birlikte iletir. Apple TV'de paylaşma yoktur."
       ],
@@ -3155,6 +3439,26 @@
       [
        "Bare Sudoku'daki bir hatayı ya da önerimi nereye bildirebilirim?",
        "GitHub'da bir konu (issue) aç: uygulamalar için alparslandev/baresudoku, web sitesi için alparslandev/baresudoku-web. Sorular, hata bildirimleri ve öneriler oraya gider. Cihazı, sürümü ve ne olduğunu yaz, yapabiliyorsan ekran görüntüsü ekle; konu açmak için ücretsiz bir GitHub hesabı gerekir."
+      ],
+      [
+       "Bare Sudoku'da iki kişilik ya da çok oyunculu mod var mı?",
+       "Hayır. Bare Sudoku tek kişilik bir oyundur: başka oyunculara karşı oynanan bir mod, sohbet ya da hesap yoktur. Yine de arkadaşlarınla oynayabilirsin, çünkü [günlük bulmaca](daily) aynı tarihte her oyuncuya aynı çıkar: her biriniz aynı ızgarayı kendi cihazında çözer, sonra sürelerinizi karşılaştırırsınız. Web sitesinde çözülen günlük bulmaca, onu kaç oyuncunun çözdüğünü ve yüzde kaçının senden yavaş olduğunu da gösterir."
+      ],
+      [
+       "Sudoku okulda neden engelleniyor?",
+       "Çoğunlukla okulun web filtresi oyun kategorisindeki siteleri engellediği ve sudoku siteleri de bu kategoriye girdiği için. Filtreler siteleri oyun, sosyal medya ya da video gibi kategorilere ayırır; hangilerinin engelleneceğine okul ağını yöneten kurum karar verir. Sudokuyu okulda kullanmak için bir öğretmenden ya da ağ yöneticisinden siteye izin vermesini iste. Bare Sudoku'da reklam, sohbet ve üçüncü taraf içeriği yoktur; ağ yöneticisinin bilmesi gerekenler [sınıf için sudoku](classroom) sayfasında özetlenir."
+      ],
+      [
+       "Bir sudokuyu fotoğrafını çekerek çözdürebilir miyim?",
+       "Bare Sudoku'yla hayır: fotoğraftan bulmaca okuyamaz ve kamerayla ızgara taramaz, bulmacayı kendin girersin. [Çözücüde](solver) verili rakamları hücre hücre yaz ya da boş hücreler için 0 ya da nokta koyarak 81 karakterlik tek satır hâlinde yapıştır. Sonraki adım hamleleri teknikleriyle birer birer gösterir, Çöz ise bütün adımları listeler. Çözücü çözüm olmadığını ya da birden fazla çözüm olduğunu bildirirse ızgarayı fotoğrafla karşılaştır; yanlış yazılmış ya da atlanmış bir verili rakam ara."
+      ],
+      [
+       "Bare Sudoku aynı rakamları vurgular mı?",
+       "Evet, web sitesinde de uygulamalarda da. İçinde rakam olan bir hücreyi seçtiğinde aynı rakamı taşıyan bütün hücreler vurgulanır; o rakamı not olarak taşıyan boş hücreler de vurgulanır ve not kalın yazılır. Seçili hücrenin satırı, sütunu ve kutusu da renklenir. Hiçbir hücre seçili değilken bir rakam tuşuna dokunup rakamı kilitlersen vurgu o rakamı izler; böylece rakamın hangi kutularda hâlâ eksik olduğunu bir bakışta görürsün."
+      ],
+      [
+       "Bare Sudoku yatay ekranda oynanır mı?",
+       "Evet. Telefonu yan çevirdiğinde web sitesi de uygulamalar da yatay düzene geçer: tahta bir yanda, araçlar ve 3x3 blok hâlindeki rakam tuşları öbür yanda durur. Uygulamalar aynı düzeni iPad'de ve Android tabletlerde de kullanır; web sitesi ise büyük ekranlarda tahtayı araçların ve tuşların üstünde tutar ve pencereye sığdırır. Ekran dönmüyorsa döndürme kilidinin kapalı olduğunu kontrol et."
       ]
      ]
     }
