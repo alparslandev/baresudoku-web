@@ -88,6 +88,12 @@ class Sudoku {
     this.stepUnit = 0;
     this.hintTech = 0;
     this.hintRating = 0;
+    this.hintCross = new Uint16Array(81);
+    this.hintBase = new Uint16Array(81);
+    this.hintBefore = new Uint16Array(81);
+    this.goneStep = new Int16Array(729);
+    this.stepTechLog = new Int16Array(729);
+    this.stepRatingLog = new Int16Array(729);
     this.techLimit = TECH_COUNT;
     this.techOff = new Uint8Array(TECH_COUNT);
     this.stepRating = 0;
@@ -2263,24 +2269,64 @@ class Sudoku {
 
   hint(values, givens) {
     this.load(values);
-    this.hintTech = 0;
-    this.hintRating = 0;
-    while (!this.complete() && !this.stuck()) {
-      const t = this.step();
-      if (t < 0) break;
-      if (t === 0) return true;
-      this.noteHint(t);
-    }
+    this.hintBase.set(this.lc);
+    if (this.hintWalk(values)) return true;
     this.load(givens);
+    return this.hintWalk(values);
+  }
+
+  hintWalk(values) {
     this.hintTech = 0;
     this.hintRating = 0;
+    this.goneStep.fill(-1);
+    let steps = 0;
     while (!this.complete() && !this.stuck()) {
+      this.hintBefore.set(this.lc);
       const t = this.step();
       if (t < 0) return false;
-      if (t > 0) this.noteHint(t);
-      if (t === 0 && !values[this.stepCell]) return true;
+      if (t === 0) {
+        if (values[this.stepCell]) continue;
+        this.markCrosses(values);
+        return true;
+      }
+      this.noteHint(t);
+      this.stepTechLog[steps] = t;
+      this.stepRatingLog[steps] = this.stepRating;
+      for (let c = 0; c < 81; c++) {
+        for (let m = this.hintBefore[c] & ~this.lc[c]; m; m &= m - 1) {
+          const k = c * 9 + low(m);
+          if (this.goneStep[k] < 0) this.goneStep[k] = steps;
+        }
+      }
+      steps++;
     }
     return false;
+  }
+
+  markCrosses(values) {
+    const c = this.stepCell;
+    const b = bit(this.stepDigit);
+    this.hintCross.fill(0);
+    if (this.stepUnit <= 2) {
+      const unit = UNITS[this.stepUnit === 0 ? ROW[c] : this.stepUnit === 1 ? 9 + COL[c] : 18 + BOX[c]];
+      for (let k = 0; k < 9; k++) {
+        const j = unit[k];
+        if (j !== c && !values[j] && (this.hintBase[j] & b)) this.hintCross[j] = b;
+      }
+    } else {
+      this.hintCross[c] = this.hintBase[c] & ~b;
+    }
+    let best = -1;
+    for (let j = 0; j < 81; j++) {
+      for (let m = this.hintCross[j]; m; m &= m - 1) {
+        const st = this.goneStep[j * 9 + low(m)];
+        if (st >= 0 && (best < 0 || this.stepRatingLog[st] > this.stepRatingLog[best] || (this.stepRatingLog[st] === this.stepRatingLog[best] && st < best))) best = st;
+      }
+    }
+    if (best >= 0) {
+      this.hintTech = this.stepTechLog[best];
+      this.hintRating = this.stepRatingLog[best];
+    }
   }
 
   generate(level) {
@@ -2303,7 +2349,7 @@ class Sudoku {
 }
 
 const NONE = -1;
-const HINT_NONE = 0, HINT_WRONG = 1, HINT_PLACE = 2;
+const HINT_NONE = 0, HINT_WRONG = 1, HINT_PLACE = 2, HINT_CROSS = 3;
 const COLORS = 6;
 
 class Game {
@@ -2335,6 +2381,7 @@ class Game {
     this.hintTech = 0;
     this.hintUnit = 0;
     this.hintMoves = 0;
+    this.hintCross = new Uint16Array(81);
   }
 
   start(puzzle, full, level) {
@@ -2585,6 +2632,10 @@ class Game {
     if (!this.active || this.solved) return false;
     this.sticky = 0;
     this.brush = NONE;
+    if (this.hintActive() && this.hintKind === HINT_CROSS) {
+      this.hintKind = HINT_PLACE;
+      return true;
+    }
     if (this.hintActive() && this.hintKind === HINT_PLACE && !this.value[this.hintCell]) {
       this.noteMode = false;
       this.cornerMode = false;
@@ -2602,7 +2653,8 @@ class Game {
       }
     }
     if (!engine.hint(this.value, this.given)) return false;
-    this.hintKind = HINT_PLACE;
+    this.hintCross.set(engine.hintCross);
+    this.hintKind = this.hintCross.some(m => m) ? HINT_CROSS : HINT_PLACE;
     this.hintCell = engine.stepCell;
     this.hintDigit = engine.stepDigit;
     this.hintTech = engine.hintTech;
@@ -2687,4 +2739,4 @@ class Game {
   }
 }
 
-if (typeof module !== 'undefined') module.exports = { Sudoku, Game, candidates, bit, PEERS, ROW, COL, BOX, HINT_WRONG, HINT_PLACE, NONE, TECH_BASE, TECH_COUNT, TECH_ORDER, MASTER_RATING, EXPERT_LIMIT, LEVELS, COLORS };
+if (typeof module !== 'undefined') module.exports = { Sudoku, Game, candidates, bit, PEERS, ROW, COL, BOX, HINT_WRONG, HINT_PLACE, HINT_CROSS, NONE, TECH_BASE, TECH_COUNT, TECH_ORDER, MASTER_RATING, EXPERT_LIMIT, LEVELS, COLORS };

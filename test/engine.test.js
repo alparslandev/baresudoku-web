@@ -4,6 +4,32 @@ const { Sudoku, Game, candidates, bit, PEERS, ROW, COL, BOX, HINT_WRONG, HINT_PL
 const LEVEL_NAMES = ["Kolay", "Orta", "Zor", "Uzman", "Usta"];
 const count = values => values.filter(v => v !== 0).length;
 
+function sameUnit(unit, a, b) {
+  return unit === 0 ? ROW[a] === ROW[b] : unit === 1 ? COL[a] === COL[b] : BOX[a] === BOX[b];
+}
+
+function crossCheck(e, values, solution) {
+  const c = e.stepCell;
+  const b = bit(e.stepDigit);
+  let any = false;
+  for (let j = 0; j < 81; j++) {
+    if (!e.hintCross[j]) continue;
+    any = true;
+    expect(values[j]).toBe(0);
+    expect(e.hintCross[j] & bit(solution[j])).toBe(0);
+    expect(e.hintCross[j] & ~candidates(values, j)).toBe(0);
+  }
+  expect(any).toBe(e.hintTech > 0);
+  if (e.stepUnit <= 2) {
+    for (let j = 0; j < 81; j++) {
+      if (j === c || values[j] || !sameUnit(e.stepUnit, c, j) || !(candidates(values, j) & b)) continue;
+      expect(e.hintCross[j] & b).toBe(b);
+    }
+  } else {
+    expect(candidates(values, c) & ~e.hintCross[c]).toBe(b);
+  }
+}
+
 function verifiedRate(e, puzzle, solution) {
   e.load(puzzle);
   let max = 0;
@@ -77,6 +103,7 @@ for (let level = 0; level < LEVELS; level++) {
         expect(e.hintTech >= 0 && e.hintTech < TECH_COUNT).toBe(true);
         expect(values[e.stepCell]).toBe(0);
         expect(solution[e.stepCell]).toBe(e.stepDigit);
+        crossCheck(e, values, solution);
         values[e.stepCell] = e.stepDigit;
         expect(++steps).toBeLessThanOrEqual(81);
       }
