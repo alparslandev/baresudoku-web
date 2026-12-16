@@ -2349,7 +2349,7 @@ class Sudoku {
 }
 
 const NONE = -1;
-const HINT_NONE = 0, HINT_WRONG = 1, HINT_PLACE = 2, HINT_CROSS = 3;
+const HINT_NONE = 0, HINT_WRONG = 1, HINT_PLACE = 2;
 const COLORS = 6;
 
 class Game {
@@ -2632,10 +2632,6 @@ class Game {
     if (!this.active || this.solved) return false;
     this.sticky = 0;
     this.brush = NONE;
-    if (this.hintActive() && this.hintKind === HINT_CROSS) {
-      this.hintKind = HINT_PLACE;
-      return true;
-    }
     if (this.hintActive() && this.hintKind === HINT_PLACE && !this.value[this.hintCell]) {
       this.noteMode = false;
       this.cornerMode = false;
@@ -2654,7 +2650,7 @@ class Game {
     }
     if (!engine.hint(this.value, this.given)) return false;
     this.hintCross.set(engine.hintCross);
-    this.hintKind = this.hintCross.some(m => m) ? HINT_CROSS : HINT_PLACE;
+    this.hintKind = HINT_PLACE;
     this.hintCell = engine.stepCell;
     this.hintDigit = engine.stepDigit;
     this.hintTech = engine.hintTech;
@@ -2739,4 +2735,4 @@ class Game {
   }
 }
 
-if (typeof module !== 'undefined') module.exports = { Sudoku, Game, candidates, bit, PEERS, ROW, COL, BOX, HINT_WRONG, HINT_PLACE, HINT_CROSS, NONE, TECH_BASE, TECH_COUNT, TECH_ORDER, MASTER_RATING, EXPERT_LIMIT, LEVELS, COLORS };
+if (typeof module !== 'undefined') module.exports = { Sudoku, Game, candidates, bit, PEERS, ROW, COL, BOX, HINT_WRONG, HINT_PLACE, NONE, TECH_BASE, TECH_COUNT, TECH_ORDER, MASTER_RATING, EXPERT_LIMIT, LEVELS, COLORS };

@@ -408,6 +408,7 @@ function render() {
   const selValue = (sel >= 0 && game.active ? game.value[sel] : 0) || game.sticky;
   const selBit = selValue ? bit(selValue) : 0;
   const hintOn = game.active && game.hintActive();
+  const crossOn = hintOn && game.hintKind === HINT_PLACE;
   for (let i = 0; i < 81; i++) {
     const cell = cells[i];
     const v = game.active && !generating ? game.value[i] : 0;
@@ -430,11 +431,12 @@ function render() {
     else cell.removeAttribute('aria-label');
     cell.firstChild.textContent = v ? v : '';
     const spans = noteSpans[i];
+    const cross = crossOn ? game.hintCross[i] : 0;
     for (let d = 1; d <= 9; d++) {
       const b = bit(d);
-      const on = !v && ((notes | corner) & b);
+      const on = !v && ((notes | corner | cross) & b);
       spans[d - 1].textContent = on ? d : '';
-      spans[d - 1].className = !on ? '' : ((corner & b) ? 'cn' : '') + (d === selValue ? ' same' : '');
+      spans[d - 1].className = !on ? '' : (cross & b) ? 'x' : ((corner & b) ? 'cn' : '') + (d === selValue ? ' same' : '');
     }
   }
   const msg = $('msg');
