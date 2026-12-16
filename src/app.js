@@ -501,6 +501,8 @@ function render() {
     if (solved) lines.push(levelText() + '  ' + clock(game.time(now())));
     if (WEEK) lines.push(weekText());
     else if (DAILY) lines.push(dateText());
+    const best = solved ? loadStats().levels[game.level].b : 0;
+    if (best) lines.push(strings[S_BEST] + ': ' + clock(best * 1000));
     if (solved) lines.push(...compareLines());
     if (!solved || !DAILY) lines.push(strings[S_NEW]);
     $('panel-sub').textContent = lines.join('\n');
