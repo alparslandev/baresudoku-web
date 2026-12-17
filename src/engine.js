@@ -37,6 +37,7 @@ for (let i = 0; i < 81; i++) for (let j = 0; j < 81; j++) SEE[i * 81 + j] = sees
 const TECH_BASE = [10, 26, 30, 32, 42, 38, 44, 40, 41, 44, 45, 50, 54, 52, 46, 50, 56, 46, 47, 55, 46, 48, 47, 47, 48, 48, 56, 65, 66, 68, 70, 73, 70, 75, 78, 80, 82, 84, 85, 86, 90, 95, 48, 53, 58];
 const TECH_COUNT = TECH_BASE.length;
 const MASTER_RATING = 65;
+const MASTER_STEPS = 3;
 const LEVELS = 5;
 const TECH_ORDER = new Uint8Array(TECH_COUNT);
 let EXPERT_LIMIT = 0;
@@ -100,6 +101,7 @@ class Sudoku {
     this.stepOrder = 0;
     this.rateOrder = 0;
     this.rateTech = 0;
+    this.rateHard = 0;
     this.dist81 = new Int8Array(81);
     this.queue81 = new Uint8Array(81);
     this.cellList = new Uint8Array(81);
@@ -2248,10 +2250,12 @@ class Sudoku {
     let max = 0;
     this.rateOrder = 0;
     this.rateTech = 0;
+    this.rateHard = 0;
     while (!this.complete()) {
       if (this.stuck()) return -1;
       const t = this.step();
       if (t < 0) return -1;
+      if (this.stepRating >= MASTER_RATING) this.rateHard++;
       if (this.stepRating > max) {
         max = this.stepRating;
         this.rateTech = t;
@@ -2396,7 +2400,7 @@ class Sudoku {
       const puzzle = this.dig(full, minClues);
       const r = this.rate(puzzle);
       this.techLimit = TECH_COUNT;
-      const ok = r >= 0 && (level < 2 || (level === 2 ? this.rateOrder >= 1 : level === 3 ? this.rateOrder >= 3 : r >= MASTER_RATING));
+      const ok = r >= 0 && (level < 2 || (level === 2 ? this.rateOrder >= 1 : level === 3 ? this.rateOrder >= 3 : r >= MASTER_RATING && this.rateHard >= MASTER_STEPS));
       if (ok) {
         this.solution = full;
         this.rating = r;
@@ -2793,4 +2797,4 @@ class Game {
   }
 }
 
-if (typeof module !== 'undefined') module.exports = { Sudoku, Game, candidates, bit, PEERS, ROW, COL, BOX, HINT_WRONG, HINT_PLACE, NONE, TECH_BASE, TECH_COUNT, TECH_ORDER, MASTER_RATING, EXPERT_LIMIT, LEVELS, COLORS };
+if (typeof module !== 'undefined') module.exports = { Sudoku, Game, candidates, bit, PEERS, ROW, COL, BOX, HINT_WRONG, HINT_PLACE, NONE, TECH_BASE, TECH_COUNT, TECH_ORDER, MASTER_RATING, MASTER_STEPS, EXPERT_LIMIT, LEVELS, COLORS };

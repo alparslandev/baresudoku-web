@@ -1,5 +1,5 @@
 'use strict';
-const { Sudoku, bit, TECH_BASE, TECH_COUNT, MASTER_RATING, LEVELS } = require('../src/engine.js');
+const { Sudoku, bit, TECH_BASE, TECH_COUNT, MASTER_RATING, MASTER_STEPS, LEVELS } = require('../src/engine.js');
 
 const NAMES = ['Single', 'Locked Candidates', 'Pair/Triple', 'X-Wing', 'Y-Wing', 'Swordfish', 'XYZ-Wing', 'Skyscraper', '2-String Kite', 'W-Wing', 'Unique Rectangle',
   'Naked Quad', 'Hidden Quad', 'Jellyfish', 'Finned X-Wing', 'Finned Swordfish', 'Finned Jellyfish', 'Empty Rectangle', 'Remote Pair', 'WXYZ-Wing',
@@ -136,7 +136,7 @@ for (let level = 0; level < LEVELS && GENERATED > 0; level++) {
     if (r < 0) fail('uretilen bulmaca cozulemedi', puzzle);
     e.rate(puzzle);
     const order = e.rateOrder;
-    const ok = level < 2 ? r === TECH_BASE[0] : level === 2 ? order >= 1 && order <= 2 : level === 3 ? order >= 3 && r < MASTER_RATING : r >= MASTER_RATING;
+    const ok = level < 2 ? r === TECH_BASE[0] : level === 2 ? order >= 1 && order <= 2 : level === 3 ? order >= 3 && r < MASTER_RATING : r >= MASTER_RATING && e.rateHard >= MASTER_STEPS;
     if (!ok) fail(LEVEL_NAMES[level] + ' derece ' + r + ' sira ' + order, puzzle);
     ratings[r] = (ratings[r] || 0) + 1;
     if (level >= 3 && i < WALKS) {

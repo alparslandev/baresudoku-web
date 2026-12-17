@@ -108,7 +108,7 @@ test("her eleme adımı açıklanır, silinen adaylar tam listelenir, kapalı te
   const sets = [[], [37], chains, chains.concat([32, 33, 34]), [3, 4, 5, 6, 7, 8, 9, 14, 15, 17, 18, 19, 22, 24, 25, 42, 43]];
   const seen = new Set();
   for (let i = 0; i < 25; i++) {
-    gen.seed(500 + i);
+    gen.seed(550 + i);
     const puzzle = gen.generate(i % 5);
     for (const off of sets) {
       for (const lang of ["en", "tr"]) {

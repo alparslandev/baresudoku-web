@@ -1,5 +1,5 @@
 import { test, expect } from "bun:test";
-const { Sudoku, Game, candidates, bit, PEERS, ROW, COL, BOX, HINT_WRONG, HINT_PLACE, NONE, TECH_BASE, TECH_COUNT, TECH_ORDER, MASTER_RATING, EXPERT_LIMIT, LEVELS } = require("../src/engine.js");
+const { Sudoku, Game, candidates, bit, PEERS, ROW, COL, BOX, HINT_WRONG, HINT_PLACE, NONE, TECH_BASE, TECH_COUNT, TECH_ORDER, MASTER_RATING, MASTER_STEPS, EXPERT_LIMIT, LEVELS } = require("../src/engine.js");
 
 const LEVEL_NAMES = ["Kolay", "Orta", "Zor", "Uzman", "Usta"];
 const count = values => values.filter(v => v !== 0).length;
@@ -94,7 +94,10 @@ for (let level = 0; level < LEVELS; level++) {
       if (level < 2) expect(r).toBe(TECH_BASE[0]);
       else if (level === 2) expect(order >= 1 && order <= 2).toBe(true);
       else if (level === 3) expect(order >= 3 && r < MASTER_RATING).toBe(true);
-      else expect(r).toBeGreaterThanOrEqual(MASTER_RATING);
+      else {
+        expect(r).toBeGreaterThanOrEqual(MASTER_RATING);
+        expect(e.rateHard).toBeGreaterThanOrEqual(MASTER_STEPS);
+      }
       clues.push(count(puzzle));
       const values = puzzle.slice();
       let steps = 0;
