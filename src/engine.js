@@ -2275,6 +2275,63 @@ class Sudoku {
     return this.hintWalk(values);
   }
 
+  goneRating(cell, mask) {
+    let r = 0;
+    for (let m = mask; m; m &= m - 1) {
+      const st = this.goneStep[cell * 9 + low(m)];
+      if (st >= 0 && this.stepRatingLog[st] > r) r = this.stepRatingLog[st];
+    }
+    return r;
+  }
+
+  pickEasiestSingle(values) {
+    let bestKey = -1;
+    for (let u = 0; u < 27; u++) {
+      const cells = UNITS[u];
+      let empty = 0;
+      for (let k = 0; k < 9; k++) if (!values[cells[k]]) empty++;
+      for (let d = 1; d <= 9; d++) {
+        const b = bit(d);
+        let where = -1, places = 0, placed = false;
+        for (let k = 0; k < 9; k++) {
+          const j = cells[k];
+          if (values[j] === d) placed = true;
+          else if (!values[j] && (this.hintBefore[j] & b)) {
+            places++;
+            where = j;
+          }
+        }
+        if (placed || places !== 1) continue;
+        let rating = 0, crossed = 0;
+        for (let k = 0; k < 9; k++) {
+          const j = cells[k];
+          if (j === where || values[j] || !(this.hintBase[j] & b)) continue;
+          crossed++;
+          const r = this.goneRating(j, b);
+          if (r > rating) rating = r;
+        }
+        const key = rating * 1000 + crossed * 10 + (empty === 1 ? 0 : u >= 18 ? 1 : 2);
+        if (bestKey < 0 || key < bestKey) {
+          bestKey = key;
+          this.stepCell = where;
+          this.stepDigit = d;
+          this.stepUnit = Math.floor(u / 9);
+        }
+      }
+    }
+    for (let c = 0; c < 81; c++) {
+      if (values[c] || POP[this.hintBefore[c]] !== 1) continue;
+      const m = this.hintBase[c] & ~this.hintBefore[c];
+      const key = this.goneRating(c, m) * 1000 + POP[m] * 10 + 3;
+      if (bestKey < 0 || key < bestKey) {
+        bestKey = key;
+        this.stepCell = c;
+        this.stepDigit = digit(this.hintBefore[c]);
+        this.stepUnit = 3;
+      }
+    }
+  }
+
   hintWalk(values) {
     this.hintTech = 0;
     this.hintRating = 0;
@@ -2286,6 +2343,7 @@ class Sudoku {
       if (t < 0) return false;
       if (t === 0) {
         if (values[this.stepCell]) continue;
+        this.pickEasiestSingle(values);
         this.markCrosses(values);
         return true;
       }

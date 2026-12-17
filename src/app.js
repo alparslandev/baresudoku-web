@@ -409,6 +409,7 @@ function render() {
   const selBit = selValue ? bit(selValue) : 0;
   const hintOn = game.active && game.hintActive();
   const crossOn = hintOn && game.hintKind === HINT_PLACE;
+  const focus = crossOn && game.hintUnit <= 2 ? game.hintUnit : -1;
   for (let i = 0; i < 81; i++) {
     const cell = cells[i];
     const v = game.active && !generating ? game.value[i] : 0;
@@ -418,7 +419,7 @@ function render() {
     if (game.active && !generating) {
       if (i === sel) cls += ' sel';
       else if (selValue && (v === selValue || (!v && ((notes | corner) & selBit)))) cls += ' same';
-      else if (sel >= 0 && (ROW[i] === ROW[sel] || COL[i] === COL[sel] || BOX[i] === BOX[sel])) cls += ' unit';
+      else if (sel >= 0 && (focus === 0 ? ROW[i] === ROW[sel] : focus === 1 ? COL[i] === COL[sel] : focus === 2 ? BOX[i] === BOX[sel] : ROW[i] === ROW[sel] || COL[i] === COL[sel] || BOX[i] === BOX[sel])) cls += ' unit';
       if (game.color[i]) cls += ' k' + game.color[i];
       if (game.given[i]) cls += ' given';
       if (v && (game.conflict(i) || game.wrong(i))) cls += ' wrong';
