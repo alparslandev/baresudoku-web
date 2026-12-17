@@ -10,7 +10,7 @@ const S_EXPLAIN = S_MASTER + 10, S_SHARE_PUZZLE = S_MASTER + 11;
 const S_TIMER = S_MASTER + 12, S_SHORTCUTS = S_MASTER + 13, S_ENTER = S_MASTER + 14, S_MOVE = S_MASTER + 15, S_MENU = S_MASTER + 16;
 const S_ARCHIVE = S_MASTER + 17, S_SOLVERS = S_MASTER + 18, S_FASTER = S_MASTER + 19, S_WEEKLY = S_MASTER + 20;
 const S_COLOR = S_MASTER + 21, S_CORNER = S_MASTER + 22, S_SHARED = S_MASTER + 23, S_SUPPORT = S_MASTER + 24;
-const S_THEME = S_MASTER + 25, S_THEME_NAME = S_MASTER + 26;
+const S_THEME = S_MASTER + 25, S_THEME_NAME = S_MASTER + 26, S_LIMIT = S_THEME_NAME + 5, S_MISTAKES = S_THEME_NAME + 6;
 const SHORTCUTS = [['1-9', S_ENTER], ['\u2190 \u2191 \u2192 \u2193', S_MOVE], ['Backspace, 0', S_UNDO + 1], ['N', S_UNDO + 2], ['F', S_UNDO + 3], ['U, Ctrl+Z', S_UNDO], ['H', S_UNDO + 4], ['C', S_COLOR], ['Esc', S_MENU], ['?', S_SHORTCUTS]];
 const KEY = 'baresudoku';
 const $ = id => document.getElementById(id);
@@ -368,12 +368,21 @@ function hintMessage() {
 }
 
 function pausedGame() {
-  return game.active && !game.solved && !game.running;
+  return game.active && !game.over() && !game.running;
+}
+
+function mistakesLine() {
+  return strings[S_MISTAKES] + ': ' + game.mistakes + '/' + MISTAKE_LIMIT;
 }
 
 function renderTime() {
   $('time').textContent = game.active && !generating && showTimer ? clock(game.time(now())) : '';
   $('time').classList.toggle('paused', pausedGame() && !menuOpen && !generating);
+  const lives = $('lives');
+  lives.hidden = !game.active || generating || !game.limited;
+  lives.textContent = '\u2715 ' + game.mistakes + '/' + MISTAKE_LIMIT;
+  lives.classList.toggle('hit', game.mistakes > 0);
+  lives.setAttribute('aria-label', mistakesLine());
 }
 
 function tick() {
@@ -466,7 +475,7 @@ function render() {
       msg.appendChild(line);
     }
   } else msg.textContent = '';
-  const playable = game.active && !game.solved && !generating;
+  const playable = game.active && !game.over() && !generating;
   if (!playable) colorMode = false;
   toolButtons.forEach((b, i) => {
     b.disabled = !playable || (i === 0 && !game.history.length);
@@ -499,19 +508,21 @@ function render() {
   $('shared').hidden = dialog !== 'shared';
   if (overlay) {
     const solved = game.active && game.solved;
-    $('panel-title').textContent = solved ? strings[S_SOLVED] : WEEK ? strings[S_WEEKLY] : DAILY ? strings[S_DAILY] : strings[S_TITLE];
+    $('panel-title').textContent = game.active && game.lost() ? mistakesLine() : solved ? strings[S_SOLVED] : WEEK ? strings[S_WEEKLY] : DAILY ? strings[S_DAILY] : strings[S_TITLE];
     const lines = [];
     if (solved) lines.push(levelText() + '  ' + clock(game.time(now())));
     if (WEEK) lines.push(weekText());
     else if (DAILY) lines.push(dateText());
     const best = solved ? loadStats().levels[game.level].b : 0;
     if (best) lines.push(strings[S_BEST] + ': ' + clock(best * 1000));
+    if (solved && game.limited) lines.push(mistakesLine());
     if (solved) lines.push(...compareLines());
     if (!solved || !DAILY) lines.push(strings[S_NEW]);
     $('panel-sub').textContent = lines.join('\n');
     $('share-btn').hidden = !solved;
     $('errors-btn').textContent = strings[S_ERRORS] + ': ' + strings[game.showErrors ? S_ON : S_OFF];
     $('timer-btn').textContent = strings[S_TIMER] + ': ' + strings[showTimer ? S_ON : S_OFF];
+    $('limit-btn').textContent = strings[S_LIMIT] + ': ' + (game.limited ? MISTAKE_LIMIT : strings[S_OFF]);
     if (WEEK) $('panel').querySelector('[data-level="4"]').disabled = !weeklyPuzzle;
     $('cancel-btn').hidden = !cancellable();
     $('restart-btn').hidden = !game.active;
@@ -992,19 +1003,27 @@ function finish(changed) {
       }
       changed = true;
     }
+  } else if (game.active && game.lost()) {
+    game.pause(now());
+    stopTimer();
+    if (changed && !menuOpen) {
+      save();
+      openMenu();
+      return;
+    }
   }
   if (changed) save();
   render();
 }
 
 function tapCell(i) {
-  if (!game.active || generating || menuOpen || game.solved) return;
+  if (!game.active || generating || menuOpen || game.over()) return;
   finish(game.tap(i));
   focusCell();
 }
 
 function selectCell(i) {
-  if (!game.active || generating || menuOpen || game.solved || i === game.selected) return;
+  if (!game.active || generating || menuOpen || game.over() || i === game.selected) return;
   game.select(i);
   render();
 }
@@ -1058,6 +1077,7 @@ function bind() {
   $('overlay').addEventListener('click', e => { if (e.target === $('overlay')) closeMenu(); });
   document.querySelectorAll('#panel [data-level]').forEach(b => b.addEventListener('click', () => startGame(+b.dataset.level)));
   $('errors-btn').addEventListener('click', () => { game.showErrors = !game.showErrors; save(); render(); });
+  $('limit-btn').addEventListener('click', () => { game.limited = !game.limited; save(); render(); });
   $('timer-btn').addEventListener('click', () => {
     showTimer = !showTimer;
     store(TIMER_KEY, showTimer ? '1' : '0');

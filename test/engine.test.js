@@ -255,6 +255,55 @@ test("oyun durumu: hamle, not, geri al, not doldurma, ipucu, sure, kayit", () =>
   expect(g.undo()).toBe(false);
 });
 
+test("hata hakki: yanlis sayilir, geri al dusurmez, ucuncude oyun biter, kapatinca devam eder, kayit", () => {
+  const e = new Sudoku();
+  const puzzle = e.generate(1);
+  const g = new Game();
+  g.start(puzzle, e.solution, 1);
+  g.limited = true;
+  g.showErrors = false;
+  const cell = puzzle.indexOf(0);
+  const right = e.solution[cell];
+  const wrong = right === 9 ? 1 : right + 1;
+  g.select(cell);
+  expect(g.enter(wrong) && g.mistakes === 1 && g.wrong(cell) && !g.lost()).toBe(true);
+  expect(g.enter(wrong) && g.value[cell] === 0 && g.mistakes === 1).toBe(true);
+  expect(g.enter(wrong) && g.mistakes === 2).toBe(true);
+  expect(g.undo() && g.value[cell] === 0 && g.mistakes === 2).toBe(true);
+  const saved = JSON.parse(JSON.stringify(g.save(0)));
+  const h = new Game();
+  expect(h.load(saved) && h.limited && h.mistakes === 2).toBe(true);
+  expect(JSON.stringify(h.save(0))).toBe(JSON.stringify(saved));
+  const legacy = { ...saved };
+  delete legacy.limited;
+  delete legacy.mistakes;
+  const old = new Game();
+  expect(old.load(legacy) && old.active && !old.limited && old.mistakes === 0).toBe(true);
+  g.select(cell);
+  expect(g.enter(right) && g.mistakes === 2).toBe(true);
+  let other = NONE;
+  for (let i = cell + 1; i < 81 && other < 0; i++) if (!g.value[i]) other = i;
+  const miss = e.solution[other] === 9 ? 1 : e.solution[other] + 1;
+  g.select(other);
+  expect(g.enter(miss) && g.mistakes === 3 && g.lost() && g.over() && !g.solved && g.selected === NONE).toBe(true);
+  g.select(other);
+  expect(g.enter(right) || g.erase() || g.undo() || g.hint(e) || g.fillNotes() || g.tap(other) || g.paint(1)).toBe(false);
+  g.resume(0);
+  expect(g.running).toBe(false);
+  const lostCopy = new Game();
+  expect(lostCopy.load(JSON.parse(JSON.stringify(g.save(0)))) && lostCopy.lost()).toBe(true);
+  g.limited = false;
+  expect(!g.lost() && g.undo() && g.value[other] === 0).toBe(true);
+  g.limited = true;
+  expect(g.lost()).toBe(true);
+  g.restart();
+  expect(g.mistakes === 0 && !g.lost() && g.limited).toBe(true);
+  const idle = new Game();
+  idle.limited = true;
+  const idleCopy = new Game();
+  expect(idleCopy.load(JSON.parse(JSON.stringify(idle.save(0)))) && !idleCopy.active && idleCopy.limited).toBe(true);
+});
+
 test("rakam once: tusa basinca kilitlenir, dokunulan hucrelere yazilir, kilitliyken hucre secimi yoktur", () => {
   const e = new Sudoku();
   const puzzle = e.generate(0);

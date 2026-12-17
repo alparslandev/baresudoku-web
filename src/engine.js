@@ -2413,6 +2413,7 @@ class Sudoku {
 const NONE = -1;
 const HINT_NONE = 0, HINT_WRONG = 1, HINT_PLACE = 2;
 const COLORS = 6;
+const MISTAKE_LIMIT = 3;
 
 class Game {
   constructor() {
@@ -2429,6 +2430,8 @@ class Game {
     this.noteMode = false;
     this.cornerMode = false;
     this.showErrors = true;
+    this.limited = false;
+    this.mistakes = 0;
     this.level = 0;
     this.rating = 0;
     this.selected = NONE;
@@ -2468,6 +2471,7 @@ class Game {
     this.history = [];
     this.record = [];
     this.solved = false;
+    this.mistakes = 0;
     this.noteMode = false;
     this.cornerMode = false;
     this.selected = NONE;
@@ -2479,8 +2483,16 @@ class Game {
     return true;
   }
 
+  lost() {
+    return this.limited && this.mistakes >= MISTAKE_LIMIT;
+  }
+
+  over() {
+    return this.solved || this.lost();
+  }
+
   canEdit() {
-    return this.active && !this.solved && this.selected >= 0 && this.given[this.selected] === 0;
+    return this.active && !this.over() && this.selected >= 0 && this.given[this.selected] === 0;
   }
 
   select(cell) {
@@ -2502,6 +2514,7 @@ class Game {
     if (was) this.lift(c);
     if (was === d) return this.commit();
     this.value[c] = d;
+    if (this.limited && d !== this.solution[c]) this.mistakes++;
     this.notes[c] = 0;
     this.corner[c] = 0;
     const b = bit(d);
@@ -2514,7 +2527,8 @@ class Game {
     }
     this.commit();
     this.checkSolved();
-    if (this.sticky && (this.solved || this.remaining(this.sticky) <= 0)) this.sticky = 0;
+    if (this.lost()) this.selected = NONE;
+    if (this.sticky && (this.over() || this.remaining(this.sticky) <= 0)) this.sticky = 0;
     return true;
   }
 
@@ -2526,7 +2540,7 @@ class Game {
   }
 
   tap(cell) {
-    if (!this.active || this.solved) return false;
+    if (!this.active || this.over()) return false;
     if (this.brush !== NONE) {
       this.color[cell] = this.color[cell] === this.brush ? 0 : this.brush;
       return true;
@@ -2562,7 +2576,7 @@ class Game {
   }
 
   paint(k) {
-    if (!this.active || this.solved) return false;
+    if (!this.active || this.over()) return false;
     if (this.selected < 0) {
       this.brush = this.brush === k ? NONE : k;
       return false;
@@ -2627,7 +2641,7 @@ class Game {
   }
 
   wrong(cell) {
-    return this.showErrors && !this.given[cell] && this.value[cell] !== 0 && this.value[cell] !== this.solution[cell];
+    return (this.showErrors || this.limited) && !this.given[cell] && this.value[cell] !== 0 && this.value[cell] !== this.solution[cell];
   }
 
   remaining(d) {
@@ -2637,7 +2651,7 @@ class Game {
   }
 
   resume(now) {
-    if (this.active && !this.solved && !this.running) {
+    if (this.active && !this.over() && !this.running) {
       this.running = true;
       this.runningSince = now;
     }
@@ -2655,7 +2669,7 @@ class Game {
   }
 
   undo() {
-    if (!this.active || this.solved || !this.history.length) return false;
+    if (!this.active || this.over() || !this.history.length) return false;
     const r = this.history.pop();
     for (let i = 0; i < r.length; i += 4) {
       this.value[r[i]] = r[i + 1];
@@ -2667,7 +2681,7 @@ class Game {
   }
 
   fillNotes() {
-    if (!this.active || this.solved) return false;
+    if (!this.active || this.over()) return false;
     for (let i = 0; i < 81; i++) {
       if (this.value[i]) continue;
       const m = candidates(this.value, i);
@@ -2687,11 +2701,11 @@ class Game {
   }
 
   hintActive() {
-    return this.hintKind !== HINT_NONE && this.active && !this.solved && this.history.length === this.hintMoves && this.selected === this.hintCell;
+    return this.hintKind !== HINT_NONE && this.active && !this.over() && this.history.length === this.hintMoves && this.selected === this.hintCell;
   }
 
   hint(engine) {
-    if (!this.active || this.solved) return false;
+    if (!this.active || this.over()) return false;
     this.sticky = 0;
     this.brush = NONE;
     if (this.hintActive() && this.hintKind === HINT_PLACE && !this.value[this.hintCell]) {
@@ -2729,6 +2743,8 @@ class Game {
       level: this.level,
       solved: this.solved,
       showErrors: this.showErrors,
+      limited: this.limited,
+      mistakes: this.mistakes,
       noteMode: this.noteMode,
       cornerMode: this.cornerMode,
       selected: this.selected,
@@ -2748,6 +2764,7 @@ class Game {
     try {
       if (!s || (s.v !== 1 && s.v !== 2)) return false;
       this.showErrors = !!s.showErrors;
+      this.limited = !!s.limited;
       if (!s.active) return true;
       const digits = str => {
         if (typeof str !== 'string' || str.length !== 81) throw new Error('bad');
@@ -2763,8 +2780,8 @@ class Game {
       const corner = layer(s.corner), color = layer(s.color);
       const width = s.v === 1 ? 3 : 4;
       if (!corner || !color) return false;
-      const level = s.level | 0, selected = s.selected | 0, elapsed = +s.elapsed;
-      if (level < 0 || level >= LEVELS || selected < NONE || selected > 80 || !(elapsed >= 0)) return false;
+      const level = s.level | 0, selected = s.selected | 0, elapsed = +s.elapsed, mistakes = s.mistakes | 0;
+      if (mistakes < 0 || level < 0 || level >= LEVELS || selected < NONE || selected > 80 || !(elapsed >= 0)) return false;
       for (const r of s.history) if (!Array.isArray(r) || r.length % width !== 0) return false;
       this.given = given;
       this.solution = solution;
@@ -2781,6 +2798,7 @@ class Game {
       this.level = level;
       this.rating = 0;
       this.solved = !!s.solved;
+      this.mistakes = mistakes;
       this.noteMode = !!s.noteMode;
       this.cornerMode = this.noteMode && !!s.cornerMode;
       this.selected = selected;
@@ -2797,4 +2815,4 @@ class Game {
   }
 }
 
-if (typeof module !== 'undefined') module.exports = { Sudoku, Game, candidates, bit, PEERS, ROW, COL, BOX, HINT_WRONG, HINT_PLACE, NONE, TECH_BASE, TECH_COUNT, TECH_ORDER, MASTER_RATING, MASTER_STEPS, EXPERT_LIMIT, LEVELS, COLORS };
+if (typeof module !== 'undefined') module.exports = { Sudoku, Game, MISTAKE_LIMIT, candidates, bit, PEERS, ROW, COL, BOX, HINT_WRONG, HINT_PLACE, NONE, TECH_BASE, TECH_COUNT, TECH_ORDER, MASTER_RATING, MASTER_STEPS, EXPERT_LIMIT, LEVELS, COLORS };

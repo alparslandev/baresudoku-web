@@ -46,7 +46,7 @@
 <main id="app">
 <header id="top">
 <span id="level"></span>
-<span id="time"></span>
+<span id="clock"><span id="time"></span><span id="lives" hidden></span></span>
 <button id="menu-btn" type="button" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
 </header>
 <div id="board" role="grid" aria-label="Sudoku"></div>
@@ -74,6 +74,7 @@
 <button type="button" data-level="3"></button>
 <button type="button" data-level="4"></button>
 <div class="pair"><button type="button" id="errors-btn"></button><button type="button" id="timer-btn"></button></div>
+<button type="button" id="limit-btn"></button>
 <button type="button" id="restart-btn"></button>
 <button type="button" id="share-puzzle-btn" hidden></button>
 <div class="pair"><button type="button" id="stats-btn"></button><button type="button" id="archive-btn" hidden></button></div>
