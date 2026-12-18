@@ -14,8 +14,7 @@ GAME_ID = SITE + "/#game"
 WEB_REPO = "https://github.com/alparslandev/baresudoku-web"
 ANDROID_REPO = "https://github.com/alparslandev/baresudoku"
 ALTERNATIVETO = "https://alternativeto.net/software/bare-sudoku/"
-TEST_GROUP = "https://groups.google.com/g/bare-sudoku-test"
-TEST_OPTIN = "https://play.google.com/apps/testing/com.baresudoku"
+PLAY_URL = "https://play.google.com/store/apps/details?id=com.baresudoku"
 OG_IMAGE = SITE + "/og.png"
 SAME_AS = ["https://github.com/alparslandev"] + [url for _, url in AUTHOR_LINKS] + ["https://www.youtube.com/@alparslandev"]
 OG_LOCALES = {

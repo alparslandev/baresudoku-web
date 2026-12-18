@@ -16,7 +16,7 @@ import guide
 import facts
 import topics
 import faq
-from consts import SITE, NAME, AUTHOR, AUTHOR_URL, AUTHOR_LINKS, PERSON_ID, WEBSITE_ID, GAME_ID, WEB_REPO, ANDROID_REPO, ALTERNATIVETO, TEST_GROUP, TEST_OPTIN, OG_IMAGE, SAME_AS, og_locale
+from consts import SITE, NAME, AUTHOR, AUTHOR_URL, AUTHOR_LINKS, PERSON_ID, WEBSITE_ID, GAME_ID, WEB_REPO, ANDROID_REPO, ALTERNATIVETO, PLAY_URL, OG_IMAGE, SAME_AS, og_locale
 
 TRACKED_LINKS = {"https://yarisradari.com": "https://yarisradari.com/?utm_source=baresudoku"}
 ANDROID_ID = SITE + "/#android"
@@ -32,13 +32,13 @@ APPLE_NAME = NAME + ": No Ads"
 APPLE_SYSTEMS = "iOS 15.0 or later, iPadOS 15.0 or later, macOS, tvOS, visionOS"
 MICROSOFT_STORE_URL = "https://apps.microsoft.com/detail/9N6PCVLPMQ4F"
 META_QUEST_URL = "https://www.meta.com/experiences/1531867130013993/"
-APP_TARGETS = {"iphone": APP_STORE_URL, "mac": APP_STORE_URL + "?platform=mac", "android": APK_URL}
+APP_TARGETS = {"iphone": APP_STORE_URL, "mac": APP_STORE_URL + "?platform=mac", "android": PLAY_URL}
 APP_SYSTEMS = {"iphone": "iOS 15.0 or later, iPadOS 15.0 or later", "mac": "macOS 12.0 or later", "android": "Android 8.0 or later"}
-STORES = [("App Store", APP_STORE_URL), ("Microsoft Store", MICROSOFT_STORE_URL), ("Meta Quest", META_QUEST_URL)]
+STORES = [("App Store", APP_STORE_URL), ("Google Play", PLAY_URL), ("Microsoft Store", MICROSOFT_STORE_URL), ("Meta Quest", META_QUEST_URL)]
 AUDIENCES = [
     "iPhone and iPad: people who want a free Sudoku app with no ads, no account and no tracking that works offline",
     "Mac: people who want a free Sudoku app with no ads that can be played entirely from the keyboard",
-    "Android: people who want a free, open source Sudoku app with no ads, no permissions and no internet access, installed from a signed APK",
+    "Android: people who want a free, open source Sudoku app with no ads and no internet access, from Google Play or as a signed APK with no permissions",
     "Web browser, Chromebook and Linux: people who want to play free Sudoku online with no ads and no sign-up",
     "Learners: people who want hints that name the technique and explain the logic step by step, with a guide page for each technique",
     "Teachers: classrooms that need Sudoku with no ads, no accounts and no student data, plus printable puzzles with solutions",
@@ -194,7 +194,7 @@ def content(code, entry, languages, version, size, lastmod, web, learn, solver_c
     parts.append("<h2>%s</h2>" % f(entry["appleHeading"]))
     parts.append('<p>%s <a href="%s">%s</a></p>' % (f(entry["apple"]), APP_STORE_URL, f(entry["appleLink"])))
     parts.append("<h2>%s</h2>" % f(entry["androidHeading"]))
-    parts.append('<p>%s <a href="%s">%s</a></p>' % (f(entry["android"]), APK_URL, f(entry["androidLink"])))
+    parts.append('<p>%s <a href="%s">%s</a> · <a href="%s">%s</a></p>' % (f(entry["android"]), PLAY_URL, f(entry["androidPlayLink"]), APK_URL, f(entry["androidLink"])))
     if entry.get("apps"):
         parts.append("<p>%s</p>" % app_links(code, entry))
     parts.append("<h2>%s</h2>" % f(entry["privacyHeading"]))
@@ -384,9 +384,9 @@ def jsonld(code, entry, languages, version, size, lastmod, web):
         {
             "@type": "MobileApplication", "@id": ANDROID_ID, "name": NAME + " for Android", "description": f(entry["android"]), "url": ANDROID_REPO,
             "applicationCategory": "GameApplication", "operatingSystem": "Android 8.0 or later", "softwareVersion": version, "fileSize": "%d KB" % size,
-            "downloadUrl": APK_URL, "installUrl": APK_URL, "releaseNotes": ANDROID_REPO + "/releases", "permissions": "none",
+            "downloadUrl": APK_URL, "installUrl": PLAY_URL, "releaseNotes": ANDROID_REPO + "/releases",
             "isAccessibleForFree": True, "offers": offer(), "license": ANDROID_LICENSE_URL, "identifier": "com.baresudoku",
-            "screenshot": {"@type": "ImageObject", "contentUrl": SCREENSHOT, "width": 320, "height": 720}, "sameAs": ANDROID_REPO,
+            "screenshot": {"@type": "ImageObject", "contentUrl": SCREENSHOT, "width": 320, "height": 720}, "sameAs": [PLAY_URL, ANDROID_REPO],
             "author": {"@id": PERSON_ID},
         },
         {
@@ -436,9 +436,9 @@ def page(template, css, table, code, entry, languages, version, size, lastmod, w
     local = {"name": languages[code][0], "rtl": code in i18n.RTL, "s": table[code], "mode": mode, "daily": daily_path(code) if code in daily_codes else "", "solver": solver_path(code) if code in solver_codes else ""}
     if daily:
         local["weekly"] = weekly_range()
-    beta = i18n.android_test(entry)
-    if beta and TEST_GROUP:
-        local["beta"] = dict(beta, group=TEST_GROUP, optin=TEST_OPTIN)
+    play = i18n.android_play(entry)
+    if play:
+        local["play"] = dict(play, get=entry["androidPlayLink"], url=PLAY_URL)
     values = {
         "{{LANG}}": code,
         "{{DIR}}": "rtl" if code in i18n.RTL else "ltr",
@@ -683,6 +683,8 @@ def app_page(template, css, code, entry, slug, codes, languages, version, size, 
         },
     ]
     get = '<p><a href="%s">%s</a></p>' % (target, f(texts["link"]))
+    if slug == "android":
+        get = get[:-4] + ' · <a href="%s">%s</a></p>' % (APK_URL, f(entry["androidLink"]))
     body = ["<p>%s</p>" % f(texts["intro"]), get, "<ul>%s</ul>" % "".join("<li>%s</li>" % f(item) for item in texts["facts"]), "<h2>%s</h2>" % f(entry["faqHeading"])]
     body += ["<details><summary>%s</summary><p>%s</p></details>" % (f(q), f(a)) for q, a in texts["faq"]]
     body += [get, "<p>%s</p>" % app_links(code, entry, slug)]
@@ -716,7 +718,7 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en, strings_en
         "- Web version: %s" % web,
         "- Platforms: web browser, iPhone, iPad, Mac, Apple TV, Apple Vision Pro, Android, Windows, Meta Quest",
         "- Apple apps: free on the App Store for iPhone, iPad, Mac, Apple TV and Apple Vision Pro, no ads, no account, works offline, iOS 15 or newer",
-        "- Android app: version %s, %d KB APK, no permissions, no internet access, Android 8 or newer" % (version, size),
+        "- Android app: free on Google Play (optional Supporter purchase and tips through Google Play billing, no internet access), also a version %s APK of %d KB with no permissions and no purchases, Android 8 or newer" % (version, size),
         "- Huawei: the Android APK uses no Google services and runs on Huawei phones that run Android apps",
         "- License: GPL-3.0, source on GitHub",
         "- Author: %s (alparslandev)" % AUTHOR,
@@ -748,6 +750,7 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en, strings_en
         "- [Meta Quest app](%s): the same game for Meta Quest headsets" % META_QUEST_URL,
         "",
         "## Android app",
+        "- [Google Play](%s): free, updates through Play, optional Supporter purchase and tips" % PLAY_URL,
         "- [APK download](%s): version %s, %d KB, signed, installs on Android 8 or newer" % (APK_URL, version, size),
         "- [Releases](%s/releases): every version with notes" % ANDROID_REPO,
         "",
@@ -776,7 +779,7 @@ def full_text(entry, version, size):
     lines = ["# " + fill(entry["h1"], version, size), "", fill(entry["intro"], version, size), "", "## " + entry["featuresHeading"]]
     lines += ["- " + fill(item, version, size) for item in entry["features"]]
     lines += ["", "## " + entry["appleHeading"], fill(entry["apple"], version, size) + " " + APP_STORE_URL]
-    lines += ["", "## " + entry["androidHeading"], fill(entry["android"], version, size) + " " + APK_URL, "", "## " + entry["privacyHeading"], entry["privacy"], "", "## " + entry["faqHeading"]]
+    lines += ["", "## " + entry["androidHeading"], fill(entry["android"], version, size) + " " + PLAY_URL + " " + APK_URL, "", "## " + entry["privacyHeading"], entry["privacy"], "", "## " + entry["faqHeading"]]
     for question, answer in entry["faq"]:
         lines += ["", "### " + fill(question, version, size), fill(answer, version, size)]
     if entry.get("about"):

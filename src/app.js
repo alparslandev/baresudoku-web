@@ -1169,7 +1169,7 @@ function registerWorker() {
   navigator.serviceWorker.register('/sw.js');
 }
 
-function betaLink(href, label) {
+function playLink(href, label) {
   const a = document.createElement('a');
   a.href = href;
   a.target = '_blank';
@@ -1178,9 +1178,9 @@ function betaLink(href, label) {
   return a;
 }
 
-function showBeta() {
-  const b = L.beta;
-  if (!b || !/Android/i.test(navigator.userAgent) || fetchStored(KEY + '.beta')) return;
+function showPlay() {
+  const b = L.play;
+  if (!b || !/Android/i.test(navigator.userAgent) || fetchStored(KEY + '.play')) return;
   const box = document.createElement('div');
   box.id = 'beta';
   const text = document.createElement('p');
@@ -1190,10 +1190,10 @@ function showBeta() {
   close.textContent = '×';
   close.setAttribute('aria-label', b.close);
   close.addEventListener('click', () => {
-    store(KEY + '.beta', '1');
+    store(KEY + '.play', '1');
     box.remove();
   });
-  box.append(text, close, betaLink(b.group, b.join), betaLink(b.optin, b.install));
+  box.append(text, close, playLink(b.url, b.get));
   $('app').prepend(box);
 }
 
@@ -1212,7 +1212,7 @@ function init() {
   bind();
   const lang = LANGS.includes(pageLang) ? pageLang : 'en';
   applyLang(lang);
-  showBeta();
+  showPlay();
   let saved = null;
   try { saved = JSON.parse(fetchStored(STATE_KEY)); } catch (e) {}
   if (WEEK) {
