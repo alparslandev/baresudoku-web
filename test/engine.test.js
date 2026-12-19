@@ -538,3 +538,29 @@ test("kose notu ve renk: notlar dongusu, yerlestirince eşlerden silinir, geri a
   g.restart();
   expect(g.corner.every(m => m === 0) && g.color.every(c => c === 0)).toBe(true);
 });
+
+test('notlari doldur gizler ve elemeleri geri getirir', () => {
+  const e = new Sudoku(7);
+  const puzzle = e.generate(1);
+  const g = new Game();
+  g.start(puzzle, e.solution, 1);
+  expect(g.fillNotes()).toBe(true);
+  expect(g.noteMode).toBe(true);
+  const cell = g.notes.findIndex((m, i) => !g.value[i] && (m & (m - 1)));
+  let d = 1;
+  while (d === g.solution[cell] || !(g.notes[cell] & bit(d))) d++;
+  g.select(cell);
+  expect(g.enter(d)).toBe(true);
+  const kept = g.notes.slice();
+  expect(g.fillNotes()).toBe(true);
+  expect(g.noteMode).toBe(false);
+  expect(g.notes.every(m => m === 0)).toBe(true);
+  const back = new Game();
+  expect(back.load(JSON.parse(JSON.stringify(g.save(0))))).toBe(true);
+  expect(back.fillNotes()).toBe(true);
+  expect(back.notes).toEqual(kept);
+  g.select(cell);
+  expect(g.enter(g.solution[cell])).toBe(true);
+  expect(g.fillNotes()).toBe(true);
+  for (let i = 0; i < 81; i++) if (!g.value[i]) expect(g.notes[i]).toBe(kept[i] & candidates(g.value, i));
+});

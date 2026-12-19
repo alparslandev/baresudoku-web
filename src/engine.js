@@ -2415,6 +2415,12 @@ const HINT_NONE = 0, HINT_WRONG = 1, HINT_PLACE = 2;
 const COLORS = 6;
 const MISTAKE_LIMIT = 3;
 
+const isSweep = r => r.length >= 8 && r[0] === r[r.length - 4];
+const hidesNotes = r => {
+  for (let i = 0; i < r.length; i += 4) if (!r[i + 2]) return false;
+  return true;
+};
+
 class Game {
   constructor() {
     this.given = new Array(81).fill(0);
@@ -2676,28 +2682,62 @@ class Game {
       this.notes[r[i]] = r[i + 2];
       this.corner[r[i]] = r[i + 3];
     }
+    if (isSweep(r)) {
+      this.noteMode = hidesNotes(r);
+      this.cornerMode = false;
+    }
     if (!this.sticky && this.brush === NONE) this.selected = r[0];
     return true;
   }
 
-  fillNotes() {
-    if (!this.active || this.over()) return false;
+  lastSweep() {
+    for (let k = this.history.length - 1; k >= 0; k--) if (isSweep(this.history[k])) return this.history[k];
+    return null;
+  }
+
+  commitSweep() {
+    if (!this.record.length) return false;
+    this.record.push(...this.record.slice(0, 4));
+    return this.commit();
+  }
+
+  lacksNotes() {
+    for (let i = 0; i < 81; i++) if (!this.value[i] && !this.notes[i] && candidates(this.value, i)) return true;
+    return false;
+  }
+
+  showNotes() {
+    const sweep = this.lastSweep();
+    const hidden = sweep !== null && hidesNotes(sweep);
+    const kept = new Array(81).fill(0);
+    for (let i = 0; hidden && i < sweep.length; i += 4) kept[sweep[i]] = sweep[i + 2];
     for (let i = 0; i < 81; i++) {
       if (this.value[i]) continue;
-      const m = candidates(this.value, i);
-      if (this.notes[i] !== m) {
-        this.touch(i);
-        this.notes[i] = m;
-      }
+      const open = candidates(this.value, i);
+      const m = (!sweep ? open : hidden ? (this.notes[i] | kept[i]) & open : this.notes[i]) || open;
+      if (this.notes[i] === m) continue;
+      this.touch(i);
+      this.notes[i] = m;
     }
-    if (this.record.length) return this.commit();
+  }
+
+  hideNotes() {
     for (let i = 0; i < 81; i++) {
-      if (this.notes[i]) {
-        this.touch(i);
-        this.notes[i] = 0;
-      }
+      if (this.value[i] || !this.notes[i]) continue;
+      this.touch(i);
+      this.notes[i] = 0;
     }
-    return this.commit();
+  }
+
+  fillNotes() {
+    if (!this.active || this.over()) return false;
+    const show = this.lacksNotes();
+    if (show) this.showNotes();
+    else this.hideNotes();
+    if (!this.commitSweep()) return false;
+    this.noteMode = show;
+    this.cornerMode = false;
+    return true;
   }
 
   hintActive() {
