@@ -2539,9 +2539,15 @@ class Game {
   }
 
   key(d) {
-    if (!this.sticky && this.canEdit() && (this.noteMode ? !this.value[this.selected] : this.value[this.selected] !== d)) return this.enter(d);
-    this.sticky = this.sticky === d || this.remaining(d) <= 0 ? 0 : d;
-    if (this.sticky) this.selected = NONE;
+    if (this.sticky) {
+      this.sticky = this.sticky === d || this.remaining(d) <= 0 ? 0 : d;
+      return false;
+    }
+    if (this.selected !== NONE) {
+      if (this.canEdit() && (this.noteMode ? !this.value[this.selected] : this.value[this.selected] !== d)) return this.enter(d);
+      return false;
+    }
+    this.sticky = this.remaining(d) <= 0 ? 0 : d;
     return false;
   }
 
@@ -2553,6 +2559,11 @@ class Game {
     }
     if (!this.sticky) {
       this.selected = cell === this.selected ? NONE : cell;
+      return false;
+    }
+    const v = this.value[cell];
+    if (v && (this.noteMode || !this.wrong(cell))) {
+      if (this.remaining(v) > 0) this.sticky = v;
       return false;
     }
     this.selected = cell;
