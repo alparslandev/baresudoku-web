@@ -380,8 +380,7 @@ function renderTime() {
   $('time').classList.toggle('paused', pausedGame() && !menuOpen && !generating);
   const lives = $('lives');
   lives.hidden = !game.active || generating || !game.limited;
-  lives.textContent = '\u2715 ' + game.mistakes + '/' + MISTAKE_LIMIT;
-  lives.classList.toggle('hit', game.mistakes > 0);
+  lives.textContent = Array.from({ length: MISTAKE_LIMIT }, (_, i) => i < MISTAKE_LIMIT - game.mistakes ? '\u2665\uFE0E' : '\u2661').join('');
   lives.setAttribute('aria-label', mistakesLine());
 }
 
