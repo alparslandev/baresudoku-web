@@ -11,6 +11,7 @@ const S_TIMER = S_MASTER + 12, S_SHORTCUTS = S_MASTER + 13, S_ENTER = S_MASTER +
 const S_ARCHIVE = S_MASTER + 17, S_SOLVERS = S_MASTER + 18, S_FASTER = S_MASTER + 19, S_WEEKLY = S_MASTER + 20;
 const S_COLOR = S_MASTER + 21, S_CORNER = S_MASTER + 22, S_SHARED = S_MASTER + 23, S_SUPPORT = S_MASTER + 24;
 const S_THEME = S_MASTER + 25, S_THEME_NAME = S_MASTER + 26, S_LIMIT = S_THEME_NAME + 5, S_MISTAKES = S_THEME_NAME + 6;
+const S_RESUME = S_THEME_NAME + 7;
 const SHORTCUTS = [['1-9', S_ENTER], ['\u2190 \u2191 \u2192 \u2193', S_MOVE], ['Backspace, 0', S_UNDO + 1], ['N', S_UNDO + 2], ['F', S_UNDO + 3], ['U, Ctrl+Z', S_UNDO], ['H', S_UNDO + 4], ['C', S_COLOR], ['Esc', S_MENU], ['?', S_SHORTCUTS]];
 const KEY = 'baresudoku';
 const $ = id => document.getElementById(id);
@@ -33,6 +34,8 @@ const ARCHIVE_LOG_KEY = KEY + '.archiveLog';
 const WEEKLY_LOG_KEY = KEY + '.weeklyLog';
 const STATS_KEY = KEY + '.stats';
 const TIMER_KEY = KEY + '.timer';
+const HALF_KEY = KEY + '.half';
+const halves = [];
 let dailyDate = '';
 let dialog = '';
 let archiveMonth = '';
@@ -135,6 +138,7 @@ function levelText() {
 }
 
 function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function dropStored(k) { try { localStorage.removeItem(k); } catch (e) {} }
 function fetchStored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
 const today = () => new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10);
 
@@ -223,7 +227,12 @@ function renderLabels() {
   document.querySelectorAll('#panel [data-level]').forEach(b => {
     const name = levelName(+b.dataset.level);
     b.hidden = name === undefined || (!!WEEK && +b.dataset.level !== 4);
+    b.parentNode.hidden = b.hidden;
     b.textContent = name || '';
+  });
+  document.querySelectorAll('#panel [data-resume]').forEach(b => {
+    b.textContent = strings[S_RESUME];
+    b.setAttribute('aria-label', strings[S_RESUME] + ', ' + levelName(+b.dataset.resume));
   });
   $('cancel-btn').textContent = strings[S_CANCEL];
   $('restart-btn').textContent = strings[S_RESTART];
@@ -523,6 +532,7 @@ function render() {
     $('timer-btn').textContent = strings[S_TIMER] + ': ' + strings[showTimer ? S_ON : S_OFF];
     $('limit-btn').textContent = strings[S_LIMIT] + ': ' + (game.limited ? MISTAKE_LIMIT : strings[S_OFF]);
     if (WEEK) $('panel').querySelector('[data-level="4"]').disabled = !weeklyPuzzle;
+    document.querySelectorAll('#panel [data-resume]').forEach(b => { b.hidden = !hasHalf(+b.dataset.resume); });
     $('cancel-btn').hidden = !cancellable();
     $('restart-btn').hidden = !game.active;
     $('share-puzzle-btn').hidden = !game.active || DAILY || solved;
@@ -533,6 +543,64 @@ let pendingLevel = 0;
 
 function save() {
   store(STATE_KEY, JSON.stringify(Object.assign(game.save(now()), { a: meta, d: dailyDate, w: WEEK })));
+}
+
+function playingHalf() {
+  return !DAILY && game.active && !game.over();
+}
+
+function halfOf(saved, level) {
+  const probe = new Game();
+  return !!saved && probe.load(saved) && probe.active && !probe.over() && probe.level === level;
+}
+
+function loadHalves() {
+  for (let level = 0; level < LEVELS; level++) {
+    const saved = DAILY ? null : readJson(HALF_KEY + level);
+    halves[level] = halfOf(saved, level) && !(playingHalf() && game.level === level) ? saved : null;
+  }
+}
+
+function hasHalf(level) {
+  return !DAILY && (!!halves[level] || (playingHalf() && game.level === level));
+}
+
+function putHalf(level, saved) {
+  halves[level] = saved;
+  if (saved) store(HALF_KEY + level, JSON.stringify(saved));
+  else dropStored(HALF_KEY + level);
+}
+
+function stashHalf() {
+  if (playingHalf()) putHalf(game.level, Object.assign(game.save(now()), { a: meta }));
+}
+
+function resumeHalf(level) {
+  if (generating || DAILY) return;
+  if (playingHalf() && game.level === level) {
+    closeMenu();
+    return;
+  }
+  const saved = halves[level];
+  if (!halfOf(saved, level)) {
+    putHalf(level, null);
+    render();
+    return;
+  }
+  stashHalf();
+  const showErrors = game.showErrors, limited = game.limited;
+  game.load(saved);
+  game.showErrors = showErrors;
+  game.limited = limited;
+  game.rating = engine.rate(game.given);
+  meta = saved.a ? { t: +saved.a.t || now(), d: !!saved.a.d } : { t: now(), d: false };
+  putHalf(level, null);
+  menuOpen = false;
+  game.resume(now());
+  save();
+  render();
+  startTimer();
+  focusCell();
 }
 
 function readJson(key) {
@@ -860,6 +928,8 @@ function sharedPuzzle() {
 }
 
 function startShared(shared) {
+  stashHalf();
+  putHalf(shared.level, null);
   game.start(shared.values, shared.solution, shared.level);
   game.rating = shared.rating;
   meta = { t: now(), d: false };
@@ -924,6 +994,8 @@ function startGame(level) {
   stopTimer();
   render();
   setTimeout(() => {
+    stashHalf();
+    if (!DAILY) putHalf(level, null);
     if (WEEK) {
       const puzzle = weeklyPuzzle.slice();
       engine.countSolutions(puzzle, 2);
@@ -1075,6 +1147,7 @@ function bind() {
   $('menu-btn').addEventListener('click', openMenu);
   $('overlay').addEventListener('click', e => { if (e.target === $('overlay')) closeMenu(); });
   document.querySelectorAll('#panel [data-level]').forEach(b => b.addEventListener('click', () => startGame(+b.dataset.level)));
+  document.querySelectorAll('#panel [data-resume]').forEach(b => b.addEventListener('click', () => resumeHalf(+b.dataset.resume)));
   $('errors-btn').addEventListener('click', () => { game.showErrors = !game.showErrors; save(); render(); });
   $('limit-btn').addEventListener('click', () => { game.limited = !game.limited; save(); render(); });
   $('timer-btn').addEventListener('click', () => {
@@ -1221,6 +1294,8 @@ function init() {
     if (saved && saved.d !== dailyDate) saved = null;
   }
   game.load(saved);
+  meta = saved && saved.a ? { t: +saved.a.t || now(), d: !!saved.a.d } : { t: now(), d: game.solved };
+  loadHalves();
   const shared = DAILY ? null : sharedPuzzle();
   if (shared && game.active && !game.solved && game.history.length) pendingShared = shared;
   else if (shared) {
@@ -1228,7 +1303,6 @@ function init() {
     dropSharedQuery();
   }
   if (game.active) game.rating = engine.rate(game.given);
-  meta = saved && saved.a ? { t: +saved.a.t || now(), d: !!saved.a.d } : { t: now(), d: game.solved };
   menuOpen = !game.active || !!pendingShared;
   if (game.active && !game.solved && !pendingShared && !document.hidden && document.hasFocus()) game.resume(now());
   render();
