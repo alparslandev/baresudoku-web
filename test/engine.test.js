@@ -378,6 +378,14 @@ test("rakam once: kare secili degilken tus kilitlenir, kilitliyken dolu kareye d
   expect(g.selected).toBe(NONE);
   g.sticky = 0;
   g.select(b);
+  g.noteMode = true;
+  expect(g.key(d)).toBe(false);
+  expect(g.sticky).toBe(d);
+  expect(g.value[b]).toBe(d);
+  expect(g.selected).toBe(NONE);
+  g.noteMode = false;
+  g.sticky = 0;
+  g.select(b);
   expect(g.key(other)).toBe(true);
   expect(g.value[b]).toBe(other);
   expect(g.sticky).toBe(0);
@@ -394,6 +402,11 @@ test("rakam once: kare secili degilken tus kilitlenir, kilitliyken dolu kareye d
   expect(g.key(other)).toBe(false);
   expect(g.sticky).toBe(0);
   expect(g.selected).toBe(given);
+  expect(g.key(givenDigit)).toBe(false);
+  expect(g.selected).toBe(NONE);
+  expect(g.sticky).toBe(g.remaining(givenDigit) > 0 ? givenDigit : 0);
+  g.sticky = 0;
+  g.select(given);
   expect(g.tap(given)).toBe(false);
   expect(g.selected).toBe(NONE);
   expect(g.key(other)).toBe(false);
