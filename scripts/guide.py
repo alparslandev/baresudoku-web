@@ -283,10 +283,21 @@ def hint_text(slug, strings, ex):
     return text.replace("#", str(ex["digits"][0])) if "#" in text else text
 
 
+def question_nodes(url, pairs):
+    return [{"@type": "Question", "url": url + "#q%d" % i, "name": q,
+             "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for i, (q, a) in enumerate(pairs, 1)]
+
+
+def answer_details(pairs):
+    return ['<details><summary>%s</summary><p id="q%d">%s</p></details>' % (esc(q), i, esc(a))
+            for i, (q, a) in enumerate(pairs, 1)]
+
+
+
 def faq_html(heading, faq):
     parts = ["<h2>%s</h2>" % esc(heading)]
-    for question, answer in faq:
-        parts.append("<details><summary>%s</summary><p>%s</p></details>" % (esc(question), esc(answer)))
+    parts += answer_details(faq)
     return parts
 
 
@@ -399,7 +410,7 @@ def word_count(body):
 
 
 def jsonld(code, url, title, description, headline, faq, trail, published, modified, body):
-    questions = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]
+    questions = question_nodes(url, faq)
     crumbs = [{"@type": "ListItem", "position": 1, "name": NAME, "item": SITE + i18n.path(code)}]
     for k, (label, href) in enumerate(trail):
         crumbs.append({"@type": "ListItem", "position": k + 2, "name": label, "item": SITE + href})

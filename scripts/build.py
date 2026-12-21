@@ -3,6 +3,7 @@ import hashlib
 import html
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -143,9 +144,9 @@ def run(args, timeout):
     return subprocess.check_output(args, cwd=ROOT, stderr=subprocess.DEVNULL, timeout=timeout).decode("utf-8").strip()
 
 
-def lastmod_date():
+def lastmod_date(*paths):
     try:
-        value = run(["git", "log", "-1", "--format=%cs", "--", "src", "i18n", "static"], 10)
+        value = run(["git", "log", "-1", "--format=%cs", "--", *(paths or ("src", "i18n", "static"))], 10)
     except Exception:
         value = ""
     return value or datetime.date.today().isoformat()
@@ -200,8 +201,8 @@ def content(code, entry, languages, version, size, lastmod, web, learn, solver_c
     parts.append("<h2>%s</h2>" % f(entry["privacyHeading"]))
     parts.append("<p>%s</p>" % f(entry["privacy"]))
     parts.append("<h2>%s</h2>" % f(entry["faqHeading"]))
-    for question, answer in entry["faq"]:
-        parts.append("<details><summary>%s</summary><p>%s</p></details>" % (f(question), f(answer)))
+    parts += guide.answer_details([(fill(q, version, size), fill(a, version, size)) for q, a in entry["faq"]])
+
     author_links = "".join(' · <a href="%s" rel="me">%s</a>' % (TRACKED_LINKS.get(url, url), esc(label)) for label, url in AUTHOR_LINKS)
     about_link = '<a href="%s">%s</a> · ' % (about_path(code), f(entry["about"]["link"])) if code in ABOUT_CODES else ""
     parts.append('<p class="meta">%s%s · Web %s · Android %s%s · <a href="%s">%s</a> · <a href="%s">%s</a> · %s<a href="%s">%s</a> · %s <time datetime="%s">%s</time></p>' % (
@@ -228,7 +229,7 @@ def daily_content(code, entry, daily_codes, play_label):
 
 
 def tool_jsonld(code, url, tool, lastmod):
-    faq = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in tool["faq"]]
+    faq = guide.question_nodes(url, tool["faq"])
     graph = [
         {"@type": "WebSite", "@id": WEBSITE_ID, "url": SITE + "/", "name": NAME, "publisher": {"@id": PERSON_ID}},
         person_node(),
@@ -256,7 +257,7 @@ def solver_page(template, css, table, code, entry, guide_entry, explain, languag
     alternates.append('<link rel="alternate" hreflang="x-default" href="%s">' % solver_url("en"))
     guide_links = {slug: guide.tech_path(code, slug) for slug in guide_entry["tech"]}
     local = {"name": languages[code][0], "s": table[code], "solver": {k: v for k, v in solver.items() if k != "faq"}, "guide": guide_links, "play": i18n.path(code), "explain": explain}
-    faq = "".join("<details><summary>%s</summary><p>%s</p></details>" % (esc(q), esc(a)) for q, a in solver["faq"])
+    faq = "".join(guide.answer_details(solver["faq"]))
     crumbs = '<a href="%s">%s</a><span>›</span><span aria-current="page">%s</span>' % (i18n.path(code), NAME, esc(solver["h1"]))
     values = {
         "{{LANG}}": code,
@@ -301,7 +302,7 @@ def print_page(template, css, table, code, entry, guide_entry, languages, print_
     alternates = ['<link rel="alternate" hreflang="%s" href="%s">' % (c, print_url(c)) for c in print_codes]
     alternates.append('<link rel="alternate" hreflang="x-default" href="%s">' % print_url("en"))
     local = {"name": languages[code][0], "s": table[code], "print": {k: v for k, v in texts.items() if k != "faq"}}
-    faq = "".join("<details><summary>%s</summary><p>%s</p></details>" % (esc(q), esc(a)) for q, a in texts["faq"])
+    faq = "".join(guide.answer_details(texts["faq"]))
     crumbs = '<a href="%s">%s</a><span>›</span><span aria-current="page">%s</span>' % (i18n.path(code), NAME, esc(texts["h1"]))
     second = (solver_path(code), entry["solver"]["link"]) if code in solver_codes else (guide.index_path(code), labels["techniques"])
     values = {
@@ -352,7 +353,7 @@ def daily_jsonld(code, entry, lastmod):
         },
     ]
     if faq:
-        graph[2]["mainEntity"] = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]
+        graph[2]["mainEntity"] = guide.question_nodes(daily_url(code), faq)
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 
 
@@ -364,7 +365,7 @@ def jsonld(code, entry, languages, version, size, lastmod, web):
     def f(text):
         return fill(text, version, size)
     codes = list(languages)
-    faq = [{"@type": "Question", "name": f(q), "acceptedAnswer": {"@type": "Answer", "text": f(a)}} for q, a in entry["faq"]]
+    faq = guide.question_nodes(url_of(code), [(f(q), f(a)) for q, a in entry["faq"]])
     graph = [
         {"@type": "WebSite", "@id": WEBSITE_ID, "url": SITE + "/", "name": NAME, "inLanguage": codes, "publisher": {"@id": PERSON_ID}},
         person_node(),
@@ -560,7 +561,7 @@ def urlset(codes, resolve, lastmod_of):
     return urlset_of(url_entries(codes, resolve, lastmod_of))
 
 
-def sitemap_files(languages, guide_languages, lastmod, guide_dates, daily_codes, solver_codes, print_codes, app_codes, topic_codes):
+def sitemap_files(languages, guide_languages, lastmod, faq_date, guide_dates, daily_codes, solver_codes, print_codes, app_codes, topic_codes):
     files = {"sitemap-play.xml": urlset(languages, i18n.path, lambda c: lastmod), "sitemap-daily.xml": urlset(list(daily_codes), daily_path, lambda c: lastmod), "sitemap-solver.xml": urlset(solver_codes, solver_path, lambda c: lastmod), "sitemap-print.xml": urlset(print_codes, print_path, lambda c: lastmod), "sitemap-privacy.xml": urlset(languages, privacy_path, lambda c: lastmod), "sitemap-about.xml": urlset(ABOUT_CODES, about_path, lambda c: lastmod)}
     for slug in i18n.APP_SLUGS:
         files["sitemap-%s.xml" % slug] = urlset(app_codes, app_path(slug), lambda c: lastmod)
@@ -569,9 +570,10 @@ def sitemap_files(languages, guide_languages, lastmod, guide_dates, daily_codes,
     for name, resolve, codes in guide.sitemap_groups(guide_languages):
         files["sitemap-%s.xml" % name] = urlset(codes, resolve, lambda c: guide_dates[c][1])
     if FAQS:
-        files["sitemap-%s.xml" % faq.HUB] = urlset_of([url for resolve, codes in faq.sitemap_groups(FAQS) for url in url_entries(codes, resolve, lambda c: lastmod)])
-    newest = max([lastmod] + [d[1] for d in guide_dates.values()])
-    entries = "".join("<sitemap><loc>%s/%s</loc><lastmod>%s</lastmod></sitemap>\n" % (SITE, name, newest) for name in files)
+        files["sitemap-%s.xml" % faq.HUB] = urlset_of([url for resolve, codes in faq.sitemap_groups(FAQS) for url in url_entries(codes, resolve, lambda c: faq_date)])
+    def newest(xml):
+        return max(re.findall(r"<lastmod>([^<]+)</lastmod>", xml))
+    entries = "".join("<sitemap><loc>%s/%s</loc><lastmod>%s</lastmod></sitemap>\n" % (SITE, name, newest(xml)) for name, xml in files.items())
     files["sitemap.xml"] = '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</sitemapindex>\n' % entries
     return files
 
@@ -664,7 +666,7 @@ def app_page(template, css, code, entry, slug, codes, languages, version, size, 
     resolve = app_path(slug)
     url = SITE + resolve(code)
     target = APP_TARGETS[slug]
-    faq = [{"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in texts["faq"]]
+    faq = guide.question_nodes(url, [(plain(q), plain(a)) for q, a in texts["faq"]])
     graph = [
         {
             "@type": ["WebPage", "FAQPage"], "@id": url + "#webpage", "url": url, "name": plain(texts["title"]), "description": plain(texts["description"]),
@@ -686,7 +688,7 @@ def app_page(template, css, code, entry, slug, codes, languages, version, size, 
     if slug == "android":
         get = get[:-4] + ' · <a href="%s">%s</a></p>' % (APK_URL, f(entry["androidLink"]))
     body = ["<p>%s</p>" % f(texts["intro"]), get, "<ul>%s</ul>" % "".join("<li>%s</li>" % f(item) for item in texts["facts"]), "<h2>%s</h2>" % f(entry["faqHeading"])]
-    body += ["<details><summary>%s</summary><p>%s</p></details>" % (f(q), f(a)) for q, a in texts["faq"]]
+    body += guide.answer_details([(plain(q), plain(a)) for q, a in texts["faq"]])
     body += [get, "<p>%s</p>" % app_links(code, entry, slug)]
     body.append('<script type="application/ld+json">%s</script>' % json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"))
     values = {
@@ -944,13 +946,14 @@ def main():
     names = {code: languages[code][0] for code in languages}
     guide_count, guide_dates = guide.write_all(write, dist, read("src", "guide.html"), css, guides, site, table, examples, names)
     topic_count = topics.write_all(write, dist, read("src", "guide.html"), css, TOPIC_CODES, site, guides, table, examples, names, lastmod)
-    faq_count = faq.write_all(write, dist, read("src", "guide.html"), css, FAQS, site, guides, names, lastmod)
+    faq_date = lastmod_date(faq.SOURCE)
+    faq_count = faq.write_all(write, dist, read("src", "guide.html"), css, FAQS, site, guides, names, faq_date)
     not_found = read("src", "404.html").replace("{{CSS}}", css).replace("{{LANGUAGE_LINKS}}", language_links(languages))
     write(dist, "404.html", not_found)
     write(dist, "sw.js", read("src", "sw.js").replace("{{HASH}}", digest.hexdigest()[:10]))
     shutil.copytree(os.path.join(ROOT, "static"), dist, dirs_exist_ok=True)
     icons.write(dist)
-    sitemaps = sitemap_files(languages, guides, lastmod, guide_dates, daily_codes, solver_codes, print_codes, app_codes, TOPIC_CODES)
+    sitemaps = sitemap_files(languages, guides, lastmod, faq_date, guide_dates, daily_codes, solver_codes, print_codes, app_codes, TOPIC_CODES)
     write(dist, "_headers", headers_file([name for name in sitemaps if name != "sitemap.xml"]))
     write(dist, "_redirects", redirects_file(removed_languages()))
     write(dist, "robots.txt", robots_file())

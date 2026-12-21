@@ -206,6 +206,6 @@ def full_text_lines(faqs):
     for slug in SLUGS:
         page = entry["categories"][slug]
         lines += ["", "## " + page["h1"], "", SITE + page_path(slug)("en")]
-        for question, answer in page["qa"]:
-            lines += ["", "### " + question, guide.plain(answer)]
+        for i, (question, answer) in enumerate(page["qa"], 1):
+            lines += ["", "### " + question, SITE + page_path(slug)("en") + "#q%d" % i, guide.plain(answer)]
     return lines
