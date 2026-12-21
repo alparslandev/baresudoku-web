@@ -11,7 +11,7 @@ const S_TIMER = S_MASTER + 12, S_SHORTCUTS = S_MASTER + 13, S_ENTER = S_MASTER +
 const S_ARCHIVE = S_MASTER + 17, S_SOLVERS = S_MASTER + 18, S_FASTER = S_MASTER + 19, S_WEEKLY = S_MASTER + 20;
 const S_COLOR = S_MASTER + 21, S_CORNER = S_MASTER + 22, S_SHARED = S_MASTER + 23, S_SUPPORT = S_MASTER + 24;
 const S_THEME = S_MASTER + 25, S_THEME_NAME = S_MASTER + 26, S_LIMIT = S_THEME_NAME + 5, S_MISTAKES = S_THEME_NAME + 6;
-const S_RESUME = S_THEME_NAME + 7;
+const S_RESUME = S_THEME_NAME + 7, S_SETTINGS = S_RESUME + 1, S_THEME_LATER = S_RESUME + 2;
 const SHORTCUTS = [['1-9', S_ENTER], ['\u2190 \u2191 \u2192 \u2193', S_MOVE], ['Backspace, 0', S_UNDO + 1], ['N', S_UNDO + 2], ['F', S_UNDO + 3], ['U, Ctrl+Z', S_UNDO], ['H', S_UNDO + 4], ['C', S_COLOR], ['Esc', S_MENU], ['?', S_SHORTCUTS]];
 const KEY = 'baresudoku';
 const $ = id => document.getElementById(id);
@@ -42,7 +42,7 @@ let archiveMonth = '';
 let weeklyPuzzle = null;
 let compare = null;
 let showTimer = fetchStored(TIMER_KEY) !== '0';
-const THEMES = 5, PAPER = 4, THEME_KEY = KEY + '.theme';
+const THEMES = 8, PAPER = 4, FULL_THEMES = { 4: '#f3e9d2', 5: '#101a2e', 6: '#e8ecdc', 7: '#f9e9ee' }, THEME_KEY = KEY + '.theme';
 let theme = Math.max(0, Math.min(THEMES - 1, parseInt(fetchStored(THEME_KEY), 10) || 0));
 let colorMode = false;
 let pendingShared = null;
@@ -213,7 +213,7 @@ function applyTheme() {
   else delete root.dataset.theme;
   document.querySelectorAll('meta[name="theme-color"]').forEach(m => {
     if (!m.dataset.base) m.dataset.base = m.content;
-    m.content = theme === PAPER ? '#f3e9d2' : m.dataset.base;
+    m.content = FULL_THEMES[theme] || m.dataset.base;
   });
   document.querySelectorAll('#theme-row button').forEach(b => {
     const on = +b.dataset.theme === theme;
@@ -237,7 +237,7 @@ function renderLabels() {
   $('cancel-btn').textContent = strings[S_CANCEL];
   $('settings-back').textContent = $('levels-back').textContent = strings[S_CANCEL];
   $('new-btn').textContent = $('levels-title').textContent = strings[S_NEW];
-  $('settings-btn').textContent = $('settings-title').textContent = settingsWord();
+  $('settings-btn').textContent = $('settings-title').textContent = strings[S_SETTINGS];
   $('restart-btn').textContent = strings[S_RESTART];
   $('lang-label').textContent = strings[S_LANGUAGE];
   $('android').textContent = strings[S_ANDROID];
@@ -261,7 +261,7 @@ function renderLabels() {
   weekly.href = DAILY_PATH + '?w=' + isoWeek(new Date());
   weekly.hidden = !DAILY || !!WEEK || !weeklyAvailable();
   $('theme-label').textContent = strings[S_THEME] + ':';
-  document.querySelectorAll('#theme-row button').forEach(b => b.setAttribute('aria-label', strings[S_THEME] + ': ' + strings[S_THEME_NAME + +b.dataset.theme]));
+  document.querySelectorAll('#theme-row button').forEach(b => b.setAttribute('aria-label', strings[S_THEME] + ': ' + themeName(+b.dataset.theme)));
   $('keys-btn').textContent = strings[S_SHORTCUTS];
   $('keys-btn').hidden = matchMedia('(pointer: coarse)').matches;
   $('support-btn').textContent = strings[S_SUPPORT];
@@ -365,8 +365,8 @@ function focusCell() {
   cells[i].focus({ preventScroll: true });
 }
 
-function settingsWord() {
-  return { tr: 'Ayarlar', de: 'Einstellungen', es: 'Ajustes', fr: 'R\u00e9glages' }[$('lang').value.split('-')[0]] || 'Settings';
+function themeName(k) {
+  return strings[k < 5 ? S_THEME_NAME + k : S_THEME_LATER + k - 5];
 }
 
 function focusPanel() {
