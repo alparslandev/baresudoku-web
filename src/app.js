@@ -536,6 +536,7 @@ function render() {
     if (solved) lines.push(...compareLines());
     $('panel-sub').textContent = lines.join('\n');
     $('share-btn').hidden = !solved;
+    $('panel').classList.toggle('card', solved && !menuOpen);
     $('errors-btn').textContent = strings[S_ERRORS] + ': ' + strings[game.showErrors ? S_ON : S_OFF];
     $('timer-btn').textContent = strings[S_TIMER] + ': ' + strings[showTimer ? S_ON : S_OFF];
     $('limit-btn').textContent = strings[S_LIMIT] + ': ' + (game.limited ? MISTAKE_LIMIT : strings[S_OFF]);
