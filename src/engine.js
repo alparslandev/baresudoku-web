@@ -2545,7 +2545,8 @@ class Game {
     }
     if (this.selected !== NONE) {
       if (this.canEdit() && (this.noteMode ? !this.value[this.selected] : this.value[this.selected] !== d)) return this.enter(d);
-      return false;
+      if (!this.active || this.over() || !this.settled(this.selected)) return false;
+      this.selected = NONE;
     }
     this.sticky = this.remaining(d) <= 0 ? 0 : d;
     return false;

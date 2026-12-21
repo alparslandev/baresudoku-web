@@ -315,7 +315,10 @@ test("yanlislar gorunurken dogru rakam degistirilemez ve silinemez, geri alinabi
   s.showErrors = true;
   s.select(a);
   expect(s.key(d) && s.settled(a)).toBe(true);
-  expect(!s.key(other) && !s.erase() && s.value[a] === d).toBe(true);
+  expect(!s.key(other) && s.value[a] === d && s.selected === NONE && s.sticky === other).toBe(true);
+  s.sticky = 0;
+  s.select(a);
+  expect(!s.erase() && s.value[a] === d).toBe(true);
   s.sticky = other;
   expect(!s.tap(a) && s.value[a] === d && s.sticky === d).toBe(true);
   s.sticky = 0;
