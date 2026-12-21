@@ -224,17 +224,20 @@ function applyTheme() {
 
 function renderLabels() {
   toolButtons.forEach((b, i) => { b.querySelector('span').textContent = strings[i < 5 ? S_UNDO + i : S_COLOR]; });
-  document.querySelectorAll('#panel [data-level]').forEach(b => {
+  document.querySelectorAll('#levels [data-level]').forEach(b => {
     const name = levelName(+b.dataset.level);
     b.hidden = name === undefined || (!!WEEK && +b.dataset.level !== 4);
     b.parentNode.hidden = b.hidden;
     b.textContent = name || '';
   });
-  document.querySelectorAll('#panel [data-resume]').forEach(b => {
+  document.querySelectorAll('#levels [data-resume]').forEach(b => {
     b.textContent = strings[S_RESUME];
     b.setAttribute('aria-label', strings[S_RESUME] + ', ' + levelName(+b.dataset.resume));
   });
   $('cancel-btn').textContent = strings[S_CANCEL];
+  $('settings-back').textContent = $('levels-back').textContent = strings[S_CANCEL];
+  $('new-btn').textContent = $('levels-title').textContent = strings[S_NEW];
+  $('settings-btn').textContent = $('settings-title').textContent = settingsWord();
   $('restart-btn').textContent = strings[S_RESTART];
   $('lang-label').textContent = strings[S_LANGUAGE];
   $('android').textContent = strings[S_ANDROID];
@@ -360,6 +363,10 @@ function cellLabel(i, v, notes, corner, wrong) {
 function focusCell() {
   const i = game.selected >= 0 ? game.selected : 40;
   cells[i].focus({ preventScroll: true });
+}
+
+function settingsWord() {
+  return { tr: 'Ayarlar', de: 'Einstellungen', es: 'Ajustes', fr: 'R\u00e9glages' }[$('lang').value.split('-')[0]] || 'Settings';
 }
 
 function focusPanel() {
@@ -512,6 +519,8 @@ function render() {
   $('panel').hidden = !!dialog;
   $('stats').hidden = dialog !== 'stats';
   $('keys-help').hidden = dialog !== 'keys';
+  $('settings').hidden = dialog !== 'settings';
+  $('levels').hidden = dialog !== 'levels';
   $('archive').hidden = dialog !== 'archive';
   $('shared').hidden = dialog !== 'shared';
   if (overlay) {
@@ -525,14 +534,13 @@ function render() {
     if (best) lines.push(strings[S_BEST] + ': ' + clock(best * 1000));
     if (solved && game.limited) lines.push(mistakesLine());
     if (solved) lines.push(...compareLines());
-    if (!solved || !DAILY) lines.push(strings[S_NEW]);
     $('panel-sub').textContent = lines.join('\n');
     $('share-btn').hidden = !solved;
     $('errors-btn').textContent = strings[S_ERRORS] + ': ' + strings[game.showErrors ? S_ON : S_OFF];
     $('timer-btn').textContent = strings[S_TIMER] + ': ' + strings[showTimer ? S_ON : S_OFF];
     $('limit-btn').textContent = strings[S_LIMIT] + ': ' + (game.limited ? MISTAKE_LIMIT : strings[S_OFF]);
-    if (WEEK) $('panel').querySelector('[data-level="4"]').disabled = !weeklyPuzzle;
-    document.querySelectorAll('#panel [data-resume]').forEach(b => { b.hidden = !hasHalf(+b.dataset.resume); });
+    if (WEEK) $('levels').querySelector('[data-level="4"]').disabled = !weeklyPuzzle;
+    document.querySelectorAll('#levels [data-resume]').forEach(b => { b.hidden = !hasHalf(+b.dataset.resume); });
     $('cancel-btn').hidden = !cancellable();
     $('restart-btn').hidden = !game.active;
     $('share-puzzle-btn').hidden = !game.active || DAILY || solved;
@@ -578,6 +586,7 @@ function stashHalf() {
 function resumeHalf(level) {
   if (generating || DAILY) return;
   if (playingHalf() && game.level === level) {
+    dialog = '';
     closeMenu();
     return;
   }
@@ -587,6 +596,7 @@ function resumeHalf(level) {
     render();
     return;
   }
+  dialog = '';
   stashHalf();
   const showErrors = game.showErrors, limited = game.limited;
   game.load(saved);
@@ -774,12 +784,13 @@ function openDialog(name) {
   if (name === 'stats') renderStats();
   else if (name === 'keys') renderKeys();
   else if (name === 'shared') renderShared();
+  else if (name === 'settings' || name === 'levels') {}
   else {
     archiveMonth = (dailyDate || localDate()).slice(0, 7);
     renderArchive();
   }
   render();
-  $(name === 'stats' ? 'stats-back' : name === 'keys' ? 'keys-back' : name === 'shared' ? 'shared-play' : 'archive-back').focus();
+  $(name === 'stats' ? 'stats-back' : name === 'keys' ? 'keys-back' : name === 'settings' ? 'settings-back' : name === 'levels' ? 'levels-back' : name === 'shared' ? 'shared-play' : 'archive-back').focus();
 }
 
 function closeDialog() {
@@ -787,9 +798,10 @@ function closeDialog() {
     declineShared();
     return;
   }
-  dialog = '';
+  dialog = dialog === 'keys' ? 'settings' : '';
   render();
-  focusPanel();
+  if (dialog) $('settings-back').focus();
+  else focusPanel();
 }
 
 function renderShared() {
@@ -988,6 +1000,7 @@ function closeMenu() {
 function startGame(level) {
   if (generating || (WEEK && !weeklyPuzzle)) return;
   menuOpen = false;
+  dialog = '';
   generating = true;
   pendingLevel = level;
   game.pause(now());
@@ -1025,6 +1038,7 @@ function startGame(level) {
 function restartGame() {
   if (generating || !game.active) return;
   menuOpen = false;
+  dialog = '';
   if (game.solved) {
     meta = { t: now(), d: false };
     beacon({ e: 'start', k: game.level });
@@ -1146,8 +1160,8 @@ function bind() {
   });
   $('menu-btn').addEventListener('click', openMenu);
   $('overlay').addEventListener('click', e => { if (e.target === $('overlay')) closeMenu(); });
-  document.querySelectorAll('#panel [data-level]').forEach(b => b.addEventListener('click', () => startGame(+b.dataset.level)));
-  document.querySelectorAll('#panel [data-resume]').forEach(b => b.addEventListener('click', () => resumeHalf(+b.dataset.resume)));
+  document.querySelectorAll('#levels [data-level]').forEach(b => b.addEventListener('click', () => startGame(+b.dataset.level)));
+  document.querySelectorAll('#levels [data-resume]').forEach(b => b.addEventListener('click', () => resumeHalf(+b.dataset.resume)));
   $('errors-btn').addEventListener('click', () => { game.showErrors = !game.showErrors; save(); render(); });
   $('limit-btn').addEventListener('click', () => { game.limited = !game.limited; save(); render(); });
   $('timer-btn').addEventListener('click', () => {
@@ -1163,6 +1177,10 @@ function bind() {
     applyTheme();
   }));
   $('keys-back').addEventListener('click', closeDialog);
+  $('settings-btn').addEventListener('click', () => openDialog('settings'));
+  $('new-btn').addEventListener('click', () => openDialog('levels'));
+  $('levels-back').addEventListener('click', closeDialog);
+  $('settings-back').addEventListener('click', closeDialog);
   $('shared-play').addEventListener('click', acceptShared);
   $('shared-back').addEventListener('click', declineShared);
   $('archive-back').addEventListener('click', closeDialog);

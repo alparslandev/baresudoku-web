@@ -68,24 +68,34 @@
 <h2 id="panel-title">Bare Sudoku</h2>
 <p id="panel-sub"></p>
 <button type="button" id="share-btn" hidden></button>
-<div class="level"><button type="button" data-level="0"></button><button type="button" data-resume="0" hidden></button></div>
-<div class="level"><button type="button" data-level="1"></button><button type="button" data-resume="1" hidden></button></div>
-<div class="level"><button type="button" data-level="2"></button><button type="button" data-resume="2" hidden></button></div>
-<div class="level"><button type="button" data-level="3"></button><button type="button" data-resume="3" hidden></button></div>
-<div class="level"><button type="button" data-level="4"></button><button type="button" data-resume="4" hidden></button></div>
-<div class="pair"><button type="button" id="errors-btn"></button><button type="button" id="timer-btn"></button></div>
-<button type="button" id="limit-btn"></button>
-<button type="button" id="restart-btn"></button>
+<a id="support-btn" class="btn" href="https://apps.apple.com/app/id6817510508" hidden></a>
+<button type="button" id="new-btn"></button>
 <button type="button" id="share-puzzle-btn" hidden></button>
 <div class="pair"><button type="button" id="stats-btn"></button><button type="button" id="archive-btn" hidden></button></div>
 <a id="weekly-btn" class="btn" hidden></a>
 <a id="daily-btn" class="btn" hidden></a>
 <a id="play-btn" class="btn" hidden></a>
+<button type="button" id="settings-btn"></button>
+<button type="button" id="cancel-btn"></button>
+</div>
+<div id="levels" role="dialog" aria-modal="true" aria-labelledby="levels-title" hidden>
+<h2 id="levels-title"></h2>
+<div class="level"><button type="button" data-level="0"></button><button type="button" data-resume="0" hidden></button></div>
+<div class="level"><button type="button" data-level="1"></button><button type="button" data-resume="1" hidden></button></div>
+<div class="level"><button type="button" data-level="2"></button><button type="button" data-resume="2" hidden></button></div>
+<div class="level"><button type="button" data-level="3"></button><button type="button" data-resume="3" hidden></button></div>
+<div class="level"><button type="button" data-level="4"></button><button type="button" data-resume="4" hidden></button></div>
+<button type="button" id="restart-btn"></button>
+<button type="button" id="levels-back"></button>
+</div>
+<div id="settings" role="dialog" aria-modal="true" aria-labelledby="settings-title" hidden>
+<h2 id="settings-title"></h2>
+<div class="pair"><button type="button" id="errors-btn"></button><button type="button" id="timer-btn"></button></div>
+<button type="button" id="limit-btn"></button>
 <div id="theme-row"><span id="theme-label"></span><button type="button" data-theme="0"><i></i></button><button type="button" data-theme="1"><i></i></button><button type="button" data-theme="2"><i></i></button><button type="button" data-theme="3"><i></i></button><button type="button" data-theme="4"><i></i></button></div>
 <button type="button" id="keys-btn" hidden></button>
-<a id="support-btn" class="btn" href="https://apps.apple.com/app/id6817510508" hidden></a>
 <label><span id="lang-label"></span><select id="lang">{{OPTIONS}}</select></label>
-<button type="button" id="cancel-btn"></button>
+<button type="button" id="settings-back"></button>
 </div>
 <div id="stats" role="dialog" aria-modal="true" aria-labelledby="stats-title" hidden>
 <h2 id="stats-title"></h2>
