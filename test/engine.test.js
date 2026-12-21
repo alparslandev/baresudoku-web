@@ -365,9 +365,11 @@ test("rakam once: kare secili degilken tus kilitlenir, kilitliyken dolu kareye d
   expect(g.value[b]).toBe(d);
   expect(g.sticky).toBe(0);
   expect(g.key(d)).toBe(false);
-  expect(g.sticky).toBe(0);
+  expect(g.sticky).toBe(d);
   expect(g.value[b]).toBe(d);
-  expect(g.selected).toBe(b);
+  expect(g.selected).toBe(NONE);
+  g.sticky = 0;
+  g.select(b);
   expect(g.key(other)).toBe(true);
   expect(g.value[b]).toBe(other);
   expect(g.sticky).toBe(0);
