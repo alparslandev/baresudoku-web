@@ -326,6 +326,11 @@ test("yanlislar gorunurken dogru rakam degistirilemez ve silinemez, geri alinabi
   s.showErrors = false;
   s.select(a);
   expect(s.key(d) && !s.settled(a) && s.key(other) && s.value[a] === other).toBe(true);
+  const n = new Game();
+  n.start(puzzle, e.solution, 0);
+  n.noteMode = true;
+  n.sticky = d;
+  expect(n.tap(a) && n.notes[a] !== 0 && n.erase() && n.notes[a] === 0 && n.sticky === d).toBe(true);
 });
 
 test("rakam once: kare secili degilken tus kilitlenir, kilitliyken dolu kareye dokunus o rakama gecer, yanlis rakam duzeltilir, dokunulan hucrelere yazilir, kilitliyken hucre secimi yoktur", () => {

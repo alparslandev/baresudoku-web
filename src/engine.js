@@ -2442,6 +2442,7 @@ class Game {
     this.rating = 0;
     this.selected = NONE;
     this.sticky = 0;
+    this.recent = NONE;
     this.brush = NONE;
     this.elapsed = 0;
     this.running = false;
@@ -2482,6 +2483,7 @@ class Game {
     this.cornerMode = false;
     this.selected = NONE;
     this.sticky = 0;
+    this.recent = NONE;
     this.brush = NONE;
     this.elapsed = 0;
     this.running = false;
@@ -2570,10 +2572,17 @@ class Game {
     this.selected = cell;
     const changed = this.enter(this.sticky);
     this.selected = NONE;
+    this.recent = cell;
     return changed;
   }
 
   erase() {
+    if (this.selected === NONE && this.sticky && this.recent !== NONE) {
+      this.selected = this.recent;
+      const changed = this.erase();
+      this.selected = NONE;
+      return changed;
+    }
     if (!this.canEdit() || (!this.value[this.selected] && !this.notes[this.selected] && !this.corner[this.selected])) return false;
     this.touch(this.selected);
     if (this.value[this.selected]) this.lift(this.selected);
