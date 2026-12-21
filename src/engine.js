@@ -2583,6 +2583,7 @@ class Game {
       this.selected = NONE;
       return changed;
     }
+    if (this.selected === NONE && !this.sticky) return this.clearNotes();
     if (!this.canEdit() || (!this.value[this.selected] && !this.notes[this.selected] && !this.corner[this.selected])) return false;
     this.touch(this.selected);
     if (this.value[this.selected]) this.lift(this.selected);
@@ -2752,6 +2753,17 @@ class Game {
       this.touch(i);
       this.notes[i] = 0;
     }
+  }
+
+  clearNotes() {
+    if (!this.active || this.over()) return false;
+    for (let i = 0; i < 81; i++) {
+      if (this.value[i] || (!this.notes[i] && !this.corner[i])) continue;
+      this.touch(i);
+      this.notes[i] = 0;
+      this.corner[i] = 0;
+    }
+    return this.commitSweep();
   }
 
   fillNotes() {

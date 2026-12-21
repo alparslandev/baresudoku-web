@@ -331,6 +331,9 @@ test("yanlislar gorunurken dogru rakam degistirilemez ve silinemez, geri alinabi
   n.noteMode = true;
   n.sticky = d;
   expect(n.tap(a) && n.notes[a] !== 0 && n.erase() && n.notes[a] === 0 && n.sticky === d).toBe(true);
+  n.sticky = 0;
+  n.select(a);
+  expect(n.key(d) && n.notes[a] !== 0 && !n.tap(a) && n.selected === NONE && n.erase() && n.notes[a] === 0 && n.undo() && n.notes[a] !== 0).toBe(true);
 });
 
 test("rakam once: kare secili degilken tus kilitlenir, kilitliyken dolu kareye dokunus o rakama gecer, yanlis rakam duzeltilir, dokunulan hucrelere yazilir, kilitliyken hucre secimi yoktur", () => {
