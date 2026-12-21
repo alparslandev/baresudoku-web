@@ -2498,7 +2498,7 @@ class Game {
   }
 
   canEdit() {
-    return this.active && !this.over() && this.selected >= 0 && this.given[this.selected] === 0;
+    return this.active && !this.over() && this.selected >= 0 && this.given[this.selected] === 0 && !this.settled(this.selected);
   }
 
   select(cell) {
@@ -2655,6 +2655,10 @@ class Game {
     if (!v) return false;
     for (const p of PEERS[cell]) if (this.value[p] === v) return true;
     return false;
+  }
+
+  settled(cell) {
+    return (this.showErrors || this.limited) && !this.given[cell] && this.value[cell] !== 0 && this.value[cell] === this.solution[cell];
   }
 
   wrong(cell) {

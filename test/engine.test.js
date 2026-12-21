@@ -304,6 +304,27 @@ test("hata hakki: yanlis sayilir, geri al dusurmez, ucuncude oyun biter, kapatin
   expect(idleCopy.load(JSON.parse(JSON.stringify(idle.save(0)))) && !idleCopy.active && idleCopy.limited).toBe(true);
 });
 
+test("yanlislar gorunurken dogru rakam degistirilemez ve silinemez, geri alinabilir", () => {
+  const e = new Sudoku();
+  const puzzle = e.generate(0);
+  const s = new Game();
+  s.start(puzzle, e.solution, 0);
+  const a = puzzle.findIndex(v => !v);
+  const d = e.solution[a];
+  const other = d === 9 ? 1 : d + 1;
+  s.showErrors = true;
+  s.select(a);
+  expect(s.key(d) && s.settled(a)).toBe(true);
+  expect(!s.key(other) && !s.erase() && s.value[a] === d).toBe(true);
+  s.sticky = other;
+  expect(!s.tap(a) && s.value[a] === d && s.sticky === d).toBe(true);
+  s.sticky = 0;
+  expect(s.undo() && s.value[a] === 0).toBe(true);
+  s.showErrors = false;
+  s.select(a);
+  expect(s.key(d) && !s.settled(a) && s.key(other) && s.value[a] === other).toBe(true);
+});
+
 test("rakam once: kare secili degilken tus kilitlenir, kilitliyken dolu kareye dokunus o rakama gecer, yanlis rakam duzeltilir, dokunulan hucrelere yazilir, kilitliyken hucre secimi yoktur", () => {
   const e = new Sudoku();
   const puzzle = e.generate(0);
