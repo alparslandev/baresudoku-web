@@ -57,6 +57,9 @@ button:disabled{color:var(--muted);cursor:default}
 #msg.bad{color:var(--wrong)}
 #msg small{color:var(--muted)}
 #msg a{color:inherit;text-decoration:underline;margin-inline-start:8px}
+#row-act{align-self:center;height:calc(var(--msg-h)*.74);min-height:30px;max-width:100%;padding:0 calc(var(--msg-h)*.52);border-radius:999px;font-weight:600;font-size:inherit;background:var(--same);color:var(--accent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#row-act.finish{background:var(--accent);color:var(--bg)}
+@media(prefers-contrast:more){#row-act.redo{background:none;box-shadow:inset 0 0 0 2px var(--accent)}}
 #tools{display:grid;grid-template-columns:repeat(6,1fr);gap:calc(var(--board)/74);width:var(--board);align-self:center;margin-top:calc(var(--pad)*2)}
 #tools button{height:calc(var(--board)*.175);border-radius:calc(var(--board)/6*.15);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--board)*.017);font-size:max(9px,var(--board)*.03);padding:0 2px;overflow:hidden}
 #tools button span{max-width:100%;hyphens:auto;-webkit-hyphens:auto}

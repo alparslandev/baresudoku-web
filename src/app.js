@@ -11,8 +11,8 @@ const S_TIMER = S_MASTER + 12, S_SHORTCUTS = S_MASTER + 13, S_ENTER = S_MASTER +
 const S_ARCHIVE = S_MASTER + 17, S_SOLVERS = S_MASTER + 18, S_FASTER = S_MASTER + 19, S_WEEKLY = S_MASTER + 20;
 const S_COLOR = S_MASTER + 21, S_CORNER = S_MASTER + 22, S_SHARED = S_MASTER + 23, S_SUPPORT = S_MASTER + 24;
 const S_THEME = S_MASTER + 25, S_THEME_NAME = S_MASTER + 26, S_LIMIT = S_THEME_NAME + 5, S_MISTAKES = S_THEME_NAME + 6;
-const S_RESUME = S_THEME_NAME + 7, S_SETTINGS = S_RESUME + 1, S_THEME_LATER = S_RESUME + 2;
-const SHORTCUTS = [['1-9', S_ENTER], ['\u2190 \u2191 \u2192 \u2193', S_MOVE], ['Backspace, 0', S_UNDO + 1], ['N', S_UNDO + 2], ['F', S_UNDO + 3], ['U, Ctrl+Z', S_UNDO], ['H', S_UNDO + 4], ['C', S_COLOR], ['Esc', S_MENU], ['?', S_SHORTCUTS]];
+const S_RESUME = S_THEME_NAME + 7, S_SETTINGS = S_RESUME + 1, S_THEME_LATER = S_RESUME + 2, S_FINISH = S_RESUME + 5, S_REDO = S_RESUME + 6;
+const SHORTCUTS = [['1-9', S_ENTER], ['\u2190 \u2191 \u2192 \u2193', S_MOVE], ['Backspace, 0', S_UNDO + 1], ['N', S_UNDO + 2], ['F', S_UNDO + 3], ['U, Ctrl+Z', S_UNDO], ['Shift+U, Ctrl+Y', S_REDO], ['H', S_UNDO + 4], ['C', S_COLOR], ['Esc', S_MENU], ['?', S_SHORTCUTS]];
 const KEY = 'baresudoku';
 const $ = id => document.getElementById(id);
 const now = () => Date.now();
@@ -425,6 +425,18 @@ function resumeIfAllowed() {
   renderTime();
 }
 
+const rowButton = document.createElement('button');
+rowButton.type = 'button';
+rowButton.id = 'row-act';
+rowButton.addEventListener('click', () => act('row'));
+$('msg').addEventListener('click', e => { if (e.target === e.currentTarget && rowAction()) act('row'); });
+
+function rowAction() {
+  if (!game.active || game.over() || generating || game.hintActive()) return '';
+  if (game.finishable()) return 'finish';
+  return game.canRedo() ? 'redo' : '';
+}
+
 function render() {
   $('level').textContent = generating ? levelName(pendingLevel) : game.active ? levelText() : '';
   renderTime();
@@ -466,7 +478,13 @@ function render() {
   }
   const msg = $('msg');
   msg.className = '';
+  const row = rowAction();
   if (generating) msg.textContent = strings[S_PREPARING];
+  else if (row) {
+    if (msg.childNodes.length !== 1 || msg.firstChild !== rowButton) msg.replaceChildren(rowButton);
+    rowButton.textContent = strings[row === 'finish' ? S_FINISH : S_REDO];
+    rowButton.className = row;
+  }
   else if (hintOn) {
     if (game.hintKind === HINT_WRONG) {
       msg.className = 'bad';
@@ -1059,6 +1077,11 @@ function act(kind, d) {
   if (kind === 'digit' && colorMode) changed = d <= 7 && game.paint(d <= 6 ? d : 0);
   else if (kind === 'digit') changed = game.key(d);
   else if (kind === 'undo') changed = game.undo();
+  else if (kind === 'redo') changed = game.redo();
+  else if (kind === 'row') {
+    const row = rowAction();
+    changed = row === 'finish' ? game.finish() : row === 'redo' && game.redo();
+  }
   else if (kind === 'erase') changed = colorMode ? game.paint(0) : game.erase();
   else if (kind === 'notes') { game.cycleNotes(); changed = true; }
   else if (kind === 'color') {
@@ -1198,7 +1221,8 @@ function bind() {
     if (e.target && e.target.tagName === 'SELECT') return;
     const k = e.key;
     if (e.metaKey || e.ctrlKey) {
-      if (k === 'z' || k === 'Z') { act('undo'); e.preventDefault(); }
+      if (k === 'z' || k === 'Z') { act(e.shiftKey ? 'redo' : 'undo'); e.preventDefault(); }
+      else if (k === 'y' || k === 'Y') { act('redo'); e.preventDefault(); }
       return;
     }
     if (menuOpen || (game.active && game.solved) || generating) {
@@ -1211,7 +1235,7 @@ function bind() {
     else if (k.startsWith('Arrow')) move(k);
     else if (k === 'n' || k === 'N') act('notes');
     else if (k === 'c' || k === 'C') act('color');
-    else if (k === 'u' || k === 'U') act('undo');
+    else if (k === 'u' || k === 'U') act(e.shiftKey ? 'redo' : 'undo');
     else if (k === 'h' || k === 'H') act('hint');
     else if (k === 'f' || k === 'F') act('fill');
     else if (k === 'Escape') {
