@@ -635,3 +635,150 @@ test('notlari doldur gizler ve elemeleri geri getirir', () => {
   expect(g.fillNotes()).toBe(true);
   for (let i = 0; i < 81; i++) if (!g.value[i]) expect(g.notes[i]).toBe(kept[i] & candidates(g.value, i));
 });
+
+const singlesLeft = g => {
+  let empty = 0;
+  for (let i = 0; i < 81; i++) {
+    if (g.value[i]) {
+      if (g.value[i] !== g.solution[i]) return false;
+      continue;
+    }
+    const m = candidates(g.value, i);
+    if (!m || (m & (m - 1))) return false;
+    empty++;
+  }
+  return empty > 0;
+};
+
+test("bitir: her bos karenin tek adayi kalinca cikar, yanlis varken ve kaybedince cikmaz, tek kayitla cozer", () => {
+  const e = new Sudoku(4242);
+  const puzzle = e.generate(1);
+  const g = new Game();
+  g.start(puzzle, e.solution.slice(), 1);
+  expect(g.finishable()).toBe(false);
+  expect(g.finish()).toBe(false);
+  let done = false;
+  for (let i = 0; i < 81 && !done; i++) {
+    if (g.value[i]) continue;
+    const expected = singlesLeft(g);
+    expect(g.finishable()).toBe(expected);
+    if (expected) {
+      g.select(i);
+      expect(g.enter(g.solution[i] === 9 ? 1 : g.solution[i] + 1)).toBe(true);
+      expect(g.finishable()).toBe(false);
+      expect(g.undo()).toBe(true);
+      expect(g.finishable()).toBe(true);
+      g.select(NONE);
+      const before = g.value.slice();
+      const count = g.history.length;
+      expect(g.finish()).toBe(true);
+      expect(g.solved).toBe(true);
+      expect(g.history.length).toBe(count + 1);
+      expect(g.value).toEqual(g.solution);
+      expect(g.finishable()).toBe(false);
+      g.solved = false;
+      expect(g.undo()).toBe(true);
+      expect(g.value).toEqual(before);
+      expect(g.finish()).toBe(true);
+      done = true;
+      continue;
+    }
+    g.select(i);
+    expect(g.enter(g.solution[i])).toBe(true);
+  }
+  expect(done).toBe(true);
+  g.restart();
+  g.limited = true;
+  const cell = puzzle.indexOf(0);
+  const wrong = g.solution[cell] === 9 ? 1 : g.solution[cell] + 1;
+  g.select(cell);
+  for (let k = 0; k < 3; k++) {
+    g.enter(wrong);
+    if (!g.value[cell]) g.enter(wrong);
+  }
+  expect(g.lost()).toBe(true);
+  for (let i = 0; i < 81; i++) if (i !== cell) g.value[i] = g.solution[i];
+  expect(g.finishable()).toBe(false);
+});
+
+test("ileri al: geri alinan hamleler ileri alinir, yeni hamle ve boya yigini siler, kayda girmez", () => {
+  const e = new Sudoku(4243);
+  const puzzle = e.generate(1);
+  const solution = e.solution.slice();
+  const g = new Game();
+  g.start(puzzle, solution, 1);
+  expect(g.canRedo()).toBe(false);
+  expect(g.redo()).toBe(false);
+  const cells = [], states = [g.value.slice()];
+  for (let i = 0; i < 81 && cells.length < 3; i++) {
+    if (puzzle[i]) continue;
+    cells.push(i);
+    g.select(i);
+    expect(g.enter(solution[i])).toBe(true);
+    states.push(g.value.slice());
+  }
+  expect(g.canRedo()).toBe(false);
+  expect(g.undo() && g.undo()).toBe(true);
+  expect(g.value).toEqual(states[1]);
+  expect(g.future.length).toBe(2);
+  expect(g.redo()).toBe(true);
+  expect(g.value).toEqual(states[2]);
+  expect(g.selected).toBe(cells[1]);
+  expect(g.redo()).toBe(true);
+  expect(g.value).toEqual(states[3]);
+  expect(g.redo()).toBe(false);
+  expect(g.undo() && g.undo() && g.undo()).toBe(true);
+  expect(g.value).toEqual(states[0]);
+  expect(g.redo() && g.redo() && g.redo()).toBe(true);
+  expect(g.value).toEqual(states[3]);
+  expect(g.history.length).toBe(3);
+  expect(g.undo()).toBe(true);
+  let other = -1;
+  for (let i = 0; i < 81 && other < 0; i++) if (!g.value[i] && i !== cells[2]) other = i;
+  g.select(other);
+  expect(g.enter(solution[other])).toBe(true);
+  expect(g.canRedo()).toBe(false);
+  expect(g.undo()).toBe(true);
+  expect(g.canRedo()).toBe(true);
+  g.select(other);
+  expect(g.paint(2)).toBe(true);
+  expect(g.canRedo()).toBe(false);
+  g.paint(2);
+  const notesBefore = g.notes.slice();
+  expect(g.fillNotes()).toBe(true);
+  const filled = g.notes.slice();
+  expect(g.undo()).toBe(true);
+  expect(g.notes).toEqual(notesBefore);
+  g.noteMode = false;
+  expect(g.redo()).toBe(true);
+  expect(g.notes).toEqual(filled);
+  expect(g.noteMode).toBe(true);
+  expect(g.clearNotes()).toBe(true);
+  expect(g.canRedo()).toBe(false);
+  expect(g.undo() && g.redo()).toBe(true);
+  for (let i = 0; i < 81; i++) if (!g.value[i]) expect(g.notes[i]).toBe(0);
+  expect(g.undo()).toBe(true);
+  const saved = JSON.stringify(g.save(0));
+  const h = new Game();
+  expect(h.load(JSON.parse(saved))).toBe(true);
+  expect(h.canRedo()).toBe(false);
+  expect(JSON.stringify(h.save(0))).toBe(saved);
+  expect(g.canRedo()).toBe(true);
+  g.restart();
+  expect(g.canRedo()).toBe(false);
+  let last = -1;
+  for (let i = 0; i < 81; i++) if (!g.value[i]) last = i;
+  for (let i = 0; i < 81; i++) {
+    if (g.value[i] || i === last) continue;
+    g.select(i);
+    g.enter(solution[i]);
+  }
+  g.select(last);
+  expect(g.enter(solution[last])).toBe(true);
+  expect(g.solved).toBe(true);
+  g.solved = false;
+  expect(g.undo()).toBe(true);
+  expect(g.redo()).toBe(true);
+  expect(g.solved).toBe(true);
+  expect(g.canRedo()).toBe(false);
+});

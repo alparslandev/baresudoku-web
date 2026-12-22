@@ -2430,6 +2430,7 @@ class Game {
     this.corner = new Array(81).fill(0);
     this.color = new Array(81).fill(0);
     this.history = [];
+    this.future = [];
     this.record = [];
     this.active = false;
     this.solved = false;
@@ -2476,6 +2477,7 @@ class Game {
       this.color[i] = 0;
     }
     this.history = [];
+    this.future = [];
     this.record = [];
     this.solved = false;
     this.mistakes = 0;
@@ -2558,6 +2560,7 @@ class Game {
     if (!this.active || this.over()) return false;
     if (this.brush !== NONE) {
       this.color[cell] = this.color[cell] === this.brush ? 0 : this.brush;
+      this.future = [];
       return true;
     }
     if (!this.sticky) {
@@ -2611,6 +2614,7 @@ class Game {
     }
     const c = this.selected;
     this.color[c] = this.color[c] === k ? 0 : k;
+    this.future = [];
     return true;
   }
 
@@ -2652,6 +2656,7 @@ class Game {
     if (!this.record.length) return false;
     this.history.push(this.record);
     this.record = [];
+    this.future = [];
     return true;
   }
 
@@ -2700,19 +2705,80 @@ class Game {
     return this.elapsed + (this.running ? now - this.runningSince : 0);
   }
 
-  undo() {
-    if (!this.active || this.over() || !this.history.length) return false;
-    const r = this.history.pop();
+  snapshot(r) {
+    const out = [];
+    for (let i = 0; i < r.length; i += 4) out.push(r[i], this.value[r[i]], this.notes[r[i]], this.corner[r[i]]);
+    return out;
+  }
+
+  apply(r) {
     for (let i = 0; i < r.length; i += 4) {
       this.value[r[i]] = r[i + 1];
       this.notes[r[i]] = r[i + 2];
       this.corner[r[i]] = r[i + 3];
     }
+  }
+
+  undo() {
+    if (!this.active || this.over() || !this.history.length) return false;
+    const r = this.history.pop();
+    this.future.push(this.snapshot(r));
+    this.apply(r);
     if (isSweep(r)) {
       this.noteMode = hidesNotes(r);
       this.cornerMode = false;
     }
     if (!this.sticky && this.brush === NONE) this.selected = r[0];
+    return true;
+  }
+
+  canRedo() {
+    return this.active && !this.over() && this.future.length > 0;
+  }
+
+  redo() {
+    if (!this.canRedo()) return false;
+    const r = this.future.pop();
+    this.history.push(this.snapshot(r));
+    this.apply(r);
+    if (isSweep(r)) {
+      this.noteMode = hidesNotes(r);
+      this.cornerMode = false;
+    }
+    if (!this.sticky && this.brush === NONE) this.selected = r[0];
+    this.checkSolved();
+    if (this.sticky && (this.over() || this.remaining(this.sticky) <= 0)) this.sticky = 0;
+    return true;
+  }
+
+  finishable() {
+    if (!this.active || this.over()) return false;
+    let empty = 0;
+    for (let i = 0; i < 81; i++) {
+      if (this.value[i]) {
+        if (this.value[i] !== this.solution[i]) return false;
+        continue;
+      }
+      if (candidates(this.value, i) !== bit(this.solution[i])) return false;
+      empty++;
+    }
+    return empty > 0;
+  }
+
+  finish() {
+    if (!this.finishable()) return false;
+    for (let i = 0; i < 81; i++) {
+      if (this.value[i]) continue;
+      this.touch(i);
+      this.value[i] = this.solution[i];
+      this.notes[i] = 0;
+      this.corner[i] = 0;
+    }
+    this.commit();
+    this.sticky = 0;
+    this.brush = NONE;
+    this.hintKind = HINT_NONE;
+    this.checkSolved();
     return true;
   }
 
@@ -2871,6 +2937,7 @@ class Game {
         for (let i = 0; i < r.length; i += width) out.push(r[i] | 0, r[i + 1] | 0, r[i + 2] | 0, width === 4 ? r[i + 3] | 0 : 0);
         return out;
       });
+      this.future = [];
       this.record = [];
       this.level = level;
       this.rating = 0;
