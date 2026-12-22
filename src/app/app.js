@@ -1,51 +1,13 @@
 const SHORTCUTS = [['1-9', S_ENTER], ['\u2190 \u2191 \u2192 \u2193', S_MOVE], ['Backspace, 0', S_UNDO + 1], ['N', S_UNDO + 2], ['F', S_UNDO + 3], ['U, Ctrl+Z', S_UNDO], ['Shift+U, Ctrl+Y', S_REDO], ['H', S_UNDO + 4], ['C', S_COLOR], ['Esc', S_MENU], ['?', S_SHORTCUTS]];
-let dialog = '';
 let colorMode = false;
 let pendingShared = null;
-let menuOpen = false;
 let generating = false;
 let downCell = -1;
 let meta = { t: 0, d: false };
 
-function focusPanel() {
-  const first = $('panel').querySelector('button:not([hidden])');
-  if (first) first.focus();
-}
-
 function render() {
   renderBoard();
-  const overlay = menuOpen || (game.active && game.solved);
-  $('overlay').hidden = !overlay;
-  $('panel').hidden = !!dialog;
-  $('stats').hidden = dialog !== 'stats';
-  $('keys-help').hidden = dialog !== 'keys';
-  $('settings').hidden = dialog !== 'settings';
-  $('levels').hidden = dialog !== 'levels';
-  $('archive').hidden = dialog !== 'archive';
-  $('shared').hidden = dialog !== 'shared';
-  if (overlay) {
-    const solved = game.active && game.solved;
-    $('panel-title').textContent = game.active && game.lost() ? mistakesLine() : solved ? strings[S_SOLVED] : WEEK ? strings[S_WEEKLY] : DAILY ? strings[S_DAILY] : strings[S_TITLE];
-    const lines = [];
-    if (solved) lines.push(levelText() + '  ' + clock(game.time(now())));
-    if (WEEK) lines.push(weekText());
-    else if (DAILY) lines.push(dateText());
-    const best = solved ? loadStats().levels[game.level].b : 0;
-    if (best) lines.push(strings[S_BEST] + ': ' + clock(best * 1000));
-    if (solved && game.limited) lines.push(mistakesLine());
-    if (solved) lines.push(...compareLines());
-    $('panel-sub').textContent = lines.join('\n');
-    $('share-btn').hidden = !solved;
-    $('panel').classList.toggle('card', solved && !menuOpen);
-    setLabel($('errors-btn'), strings[S_ERRORS] + ': ' + strings[game.showErrors ? S_ON : S_OFF]);
-    setLabel($('timer-btn'), strings[S_TIMER] + ': ' + strings[showTimer ? S_ON : S_OFF]);
-    setLabel($('limit-btn'), strings[S_LIMIT] + ': ' + (game.limited ? MISTAKE_LIMIT : strings[S_OFF]));
-    if (WEEK) $('levels').querySelector('[data-level="4"]').disabled = !weeklyPuzzle;
-    document.querySelectorAll('#levels [data-resume]').forEach(b => { b.hidden = !hasHalf(+b.dataset.resume); });
-    $('cancel-btn').hidden = !cancellable();
-    $('restart-btn').hidden = !game.active;
-    $('share-puzzle-btn').hidden = !game.active || DAILY || solved;
-  }
+  renderMenu();
 }
 
 let pendingLevel = 0;
@@ -70,31 +32,6 @@ function renderKeys() {
     tr.append(th, td);
     body.appendChild(tr);
   }
-}
-
-function openDialog(name) {
-  dialog = name;
-  if (name === 'stats') renderStats();
-  else if (name === 'keys') renderKeys();
-  else if (name === 'shared') renderShared();
-  else if (name === 'settings' || name === 'levels') {}
-  else {
-    archiveMonth = (dailyDate || localDate()).slice(0, 7);
-    renderArchive();
-  }
-  render();
-  $(name === 'stats' ? 'stats-back' : name === 'keys' ? 'keys-back' : name === 'settings' ? 'settings-back' : name === 'levels' ? 'levels-back' : name === 'shared' ? 'shared-play' : 'archive-back').focus();
-}
-
-function closeDialog() {
-  if (dialog === 'shared') {
-    declineShared();
-    return;
-  }
-  dialog = dialog === 'keys' ? 'settings' : '';
-  render();
-  if (dialog) $('settings-back').focus();
-  else focusPanel();
 }
 
 function renderShared() {
@@ -191,32 +128,6 @@ function shareText() {
 
 function share() {
   copyOrShare(shareText(), $('share-btn'));
-}
-
-function cancellable() {
-  return game.active && !game.solved;
-}
-
-function openMenu() {
-  if (generating) return;
-  menuOpen = true;
-  game.pause(now());
-  stopTimer();
-  render();
-  focusPanel();
-}
-
-function closeMenu() {
-  if (dialog) {
-    closeDialog();
-    return;
-  }
-  if (!cancellable()) return;
-  menuOpen = false;
-  game.resume(now());
-  startTimer();
-  render();
-  focusCell();
 }
 
 function startGame(level) {
@@ -385,22 +296,13 @@ function bind() {
     const b = e.target.closest('button');
     if (b) act(b.dataset.act);
   });
-  $('menu-btn').addEventListener('click', openMenu);
-  $('overlay').addEventListener('click', e => { if (e.target === $('overlay')) closeMenu(); });
-  document.querySelectorAll('#levels [data-level]').forEach(b => b.addEventListener('click', () => startGame(+b.dataset.level)));
-  document.querySelectorAll('#levels [data-resume]').forEach(b => b.addEventListener('click', () => resumeHalf(+b.dataset.resume)));
+  bindMenu();
   bindSettings();
   bindArchive();
   $('keys-btn').addEventListener('click', () => openDialog('keys'));
   $('keys-back').addEventListener('click', closeDialog);
-  $('settings-btn').addEventListener('click', () => openDialog('settings'));
-  $('new-btn').addEventListener('click', () => openDialog('levels'));
-  $('levels-back').addEventListener('click', closeDialog);
-  $('settings-back').addEventListener('click', closeDialog);
   $('shared-play').addEventListener('click', acceptShared);
   $('shared-back').addEventListener('click', declineShared);
-  $('cancel-btn').addEventListener('click', closeMenu);
-  $('restart-btn').addEventListener('click', restartGame);
   $('share-btn').addEventListener('click', share);
   $('share-puzzle-btn').addEventListener('click', sharePuzzle);
   bindStats();
