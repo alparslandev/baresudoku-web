@@ -25,7 +25,6 @@ const THEMES = 8, PAPER = 4, FULL_THEMES = { 4: '#f3e9d2', 5: '#101a2e', 6: '#e8
 let theme = Math.max(0, Math.min(THEMES - 1, parseInt(fetchStored(THEME_KEY), 10) || 0));
 let colorMode = false;
 let pendingShared = null;
-const LANGS = Array.from($('lang').options, o => o.value);
 let menuOpen = false;
 let generating = false;
 let timer = 0;
@@ -91,45 +90,6 @@ function openEvent(lang) {
   const day = today();
   if (fetchStored(KEY + '.day') !== day) ev.v = 1;
   if (beacon(ev) && ev.v) store(KEY + '.day', day);
-}
-
-function matchLang(tag) {
-  tag = String(tag || '').replace('_', '-');
-  if (LANGS.includes(tag)) return tag;
-  const lower = tag.toLowerCase();
-  for (const code of LANGS) if (lower === code.toLowerCase() || lower.startsWith(code.toLowerCase() + '-')) return code;
-  let base = lower.split('-')[0];
-  if (base === 'zh') return /tw|hk|mo|hant/.test(lower) ? 'zh-Hant' : 'zh-Hans';
-  if (base === 'no' || base === 'nn') base = 'nb';
-  if (base === 'iw') base = 'he';
-  if (base === 'in') base = 'id';
-  if (base === 'fil') base = 'tl';
-  for (const code of LANGS) if (code.split('-')[0].toLowerCase() === base) return code;
-  return null;
-}
-
-function pickLang() {
-  const saved = fetchStored(KEY + '.lang');
-  if (saved && LANGS.includes(saved)) return saved;
-  for (const tag of navigator.languages || [navigator.language]) {
-    const code = matchLang(tag);
-    if (code) return code;
-  }
-  return 'en';
-}
-
-function pathOf(code) {
-  return code === 'en' ? '/' : '/' + code.toLowerCase() + '/';
-}
-
-function applyLang(code) {
-  $('lang').value = code;
-  renderLabels();
-}
-
-function switchLang(code) {
-  store(KEY + '.lang', code);
-  location.href = pathOf(code);
 }
 
 function applyTheme() {
@@ -1060,7 +1020,7 @@ function bind() {
   $('share-puzzle-btn').addEventListener('click', sharePuzzle);
   $('stats-btn').addEventListener('click', () => openDialog('stats'));
   $('stats-back').addEventListener('click', closeDialog);
-  $('lang').addEventListener('change', e => switchLang(e.target.value));
+  bindLanguage();
   document.addEventListener('keydown', e => {
     if (e.target && e.target.tagName === 'SELECT') return;
     const k = e.key;
