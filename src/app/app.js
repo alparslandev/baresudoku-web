@@ -1,24 +1,13 @@
 const SHORTCUTS = [['1-9', S_ENTER], ['\u2190 \u2191 \u2192 \u2193', S_MOVE], ['Backspace, 0', S_UNDO + 1], ['N', S_UNDO + 2], ['F', S_UNDO + 3], ['U, Ctrl+Z', S_UNDO], ['Shift+U, Ctrl+Y', S_REDO], ['H', S_UNDO + 4], ['C', S_COLOR], ['Esc', S_MENU], ['?', S_SHORTCUTS]];
 const cells = [], noteSpans = [], keyButtons = [], toolButtons = [];
-const DAILY = L.mode === 'daily';
-const DAILY_PATH = L.daily || '';
 const SOLVER_PATH = L.solver || '';
-const WEEKS = L.weekly || null;
-const ARCHIVE_FIRST = '2025-01-01';
-const WEEK = DAILY ? weekParam(QUERY.get('w')) : '';
-const ARCHIVE_DATE = DAILY && !WEEK ? archiveParam(QUERY.get('d')) : '';
 const STATE_KEY = WEEK ? KEY + '.weekly' : ARCHIVE_DATE ? KEY + '.archive' : DAILY ? KEY + '.daily' : KEY;
-const LOG_KEY = KEY + '.dailyLog';
-const ARCHIVE_LOG_KEY = KEY + '.archiveLog';
-const WEEKLY_LOG_KEY = KEY + '.weeklyLog';
 const STATS_KEY = KEY + '.stats';
 const TIMER_KEY = KEY + '.timer';
 const HALF_KEY = KEY + '.half';
 const halves = [];
-let dailyDate = '';
 let dialog = '';
 let archiveMonth = '';
-let weeklyPuzzle = null;
 let compare = null;
 let showTimer = fetchStored(TIMER_KEY) !== '0';
 const THEMES = 8, PAPER = 4, FULL_THEMES = { 4: '#f3e9d2', 5: '#101a2e', 6: '#e8ecdc', 7: '#f9e9ee' }, THEME_KEY = KEY + '.theme';
@@ -31,36 +20,6 @@ let timer = 0;
 let downCell = -1;
 let meta = { t: 0, d: false };
 let idle = false;
-
-function weeklyAvailable() {
-  const week = isoWeek(new Date());
-  return !!WEEKS && week >= WEEKS.first && week <= WEEKS.last;
-}
-
-function weekParam(raw) {
-  if (!raw || !/^\d{4}-W\d{2}$/.test(raw) || !WEEKS) return '';
-  return raw >= WEEKS.first && raw <= WEEKS.last && raw <= isoWeek(new Date()) ? raw : '';
-}
-
-function archiveParam(raw) {
-  if (!raw || !/^\d{4}-\d{2}-\d{2}$/.test(raw) || dateKey(parseDate(raw)) !== raw) return '';
-  return raw >= ARCHIVE_FIRST && raw < localDate() ? raw : '';
-}
-
-function weekText() {
-  const monday = weekStart(WEEK);
-  const sunday = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + 6);
-  return dateFormat.format(monday) + ' - ' + dateFormat.format(sunday);
-}
-
-function dailySeed(date, level) {
-  return ((+date.slice(0, 4) * 10000 + +date.slice(5, 7) * 100 + +date.slice(8, 10)) * 8 + level + 1) | 0;
-}
-
-function dateText() {
-  return dateFormat.format(parseDate(dailyDate));
-}
-
 function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 function dropStored(k) { try { localStorage.removeItem(k); } catch (e) {} }
 function fetchStored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
@@ -469,18 +428,6 @@ function readLog(key) {
   return log && typeof log === 'object' && !Array.isArray(log) ? log : {};
 }
 
-function dailyStreak() {
-  const log = readLog(LOG_KEY);
-  let day = localDate();
-  if (!log[day]) day = dayShift(day, -1);
-  let n = 0;
-  while (log[day]) {
-    n++;
-    day = dayShift(day, -1);
-  }
-  return n;
-}
-
 function renderStats() {
   $('stats-title').textContent = strings[S_STATS];
   $('stats-solved').textContent = strings[S_PLAYED];
@@ -655,24 +602,6 @@ function declineShared() {
   resumeAfterShared();
 }
 
-function logResult(seconds) {
-  const key = WEEK ? WEEKLY_LOG_KEY : ARCHIVE_DATE ? ARCHIVE_LOG_KEY : LOG_KEY;
-  const log = readLog(key);
-  if (WEEK) {
-    if (!(WEEK in log)) log[WEEK] = seconds;
-  } else {
-    const day = log[dailyDate] || (log[dailyDate] = {});
-    if (!(game.level in day)) day[game.level] = seconds;
-  }
-  const keys = Object.keys(log).sort();
-  while (keys.length > 800) delete log[keys.shift()];
-  store(key, JSON.stringify(log));
-}
-
-function puzzleId() {
-  return WEEK ? 'w' + WEEK : DAILY ? 'd' + dailyDate : '';
-}
-
 function timeBucket(s) {
   return s < 600 ? s - s % 15 : s < 3600 ? s - s % 60 : s - s % 300;
 }
@@ -705,15 +634,6 @@ function fetchCompare(delay) {
       render();
     }).catch(() => {});
   }, delay);
-}
-
-function loadWeekly() {
-  return fetch('/weekly.json').then(r => (r.ok ? r.json() : null)).then(data => {
-    const text = data && data[WEEK];
-    if (typeof text !== 'string' || !/^[0-9]{81}$/.test(text)) return null;
-    weeklyPuzzle = Array.from(text, Number);
-    return weeklyPuzzle;
-  }).catch(() => null);
 }
 
 function puzzleLink() {
