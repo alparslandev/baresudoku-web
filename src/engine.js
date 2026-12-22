@@ -2438,6 +2438,7 @@ class Game {
     this.cornerMode = false;
     this.showErrors = true;
     this.limited = false;
+    this.assisted = false;
     this.mistakes = 0;
     this.level = 0;
     this.rating = 0;
@@ -2464,6 +2465,7 @@ class Game {
     }
     this.level = level;
     this.rating = 0;
+    this.assisted = false;
     this.active = true;
     this.restart();
   }
@@ -2848,6 +2850,12 @@ class Game {
   }
 
   hint(engine) {
+    const done = this.hintStep(engine);
+    if (done) this.assisted = true;
+    return done;
+  }
+
+  hintStep(engine) {
     if (!this.active || this.over()) return false;
     this.sticky = 0;
     this.brush = NONE;
@@ -2887,6 +2895,7 @@ class Game {
       solved: this.solved,
       showErrors: this.showErrors,
       limited: this.limited,
+      assisted: this.assisted,
       mistakes: this.mistakes,
       noteMode: this.noteMode,
       cornerMode: this.cornerMode,
@@ -2943,6 +2952,7 @@ class Game {
       this.rating = 0;
       this.solved = !!s.solved;
       this.mistakes = mistakes;
+      this.assisted = !!s.assisted;
       this.noteMode = !!s.noteMode;
       this.cornerMode = this.noteMode && !!s.cornerMode;
       this.selected = selected;

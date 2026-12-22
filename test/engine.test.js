@@ -304,6 +304,34 @@ test("hata hakki: yanlis sayilir, geri al dusurmez, ucuncude oyun biter, kapatin
   expect(idleCopy.load(JSON.parse(JSON.stringify(idle.save(0)))) && !idleCopy.active && idleCopy.limited).toBe(true);
 });
 
+test("ipucu isareti: ipucu kullanilan oyun isaretlenir, kayitta kalir, yeni oyunda sifirlanir", () => {
+  const e = new Sudoku();
+  const puzzle = e.generate(2);
+  const g = new Game();
+  g.start(puzzle, e.solution, 2);
+  expect(g.assisted).toBe(false);
+  const cell = puzzle.indexOf(0);
+  const wrong = e.solution[cell] === 9 ? 1 : e.solution[cell] + 1;
+  g.select(cell);
+  expect(g.enter(wrong) && g.undo() && g.fillNotes() && !g.assisted).toBe(true);
+  expect(g.hint(e) && g.assisted).toBe(true);
+  const saved = JSON.parse(JSON.stringify(g.save(0)));
+  const h = new Game();
+  expect(h.load(saved) && h.assisted).toBe(true);
+  const legacy = { ...saved };
+  delete legacy.assisted;
+  const old = new Game();
+  expect(old.load(legacy) && old.active && !old.assisted).toBe(true);
+  g.restart();
+  expect(g.assisted).toBe(true);
+  g.start(puzzle, e.solution, 2);
+  expect(g.assisted).toBe(false);
+  const w = new Game();
+  w.start(puzzle, e.solution, 2);
+  w.select(cell);
+  expect(w.enter(wrong) && w.hint(e) && w.hintKind === HINT_WRONG && w.assisted).toBe(true);
+});
+
 test("yanlislar gorunurken dogru rakam degistirilemez ve silinemez, geri alinabilir", () => {
   const e = new Sudoku();
   const puzzle = e.generate(0);
