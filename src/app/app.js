@@ -2,13 +2,9 @@ const SHORTCUTS = [['1-9', S_ENTER], ['\u2190 \u2191 \u2192 \u2193', S_MOVE], ['
 const cells = [], noteSpans = [], keyButtons = [], toolButtons = [];
 const SOLVER_PATH = L.solver || '';
 const STATS_KEY = KEY + '.stats';
-const TIMER_KEY = KEY + '.timer';
 let dialog = '';
 let archiveMonth = '';
 let compare = null;
-let showTimer = fetchStored(TIMER_KEY) !== '0';
-const THEMES = 8, PAPER = 4, FULL_THEMES = { 4: '#f3e9d2', 5: '#101a2e', 6: '#e8ecdc', 7: '#f9e9ee' }, THEME_KEY = KEY + '.theme';
-let theme = Math.max(0, Math.min(THEMES - 1, parseInt(fetchStored(THEME_KEY), 10) || 0));
 let colorMode = false;
 let pendingShared = null;
 let menuOpen = false;
@@ -43,21 +39,6 @@ function openEvent(lang) {
   const day = today();
   if (fetchStored(KEY + '.day') !== day) ev.v = 1;
   if (beacon(ev) && ev.v) store(KEY + '.day', day);
-}
-
-function applyTheme() {
-  const root = document.documentElement;
-  if (theme) root.dataset.theme = theme;
-  else delete root.dataset.theme;
-  document.querySelectorAll('meta[name="theme-color"]').forEach(m => {
-    if (!m.dataset.base) m.dataset.base = m.content;
-    m.content = FULL_THEMES[theme] || m.dataset.base;
-  });
-  document.querySelectorAll('#theme-row button').forEach(b => {
-    const on = +b.dataset.theme === theme;
-    b.classList.toggle('on', on);
-    b.setAttribute('aria-pressed', on ? 'true' : 'false');
-  });
 }
 
 function buildBoard() {
@@ -122,10 +103,6 @@ function cellLabel(i, v, notes, corner, wrong) {
 function focusCell() {
   const i = game.selected >= 0 ? game.selected : 40;
   cells[i].focus({ preventScroll: true });
-}
-
-function themeName(k) {
-  return strings[k < 5 ? S_THEME_NAME + k : S_THEME_LATER + k - 5];
 }
 
 function focusPanel() {
@@ -831,20 +808,9 @@ function bind() {
   $('overlay').addEventListener('click', e => { if (e.target === $('overlay')) closeMenu(); });
   document.querySelectorAll('#levels [data-level]').forEach(b => b.addEventListener('click', () => startGame(+b.dataset.level)));
   document.querySelectorAll('#levels [data-resume]').forEach(b => b.addEventListener('click', () => resumeHalf(+b.dataset.resume)));
-  $('errors-btn').addEventListener('click', () => { game.showErrors = !game.showErrors; save(); render(); });
-  $('limit-btn').addEventListener('click', () => { game.limited = !game.limited; save(); render(); });
-  $('timer-btn').addEventListener('click', () => {
-    showTimer = !showTimer;
-    store(TIMER_KEY, showTimer ? '1' : '0');
-    render();
-  });
+  bindSettings();
   $('archive-btn').addEventListener('click', () => openDialog('archive'));
   $('keys-btn').addEventListener('click', () => openDialog('keys'));
-  document.querySelectorAll('#theme-row button').forEach(b => b.addEventListener('click', () => {
-    theme = +b.dataset.theme;
-    store(THEME_KEY, String(theme));
-    applyTheme();
-  }));
   $('keys-back').addEventListener('click', closeDialog);
   $('settings-btn').addEventListener('click', () => openDialog('settings'));
   $('new-btn').addEventListener('click', () => openDialog('levels'));
