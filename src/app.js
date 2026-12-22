@@ -15,6 +15,51 @@ const S_RESUME = S_THEME_NAME + 7, S_SETTINGS = S_RESUME + 1, S_THEME_LATER = S_
 const SHORTCUTS = [['1-9', S_ENTER], ['\u2190 \u2191 \u2192 \u2193', S_MOVE], ['Backspace, 0', S_UNDO + 1], ['N', S_UNDO + 2], ['F', S_UNDO + 3], ['U, Ctrl+Z', S_UNDO], ['Shift+U, Ctrl+Y', S_REDO], ['H', S_UNDO + 4], ['C', S_COLOR], ['Esc', S_MENU], ['?', S_SHORTCUTS]];
 const KEY = 'baresudoku';
 const $ = id => document.getElementById(id);
+const GLYPHS = {
+  heart: 'M12 20.96C9.44 19.04 2.08 14.24 2.08 8.8C2.08 4.96 4.96 2.72 7.84 2.72C9.92 2.72 11.52 4 12 5.6C12.48 4 14.08 2.72 16.16 2.72C19.04 2.72 21.92 4.96 21.92 8.8C21.92 14.24 14.56 19.04 12 20.96Z',
+  plus: 'M12 2.72L12 21.28M2.72 12L21.28 12',
+  play: 'M6.88 3.04L20.96 12L6.88 20.96Z',
+  chart: 'M2.08 21.6L21.92 21.6M6.24 17.76L6.24 12.96M12 17.76L12 3.04M17.76 17.76L17.76 8.48',
+  calendar: 'M2.72 5.28L21.28 5.28L21.28 21.6L2.72 21.6ZM2.72 10.4L21.28 10.4M7.52 1.76L7.52 7.2M16.48 1.76L16.48 7.2M15.84 16.32L15.84 16.32',
+  gear: 'M18.8 10.18L21.95 10.42L21.95 13.58L18.8 13.82L18.1 15.52L20.16 17.92L17.92 20.16L15.52 18.1L13.82 18.8L13.58 21.95L10.42 21.95L10.18 18.8L8.48 18.1L6.08 20.16L3.84 17.92L5.9 15.52L5.2 13.82L2.05 13.58L2.05 10.42L5.2 10.18L5.9 8.48L3.84 6.08L6.08 3.84L8.48 5.9L10.18 5.2L10.42 2.05L13.58 2.05L13.82 5.2L15.52 5.9L17.92 3.84L20.16 6.08L18.1 8.48ZM9.28 12a2.72 2.72 0 1 0 5.44 0a2.72 2.72 0 1 0 -5.44 0',
+  back: 'M15.2 3.68L6.88 12L15.2 20.32',
+  share: 'M8.16 9.44L4 9.44L4 21.92L20 21.92L20 9.44L15.84 9.44M12 15.52L12 1.76M8 5.6L12 1.76L16 5.6',
+  close: 'M4.64 4.64L19.36 19.36M19.36 4.64L4.64 19.36',
+  trophy: 'M5.92 2.72L18.08 2.72L18.08 8.8C18.08 12.8 15.2 15.2 12 15.2C8.8 15.2 5.92 12.8 5.92 8.8ZM18.08 4.64L21.6 4.64L21.6 6.88C21.6 9.44 20 10.88 17.92 11.04M5.92 4.64L2.4 4.64L2.4 6.88C2.4 9.44 4 10.88 6.08 11.04M12 15.2L12 21.6M7.2 21.6L16.8 21.6',
+  star: 'M12 2.4L14.64 9.33L22.05 9.7L16.26 14.35L18.21 21.5L12 17.44L5.79 21.5L7.74 14.35L1.95 9.7L9.36 9.33Z',
+  eye: 'M1.76 12C5.92 4.96 18.08 4.96 22.24 12C18.08 19.04 5.92 19.04 1.76 12ZM9.12 12a2.88 2.88 0 1 0 5.76 0a2.88 2.88 0 1 0 -5.76 0',
+  clock: 'M3.68 13.12a8.32 8.32 0 1 0 16.64 0a8.32 8.32 0 1 0 -16.64 0M9.44 2.08L14.56 2.08M12 2.08L12 4.8M12 13.12L15.2 9.92',
+  restore: 'M19.2 8.64C20.88 11.55 20.66 15.2 18.61 17.87C16.56 20.53 13.1 21.71 9.84 20.83C6.59 19.97 4.19 17.22 3.74 13.89C3.31 10.54 4.93 7.28 7.84 5.6M18.37 13.36L19.2 8.64L23.71 10.29'
+};
+const GLYPH_MARKS = { heart: '\u2665 ', star: '\u2605 ' };
+
+function setLabel(el, text) {
+  const glyph = el.dataset.glyph;
+  if (!glyph) {
+    el.textContent = text;
+    return;
+  }
+  let span = el.querySelector('span');
+  if (!span) {
+    el.textContent = '';
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.classList.add('glyph');
+    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    path.setAttribute('d', GLYPHS[glyph]);
+    svg.appendChild(path);
+    span = document.createElement('span');
+    el.append(svg, span);
+  }
+  const mark = GLYPH_MARKS[glyph];
+  span.textContent = mark && text.startsWith(mark) ? text.slice(mark.length) : text;
+}
+
+function labelOf(el) {
+  const span = el.querySelector('span');
+  return (span || el).textContent;
+}
 const now = () => Date.now();
 const engine = new Sudoku();
 const game = new Game();
@@ -233,41 +278,44 @@ function renderLabels() {
     b.textContent = strings[S_RESUME];
     b.setAttribute('aria-label', strings[S_RESUME] + ', ' + levelName(+b.dataset.resume));
   });
-  $('cancel-btn').textContent = strings[S_CANCEL];
-  $('settings-back').textContent = $('levels-back').textContent = strings[S_CANCEL];
-  $('new-btn').textContent = $('levels-title').textContent = strings[S_NEW];
-  $('settings-btn').textContent = $('settings-title').textContent = strings[S_SETTINGS];
-  $('restart-btn').textContent = strings[S_RESTART];
+  setLabel($('cancel-btn'), strings[S_CANCEL]);
+  setLabel($('settings-back'), strings[S_CANCEL]);
+  setLabel($('levels-back'), strings[S_CANCEL]);
+  setLabel($('new-btn'), strings[S_NEW]);
+  $('levels-title').textContent = strings[S_NEW];
+  setLabel($('settings-btn'), strings[S_SETTINGS]);
+  $('settings-title').textContent = strings[S_SETTINGS];
+  setLabel($('restart-btn'), strings[S_RESTART]);
   $('lang-label').textContent = strings[S_LANGUAGE];
   $('android').textContent = strings[S_ANDROID];
   $('source').textContent = strings[S_SOURCE];
   $('menu-btn').setAttribute('aria-label', strings[S_NEW]);
   const daily = $('daily-btn');
-  daily.textContent = strings[S_DAILY];
+  setLabel(daily, strings[S_DAILY]);
   daily.href = DAILY_PATH;
   daily.hidden = !DAILY_PATH || (DAILY && !ARCHIVE_DATE && !WEEK);
   const play = $('play-btn');
-  play.textContent = strings[S_PLAY];
+  setLabel(play, strings[S_PLAY]);
   play.href = pathOf($('lang').value);
   play.hidden = !DAILY;
-  $('share-btn').textContent = strings[S_SHARE];
-  $('share-puzzle-btn').textContent = strings[S_SHARE_PUZZLE];
-  $('stats-btn').textContent = strings[S_STATS];
-  $('archive-btn').textContent = strings[S_ARCHIVE];
+  setLabel($('share-btn'), strings[S_SHARE]);
+  setLabel($('share-puzzle-btn'), strings[S_SHARE_PUZZLE]);
+  setLabel($('stats-btn'), strings[S_STATS]);
+  setLabel($('archive-btn'), strings[S_ARCHIVE]);
   $('archive-btn').hidden = !DAILY;
   const weekly = $('weekly-btn');
-  weekly.textContent = strings[S_WEEKLY];
+  setLabel(weekly, strings[S_WEEKLY]);
   weekly.href = DAILY_PATH + '?w=' + isoWeek(new Date());
   weekly.hidden = !DAILY || !!WEEK || !weeklyAvailable();
   $('theme-label').textContent = strings[S_THEME] + ':';
   document.querySelectorAll('#theme-row button').forEach(b => b.setAttribute('aria-label', strings[S_THEME] + ': ' + themeName(+b.dataset.theme)));
   $('keys-btn').textContent = strings[S_SHORTCUTS];
   $('keys-btn').hidden = matchMedia('(pointer: coarse)').matches;
-  $('support-btn').textContent = strings[S_SUPPORT];
+  setLabel($('support-btn'), strings[S_SUPPORT]);
   $('support-btn').hidden = !/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
   $('shared-text').textContent = strings[S_SHARED];
-  $('shared-play').textContent = strings[S_PLAY];
-  $('shared-back').textContent = strings[S_CANCEL];
+  setLabel($('shared-play'), strings[S_PLAY]);
+  setLabel($('shared-back'), strings[S_CANCEL]);
   fitToolLabels(true);
 }
 
@@ -554,9 +602,9 @@ function render() {
     $('panel-sub').textContent = lines.join('\n');
     $('share-btn').hidden = !solved;
     $('panel').classList.toggle('card', solved && !menuOpen);
-    $('errors-btn').textContent = strings[S_ERRORS] + ': ' + strings[game.showErrors ? S_ON : S_OFF];
-    $('timer-btn').textContent = strings[S_TIMER] + ': ' + strings[showTimer ? S_ON : S_OFF];
-    $('limit-btn').textContent = strings[S_LIMIT] + ': ' + (game.limited ? MISTAKE_LIMIT : strings[S_OFF]);
+    setLabel($('errors-btn'), strings[S_ERRORS] + ': ' + strings[game.showErrors ? S_ON : S_OFF]);
+    setLabel($('timer-btn'), strings[S_TIMER] + ': ' + strings[showTimer ? S_ON : S_OFF]);
+    setLabel($('limit-btn'), strings[S_LIMIT] + ': ' + (game.limited ? MISTAKE_LIMIT : strings[S_OFF]));
     if (WEEK) $('levels').querySelector('[data-level="4"]').disabled = !weeklyPuzzle;
     document.querySelectorAll('#levels [data-resume]').forEach(b => { b.hidden = !hasHalf(+b.dataset.resume); });
     $('cancel-btn').hidden = !cancellable();
@@ -684,7 +732,7 @@ function renderStats() {
   $('stats-solved').textContent = strings[S_PLAYED];
   $('stats-best').textContent = strings[S_BEST];
   $('stats-average').textContent = strings[S_AVERAGE];
-  $('stats-back').textContent = strings[S_CANCEL];
+  setLabel($('stats-back'), strings[S_CANCEL]);
   const body = $('stats-table').querySelector('tbody');
   body.textContent = '';
   const stats = loadStats();
@@ -705,7 +753,7 @@ function renderStats() {
 
 function renderKeys() {
   $('keys-title').textContent = strings[S_SHORTCUTS];
-  $('keys-back').textContent = strings[S_CANCEL];
+  setLabel($('keys-back'), strings[S_CANCEL]);
   const body = $('keys-table').querySelector('tbody');
   body.textContent = '';
   for (const [keys, label] of SHORTCUTS) {
@@ -746,7 +794,7 @@ function solvedLevels(date, daily, later) {
 
 function renderArchive() {
   $('archive-title').textContent = strings[S_ARCHIVE];
-  $('archive-back').textContent = strings[S_CANCEL];
+  setLabel($('archive-back'), strings[S_CANCEL]);
   const year = +archiveMonth.slice(0, 4), month = +archiveMonth.slice(5, 7) - 1;
   const first = new Date(year, month, 1);
   const today = localDate();
@@ -923,10 +971,10 @@ function copyOrShare(text, btn) {
     navigator.share({ text }).catch(() => {});
     return;
   }
-  const label = btn.textContent;
+  const label = labelOf(btn);
   const done = () => {
-    btn.textContent = strings[S_COPIED];
-    setTimeout(() => { btn.textContent = label; }, 2000);
+    setLabel(btn, strings[S_COPIED]);
+    setTimeout(() => { setLabel(btn, label); }, 2000);
   };
   if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, () => {});
 }
