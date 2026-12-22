@@ -49,8 +49,7 @@ let pendingShared = null;
 const LANGS = Array.from($('lang').options, o => o.value);
 let strings = L.s, menuOpen = false, generating = false, timer = 0, downCell = -1;
 let meta = { t: 0, d: false };
-const IDLE_MS = 60000;
-let lastActivity = Date.now(), idle = false;
+let idle = false;
 const ratingFormat = numberFormat(document.documentElement.lang);
 const countFormat = formatter(Intl.NumberFormat, document.documentElement.lang, {});
 const dateFormat = dateFormatter(document.documentElement.lang);
@@ -401,17 +400,17 @@ function renderTime() {
 }
 
 function tick() {
-  if (game.running && now() - lastActivity >= IDLE_MS) {
+  if (game.running && Awake.expired(now())) {
     idle = true;
     game.pause(now());
     stopTimer();
     save();
-  }
+  } else if (game.running) Awake.hold();
   renderTime();
 }
 
 function activity() {
-  lastActivity = now();
+  Awake.input(now());
   if (!idle && (!pausedGame() || menuOpen || generating)) return;
   idle = false;
   resumeIfAllowed();
@@ -982,12 +981,15 @@ function share() {
 
 function startTimer() {
   stopTimer();
-  if (game.running) timer = setInterval(tick, 1000);
+  if (!game.running) return;
+  timer = setInterval(tick, 1000);
+  Awake.hold();
 }
 
 function stopTimer() {
   if (timer) clearInterval(timer);
   timer = 0;
+  Awake.release();
 }
 
 function cancellable() {

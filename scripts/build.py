@@ -909,7 +909,7 @@ def main():
     DAILY_FAQ_CODES.update(code for code in daily_codes if i18n.has_daily_faq(code, site[code], site["en"]))
     FAQS.update({code: entry for code, entry in faq.load(languages).items() if code in guides})
     play_index = i18n.index_of(keys, "play")
-    script = "%s\n%s\n" % (read("src", "engine.js").strip(), read("src", "app.js").strip())
+    script = "%s\n%s\n%s\n" % (read("src", "engine.js").strip(), read("src", "awake.js").strip(), read("src", "app.js").strip())
     css = read("src", "style.css").strip()
     template = read("src", "index.html")
     dist = os.path.join(ROOT, "dist")
