@@ -11,8 +11,7 @@ const S_COLOR = S_MASTER + 21, S_CORNER = S_MASTER + 22, S_SHARED = S_MASTER + 2
 const S_THEME = S_MASTER + 25, S_THEME_NAME = S_MASTER + 26, S_LIMIT = S_THEME_NAME + 5, S_MISTAKES = S_THEME_NAME + 6;
 const S_RESUME = S_THEME_NAME + 7, S_SETTINGS = S_RESUME + 1, S_THEME_LATER = S_RESUME + 2, S_FINISH = S_RESUME + 5, S_REDO = S_RESUME + 6;
 const SHORTCUTS = [['1-9', S_ENTER], ['\u2190 \u2191 \u2192 \u2193', S_MOVE], ['Backspace, 0', S_UNDO + 1], ['N', S_UNDO + 2], ['F', S_UNDO + 3], ['U, Ctrl+Z', S_UNDO], ['Shift+U, Ctrl+Y', S_REDO], ['H', S_UNDO + 4], ['C', S_COLOR], ['Esc', S_MENU], ['?', S_SHORTCUTS]];
-const KEY = 'baresudoku';
-const $ = id => document.getElementById(id);
+
 const GLYPHS = {
   heart: 'M12 20.96C9.44 19.04 2.08 14.24 2.08 8.8C2.08 4.96 4.96 2.72 7.84 2.72C9.92 2.72 11.52 4 12 5.6C12.48 4 14.08 2.72 16.16 2.72C19.04 2.72 21.92 4.96 21.92 8.8C21.92 14.24 14.56 19.04 12 20.96Z',
   plus: 'M12 2.72L12 21.28M2.72 12L21.28 12',
@@ -28,6 +27,7 @@ const GLYPHS = {
   clock: 'M3.68 13.12a8.32 8.32 0 1 0 16.64 0a8.32 8.32 0 1 0 -16.64 0M9.44 2.08L14.56 2.08M12 2.08L12 4.8M12 13.12L15.2 9.92',
   restore: 'M19.2 8.64C20.88 11.55 20.66 15.2 18.61 17.87C16.56 20.53 13.1 21.71 9.84 20.83C6.59 19.97 4.19 17.22 3.74 13.89C3.31 10.54 4.93 7.28 7.84 5.6M18.37 13.36L19.2 8.64L23.71 10.29'
 };
+
 const GLYPH_MARKS = { heart: '\u2665 ', star: '\u2605 ' };
 
 function setLabel(el, text) {
@@ -57,17 +57,13 @@ function labelOf(el) {
   const span = el.querySelector('span');
   return (span || el).textContent;
 }
-const now = () => Date.now();
-const engine = new Sudoku();
-const game = new Game();
+
 const cells = [], noteSpans = [], keyButtons = [], toolButtons = [];
-const L = JSON.parse($('i18n').textContent);
 const DAILY = L.mode === 'daily';
 const DAILY_PATH = L.daily || '';
 const SOLVER_PATH = L.solver || '';
 const WEEKS = L.weekly || null;
 const ARCHIVE_FIRST = '2025-01-01';
-const QUERY = new URLSearchParams(location.search);
 const WEEK = DAILY ? weekParam(QUERY.get('w')) : '';
 const ARCHIVE_DATE = DAILY && !WEEK ? archiveParam(QUERY.get('d')) : '';
 const STATE_KEY = WEEK ? KEY + '.weekly' : ARCHIVE_DATE ? KEY + '.archive' : DAILY ? KEY + '.daily' : KEY;
@@ -89,7 +85,10 @@ let theme = Math.max(0, Math.min(THEMES - 1, parseInt(fetchStored(THEME_KEY), 10
 let colorMode = false;
 let pendingShared = null;
 const LANGS = Array.from($('lang').options, o => o.value);
-let strings = L.s, menuOpen = false, generating = false, timer = 0, downCell = -1;
+let menuOpen = false;
+let generating = false;
+let timer = 0;
+let downCell = -1;
 let meta = { t: 0, d: false };
 let idle = false;
 const ratingFormat = numberFormat(document.documentElement.lang);
