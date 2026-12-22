@@ -586,6 +586,8 @@ def privacy_page(template, css, code, entry, languages, lastmod):
     body = ["<p>%s</p>" % f(entry["privacy"])]
     if entry.get("privacyExtra"):
         body.append("<p>%s</p>" % f(entry["privacyExtra"]))
+    if entry.get("privacyBoard"):
+        body.append("<p>%s</p>" % f(entry["privacyBoard"]))
     body.append('<p><a href="%s/issues">GitHub</a></p>' % WEB_REPO)
     values = {
         "{{LANG}}": code,
