@@ -182,6 +182,8 @@ def content(code, entry, languages, version, size, lastmod, web, learn, solver_c
     parts = ['<section id="about">', "<h1>%s</h1>" % f(entry["h1"]), "<p>%s</p>" % f(entry["intro"])]
     parts.append("<h2>%s</h2>" % f(entry["featuresHeading"]))
     parts.append("<ul>%s</ul>" % "".join("<li>%s</li>" % f(item) for item in entry["features"]))
+    parts.append("<h2>%s</h2>" % f(entry["platformsHeading"]))
+    parts.append("<ul>%s</ul>" % "".join("<li>%s</li>" % f(item) for item in entry["platforms"]))
     if learn:
         extras = []
         if code in solver_codes:
@@ -780,6 +782,7 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en, strings_en
 def full_text(entry, version, size):
     lines = ["# " + fill(entry["h1"], version, size), "", fill(entry["intro"], version, size), "", "## " + entry["featuresHeading"]]
     lines += ["- " + fill(item, version, size) for item in entry["features"]]
+    lines += ["", "## " + entry["platformsHeading"]] + ["- " + fill(item, version, size) for item in entry["platforms"]]
     lines += ["", "## " + entry["appleHeading"], fill(entry["apple"], version, size) + " " + APP_STORE_URL]
     lines += ["", "## " + entry["androidHeading"], fill(entry["android"], version, size) + " " + PLAY_URL + " " + APK_URL, "", "## " + entry["privacyHeading"], entry["privacy"], "", "## " + entry["faqHeading"]]
     for question, answer in entry["faq"]:

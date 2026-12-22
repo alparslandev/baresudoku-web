@@ -65,7 +65,7 @@ def web(keys, languages):
     return {code: {"name": languages[code][0], "rtl": code in RTL, "s": table(keys, languages[code])} for code in order}
 
 
-SITE_KEYS = ["title", "description", "h1", "intro", "featuresHeading", "features", "appleHeading", "apple", "appleLink", "androidHeading", "android", "androidLink", "androidPlayLink", "privacyHeading", "privacy", "faqHeading", "faq", "madeBy", "source", "androidSource", "updated", "languagesLabel", "ogAlt"]
+SITE_KEYS = ["title", "description", "h1", "intro", "featuresHeading", "features", "platformsHeading", "platforms", "appleHeading", "apple", "appleLink", "androidHeading", "android", "androidLink", "androidPlayLink", "privacyHeading", "privacy", "faqHeading", "faq", "madeBy", "source", "androidSource", "updated", "languagesLabel", "ogAlt"]
 DAILY_KEYS = ["dailyTitle", "dailyDescription", "dailyH1", "dailyIntro"]
 
 
@@ -269,6 +269,8 @@ def load_site(languages):
             raise SystemExit("site.json %s: en az %d ozellik gerekli" % (code, MIN_FEATURES))
         if len(entry["faq"]) < MIN_FAQ or any(len(p) != 2 or not p[0] or not p[1] for p in entry["faq"]):
             raise SystemExit("site.json %s: en az %d soru, her biri soru ve cevap" % (code, MIN_FAQ))
+        if not any("{size}" in item for item in entry["platforms"]):
+            raise SystemExit("site.json %s: platforms icinde {size} yok" % code)
         if "{size}" not in entry["android"]:
             raise SystemExit("site.json %s: android icinde {size} yok" % code)
     for code in site:
