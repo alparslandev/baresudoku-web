@@ -60,7 +60,7 @@ test("teknik kaydi: kimlik sirasi, derece sirasi, uzman siniri", () => {
   const i18n = require("fs").readFileSync(require("path").join(__dirname, "..", "scripts", "i18n.py"), "utf8");
   const extra = JSON.parse(i18n.match(/^FIXED_EXTRA = (\[.*\])$/m)[1]);
   expect(extra.length).toBe(TECH_COUNT - 7);
-  const app = require("fs").readFileSync(require("path").join(__dirname, "..", "src", "app.js"), "utf8");
+  const app = require("fs").readFileSync(require("path").join(__dirname, "..", "src", "app", "app.js"), "utf8");
   const constant = name => +app.match(new RegExp("\\b" + name + " = (\\d+)"))[1];
   expect(app).toContain("S_MASTER = S_TECH_EXTRA + TECH_COUNT - 7");
   const run = Bun.spawnSync(["python3", "scripts/i18n.py", "table", "en"], { cwd: require("path").join(__dirname, "..") });

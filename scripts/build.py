@@ -28,6 +28,7 @@ ANDROID_LICENSE_URL = ANDROID_REPO + "/blob/main/LICENSE"
 APPLE_SOURCE = ANDROID_REPO + "/tree/main/ios"
 APK_FALLBACK = ("1.7", 53644)
 APP_STORE_URL = "https://apps.apple.com/app/id6817510508"
+APP_PARTS = ["app"]
 APPLE_ID = SITE + "/#apple"
 APPLE_NAME = NAME + ": No Ads"
 APPLE_SYSTEMS = "iOS 15.0 or later, iPadOS 15.0 or later, macOS, tvOS, visionOS"
@@ -911,7 +912,8 @@ def main():
     DAILY_FAQ_CODES.update(code for code in daily_codes if i18n.has_daily_faq(code, site[code], site["en"]))
     FAQS.update({code: entry for code, entry in faq.load(languages).items() if code in guides})
     play_index = i18n.index_of(keys, "play")
-    script = "%s\n%s\n%s\n" % (read("src", "engine.js").strip(), read("src", "awake.js").strip(), read("src", "app.js").strip())
+    app = "\n".join(read("src", "app", name + ".js").strip() for name in APP_PARTS)
+    script = "%s\n%s\n(() => {\n'use strict';\n%s\n})();\n" % (read("src", "engine.js").strip(), read("src", "awake.js").strip(), app)
     css = read("src", "style.css").strip()
     template = read("src", "index.html")
     dist = os.path.join(ROOT, "dist")
