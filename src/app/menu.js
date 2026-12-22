@@ -74,9 +74,9 @@ function renderMenu() {
     if (solved) lines.push(levelText() + '  ' + clock(game.time(now())));
     if (WEEK) lines.push(weekText());
     else if (DAILY) lines.push(dateText());
-    const best = solved ? loadStats().levels[game.level].b : 0;
+    const best = solved ? bestBefore(game.level, loadStats().levels[game.level].b) : 0;
     if (best) lines.push(strings[S_BEST] + ': ' + clock(best * 1000));
-    if (solved && game.limited) lines.push(mistakesLine());
+    if (solved) lines.push(game.limited ? mistakesLine() : strings[S_MISTAKES] + ': ' + game.slips);
     if (solved) lines.push(...compareLines());
     $('panel-sub').textContent = lines.join('\n');
     $('share-btn').hidden = !solved;

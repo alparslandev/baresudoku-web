@@ -2440,6 +2440,7 @@ class Game {
     this.limited = false;
     this.assisted = false;
     this.mistakes = 0;
+    this.slips = 0;
     this.level = 0;
     this.rating = 0;
     this.selected = NONE;
@@ -2483,6 +2484,7 @@ class Game {
     this.record = [];
     this.solved = false;
     this.mistakes = 0;
+    this.slips = 0;
     this.noteMode = false;
     this.cornerMode = false;
     this.selected = NONE;
@@ -2526,7 +2528,10 @@ class Game {
     if (was) this.lift(c);
     if (was === d) return this.commit();
     this.value[c] = d;
-    if (this.limited && d !== this.solution[c]) this.mistakes++;
+    if (d !== this.solution[c]) {
+      this.slips++;
+      if (this.limited) this.mistakes++;
+    }
     this.notes[c] = 0;
     this.corner[c] = 0;
     const b = bit(d);
@@ -2897,6 +2902,7 @@ class Game {
       limited: this.limited,
       assisted: this.assisted,
       mistakes: this.mistakes,
+      slips: this.slips,
       noteMode: this.noteMode,
       cornerMode: this.cornerMode,
       selected: this.selected,
@@ -2933,7 +2939,8 @@ class Game {
       const width = s.v === 1 ? 3 : 4;
       if (!corner || !color) return false;
       const level = s.level | 0, selected = s.selected | 0, elapsed = +s.elapsed, mistakes = s.mistakes | 0;
-      if (mistakes < 0 || level < 0 || level >= LEVELS || selected < NONE || selected > 80 || !(elapsed >= 0)) return false;
+      const slips = s.slips === undefined ? mistakes : s.slips | 0;
+      if (mistakes < 0 || slips < 0 || level < 0 || level >= LEVELS || selected < NONE || selected > 80 || !(elapsed >= 0)) return false;
       for (const r of s.history) if (!Array.isArray(r) || r.length % width !== 0) return false;
       this.given = given;
       this.solution = solution;
@@ -2952,6 +2959,7 @@ class Game {
       this.rating = 0;
       this.solved = !!s.solved;
       this.mistakes = mistakes;
+      this.slips = slips;
       this.assisted = !!s.assisted;
       this.noteMode = !!s.noteMode;
       this.cornerMode = this.noteMode && !!s.cornerMode;

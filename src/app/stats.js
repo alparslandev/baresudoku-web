@@ -13,11 +13,18 @@ function recordStart(level) {
   store(STATS_KEY, JSON.stringify(stats));
 }
 
+let priorBest = null;
+
+function bestBefore(level, stored) {
+  return priorBest && priorBest.level === level ? priorBest.b : stored;
+}
+
 function recordSolved(level, seconds) {
   const stats = loadStats();
   const l = stats.levels[level];
   l.s++;
   l.t += seconds;
+  priorBest = { level, b: l.b };
   if (!l.b || seconds < l.b) l.b = seconds;
   store(STATS_KEY, JSON.stringify(stats));
 }
