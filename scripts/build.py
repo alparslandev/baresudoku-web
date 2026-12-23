@@ -129,6 +129,15 @@ def app_links(code, entry, skip=None):
     return " · ".join('<a href="%s">%s</a>' % (app_path(slug)(code), esc(entry["apps"][slug]["h1"])) for slug in i18n.APP_SLUGS if slug != skip)
 
 
+SIBLING_SITE = "https://baresolitaire.com/"
+SIBLING_NAME = "Bare Solitaire"
+SIBLING_CODES = {"ar", "az", "azb", "ba", "bg", "bn", "ca", "crh", "cs", "da", "de", "el", "es", "et", "fa", "fi", "fr", "he", "hi", "hr", "hu", "id", "it", "ja", "kaa", "kk", "ko", "kum", "ky", "lt", "lv", "ms", "nb", "nl", "pl", "pt", "qxq", "ro", "ru", "sah", "sk", "sl", "sr", "sv", "ta", "te", "th", "tk", "tl", "tr", "tt", "ug", "uk", "ur", "uz", "vi", "zh-hans", "zh-hant"}
+
+
+def sibling_link(code):
+    return ' · <a href="%s">%s</a>' % (SIBLING_SITE + (code + "/" if code in SIBLING_CODES else ""), SIBLING_NAME)
+
+
 def store_link():
     return "".join(' · <a href="%s">%s</a>' % (url, label) for label, url in STORES)
 
@@ -209,7 +218,7 @@ def content(code, entry, languages, version, size, lastmod, web, learn, solver_c
     author_links = "".join(' · <a href="%s" rel="me">%s</a>' % (TRACKED_LINKS.get(url, url), esc(label)) for label, url in AUTHOR_LINKS)
     about_link = '<a href="%s">%s</a> · ' % (about_path(code), f(entry["about"]["link"])) if code in ABOUT_CODES else ""
     parts.append('<p class="meta">%s%s · Web %s · Android %s%s · <a href="%s">%s</a> · <a href="%s">%s</a> · %s<a href="%s">%s</a> · %s <time datetime="%s">%s</time></p>' % (
-        f(entry["madeBy"]), author_links, web, version, store_link(), WEB_REPO, f(entry["source"]), ANDROID_REPO, f(entry["androidSource"]), about_link, privacy_path(code), f(entry["privacyHeading"]), f(entry["updated"]), lastmod, lastmod))
+        f(entry["madeBy"]), author_links, web, version, store_link() + sibling_link(code), WEB_REPO, f(entry["source"]), ANDROID_REPO, f(entry["androidSource"]), about_link, privacy_path(code), f(entry["privacyHeading"]), f(entry["updated"]), lastmod, lastmod))
     parts.append('<nav aria-label="%s">%s</nav>' % (f(entry["languagesLabel"]), language_links(languages)))
     parts.append("</section>")
     return "\n".join(parts)
