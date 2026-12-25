@@ -1,3 +1,4 @@
+const EASY_CLUES = 37;
 let pendingShared = null;
 
 function renderShared() {
@@ -58,7 +59,7 @@ function levelOf(values) {
   const r = engine.rate(values);
   if (r < 0) return -1;
   const order = engine.rateOrder;
-  return r >= MASTER_RATING ? 4 : order >= 3 ? 3 : order >= 1 ? 2 : clues >= 38 ? 0 : 1;
+  return r >= MASTER_RATING ? 4 : order >= 3 ? 3 : order >= 1 ? 2 : clues >= EASY_CLUES ? 0 : 1;
 }
 
 function sharedPuzzle() {
