@@ -81,6 +81,7 @@ function renderMenu() {
     $('panel-sub').textContent = lines.join('\n');
     $('share-btn').hidden = !solved;
     $('panel').classList.toggle('card', solved && !menuOpen);
+    $('panel').classList.toggle('ended', game.active && game.over());
     setLabel($('errors-btn'), strings[S_ERRORS] + ': ' + strings[game.showErrors ? S_ON : S_OFF]);
     setLabel($('timer-btn'), strings[S_TIMER] + ': ' + strings[showTimer ? S_ON : S_OFF]);
     setLabel($('limit-btn'), strings[S_LIMIT] + ': ' + (game.limited ? MISTAKE_LIMIT : strings[S_OFF]));

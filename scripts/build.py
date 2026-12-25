@@ -29,7 +29,7 @@ ANDROID_LICENSE_URL = ANDROID_REPO + "/blob/main/LICENSE"
 APPLE_SOURCE = ANDROID_REPO + "/tree/main/ios"
 APK_FALLBACK = ("1.7", 53644)
 APP_STORE_URL = "https://apps.apple.com/app/id6817510508"
-APP_PARTS = ["core", "labels", "format", "language", "daily", "storage", "settings", "events", "stats", "archive", "compare", "timer", "board", "menu", "keyboard", "input", "play", "share", "banner", "app"]
+APP_PARTS = ["core", "labels", "format", "language", "daily", "storage", "settings", "events", "stats", "archive", "compare", "timer", "board", "menu", "keyboard", "input", "play", "share", "banner", "stores", "app"]
 APPLE_ID = SITE + "/#apple"
 APPLE_NAME = NAME + ": No Ads"
 APPLE_SYSTEMS = "iOS 15.0 or later, iPadOS 15.0 or later, macOS, tvOS, visionOS"
@@ -454,6 +454,7 @@ def page(template, css, table, code, entry, languages, version, size, lastmod, w
     play = i18n.android_play(entry)
     if play:
         local["play"] = dict(play, get=entry["androidPlayLink"], url=PLAY_URL)
+    local["stores"] = {"apple": entry["appleLink"], "appleUrl": APP_STORE_URL, "android": entry["androidPlayLink"], "androidUrl": PLAY_URL, "note": entry.get("appNote", "")}
     values = {
         "{{LANG}}": code,
         "{{DIR}}": "rtl" if code in i18n.RTL else "ltr",
