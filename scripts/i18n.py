@@ -86,6 +86,33 @@ def has_solver(entry):
     return True
 
 
+def solver_shape(section):
+    return {"list": len(section.get("list", [])), "p": len(section.get("p", [])), "figure": section.get("figure"), "ordered": bool(section.get("ordered")), "links": [link_keys(text) for text in section.get("p", []) + section.get("list", [])]}
+
+
+def check_solver_sections(site):
+    shapes = {}
+    for code, entry in site.items():
+        solver = entry.get("solver") or {}
+        sections = solver.get("sections")
+        if not sections:
+            if code in COMPLETE_LANGUAGES:
+                fail(code, "solver.sections eksik")
+            continue
+        if set(solver.get("labels") or {}) != {"level", "techniques"}:
+            fail(code, "solver.labels level ve techniques olmali")
+        for section in sections:
+            texts = [section["h"]] + section.get("p", []) + section.get("list", [])
+            if any(ch in text for text in texts for ch in DASHES):
+                fail(code, "solver.sections uzun cizgi var: %s" % section["h"])
+            if any(set(link_keys(text)) - (TOPIC_LINKS | set(TOPIC_SLUGS) | set(TECHNIQUES)) for text in texts):
+                fail(code, "solver.sections bilinmeyen baglanti: %s" % section["h"])
+        shapes[code] = [solver_shape(section) for section in sections]
+    for code, shape in shapes.items():
+        if shape != shapes["en"]:
+            fail(code, "solver.sections Ingilizceyle ayni yapida olmali")
+
+
 PRINT_KEYS = ["title", "description", "h1", "intro", "link", "level", "count", "solutions", "print", "refresh", "solutionsHeading", "sheet", "faq"]
 
 

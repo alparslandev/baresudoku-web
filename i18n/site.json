@@ -204,6 +204,48 @@
             "Is my puzzle uploaded?",
             "No. The solver runs entirely in your browser, offline as well. You can share a puzzle by adding its 81 digits to the address as ?p=."
           ]
+        ],
+        "labels": {
+          "level": "Level",
+          "techniques": "Techniques and their base ratings"
+        },
+        "sections": [
+          {
+            "h": "How to use the solver",
+            "ordered": true,
+            "list": [
+              "Type the given digits into the grid, or paste the puzzle as 81 characters, row by row, with 0 or a dot for an empty cell.",
+              "Press Next step to see a single move. The board marks the cells behind it, and the text below names the technique and explains why the move is right.",
+              "Press Solve to list every step to the end, with the puzzle's level and rating."
+            ]
+          },
+          {
+            "h": "A worked example",
+            "p": [
+              "The puzzle behind the Example button has 28 given digits, and the solver finishes it in 55 steps. The first 23 are all [naked singles](naked-single) and [hidden singles](hidden-single). Then no single is left, and it takes a pattern to go on.",
+              "Step 24 is a [Skyscraper](skyscraper) on the digit 8. In rows 5 and 7 the 8 fits in only two cells each, and one cell from each pair is in column 3. Those two cannot both be 8, so one of the other two is, and 8 comes out of r6c8 and r9c7. Step 25 is a [2-String Kite](two-string-kite) on the digit 5, which takes 5 out of r3c7. The remaining 30 steps are singles again.",
+              "The hardest step sets the rating of the whole puzzle: 4.1, an Expert puzzle. Cells are written as r6c8: row 6, column 8."
+            ]
+          },
+          {
+            "h": "What the rating means",
+            "p": [
+              "Every technique has a base rating, and long chains add to it. A puzzle gets the rating of its hardest step, so one hard move is enough to make it a hard puzzle. The level follows from the same step: Easy and Medium need only singles, Hard needs locked candidates, a pair or a triple, Expert needs at least one advanced pattern, and Master needs a chain or something harder. [Sudoku difficulty levels](levels) has the measurements behind each level."
+            ]
+          },
+          {
+            "h": "Every technique the solver can name",
+            "p": [
+              "The solver tries the techniques in this order and moves on only when the easier ones find nothing. A linked name opens a guide with worked examples."
+            ],
+            "figure": "solver"
+          },
+          {
+            "h": "When a puzzle cannot be solved",
+            "p": [
+              "A proper Sudoku has exactly one solution. If your grid has none, the solver says so, and a mistyped digit is the usual reason. If it has more than one, logic alone cannot choose between them and more givens are needed. The solver asks for at least 17 givens, because no Sudoku with 16 has a single solution."
+            ]
+          }
         ]
       },
       "print": {
@@ -1105,6 +1147,48 @@
             "Bulmacam bir yere yükleniyor mu?",
             "Hayır. Çözücü tamamen tarayıcında çalışır, internetsiz de. Bir bulmacayı adrese ?p= ile 81 rakamını ekleyerek paylaşabilirsin."
           ]
+        ],
+        "labels": {
+          "level": "Seviye",
+          "techniques": "Teknikler ve taban dereceleri"
+        },
+        "sections": [
+          {
+            "h": "Çözücü nasıl kullanılır",
+            "ordered": true,
+            "list": [
+              "Verili rakamları ızgaraya yaz ya da bulmacayı satır satır 81 karakter olarak yapıştır; boş hücre için 0 ya da nokta kullan.",
+              "Tek bir hamle görmek için Sonraki adım düğmesine bas. Tahta hamlenin dayandığı hücreleri işaretler, altındaki yazı tekniğin adını ve hamlenin neden doğru olduğunu anlatır.",
+              "Bütün adımları bulmacanın seviyesi ve derecesiyle birlikte görmek için Çöz düğmesine bas."
+            ]
+          },
+          {
+            "h": "Çözülmüş bir örnek",
+            "p": [
+              "Örnek düğmesindeki bulmacada 28 verili rakam var ve çözücü onu 55 adımda bitiriyor. İlk 23 adımın hepsi [tek aday](naked-single) ve [gizli tek](hidden-single). Sonra tek kalmıyor, ilerlemek için bir örüntü gerekiyor.",
+              "24. adım, 8 rakamında bir [Skyscraper](skyscraper). 5. ve 7. satırlarda 8 yalnız ikişer hücreye sığıyor ve her çiftin bir hücresi 3. sütunda. Bu ikisi aynı anda 8 olamayacağı için öteki ikisinden biri mutlaka 8; böylece r6c8 ve r9c7 hücrelerinden 8 siliniyor. 25. adım, 5 rakamında bir [2-String Kite](two-string-kite): r3c7 hücresinden 5 siliniyor. Kalan 30 adım yine tekler.",
+              "En zor adım bütün bulmacanın derecesini belirliyor: 4,1, yani Uzman. Hücreler r6c8 biçiminde yazılır: 6. satır, 8. sütun."
+            ]
+          },
+          {
+            "h": "Derece ne anlama gelir",
+            "p": [
+              "Her tekniğin bir taban derecesi var, uzun zincirler buna ekleniyor. Bulmaca en zor adımının derecesini alır; yani tek bir zor hamle bulmacayı zor yapmaya yeter. Seviyeyi de aynı adım belirler: Kolay ve Orta yalnız tekler ister, Zor kilitli aday, çift ya da üçlü ister, Uzman en az bir ileri örüntü, Usta ise bir zincir ya da daha zorunu ister. Her seviyenin ölçümleri [Sudoku zorluk seviyeleri](levels) sayfasında."
+            ]
+          },
+          {
+            "h": "Çözücünün adını söylediği bütün teknikler",
+            "p": [
+              "Çözücü teknikleri bu sırayla dener, daha kolayları bir şey bulamayınca sonrakine geçer. Bağlantılı adlar, çözülmüş örnekleri olan bir rehber açar."
+            ],
+            "figure": "solver"
+          },
+          {
+            "h": "Bulmaca ne zaman çözülemez",
+            "p": [
+              "Düzgün bir sudokunun tam olarak bir çözümü vardır. Izgaranın çözümü yoksa çözücü bunu söyler; sebebi çoğu zaman yanlış yazılmış bir rakamdır. Birden fazla çözüm varsa mantık aralarında seçim yapamaz, daha çok verili rakam gerekir. Çözücü en az 17 verili rakam ister, çünkü 16 verili rakamla tek çözümlü sudoku yoktur."
+            ]
+          }
         ]
       },
       "print": {

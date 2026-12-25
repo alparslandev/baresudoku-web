@@ -269,7 +269,7 @@ def solver_page(template, css, table, code, entry, guide_entry, explain, languag
     alternates = ['<link rel="alternate" hreflang="%s" href="%s">' % (c, solver_url(c)) for c in solver_codes]
     alternates.append('<link rel="alternate" hreflang="x-default" href="%s">' % solver_url("en"))
     guide_links = {slug: guide.tech_path(code, slug) for slug in guide_entry["tech"]}
-    local = {"name": languages[code][0], "s": table[code], "solver": {k: v for k, v in solver.items() if k != "faq"}, "guide": guide_links, "play": i18n.path(code), "explain": explain}
+    local = {"name": languages[code][0], "s": table[code], "solver": {k: v for k, v in solver.items() if k in i18n.SOLVER_KEYS and k != "faq"}, "guide": guide_links, "play": i18n.path(code), "explain": explain}
     faq = "".join(guide.answer_details(solver["faq"]))
     crumbs = '<a href="%s">%s</a><span>›</span><span aria-current="page">%s</span>' % (i18n.path(code), NAME, esc(solver["h1"]))
     values = {
@@ -287,6 +287,7 @@ def solver_page(template, css, table, code, entry, guide_entry, explain, languag
         "{{CRUMBS}}": crumbs,
         "{{H1}}": esc(solver["h1"]),
         "{{INTRO}}": esc(solver["intro"]),
+        "{{SECTIONS}}": topics.solver_html(code, solver, guide_entry, table[code]),
         "{{PASTE}}": esc(solver["paste"]),
         "{{NEXT}}": esc(solver["next"]),
         "{{SOLVE}}": esc(solver["solve"]),
@@ -822,6 +823,7 @@ def llms_full_file(site, languages, version, size, lastmod, guide_en, strings_en
     lines += ["", "---", ""]
     lines += guide.full_text_lines(guide_en, site["en"], strings_en, examples)
     lines += topics.full_text_lines(site["en"], strings_en)
+    lines += topics.solver_text_lines(site["en"]["solver"], guide_en, strings_en)
     lines += faq.full_text_lines(FAQS)
     lines += ["", "---", "", "## Other languages"]
     for code in languages:
@@ -924,6 +926,7 @@ def main():
     web = web_version()
     table = {code: i18n.table(keys, languages[code]) for code in languages}
     daily_codes = {code: languages[code][0] for code in languages if i18n.has_daily(site[code])}
+    i18n.check_solver_sections(site)
     solver_codes = [code for code in languages if i18n.has_solver(site[code]) and code in guides]
     print_codes = [code for code in languages if i18n.has_print(site[code]) and code in guides]
     topic_base = [code for code in languages if code in guides and code in daily_codes and code in solver_codes and code in print_codes]

@@ -85,6 +85,35 @@ def figure_html(code, slug, figure, texts, guide_entry, strings, examples):
     return []
 
 
+def section_html(code, section, values, draw):
+    figure = section.get("figure")
+    parts = ["<h2>%s</h2>" % guide.fill(section["h"], values)]
+    parts += ["<p>%s</p>" % rich(p, code, values) for p in section.get("p", [])]
+    if figure in ("levels", "times"):
+        parts += draw(figure)
+    if section.get("list"):
+        tag = "ol" if section.get("ordered") else "ul"
+        parts.append("<%s>%s</%s>" % (tag, "".join("<li>%s</li>" % rich(item, code, values) for item in section["list"]), tag))
+    if figure not in (None, "levels", "times"):
+        parts += draw(figure)
+    return parts
+
+
+def solver_html(code, solver, guide_entry, strings):
+    draw = lambda figure: [facts.solver_table(code, strings, guide_entry, solver["labels"])]
+    return "\n".join(part for section in solver.get("sections", []) for part in section_html(code, section, {}, draw))
+
+
+def solver_text_lines(solver, guide_entry, strings):
+    lines = ["", "---", "", "# " + solver["h1"], "", solver["intro"]]
+    for section in solver["sections"]:
+        lines += ["", "## " + section["h"]] + [guide.plain(p) for p in section.get("p", [])]
+        lines += ["- " + guide.plain(item) for item in section.get("list", [])]
+        if section.get("figure"):
+            lines += facts.solver_lines(strings, guide_entry)
+    return lines
+
+
 def body(code, slug, site_entry, guide_entry, strings, examples, modified, available):
     texts = site_entry["topics"][slug]
     labels = guide_entry["labels"]
@@ -92,15 +121,7 @@ def body(code, slug, site_entry, guide_entry, strings, examples, modified, avail
     parts = ["<h1>%s</h1>" % guide.fill(texts["h1"], values)]
     parts += ["<p>%s</p>" % rich(p, code, values) for p in texts["intro"]]
     for section in texts["sections"]:
-        parts.append("<h2>%s</h2>" % guide.fill(section["h"], values))
-        parts += ["<p>%s</p>" % rich(p, code, values) for p in section.get("p", [])]
-        if section.get("figure") in ("levels", "times"):
-            parts += figure_html(code, slug, section["figure"], texts, guide_entry, strings, examples)
-        if section.get("list"):
-            tag = "ol" if section.get("ordered") else "ul"
-            parts.append("<%s>%s</%s>" % (tag, "".join("<li>%s</li>" % rich(item, code, values) for item in section["list"]), tag))
-        if section.get("figure") not in (None, "levels", "times"):
-            parts += figure_html(code, slug, section["figure"], texts, guide_entry, strings, examples)
+        parts += section_html(code, section, values, lambda figure: figure_html(code, slug, figure, texts, guide_entry, strings, examples))
     parts += guide.faq_html(site_entry["faqHeading"], filled_faq(texts["faq"], values))
     links = [(i18n.path(code), labels["play"])]
     links += [(path(other)(code), site_entry["topics"][other]["link"]) for other in available if other != slug]

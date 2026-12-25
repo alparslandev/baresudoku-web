@@ -8,6 +8,9 @@ from consts import SITE, WEB_REPO
 LEVEL_KEYS = ("easy", "medium", "hard", "expert", "master")
 LEVEL_NAMES = ("Easy", "Medium", "Hard", "Expert", "Master")
 CHAIN_IDS = (27, 28, 29, 30, 31)
+NEVER_FIRST = (38, 39)
+MASTER_RATING = 65
+HIDDEN_PAIR_RATING = 34
 SHOWN_SHARE = 0.05
 S_TECH = guide.S_LOCKED
 DATA_PATHS = {"levels": "/data/levels.json", "times": "/data/times.json", "no-ads": "/data/sudoku-apps.json"}
@@ -146,6 +149,50 @@ def technique_table(code, level, strings, guide_entry, labels):
             name = '<a href="%s">%s</a>' % (guide.tech_path(code, slug), name)
         rows.append([name, guide.esc(percent(code, share))])
     return table([labels["technique"], labels["share"]], rows)
+
+
+def solver_order():
+    base = SAMPLE["base"]
+    return [0, 1, 2] + sorted((tech for tech in range(3, len(base)) if tech not in NEVER_FIRST), key=lambda tech: (base[tech], tech))
+
+
+def solver_groups():
+    base = SAMPLE["base"]
+    groups = {(0, 1): [], (2,): [], (3,): [], (4,): []}
+    for tech in solver_order():
+        groups[(0, 1) if tech == 0 else (2,) if tech < 3 else (4,) if base[tech] >= MASTER_RATING else (3,)].append(tech)
+    return groups
+
+
+def solver_names(strings, guide_entry, tech):
+    if tech == 0:
+        return [("naked-single", guide_entry["tech"]["naked-single"]["name"]), ("hidden-single", guide_entry["tech"]["hidden-single"]["name"])]
+    if tech == 2:
+        return [("naked-pairs", guide_entry["tech"]["naked-pairs"]["name"]), ("hidden-pairs", guide_entry["tech"]["hidden-pairs"]["name"])]
+    return [(tech_slug(tech), tech_name(strings, tech))]
+
+
+def solver_rating(slug, tech):
+    return HIDDEN_PAIR_RATING if slug == "hidden-pairs" else SAMPLE["base"][tech]
+
+
+def solver_table(code, strings, guide_entry, labels):
+    rows = []
+    for levels, group in solver_groups().items():
+        names = []
+        for tech in group:
+            for slug, name in solver_names(strings, guide_entry, tech):
+                shown = guide.esc(name)
+                if slug in guide_entry["tech"]:
+                    shown = '<a href="%s">%s</a>' % (guide.tech_path(code, slug), shown)
+                names.append("%s %s" % (shown, guide.rating_text(code, solver_rating(slug, tech))))
+        rows.append([", ".join(guide.esc(guide.level_name(strings, k)) for k in levels), " · ".join(names)])
+    return table([labels["level"], labels["techniques"]], rows).replace('class="data"', 'class="data wide"')
+
+
+def solver_lines(strings, guide_entry):
+    shown = lambda group: ", ".join("%s %s" % (name, guide.rating_text("en", solver_rating(slug, tech))) for tech in group for slug, name in solver_names(strings, guide_entry, tech))
+    return ["- %s: %s" % (", ".join(LEVEL_NAMES[k] for k in levels), shown(group)) for levels, group in solver_groups().items()]
 
 
 def times_table(code, strings, labels):
