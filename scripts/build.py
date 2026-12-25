@@ -14,6 +14,7 @@ import i18n
 import icons
 import indexnow
 import guide
+import agents
 import facts
 import topics
 import faq
@@ -536,6 +537,7 @@ def headers_file(sitemaps):
         lines += ["/" + name, "  Content-Type: application/xml; charset=utf-8", "  Cache-Control: " + DISCOVERY_CACHE]
     lines += ["/manifest.webmanifest", "  Content-Type: application/manifest+json; charset=utf-8", "  Cache-Control: public, max-age=86400"]
     lines += ["/data/*", "  Content-Type: application/json; charset=utf-8", "  Cache-Control: " + DISCOVERY_CACHE, "  Access-Control-Allow-Origin: *"]
+    lines += ["/search/*", "  X-Robots-Tag: noindex", "  Cache-Control: " + DISCOVERY_CACHE]
     for path in ("/icon.svg", "/favicon.ico", "/icon-192.png", "/icon-512.png", "/icon-maskable-512.png", "/og.png"):
         lines += [path, "  Cache-Control: public, max-age=2592000"]
     rules = sum(1 for line in lines if line.startswith("/"))
@@ -751,6 +753,15 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en, strings_en
         "- [Daily Sudoku](%s): %s" % (daily_url("en"), en["dailyDescription"]),
         "- [Sudoku solver](%s): %s" % (solver_url("en"), en["solver"]["description"]),
         "- [Printable puzzles](%s): %s" % (print_url("en"), en["print"]["description"]),
+    ]
+    lines += [
+        "",
+        "## For AI assistants",
+        "- MCP server, no key needed: %s/mcp (Streamable HTTP), tools solve_sudoku, sudoku_hint, get_sudoku and search_sudoku_guides" % SITE,
+        "- Search: %s/.well-known/search?q={query} returns matching pages in Markdown" % SITE,
+        "- Every page is also available as Markdown with the request header Accept: text/markdown",
+        "- Open a puzzle: %s/?p={81 digits, 0 for an empty cell} to play, %s/solver/?p={81 digits} for the solution step by step" % (SITE, SITE),
+        "- Agent skill: %s/.well-known/agent-skills/sudoku-help/SKILL.md" % SITE,
     ]
     lines += topics.llms_lines(en)
     lines += faq.llms_lines(FAQS)
@@ -982,8 +993,14 @@ def main():
     write(dist, indexnow.KEY + ".txt", indexnow.KEY)
     pages = indexnow.url_list(languages, guides, list(daily_codes), solver_codes, print_codes, app_codes, TOPIC_CODES, ABOUT_CODES) + [SITE + href for href in faq.urls(FAQS)]
     write(dist, indexnow.PAGES, json.dumps(indexnow.fingerprints(dist, pages, [lastmod, web]), separators=(",", ":")) + "\n")
+    site_pages = [url[len(SITE):] for url in pages if url.endswith("/") and os.path.isfile(os.path.join(dist, url[len(SITE):].strip("/"), "index.html"))]
+    for language, index in agents.search_indexes(dist, [path for path in site_pages if not path.endswith("/privacy/")]).items():
+        write(dist, os.path.join("search", language + ".json"), index + "\n")
+    agents.write_engine()
+    write(dist, "agent.js", agents.page_script())
     fill_site_links(dist, {code: site_links(code, site[code], guides.get(code), daily_codes, solver_codes, print_codes, app_codes) for code in languages})
     check_placeholders(dist)
+    agents.stamp_pages(dist, site_pages)
     print("dist hazir: %d dil sayfasi + %d gunluk sayfa + %d cozucu sayfasi + %d yazdirma sayfasi + gizlilik sayfalari + %d rehber sayfasi (%d dil) + %d konu sayfasi + %d SSS sayfasi, sayfa basina ~%d bayt, web %s, Android %s (%d KB), guncelleme %s" % (len(languages), len(daily_codes), len(solver_codes), len(print_codes), guide_count, len(guides), topic_count, faq_count, total // len(languages), web, version, size, lastmod))
     if i18n.PADDED:
         print("Ingilizce ile doldurulan oyun metinleri: %d dil, anahtarlar %s" % (len(i18n.PADDED), ", ".join(sorted(set(k for keys_ in i18n.PADDED.values() for k in keys_)))))

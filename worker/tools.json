@@ -1,0 +1,59 @@
+[
+  {
+    "name": "solve_sudoku",
+    "title": "Solve Sudoku Step By Step",
+    "description": "Solve a classic 9x9 Sudoku with logic. Returns the solution, the level, the difficulty rating, the techniques used and the steps with the name of each technique. Set detail to full to get the reasoning of every step.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "puzzle": { "type": "string", "description": "81 characters, row by row from the top left; 0 or . for an empty cell" },
+        "detail": { "type": "string", "enum": ["summary", "full"], "default": "summary", "description": "summary explains only the steps beyond single cells, full explains every step" }
+      },
+      "required": ["puzzle"],
+      "additionalProperties": false
+    },
+    "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+  },
+  {
+    "name": "sudoku_hint",
+    "title": "Next Sudoku Step",
+    "description": "Find the next logical step in a Sudoku that is partly filled in. Returns the technique, the cell and digit or the candidates to remove, the reasoning and the guide page of the technique.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "puzzle": { "type": "string", "description": "The current grid as 81 characters, row by row from the top left; 0 or . for an empty cell" }
+      },
+      "required": ["puzzle"],
+      "additionalProperties": false
+    },
+    "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+  },
+  {
+    "name": "get_sudoku",
+    "title": "Get A Sudoku Puzzle",
+    "description": "Get a Sudoku with exactly one solution that can be solved by logic, at the level asked for, with links to play it, print it and see it solved.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "level": { "type": "string", "enum": ["easy", "medium", "hard", "expert", "master"], "default": "medium" }
+      },
+      "additionalProperties": false
+    },
+    "annotations": { "readOnlyHint": true, "idempotentHint": false, "openWorldHint": false }
+  },
+  {
+    "name": "search_sudoku_guides",
+    "title": "Search Sudoku Guides",
+    "description": "Search the Bare Sudoku pages on rules, solving techniques, levels, solving times, printable puzzles and the apps. Returns up to 10 pages with title, summary and link.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": { "type": "string", "description": "Keywords or a question" },
+        "language": { "type": "string", "description": "Language code of the pages, for example en, tr or de. English first when left out" }
+      },
+      "required": ["query"],
+      "additionalProperties": false
+    },
+    "annotations": { "readOnlyHint": true, "idempotentHint": true, "openWorldHint": false }
+  }
+]

@@ -4,9 +4,9 @@
   "scripts": {
     "build": "python3 scripts/build.py && python3 scripts/check_answers.py",
     "dev": "wrangler dev",
-    "test": "bun test",
+    "test": "python3 scripts/agents.py && bun test",
     "stress": "bun scripts/stress.js",
-    "deploy": "bun test && bun run build && python3 scripts/indexnow.py --snapshot && wrangler d1 migrations apply baresudoku --remote && wrangler deploy && python3 scripts/indexnow.py",
+    "deploy": "bun run test && bun run build && python3 scripts/indexnow.py --snapshot && wrangler d1 migrations apply baresudoku --remote && wrangler deploy && python3 scripts/indexnow.py",
     "indexnow": "python3 scripts/indexnow.py"
   },
   "devDependencies": {

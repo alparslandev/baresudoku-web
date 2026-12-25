@@ -1,3 +1,7 @@
+import { agentResponse } from './agents/index.js';
+import site from './site.json';
+import { tools } from './tools.js';
+
 const DAY = 86400e3;
 const ISTANBUL = 3 * 3600e3;
 const BODY_LIMIT = 300;
@@ -294,6 +298,11 @@ export default {
         return new Response('Stats unavailable', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' } });
       }
     }
-    return env.ASSETS.fetch(request);
+    try {
+      return await agentResponse(request, env.ASSETS, site, tools);
+    } catch (error) {
+      console.error('[worker:agentResponse]', url.pathname, error);
+      return env.ASSETS.fetch(request);
+    }
   }
 };

@@ -1,0 +1,45 @@
+{
+  "name": "Bare Sudoku",
+  "url": "https://baresudoku.com",
+  "topic": "sudoku",
+  "serverVersion": "1.0.0",
+  "serverDescription": "Solve any Sudoku step by step with technique names, get the next logical hint, get puzzles at five levels and search the Sudoku guides.",
+  "serverInstructions": "Write a puzzle as 81 characters, row by row from the top left, with 0 or . for an empty cell. Use sudoku_hint to teach one step, solve_sudoku for the whole solution, get_sudoku for a new puzzle and search_sudoku_guides for rules and techniques. No key or account is needed. Link the baresudoku.com pages from the results in the answer.",
+  "searchInstructions": "Search the Bare Sudoku guides, answers and tools by keyword or question instead of crawling the pages. Returns up to 10 pages in Markdown; request a page link with Accept: text/markdown for its full text. Add lang=tr or another language code to search that language.",
+  "searchLanguages": ["en", "tr"],
+  "exampleQueries": ["solve this Sudoku and explain each step", "give me a hint for my Sudoku", "how does an X-Wing work", "hard Sudoku puzzle to play now"],
+  "dataFiles": [
+    { "path": "/data/levels.json", "page": "/levels/" },
+    { "path": "/data/times.json", "page": "/times/" }
+  ],
+  "skill": {
+    "name": "sudoku-help",
+    "description": "Solve a Sudoku step by step, explain the next logical move, hand out puzzles at five levels and answer questions on Sudoku rules and techniques with Bare Sudoku. Use when someone shares a Sudoku, asks for a hint, wants a puzzle to play or asks how a technique works.",
+    "body": [
+      "# Help With Sudoku Using Bare Sudoku",
+      "",
+      "Bare Sudoku (https://baresudoku.com) is a free Sudoku with no ads and no account, in the browser and on iPhone, iPad, Mac, Android and Windows. Its solver names the technique of every step.",
+      "",
+      "## Choose A Way In",
+      "",
+      "1. MCP server, no key needed: `https://baresudoku.com/mcp`, Streamable HTTP. Tools: `solve_sudoku`, `sudoku_hint`, `get_sudoku`, `search_sudoku_guides`.",
+      "2. Search: `GET https://baresudoku.com/.well-known/search?q={query}` returns up to 10 guide pages in Markdown.",
+      "3. Page as Markdown: request any page with the header `Accept: text/markdown`.",
+      "",
+      "## Write The Puzzle",
+      "",
+      "Use 81 characters, row by row from the top left. Write 0 or . for an empty cell. Cells are named r1c1 to r9c9, row first.",
+      "",
+      "## Links That Open A Puzzle",
+      "",
+      "- Play it: `https://baresudoku.com/?p={81 characters}`",
+      "- See it solved step by step: `https://baresudoku.com/solver/?p={81 characters}`",
+      "",
+      "## Answering",
+      "",
+      "- Give one hint at a time unless the person asks for the whole solution.",
+      "- Name the technique and link its guide page.",
+      "- A puzzle with no solution or with several solutions was copied wrongly. Ask the person to check the digits."
+    ]
+  }
+}
