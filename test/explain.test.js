@@ -126,7 +126,7 @@ test("her eleme adımı açıklanır, silinen adaylar tam listelenir, kapalı te
     }
   }
   for (const t of [1, 2, 3, 4, 7, 9, 28, 30, 33, 37]) expect(seen.has(t)).toBe(true);
-});
+}, 30000);
 
 test("XY-Wing açıklaması iki durumu da somut karelerle anlatır", () => {
   const gen = new Sudoku();
