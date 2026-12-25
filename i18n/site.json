@@ -244,10 +244,10 @@
       },
       "apps": {
         "iphone": {
-          "title": "Free Sudoku App for iPhone and iPad, No Ads | Bare Sudoku",
-          "description": "Bare Sudoku is a free Sudoku app for iPhone and iPad with no ads, no account and no tracking. It works offline, explains every hint and runs on iOS 15 or newer.",
-          "h1": "Free Sudoku app for iPhone and iPad with no ads",
-          "intro": "Bare Sudoku is a free classic Sudoku app for iPhone and iPad. It shows no ads, asks for no account, collects no data and works offline; it goes online only for the optional Game Center leaderboard, and only if you are signed in. Every puzzle has exactly one solution and can be solved by logic alone, and every hint names the technique and explains it.",
+          "title": "Free Open Source Sudoku App for iPhone, No Ads | Bare Sudoku",
+          "description": "Bare Sudoku is a free, open source Sudoku app for iPhone and iPad: no ads, no account, no tracking. Works offline and explains every hint. iOS 15 or newer.",
+          "h1": "Free open source Sudoku app for iPhone and iPad with no ads",
+          "intro": "Bare Sudoku is a free, open source classic Sudoku app for iPhone and iPad. It shows no ads, asks for no account, collects no data and works offline; it goes online only for the optional Game Center leaderboard, and only if you are signed in. Every puzzle has exactly one solution and can be solved by logic alone, and every hint names the technique and explains it.",
           "facts": [
             "Price: free. No ads and no subscription. An optional one-time Supporter purchase adds the Killer, Diagonal and Mini 6×6 variants, extra themes and the daily archive.",
             "Privacy: the App Store privacy label is Data Not Collected. No account, no tracking, no third-party code.",
@@ -698,6 +698,169 @@
               "From the anonymous counters of the web game: games started, games finished and solving time by level. No account, cookie, IP address or identifier is stored, and the totals are public on the stats page."
             ]
           ]
+        },
+        "no-ads": {
+          "title": "Free Sudoku Apps With No Ads: {total} Store Listings Compared",
+          "description": "Which free Sudoku apps have no ads? {total} App Store listings read on {checked}: who shows ads, what removing them costs and which apps have none.",
+          "h1": "Free Sudoku apps with no ads: what the store listings say",
+          "link": "Free Sudoku apps with no ads",
+          "labels": {
+            "app": "App and developer",
+            "ratings": "US ratings",
+            "ads": "Ads in the listing",
+            "removal": "Paid ad removal",
+            "adLabel": "Contains Advertising",
+            "adRemoval": "Sells ad removal",
+            "notListed": "Not listed",
+            "paid": "Paid items",
+            "nothing": "None",
+            "privacy": "Privacy label",
+            "noData": "Data Not Collected",
+            "someData": "Some data collected",
+            "data": "Data file (JSON)",
+            "source": "Script that reads the listings"
+          },
+          "intro": [
+            "All {popular} free Sudoku apps with more than {minimum} ratings among the first results of the US App Store show ads. Free Sudoku apps without ads do exist, but they are smaller: Bare Sudoku, Sudoku - Quiet, Sudoku Royale and Sudoku Face Off have no ads and no subscription.",
+            "We make Bare Sudoku, so we are not neutral. That is why the tables below hold only what the public store listings said on {checked}, sorted by number of ratings or by name."
+          ],
+          "sections": [
+            {
+              "h": "Which popular free Sudoku apps have ads?",
+              "p": [
+                "These are the free classic Sudoku apps with more than {minimum} ratings among the first results for \"sudoku\" in the US App Store. {labelled} of the {popular} carry the Contains Advertising label from Apple. The other {unlabelled} have no label but sell a purchase that removes the ads.",
+                "The last column shows the cheapest item whose name mentions ads. Some apps also remove ads as part of a premium plan with another name."
+              ],
+              "figure": "popularApps"
+            },
+            {
+              "h": "Which free Sudoku apps have no ads?",
+              "p": [
+                "These listings have no advertising label, sell no ad removal and declare no third-party advertising in their privacy label.",
+                "No ads does not always mean everything is free. The third column shows the prices of the items the app sells, from the cheapest to the most expensive one listed. In Bare Sudoku they are optional tips and a one-time Supporter upgrade; every classic puzzle is free."
+              ],
+              "figure": "adFreeApps"
+            },
+            {
+              "h": "How to check a Sudoku app for ads before you download it",
+              "ordered": true,
+              "list": [
+                "App Store: scroll down to Information. Contains Advertising next to the age rating means the app shows ads.",
+                "Look at In-App Purchases in the same block. An item called Remove Ads or No Ads means there are ads to remove.",
+                "Open App Privacy. Third-Party Advertising in the list means your data is used to show ads.",
+                "Google Play: look for Contains ads under the name of the developer.",
+                "Read the newest reviews, because an update can add ads to an app that had none."
+              ]
+            },
+            {
+              "h": "Sudoku without ads and without an app",
+              "p": [
+                "You do not have to install anything. Bare Sudoku also runs in the browser: [play Sudoku online](play) with no ads and no account. If you want the app, there are pages for [iPhone and iPad](iphone), [Mac](mac) and [Android](android). For apps whose code is public, see [open source Sudoku apps](open-source)."
+              ]
+            },
+            {
+              "h": "How this list was made",
+              "p": [
+                "A public script reads the listings and writes the rows. Ratings, prices and labels change, so check the listing before you rely on a number. If a listing here has changed, it will be corrected at the next reading."
+              ],
+              "figure": "data"
+            }
+          ],
+          "faq": [
+            [
+              "What is the best free Sudoku app with no ads?",
+              "It depends on what you need. Bare Sudoku, which we make, has no ads, works offline, explains the logic of every hint and is open source; it runs on iPhone, iPad, Mac, Android and Windows. Sudoku - Quiet and Sudoku Face Off sell nothing at all. On Android, Open Sudoku and Lantern Sudoku are open source and have no ads."
+            ],
+            [
+              "Is Sudoku.com free without ads?",
+              "No. The app is free to download, but its US App Store listing carries the Contains Advertising label and sells the removal of ads for {sudokuComPrice}, as read on {checked}."
+            ],
+            [
+              "Which Sudoku app has no ads and works offline?",
+              "Bare Sudoku. Puzzles are made on your device, so the whole game works without the internet on iPhone, iPad, Mac, Android and Windows, and it shows no ads online either."
+            ],
+            [
+              "Why do most free Sudoku apps have ads?",
+              "Because ads are how a free download earns money. Apps without ads need another source: a paid version, a subscription, optional purchases or a developer who does it for free."
+            ],
+            [
+              "Does turning off the internet remove the ads?",
+              "Often, but not always: many ads need a connection, while some are loaded in advance. An app that has no ads in the first place does not need the trick."
+            ]
+          ]
+        },
+        "open-source": {
+          "title": "Open Source Sudoku Apps for iPhone, Android and Web, No Ads",
+          "description": "Bare Sudoku is an open source Sudoku with no ads for iPhone, iPad, Mac, Android, Windows and the web. Compared with five open source apps from F-Droid.",
+          "h1": "Open source Sudoku for iPhone, Android and the web",
+          "link": "Open source Sudoku apps",
+          "labels": {
+            "app": "App",
+            "platforms": "Runs on",
+            "license": "License",
+            "updated": "Latest version",
+            "web": "web browser",
+            "appsCode": "Android, iPhone, iPad, Mac, Apple TV, Vision Pro, Windows and Meta Quest apps",
+            "webCode": "this website and the game in the browser"
+          },
+          "intro": [
+            "Bare Sudoku is an open source Sudoku app with no ads that runs on both iPhone and Android. The code of the apps and of this website is public on GitHub under the GPL-3.0 license, and the game is free.",
+            "The other open source Sudoku apps in the table are for Android and come from F-Droid, a store that accepts only open source apps. Their licenses and dates were read from their pages on {checked}."
+          ],
+          "sections": [
+            {
+              "h": "Open source Sudoku apps compared",
+              "p": [
+                "None of these apps shows ads: F-Droid marks apps that do, and none of these pages carries such a mark."
+              ],
+              "figure": "openApps"
+            },
+            {
+              "h": "Where is the code of Bare Sudoku?",
+              "p": [
+                "There are two repositories. The build commands are in the README of each one."
+              ],
+              "figure": "repositories"
+            },
+            {
+              "h": "What can you check in the code?",
+              "list": [
+                "There is no advertising or analytics library in the apps. The only outside libraries are the billing libraries of Google Play and Huawei, used for optional tips and the Supporter upgrade.",
+                "The package on GitHub asks for no permissions, not even internet access.",
+                "The generator and the solver: every puzzle has exactly one solution and can be solved without guessing. See [how the levels are built](levels).",
+                "The hints: every hint names its technique and explains it. See [hints that explain the logic](hints).",
+                "The website keeps anonymous counters, and the code that sends and stores them is in the same repository."
+              ]
+            },
+            {
+              "h": "Get the app",
+              "p": [
+                "The game is on the App Store for [iPhone and iPad](iphone) and [Mac](mac), and on Google Play for [Android](android). You can also [play in the browser](play) without installing anything. For a wider list that includes closed source apps, see [free Sudoku apps with no ads](no-ads)."
+              ]
+            }
+          ],
+          "faq": [
+            [
+              "Is there an open source Sudoku app for iPhone?",
+              "Yes. Bare Sudoku is on the App Store for iPhone and iPad, and its source code is public on GitHub under GPL-3.0. It is free and has no ads."
+            ],
+            [
+              "Is there an open source Sudoku app for Android without ads?",
+              "Yes, several. Bare Sudoku is on Google Play, and Open Sudoku, LibreSudoku, Lantern Sudoku, Sudoku You and Privacy Friendly Sudoku are on F-Droid. None of them shows ads."
+            ],
+            [
+              "Which open source Sudoku runs on both iPhone and Android?",
+              "Bare Sudoku. The iPhone and Android apps have the same levels, techniques and hints, and the code of both is in one public repository."
+            ],
+            [
+              "Is Bare Sudoku on F-Droid?",
+              "Not at the moment. The Android app is on Google Play, and the APK can be downloaded from the GitHub releases page."
+            ],
+            [
+              "Can I use the code in my own project?",
+              "Yes, under the terms of GPL-3.0. If you distribute a program that includes the code, you have to publish its source under the same license."
+            ]
+          ]
         }
       },
       "dailyFaq": [
@@ -982,10 +1145,10 @@
       },
       "apps": {
         "iphone": {
-          "title": "iPhone ve iPad için reklamsız ücretsiz sudoku | Bare Sudoku",
-          "description": "Bare Sudoku, iPhone ve iPad için reklamsız, hesapsız, takipsiz ücretsiz sudoku uygulamasıdır. İnternetsiz çalışır, her ipucunu açıklar. iOS 15 ve üstü.",
-          "h1": "iPhone ve iPad için reklamsız ücretsiz sudoku uygulaması",
-          "intro": "Bare Sudoku, iPhone ve iPad için ücretsiz bir klasik sudoku uygulamasıdır. Reklam göstermez, hesap istemez, veri toplamaz ve internetsiz çalışır; internete yalnızca isteğe bağlı Game Center skor tablosu için ve yalnızca giriş yaptıysan bağlanır. Her bulmacanın tek çözümü vardır ve yalnızca mantıkla çözülür; her ipucu tekniğin adını söyler ve açıklar.",
+          "title": "iPhone için açık kaynak, reklamsız, ücretsiz sudoku | Bare Sudoku",
+          "description": "Bare Sudoku, iPhone ve iPad için reklamsız, hesapsız, açık kaynak ücretsiz sudoku uygulamasıdır. İnternetsiz çalışır, her ipucunu açıklar. iOS 15 ve üstü.",
+          "h1": "iPhone ve iPad için açık kaynak, reklamsız, ücretsiz sudoku uygulaması",
+          "intro": "Bare Sudoku, iPhone ve iPad için ücretsiz ve açık kaynak bir klasik sudoku uygulamasıdır. Reklam göstermez, hesap istemez, veri toplamaz ve internetsiz çalışır; internete yalnızca isteğe bağlı Game Center skor tablosu için ve yalnızca giriş yaptıysan bağlanır. Her bulmacanın tek çözümü vardır ve yalnızca mantıkla çözülür; her ipucu tekniğin adını söyler ve açıklar.",
           "facts": [
             "Fiyat: ücretsiz. Reklam ve abonelik yok. İsteyen tek seferlik Destekçi satın almasıyla Killer, Diagonal ve Mini 6×6 varyantlarını, ek temaları ve günlük arşivi açar.",
             "Gizlilik: App Store gizlilik etiketi Veriler Toplanmaz. Hesap yok, takip yok, üçüncü taraf kodu yok.",
@@ -1434,6 +1597,169 @@
             [
               "Bu sayılar nereden geliyor?",
               "Web oyununun anonim sayaçlarından: başlanan oyunlar, biten oyunlar ve seviyeye göre çözüm süresi. Hesap, çerez, IP adresi ya da kimlik bilgisi tutulmaz; toplamlar istatistik sayfasında herkese açıktır."
+            ]
+          ]
+        },
+        "no-ads": {
+          "title": "Reklamsız Ücretsiz Sudoku Uygulamaları: {total} Uygulama",
+          "description": "Hangi ücretsiz sudoku uygulamasında reklam yok? {total} uygulamanın App Store sayfası {checked} tarihinde okundu: reklam, kaldırma ücreti, gizlilik.",
+          "h1": "Reklamsız ücretsiz sudoku uygulamaları: mağaza sayfaları ne diyor?",
+          "link": "Reklamsız ücretsiz sudoku uygulamaları",
+          "labels": {
+            "app": "Uygulama ve geliştirici",
+            "ratings": "ABD puan sayısı",
+            "ads": "Sayfadaki reklam bilgisi",
+            "removal": "Reklam kaldırma ücreti",
+            "adLabel": "Reklam içerir",
+            "adRemoval": "Reklam kaldırma satıyor",
+            "notListed": "Yazmıyor",
+            "paid": "Ücretli öğeler",
+            "nothing": "Yok",
+            "privacy": "Gizlilik etiketi",
+            "noData": "Veri toplanmıyor",
+            "someData": "Bazı veriler toplanıyor",
+            "data": "Veri dosyası (JSON)",
+            "source": "Sayfaları okuyan betik"
+          },
+          "intro": [
+            "ABD App Store'un ilk sonuçlarında çıkan ve {minimum} üzerinde puan almış {popular} ücretsiz sudoku uygulamasının hepsinde reklam var. Reklamsız ücretsiz sudoku uygulamaları da var ama daha küçükler: Bare Sudoku, Sudoku - Quiet, Sudoku Royale ve Sudoku Face Off reklam göstermez, abonelik satmaz.",
+            "Bare Sudoku'yu biz yapıyoruz, yani tarafsız değiliz. Bu yüzden aşağıdaki tablolarda yalnızca mağaza sayfalarında {checked} tarihinde yazanlar var; sıralama puan sayısına ya da ada göre."
+          ],
+          "sections": [
+            {
+              "h": "Hangi popüler ücretsiz sudoku uygulamalarında reklam var?",
+              "p": [
+                "Bunlar, ABD App Store'da \"sudoku\" aramasının ilk sonuçlarında çıkan ve {minimum} üzerinde puan almış ücretsiz klasik sudoku uygulamaları. {popular} uygulamadan {labelled} tanesinde Apple'ın Contains Advertising (reklam içerir) etiketi var. Kalan {unlabelled} uygulamada etiket yok ama reklamı kaldıran bir satın alma var.",
+                "Son sütun, adında reklam geçen en ucuz satın almayı gösterir. Bazı uygulamalar reklamı başka adlı bir premium paketle de kaldırır."
+              ],
+              "figure": "popularApps"
+            },
+            {
+              "h": "Hangi ücretsiz sudoku uygulamalarında reklam yok?",
+              "p": [
+                "Bu uygulamaların sayfasında reklam etiketi yok, reklam kaldırma satışı yok, gizlilik etiketinde de üçüncü taraf reklamı yazmıyor.",
+                "Reklamsız olması her şeyin ücretsiz olduğu anlamına gelmez. Üçüncü sütun, uygulamanın sattığı öğelerin sayfada yazan en ucuz ve en pahalı fiyatını gösterir. Bare Sudoku'da bunlar isteğe bağlı bahşişler ve tek seferlik Destekçi yükseltmesidir; klasik bulmacaların hepsi ücretsizdir."
+              ],
+              "figure": "adFreeApps"
+            },
+            {
+              "h": "Bir sudoku uygulamasında reklam olduğu indirmeden nasıl anlaşılır?",
+              "ordered": true,
+              "list": [
+                "App Store: sayfanın altındaki bilgi bölümüne in. Yaş sınırının yanında reklam içerdiği yazıyorsa uygulama reklam gösterir.",
+                "Aynı bölümde uygulama içi satın alımlara bak. Remove Ads ya da No Ads adlı bir öğe varsa kaldırılacak reklam da var demektir.",
+                "Uygulama gizliliği bölümünü aç. Üçüncü taraf reklamı yazıyorsa verilerin reklam göstermek için kullanılır.",
+                "Google Play: geliştirici adının altında \"Reklam içerir\" yazısını ara.",
+                "En yeni yorumları oku; reklamsız bir uygulamaya reklam sonradan bir güncellemeyle gelebilir."
+              ]
+            },
+            {
+              "h": "Uygulama kurmadan reklamsız sudoku",
+              "p": [
+                "Bir şey kurman gerekmez. Bare Sudoku tarayıcıda da çalışır: reklamsız ve üyeliksiz [online sudoku oyna](play). Uygulamayı istersen [iPhone ve iPad](iphone), [Mac](mac) ve [Android](android) sayfaları var. Kodu herkese açık uygulamalar için [açık kaynak sudoku uygulamaları](open-source) sayfasına bak."
+              ]
+            },
+            {
+              "h": "Bu liste nasıl hazırlandı?",
+              "p": [
+                "Herkese açık bir betik mağaza sayfalarını okur ve satırları yazar. Puanlar, fiyatlar ve etiketler değişir; bir sayıya güvenmeden önce mağaza sayfasına bak. Değişen bir bilgi sonraki okumada düzelir."
+              ],
+              "figure": "data"
+            }
+          ],
+          "faq": [
+            [
+              "En iyi reklamsız ücretsiz sudoku uygulaması hangisi?",
+              "Ne aradığına bağlı. Bizim yaptığımız Bare Sudoku reklamsızdır, internetsiz çalışır, her ipucunun mantığını açıklar ve açık kaynaktır; iPhone, iPad, Mac, Android ve Windows'ta çalışır. Sudoku - Quiet ve Sudoku Face Off hiçbir şey satmaz. Android'de Open Sudoku ve Lantern Sudoku açık kaynak ve reklamsızdır."
+            ],
+            [
+              "Sudoku.com reklamsız ve ücretsiz mi?",
+              "Hayır. Uygulamayı indirmek ücretsiz, ama ABD App Store sayfasında reklam etiketi var ve reklamları kaldırmak {sudokuComPrice} ({checked} tarihinde okundu)."
+            ],
+            [
+              "Hangi sudoku uygulaması hem reklamsız hem internetsiz?",
+              "Bare Sudoku. Bulmacalar cihazında üretilir; oyunun tamamı iPhone, iPad, Mac, Android ve Windows'ta internetsiz çalışır, internet açıkken de reklam göstermez."
+            ],
+            [
+              "Ücretsiz sudoku uygulamalarının çoğunda neden reklam var?",
+              "Çünkü ücretsiz indirilen uygulama parayı reklamdan kazanır. Reklamsız uygulamanın başka bir kaynağa ihtiyacı vardır: ücretli sürüm, abonelik, isteğe bağlı satın alma ya da bu işi karşılıksız yapan bir geliştirici."
+            ],
+            [
+              "İnterneti kapatmak reklamları kaldırır mı?",
+              "Çoğu zaman evet, her zaman değil: reklamların çoğu bağlantı ister, bazıları ise önceden yüklenir. Zaten reklamsız olan bir uygulamada buna gerek kalmaz."
+            ]
+          ]
+        },
+        "open-source": {
+          "title": "Açık Kaynak Sudoku: iPhone, Android ve Web, Reklamsız",
+          "description": "Bare Sudoku; iPhone, iPad, Mac, Android, Windows ve web için reklamsız, açık kaynak sudoku. F-Droid'deki beş açık kaynak uygulamayla karşılaştırması.",
+          "h1": "iPhone, Android ve web için açık kaynak sudoku",
+          "link": "Açık kaynak sudoku uygulamaları",
+          "labels": {
+            "app": "Uygulama",
+            "platforms": "Çalıştığı yerler",
+            "license": "Lisans",
+            "updated": "Son sürüm",
+            "web": "web tarayıcısı",
+            "appsCode": "Android, iPhone, iPad, Mac, Apple TV, Vision Pro, Windows ve Meta Quest uygulamaları",
+            "webCode": "bu site ve tarayıcıdaki oyun"
+          },
+          "intro": [
+            "Bare Sudoku, hem iPhone'da hem Android'de çalışan reklamsız ve açık kaynak bir sudoku uygulamasıdır. Uygulamaların ve bu sitenin kodu GitHub'da GPL-3.0 lisansıyla herkese açıktır; oyun ücretsizdir.",
+            "Tablodaki diğer açık kaynak sudoku uygulamaları Android içindir ve yalnızca açık kaynak uygulama kabul eden F-Droid mağazasından alındı. Lisans ve tarihleri {checked} tarihinde kendi sayfalarından okundu."
+          ],
+          "sections": [
+            {
+              "h": "Açık kaynak sudoku uygulamaları karşılaştırması",
+              "p": [
+                "Bu uygulamaların hiçbiri reklam göstermez: F-Droid reklamlı uygulamaları işaretler ve bu sayfaların hiçbirinde o işaret yok."
+              ],
+              "figure": "openApps"
+            },
+            {
+              "h": "Bare Sudoku'nun kodu nerede?",
+              "p": [
+                "İki depo var. Derleme komutları her deponun README dosyasında yazıyor."
+              ],
+              "figure": "repositories"
+            },
+            {
+              "h": "Kodda neyi kontrol edebilirsin?",
+              "list": [
+                "Uygulamalarda reklam ya da analitik kütüphanesi yok. Dışarıdan gelen tek şey Google Play ve Huawei'nin ödeme kütüphaneleri; isteğe bağlı bahşişler ve Destekçi yükseltmesi için kullanılır.",
+                "GitHub'daki paket hiçbir izin istemez, internet izni de istemez.",
+                "Üretici ve çözücü: her bulmacanın tek çözümü vardır ve tahmin gerektirmez. [Seviyelerin nasıl kurulduğuna](levels) bak.",
+                "İpuçları: her ipucu tekniğinin adını söyler ve açıklar. [Mantığı açıklayan ipuçlarına](hints) bak.",
+                "Site anonim sayaç tutar; sayacı gönderen ve saklayan kod aynı depodadır."
+              ]
+            },
+            {
+              "h": "Uygulamayı indir",
+              "p": [
+                "Oyun App Store'da [iPhone ve iPad](iphone) ile [Mac](mac) için, Google Play'de [Android](android) için var. Bir şey kurmadan [tarayıcıda da oynayabilirsin](play). Kapalı kaynak uygulamaları da içeren liste için [reklamsız ücretsiz sudoku uygulamaları](no-ads) sayfasına bak."
+              ]
+            }
+          ],
+          "faq": [
+            [
+              "iPhone için açık kaynak sudoku uygulaması var mı?",
+              "Evet. Bare Sudoku, iPhone ve iPad için App Store'da; kaynak kodu GitHub'da GPL-3.0 lisansıyla herkese açık. Ücretsiz ve reklamsızdır."
+            ],
+            [
+              "Android için reklamsız açık kaynak sudoku uygulaması var mı?",
+              "Evet, birkaç tane var. Bare Sudoku Google Play'de; Open Sudoku, LibreSudoku, Lantern Sudoku, Sudoku You ve Privacy Friendly Sudoku F-Droid'de. Hiçbiri reklam göstermez."
+            ],
+            [
+              "Hem iPhone'da hem Android'de çalışan açık kaynak sudoku hangisi?",
+              "Bare Sudoku. iPhone ve Android uygulamalarında seviyeler, teknikler ve ipuçları aynıdır; ikisinin kodu tek bir herkese açık depodadır."
+            ],
+            [
+              "Bare Sudoku F-Droid'de var mı?",
+              "Şu anda yok. Android uygulaması Google Play'de; APK dosyası GitHub'daki sürümler sayfasından indirilebilir."
+            ],
+            [
+              "Kodu kendi projemde kullanabilir miyim?",
+              "Evet, GPL-3.0 koşullarıyla. Kodu içeren bir program dağıtırsan onun kaynağını da aynı lisansla yayımlaman gerekir."
             ]
           ]
         }

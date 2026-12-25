@@ -5,10 +5,11 @@ import os
 import facts
 import guide
 import i18n
+import storefacts
 from consts import SITE
 
 EXAMPLES = ["hidden-single", "x-wing"]
-TOOL_PAGES = ("solver", "print", "daily")
+TOOL_PAGES = ("solver", "print", "daily", "iphone", "mac", "android")
 TECHNIQUE_LEVELS = {"expert": 3, "master": 4}
 
 
@@ -23,6 +24,8 @@ def link_target(code, key):
 
 
 def values_of(code, slug):
+    if slug in i18n.LISTING_TOPICS:
+        return storefacts.values(code)
     return facts.values(code) if slug in i18n.DATA_TOPICS else {}
 
 
@@ -75,6 +78,8 @@ def figure_html(code, slug, figure, texts, guide_entry, strings, examples):
         return [facts.technique_table(code, TECHNIQUE_LEVELS[figure], strings, guide_entry, labels)]
     if figure == "times":
         return [facts.times_table(code, strings, labels)]
+    if figure in storefacts.FIGURES:
+        return [storefacts.FIGURES[figure](code, labels)]
     if figure == "data":
         return [facts.data_links(slug, labels)]
     return []
@@ -114,6 +119,8 @@ def published(lastmod, source):
 
 
 def source_of(slug):
+    if slug in i18n.LISTING_TOPICS:
+        return "scripts/storefacts.py"
     return "scripts/facts.py" if slug in i18n.DATA_TOPICS else "scripts/topics.py"
 
 
@@ -148,7 +155,7 @@ def write_all(write, dist, template, css, topic_codes, site, guides, tables, exa
             out = guide.render(template, css, code, url, resolve(code), title, description, guides[code], site[code], languages, content, data, trail, dates, resolve)
             write(dist, os.path.join(resolve(code).strip("/"), "index.html"), out)
             count += 1
-    for slug, build in (("levels", facts.levels_file), ("times", facts.times_file)):
+    for slug, build in (("levels", facts.levels_file), ("times", facts.times_file), ("no-ads", storefacts.listings_file)):
         write(dist, facts.DATA_PATHS[slug].strip("/"), json.dumps(build(lastmod), ensure_ascii=False, indent=1) + "\n")
     return count
 
@@ -173,6 +180,8 @@ def table_lines(slug, figure, strings):
         return ["- %s: %s" % (facts.tech_name(strings, tech), facts.percent("en", share)) for tech, share in facts.shown_techniques(TECHNIQUE_LEVELS[figure])]
     if figure == "times":
         return ["- %s: %s finished games, average %s, %s of started games finished" % (name, facts.number("en", level["finished"]), facts.clock(facts.average(level)), facts.percent("en", level["finished"] / level["started"])) for name, level in zip(facts.LEVEL_NAMES, facts.TIMES["levels"])]
+    if figure in storefacts.LINES:
+        return storefacts.LINES[figure]()
     if figure == "data":
         return ["- Data file: " + SITE + facts.DATA_PATHS[slug]]
     return []

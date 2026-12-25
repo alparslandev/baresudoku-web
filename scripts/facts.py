@@ -10,11 +10,11 @@ LEVEL_NAMES = ("Easy", "Medium", "Hard", "Expert", "Master")
 CHAIN_IDS = (27, 28, 29, 30, 31)
 SHOWN_SHARE = 0.05
 S_TECH = guide.S_LOCKED
-DATA_PATHS = {"levels": "/data/levels.json", "times": "/data/times.json"}
+DATA_PATHS = {"levels": "/data/levels.json", "times": "/data/times.json", "no-ads": "/data/sudoku-apps.json"}
 DATA_LICENSE = "https://creativecommons.org/licenses/by/4.0/"
 DATA_LICENSE_NAME = "CC BY 4.0"
 DATA_ATTRIBUTION = "Bare Sudoku, " + SITE
-SAMPLE_SOURCE = WEB_REPO + "/blob/main/scripts/sample.js"
+SOURCES = {"levels": WEB_REPO + "/blob/main/scripts/sample.js", "times": "/stats/", "no-ads": WEB_REPO + "/blob/main/scripts/listings.py"}
 
 
 def load(name):
@@ -156,8 +156,7 @@ def times_table(code, strings, labels):
 
 
 def data_links(slug, labels):
-    source = SAMPLE_SOURCE if slug == "levels" else "/stats/"
-    return '<p class="facts"><a href="%s">%s</a> · <a href="%s">%s</a> · <a href="%s" rel="license">%s</a></p>' % (DATA_PATHS[slug], guide.esc(labels["data"]), source, guide.esc(labels["source"]), DATA_LICENSE, DATA_LICENSE_NAME)
+    return '<p class="facts"><a href="%s">%s</a> · <a href="%s">%s</a> · <a href="%s" rel="license">%s</a></p>' % (DATA_PATHS[slug], guide.esc(labels["data"]), SOURCES[slug], guide.esc(labels["source"]), DATA_LICENSE, DATA_LICENSE_NAME)
 
 
 def frequency(code, slug, strings):
@@ -183,7 +182,7 @@ def levels_file(modified):
     return {
         "name": "Bare Sudoku difficulty levels: givens, ratings and technique frequency",
         "description": "Sample of %d puzzles (%d per level) made by the Bare Sudoku generator with a fixed seed and solved by its solver. A technique counts for a puzzle when the solver used it at least once; hardestStepIn counts the puzzles whose hardest step it was." % (n * len(levels), n),
-        "page": SITE + "/levels/", "source": SAMPLE_SOURCE, "license": DATA_LICENSE, "attribution": DATA_ATTRIBUTION, "seed": SAMPLE["seed"], "updated": modified, "levels": levels,
+        "page": SITE + "/levels/", "source": SOURCES["levels"], "license": DATA_LICENSE, "attribution": DATA_ATTRIBUTION, "seed": SAMPLE["seed"], "updated": modified, "levels": levels,
     }
 
 

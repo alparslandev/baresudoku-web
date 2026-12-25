@@ -149,11 +149,12 @@ def has_about(code, entry, reference):
     return True
 
 
-TOPIC_SLUGS = ["hints", "classroom", "levels", "times"]
-DATA_TOPICS = ("levels", "times")
+TOPIC_SLUGS = ["hints", "classroom", "levels", "times", "no-ads", "open-source"]
+DATA_TOPICS = ("levels", "times", "no-ads")
+LISTING_TOPICS = ("no-ads", "open-source")
 TOPIC_KEYS = ["title", "description", "h1", "link", "intro", "sections", "faq"]
-TOPIC_FIGURES = (None, "examples", "techniques", "levels", "expert", "master", "times", "data")
-TOPIC_LINKS = {"play", "how-to-play", "techniques", "solver", "print", "daily"}
+TOPIC_FIGURES = (None, "examples", "techniques", "levels", "expert", "master", "times", "data", "popularApps", "adFreeApps", "openApps", "repositories")
+TOPIC_LINKS = {"play", "how-to-play", "techniques", "solver", "print", "daily", "iphone", "mac", "android"}
 
 
 def topic_strings(texts):
