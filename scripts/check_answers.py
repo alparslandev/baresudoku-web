@@ -50,7 +50,14 @@ def check_puzzle_links(path):
     assert crawlable is None, (path, crawlable and crawlable[0])
 
 
+def check_apk_absent():
+    for path in DIST.rglob("*"):
+        if path.suffix in {".html", ".md", ".txt", ".json", ".xml"}:
+            assert not re.search(r"\bAPK|\.apk\b|/releases\b", path.read_text()), path
+
+
 def main():
+    check_apk_absent()
     index = ET.parse(DIST / "sitemap.xml").getroot()
     pages = answers = 0
     for entry in index:

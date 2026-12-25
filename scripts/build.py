@@ -22,12 +22,12 @@ from consts import SITE, NAME, AUTHOR, AUTHOR_URL, AUTHOR_LINKS, PERSON_ID, WEBS
 
 TRACKED_LINKS = {"https://yarisradari.com": "https://yarisradari.com/?utm_source=baresudoku"}
 ANDROID_ID = SITE + "/#android"
-APK_URL = ANDROID_REPO + "/releases/latest/download/baresudoku.apk"
 SCREENSHOT = "https://raw.githubusercontent.com/alparslandev/baresudoku/main/screenshot.png"
 LICENSE_URL = WEB_REPO + "/blob/main/LICENSE"
 ANDROID_LICENSE_URL = ANDROID_REPO + "/blob/main/LICENSE"
 APPLE_SOURCE = ANDROID_REPO + "/tree/main/ios"
-APK_FALLBACK = ("1.7", 53644)
+ANDROID_VERSION_FALLBACK = "3.3"
+PLAY_DOWNLOAD_KB = 234
 APP_STORE_URL = "https://apps.apple.com/app/id6817510508"
 APP_PARTS = ["core", "labels", "format", "language", "daily", "storage", "settings", "events", "stats", "archive", "compare", "timer", "board", "menu", "keyboard", "input", "play", "share", "banner", "stores", "app"]
 APPLE_ID = SITE + "/#apple"
@@ -41,7 +41,7 @@ STORES = [("App Store", APP_STORE_URL), ("Google Play", PLAY_URL), ("Microsoft S
 AUDIENCES = [
     "iPhone and iPad: people who want a free Sudoku app with no ads, no account and no tracking that works offline",
     "Mac: people who want a free Sudoku app with no ads that can be played entirely from the keyboard",
-    "Android: people who want a free, open source Sudoku app with no ads and no internet access, from Google Play or as a signed APK with no permissions",
+    "Android: people who want a free, open source Sudoku app with no ads and no internet access, from Google Play",
     "Web browser, Chromebook and Linux: people who want to play free Sudoku online with no ads and no sign-up",
     "Learners: people who want hints that name the technique and explain the logic step by step, with a guide page for each technique",
     "Teachers: classrooms that need Sudoku with no ads, no accounts and no student data, plus printable puzzles with solutions",
@@ -170,17 +170,11 @@ def web_version():
         return "1.0"
 
 
-def android_release():
+def android_version():
     try:
-        value = run(["gh", "api", "repos/alparslandev/baresudoku/releases/latest", "--jq", '.tag_name + " " + ([.assets[] | select(.name == "baresudoku.apk") | .size] | first | tostring)'], 15)
-        tag, size = value.split()
-        return tag.lstrip("v"), int(size)
+        return run(["gh", "api", "repos/alparslandev/baresudoku/releases/latest", "--jq", ".tag_name"], 15).strip().lstrip("v") or ANDROID_VERSION_FALLBACK
     except Exception:
-        return APK_FALLBACK
-
-
-def kilobytes(size_bytes):
-    return (size_bytes + 500) // 1000
+        return ANDROID_VERSION_FALLBACK
 
 
 def language_links(languages):
@@ -208,7 +202,7 @@ def content(code, entry, languages, version, size, lastmod, web, learn, solver_c
     parts.append("<h2>%s</h2>" % f(entry["appleHeading"]))
     parts.append('<p>%s <a href="%s">%s</a></p>' % (f(entry["apple"]), APP_STORE_URL, f(entry["appleLink"])))
     parts.append("<h2>%s</h2>" % f(entry["androidHeading"]))
-    parts.append('<p>%s <a href="%s">%s</a> · <a href="%s">%s</a></p>' % (f(entry["android"]), PLAY_URL, f(entry["androidPlayLink"]), APK_URL, f(entry["androidLink"])))
+    parts.append('<p>%s <a href="%s">%s</a></p>' % (f(entry["android"]), PLAY_URL, f(entry["androidPlayLink"])))
     if entry.get("apps"):
         parts.append("<p>%s</p>" % app_links(code, entry))
     parts.append("<h2>%s</h2>" % f(entry["privacyHeading"]))
@@ -399,7 +393,7 @@ def jsonld(code, entry, languages, version, size, lastmod, web):
         {
             "@type": "MobileApplication", "@id": ANDROID_ID, "name": NAME + " for Android", "description": f(entry["android"]), "url": ANDROID_REPO,
             "applicationCategory": "GameApplication", "operatingSystem": "Android 8.0 or later", "softwareVersion": version, "fileSize": "%d KB" % size,
-            "downloadUrl": APK_URL, "installUrl": PLAY_URL, "releaseNotes": ANDROID_REPO + "/releases",
+            "downloadUrl": PLAY_URL, "installUrl": PLAY_URL,
             "isAccessibleForFree": True, "offers": offer(), "license": ANDROID_LICENSE_URL, "identifier": "com.baresudoku",
             "screenshot": {"@type": "ImageObject", "contentUrl": SCREENSHOT, "width": 320, "height": 720}, "sameAs": [PLAY_URL, ANDROID_REPO],
             "author": {"@id": PERSON_ID},
@@ -703,8 +697,6 @@ def app_page(template, css, code, entry, slug, codes, languages, version, size, 
         },
     ]
     get = '<p><a href="%s">%s</a></p>' % (target, f(texts["link"]))
-    if slug == "android":
-        get = get[:-4] + ' · <a href="%s">%s</a></p>' % (APK_URL, f(entry["androidLink"]))
     body = ["<p>%s</p>" % f(texts["intro"]), get, "<ul>%s</ul>" % "".join("<li>%s</li>" % f(item) for item in texts["facts"]), "<h2>%s</h2>" % f(entry["faqHeading"])]
     body += guide.answer_details([(plain(q), plain(a)) for q, a in texts["faq"]])
     body += [get, "<p>%s</p>" % app_links(code, entry, slug)]
@@ -738,8 +730,7 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en, strings_en
         "- Web version: %s" % web,
         "- Platforms: web browser, iPhone, iPad, Mac, Apple TV, Apple Vision Pro, Android, Windows, Meta Quest",
         "- Apple apps: free on the App Store for iPhone, iPad, Mac, Apple TV and Apple Vision Pro, no ads, no account, works offline, iOS 15 or newer",
-        "- Android app: free on Google Play (optional Supporter purchase and tips through Google Play billing, no internet access), also a version %s APK of %d KB with no permissions and no purchases, Android 8 or newer" % (version, size),
-        "- Huawei: the Android APK uses no Google services and runs on Huawei phones that run Android apps",
+        "- Android app: free on Google Play (optional Supporter purchase and tips through Google Play billing, no internet access), version %s, about %d KB to download, Android 8 or newer" % (version, size),
         "- License: GPL-3.0, source on GitHub",
         "- Author: %s (alparslandev)" % AUTHOR,
         "- Updated: " + lastmod,
@@ -780,8 +771,6 @@ def llms_file(site, languages, version, size, lastmod, web, guide_en, strings_en
         "",
         "## Android app",
         "- [Google Play](%s): free, updates through Play, optional Supporter purchase and tips" % PLAY_URL,
-        "- [APK download](%s): version %s, %d KB, signed, installs on Android 8 or newer" % (APK_URL, version, size),
-        "- [Releases](%s/releases): every version with notes" % ANDROID_REPO,
         "",
         "## Source",
         "- [Web source code](%s): JavaScript, one HTML file, GPL-3.0" % WEB_REPO,
@@ -809,7 +798,7 @@ def full_text(entry, version, size):
     lines += ["- " + fill(item, version, size) for item in entry["features"]]
     lines += ["", "## " + entry["platformsHeading"]] + ["- " + fill(item, version, size) for item in entry["platforms"]]
     lines += ["", "## " + entry["appleHeading"], fill(entry["apple"], version, size) + " " + APP_STORE_URL]
-    lines += ["", "## " + entry["androidHeading"], fill(entry["android"], version, size) + " " + PLAY_URL + " " + APK_URL, "", "## " + entry["privacyHeading"], entry["privacy"], "", "## " + entry["faqHeading"]]
+    lines += ["", "## " + entry["androidHeading"], fill(entry["android"], version, size) + " " + PLAY_URL, "", "## " + entry["privacyHeading"], entry["privacy"], "", "## " + entry["faqHeading"]]
     for question, answer in entry["faq"]:
         lines += ["", "### " + fill(question, version, size), fill(answer, version, size)]
     if entry.get("about"):
@@ -922,8 +911,8 @@ def main():
     examples = guide.load_examples()
     lastmod = lastmod_date()
     expires = (datetime.date.today() + datetime.timedelta(days=365)).isoformat() + "T00:00:00.000Z"
-    version, apk_bytes = android_release()
-    size = kilobytes(apk_bytes)
+    version = android_version()
+    size = PLAY_DOWNLOAD_KB
     web = web_version()
     table = {code: i18n.table(keys, languages[code]) for code in languages}
     daily_codes = {code: languages[code][0] for code in languages if i18n.has_daily(site[code])}
