@@ -8,7 +8,7 @@ The apps for Android, iPhone, iPad, Mac, Apple TV and Apple Vision Pro live in [
 
 ```sh
 bun install          # once, for wrangler
-bun test             # generator, solver and game state tests
+bun run test         # generator, solver, game state and Worker tests
 bun run build        # assembles dist/ (single index.html, service worker, icons)
 python3 -m http.server -d dist 3021   # pages only
 bun run dev          # wrangler dev: pages, Worker and a local D1 on :8787
@@ -37,9 +37,20 @@ The build also writes `robots.txt` (AI crawlers allowed, Content-Signal), `sitem
 
 Cloudflare dashboard settings the site expects: a redirect rule from www to the root domain, AI crawlers allowed in AI Crawl Control, managed robots.txt and Content Signals off, Email Address Obfuscation and Rocket Loader off (they inject scripts the CSP blocks), Crawler Hints on, Web Analytics off.
 
+## Assistants and agents
+
+`worker/agents/` lets assistants use the site directly. Every page is also available as Markdown when the request prefers `Accept: text/markdown`, `/.well-known/search?q=` searches the guides (index files in `dist/search/`, one per language), and `/mcp` is an MCP server (Streamable HTTP, no key) with four tools:
+
+- `solve_sudoku`: the solution, level, rating and named steps of a puzzle written as 81 characters
+- `sudoku_hint`: the next logical step with its reasoning
+- `get_sudoku`: a puzzle at one of the five levels with links to play, print and solve it
+- `search_sudoku_guides`: pages on rules, techniques, levels and the apps
+
+The tools run on the same engine and the same explanations as the game: `scripts/agents.py` joins `src/engine.js`, `src/explain.js` and the English texts into `worker/generated/engine.js`. Puzzles come from `src/pool.json`, which `bun scripts/pool.js` makes with a fixed seed. Texts, tool definitions and the agent skill are in `worker/site.json` and `worker/tools.json`; the server card, API catalog, agent catalog and skill index are built from them. `/agent.js` offers the same tools to browsers that support WebMCP.
+
 ## Analytics
 
-The site keeps its own anonymous counters. The page sends three events to `POST /api/e` with `navigator.sendBeacon`: `open` (language, touch or pointer device, referring site, first open of the day in that browser), `start` (level) and `done` (level, solve time). No cookies, no IP addresses, no identifiers; automated browsers and bot user agents are ignored, and so are requests without an Accept-Language header, desktop Chrome without client hints and cloud data center networks (`automated` in `worker/index.js`). `worker/index.js` validates the events, adds them to daily counters in a D1 table (`migrations/`) and renders the totals at [baresudoku.com/stats](https://baresudoku.com/stats/), which is public. Only `/api/e`, `/stats/` and unknown paths reach the Worker; everything else is served as a static asset.
+The site keeps its own anonymous counters. The page sends three events to `POST /api/e` with `navigator.sendBeacon`: `open` (language, touch or pointer device, referring site, first open of the day in that browser), `start` (level) and `done` (level, solve time). No cookies, no IP addresses, no identifiers; automated browsers and bot user agents are ignored, and so are requests without an Accept-Language header, desktop Chrome without client hints and cloud data center networks (`automated` in `worker/index.js`). `worker/index.js` validates the events, adds them to daily counters in a D1 table (`migrations/`) and renders the totals at [baresudoku.com/stats](https://baresudoku.com/stats/), which is public. The Worker answers `/api/*`, `/stats/`, `/mcp` and `/.well-known/*` and passes pages through to the static assets; scripts, images and data files are served without it.
 
 To run your own copy: `wrangler d1 create baresudoku`, put the id in `wrangler.jsonc`, then `bun run deploy` applies the migrations and publishes. Locally: `wrangler d1 migrations apply baresudoku --local` and `bun run dev`.
 
