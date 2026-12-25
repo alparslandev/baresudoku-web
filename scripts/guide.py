@@ -127,9 +127,9 @@ def practice_html(code, entry, site_entry, strings, slug, practice, fallback):
     intro = labels.get("practiceIntro") or fallback["practiceIntro"]
     rows = []
     for item in items:
-        links = ['<a href="%s?p=%s">%s %s</a>' % (i18n.path(code), item["p"], esc(level_name(strings, item["l"])), rating_text(code, item["r"]))]
+        links = ['<a href="%s#p=%s">%s %s</a>' % (i18n.path(code), item["p"], esc(level_name(strings, item["l"])), rating_text(code, item["r"]))]
         if site_entry.get("solver"):
-            links.append('<a href="%ssolver/?p=%s">%s</a>' % (i18n.path(code), item["p"], esc(site_entry["solver"]["link"])))
+            links.append('<a href="%ssolver/#p=%s">%s</a>' % (i18n.path(code), item["p"], esc(site_entry["solver"]["link"])))
         rows.append("<li>%s</li>" % " · ".join(links))
     return '<h2>%s</h2><p>%s</p><ol class="practice">%s</ol>' % (esc(heading), fill(intro, {"technique": entry["tech"][slug]["name"]}), "".join(rows))
 
@@ -389,11 +389,11 @@ def tech_body(code, entry, site_entry, strings, slug, examples, modified, practi
 
 
 def try_links(code, labels, site_entry, given):
-    links = [(i18n.path(code) + "?p=" + given, labels.get("playExample") or labels["play"])]
+    links = [(i18n.path(code) + "#p=" + given, labels.get("playExample") or labels["play"])]
     if labels.get("playExample"):
         links.append((i18n.path(code), labels["play"]))
     if site_entry.get("solver"):
-        links.append((i18n.path(code) + "solver/?p=" + given, site_entry["solver"]["link"]))
+        links.append((i18n.path(code) + "solver/#p=" + given, site_entry["solver"]["link"]))
     return ['<a href="%s">%s</a>' % (href, esc(label)) for href, label in links]
 
 

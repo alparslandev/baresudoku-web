@@ -63,7 +63,7 @@ function levelOf(values) {
 }
 
 function sharedPuzzle() {
-  const param = new URLSearchParams(location.search).get('p');
+  const param = PUZZLE_QUERY.get('p');
   if (!param) return null;
   const chars = param.replace(/[^0-9.]/g, '');
   if (chars.length !== 81) return null;

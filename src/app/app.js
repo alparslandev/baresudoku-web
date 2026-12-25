@@ -33,7 +33,7 @@ function init() {
     const target = pickLang();
     if (target !== 'en' && LANGS.includes(target)) {
       try { if (document.referrer) sessionStorage.setItem(KEY + '.ref', document.referrer); } catch (e) {}
-      location.replace(pathOf(target) + location.search);
+      location.replace(pathOf(target) + location.search + location.hash);
       return;
     }
   }

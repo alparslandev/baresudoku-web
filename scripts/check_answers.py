@@ -45,6 +45,11 @@ def check_page(path):
     return count
 
 
+def check_puzzle_links(path):
+    crawlable = re.search(r'href="[^"]*[?&]p=[^"]*"', path.read_text())
+    assert crawlable is None, (path, crawlable and crawlable[0])
+
+
 def main():
     index = ET.parse(DIST / "sitemap.xml").getroot()
     pages = answers = 0
@@ -55,6 +60,7 @@ def main():
         for item in sitemap:
             page = urlsplit(item.findtext("{*}loc")).path.lstrip("/")
             answers += check_page(DIST / page / "index.html")
+            check_puzzle_links(DIST / page / "index.html")
             pages += 1
     assert answers > 0
     print(f"{len(index)} maps, {pages} pages, {answers} answer links")

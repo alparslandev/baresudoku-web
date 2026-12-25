@@ -144,7 +144,7 @@ function renderBoard() {
       line.append(hintMessage());
       if (SOLVER_PATH) {
         const a = document.createElement('a');
-        a.href = SOLVER_PATH + '?p=' + game.value.join('');
+        a.href = SOLVER_PATH + '#p=' + game.value.join('');
         a.target = '_blank';
         a.rel = 'noopener';
         a.textContent = strings[S_EXPLAIN];

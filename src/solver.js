@@ -338,7 +338,7 @@ function bind() {
   $('next').addEventListener('click', nextStep);
   $('solve').addEventListener('click', solveAll);
   $('play').addEventListener('click', () => {
-    if (start()) location.href = L.play + '?p=' + givens.join('');
+    if (start()) location.href = L.play + '#p=' + givens.join('');
   });
   $('clear').addEventListener('click', clearGrid);
   $('example').addEventListener('click', () => { leaveResult(); parsePuzzle(EXAMPLE); message(''); });
@@ -348,7 +348,8 @@ function bind() {
 function init() {
   buildGrid();
   bind();
-  const params = new URLSearchParams(location.search);
+  const query = new URLSearchParams(location.search);
+  const params = query.has('p') ? query : new URLSearchParams(location.hash.slice(1));
   const param = params.get('p');
   if (param && parsePuzzle(param)) {
     message('');
