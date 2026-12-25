@@ -7,7 +7,7 @@ import site from "../worker/site.json";
 import { tools } from "../worker/tools.js";
 
 const PUZZLE = "000074900800001320000002060000030076460000032170020000050700000016800005009250000";
-const PAGE = '<!doctype html><html lang="en"><head><title>Rules</title><meta name="description" content="How to play"></head><body><main id="about" class="guide"><h1>Rules</h1><p>One digit per <b>cell</b>. <a href="/techniques/">Techniques</a></p></main><script src="/c.js"></script></body></html>';
+const PAGE = '<!doctype html><html lang="en"><head><title>Rules</title><meta name="description" content="How to play"></head><body><main id="about" class="guide"><h1>Rules</h1><details><summary>Can I guess?</summary><p>No.</p></details><p>One digit per <b>cell</b>. <a href="/techniques/">Techniques</a></p></main><script src="/c.js"></script></body></html>';
 const GAME = '<!doctype html><html lang="en"><head><title>Play</title><meta name="description" content="Free"></head><body><main id="app"><header>Easy</header></main><section id="about"><h1>Free Sudoku</h1><p>No ads.</p></section></body></html>';
 const INDEX = [
   { p: "/techniques/x-wing/", t: "X-Wing in Sudoku", d: "How the X-Wing works", q: "X-Wing" },
@@ -53,6 +53,7 @@ test("pages are available as Markdown", async () => {
   expect(response.headers.get("etag")).toBeNull();
   expect(text).toContain('title: "Rules"');
   expect(text).toContain("# Rules");
+  expect(text).toContain("### Can I guess?\n\nNo.");
   expect(text).toContain(`[Techniques](${site.url}/techniques/)`);
   const home = await (await ask("/", { headers: { Accept: "text/markdown" } })).text();
   expect(home).toContain("# Free Sudoku");
