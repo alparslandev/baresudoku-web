@@ -385,7 +385,7 @@ test("rakam once: kare secili degilken tus kilitlenir, kilitliyken dolu kareye d
   const a = puzzle.findIndex((v, i) => !v && g.remaining(e.solution[i]) >= 3);
   const b = puzzle.findIndex((v, i) => !v && i !== a);
   const d = e.solution[a];
-  const other = [1, 2, 3, 4, 5, 6, 7, 8, 9].find(x => x !== d && g.remaining(x) >= 2);
+  const other = [1, 2, 3, 4, 5, 6, 7, 8, 9].find(x => x !== d && x !== e.solution[b] && g.remaining(x) >= 2);
   const c = puzzle.findIndex((v, i) => !v && i !== a && i !== b);
   const n = puzzle.findIndex((v, i) => !v && i !== a && i !== b && i !== c);
   expect(g.key(d)).toBe(false);
@@ -436,7 +436,7 @@ test("rakam once: kare secili degilken tus kilitlenir, kilitliyken dolu kareye d
   expect(g.selected).toBe(NONE);
   expect(g.tap(b)).toBe(false);
   expect(g.selected).toBe(b);
-  const given = puzzle.findIndex(v => v);
+  const given = puzzle.findIndex(v => v && v !== other);
   const givenDigit = puzzle[given];
   expect(g.tap(given)).toBe(false);
   expect(g.selected).toBe(given);
