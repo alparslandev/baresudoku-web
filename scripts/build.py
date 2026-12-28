@@ -849,6 +849,24 @@ def security_file(expires):
     ]) + "\n"
 
 
+ANDROID_PACKAGE = "com.baresudoku"
+ANDROID_CERTIFICATES = {
+    "play": "3E:DE:F6:A6:E4:52:16:62:EA:93:90:F8:F3:58:95:33:92:D1:20:74:CC:B5:D8:AB:C1:C6:4B:A1:9B:98:F9:6E",
+    "github": "04:7C:E5:C5:C3:DA:51:6D:FF:D3:F6:5B:F9:CE:B2:CB:83:4E:EA:38:6C:6C:1C:B4:35:BB:13:FD:64:C3:D9:4D",
+}
+
+
+def asset_links_file():
+    return json.dumps([{
+        "relation": ["delegate_permission/common.handle_all_urls"],
+        "target": {
+            "namespace": "android_app",
+            "package_name": ANDROID_PACKAGE,
+            "sha256_cert_fingerprints": list(ANDROID_CERTIFICATES.values()),
+        },
+    }], indent=2) + "\n"
+
+
 SITE_LINKS = "{{SITE_LINKS}}"
 
 
@@ -983,6 +1001,7 @@ def main():
     write(dist, "llms-full.txt", llms_full_file(site, languages, version, size, lastmod, guides["en"], table["en"], examples))
     write(dist, "humans.txt", humans_file(lastmod, len(languages), web, version))
     write(dist, os.path.join(".well-known", "security.txt"), security_file(expires))
+    write(dist, os.path.join(".well-known", "assetlinks.json"), asset_links_file())
     write(dist, indexnow.KEY + ".txt", indexnow.KEY)
     pages = indexnow.url_list(languages, guides, list(daily_codes), solver_codes, print_codes, app_codes, TOPIC_CODES, ABOUT_CODES) + [SITE + href for href in faq.urls(FAQS)]
     write(dist, indexnow.PAGES, json.dumps(indexnow.fingerprints(dist, pages, [lastmod, web]), separators=(",", ":")) + "\n")
