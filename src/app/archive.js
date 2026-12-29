@@ -41,13 +41,15 @@ function renderArchive() {
     grid.appendChild(head);
   }
   for (let k = (first.getDay() - start + 7) % 7; k > 0; k--) grid.appendChild(document.createElement('span'));
-  const daily = readLog(LOG_KEY), later = readLog(ARCHIVE_LOG_KEY);
+  const daily = readLog(LOG_KEY), later = readLog(ARCHIVE_LOG_KEY), clean = readLog(CLEAN_LOG_KEY);
+  let done = 0;
   const current = WEEK ? '' : dailyDate;
   const days = new Date(year, month + 1, 0).getDate();
   for (let day = 1; day <= days; day++) {
     const date = dateKey(new Date(year, month, day));
     const open = date >= ARCHIVE_FIRST && date <= today;
     const solved = solvedLevels(date, daily, later);
+    if (solved.length) done++;
     const el = document.createElement(open ? 'a' : 'span');
     el.className = 'day' + (solved.length ? ' done' : '') + (date === today ? ' today' : '') + (date === current ? ' cur' : '') + (open ? '' : ' off');
     el.textContent = day;
@@ -59,11 +61,12 @@ function renderArchive() {
     }
     if (solved.length) {
       const dots = document.createElement('small');
-      dots.textContent = '\u2022'.repeat(solved.length);
+      dots.textContent = clean[date] ? '\u2605' : '\u2713';
       el.appendChild(dots);
     }
     grid.appendChild(el);
   }
+  $('month-name').textContent += ' \u00b7 ' + done + '/' + days;
 }
 
 function shiftMonth(delta) {

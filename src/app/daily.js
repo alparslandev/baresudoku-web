@@ -7,6 +7,7 @@ const ARCHIVE_DATE = DAILY && !WEEK ? archiveParam(QUERY.get('d')) : '';
 const LOG_KEY = KEY + '.dailyLog';
 const ARCHIVE_LOG_KEY = KEY + '.archiveLog';
 const WEEKLY_LOG_KEY = KEY + '.weeklyLog';
+const CLEAN_LOG_KEY = KEY + '.cleanLog';
 let dailyDate = '';
 let weeklyPuzzle = null;
 
@@ -40,7 +41,7 @@ function dateText() {
 }
 
 function dailyStreak() {
-  const log = readLog(LOG_KEY);
+  const log = Object.assign(readLog(ARCHIVE_LOG_KEY), readLog(LOG_KEY));
   let day = localDate();
   if (!log[day]) day = dayShift(day, -1);
   let n = 0;
@@ -49,6 +50,12 @@ function dailyStreak() {
     day = dayShift(day, -1);
   }
   return n;
+}
+
+function storeLog(key, log) {
+  const keys = Object.keys(log).sort();
+  while (keys.length > 800) delete log[keys.shift()];
+  store(key, JSON.stringify(log));
 }
 
 function logResult(seconds) {
@@ -60,9 +67,11 @@ function logResult(seconds) {
     const day = log[dailyDate] || (log[dailyDate] = {});
     if (!(game.level in day)) day[game.level] = seconds;
   }
-  const keys = Object.keys(log).sort();
-  while (keys.length > 800) delete log[keys.shift()];
-  store(key, JSON.stringify(log));
+  storeLog(key, log);
+  if (WEEK || game.assisted || game.slips) return;
+  const clean = readLog(CLEAN_LOG_KEY);
+  clean[dailyDate] = 1;
+  storeLog(CLEAN_LOG_KEY, clean);
 }
 
 function puzzleId() {
