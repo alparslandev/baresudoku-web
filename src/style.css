@@ -259,6 +259,28 @@ body{background:#fff;color:#000}
 #beta{display:none}
 }
 #panel.card .menu-only{display:none}
-#panel:not(.ended) #stores,#panel.ended #support-btn{display:none}
-#stores{display:flex;flex-direction:column;gap:8px;margin-bottom:4px}
-#stores .btn{height:auto;min-height:48px;padding:8px;background:var(--accent);color:var(--bg);font-size:.92rem;font-weight:600;line-height:1.25;text-align:center;text-wrap:balance}
+#panel.ended #support-btn{display:none}
+#panel{position:relative}
+#panel #settings-btn{position:absolute;top:10px;inset-inline-start:10px;width:44px;padding:0;background:none}
+#settings-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#settings-btn .glyph{margin:0}
+#panel.card{display:grid;grid-template-columns:1fr 1fr}
+#panel.card>:is(h2,p,section,#new-btn,#support-btn){grid-column:1/-1}
+#panel.card #panel-sub{font-size:.95rem;line-height:1.45;margin-bottom:6px}
+#panel.card #new-btn{order:1;height:50px;background:var(--accent);color:var(--bg);font-weight:700}
+#panel.card #support-btn{order:2}
+#panel.card #share-btn,#panel.card .pair{order:3}
+#panel.card #share-btn,#panel.card #stats-btn{height:44px;font-size:.95rem}
+#panel.card #games{order:4}
+#games{border-top:1px solid var(--line);margin-top:6px;padding-top:12px}
+#games h3{margin:0 0 10px;text-align:center;font-size:.95rem;font-weight:600}
+#games div{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#games a{display:flex;flex-direction:column;border:1px solid var(--game-edge);border-radius:14px;overflow:hidden;background:var(--game);color:inherit;text-decoration:none;text-align:center}
+#games img{display:block;width:100%;height:auto;aspect-ratio:330/160;object-fit:cover}
+#games strong{font-size:.88rem;line-height:1.2;padding:9px 6px 10px}
+#games a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#game-sudoku{--game:light-dark(#e3ebfb,#1b2233);--game-edge:light-dark(#cbd8f3,#32405f)}
+#game-cat{--game:light-dark(#fde7cf,#3a2815);--game-edge:light-dark(#f3d3b0,#573e24)}
+#game-cards{--game:light-dark(#d3ebdc,#0f3324);--game-edge:light-dark(#a9d3b9,#1f5640)}
+#game-meow{--game:light-dark(#e2f1d5,#1f3018);--game-edge:light-dark(#cde3bb,#33492a)}
+#game-cat img{object-position:50% 0}

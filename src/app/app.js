@@ -43,7 +43,7 @@ function init() {
   const lang = LANGS.includes(pageLang) ? pageLang : 'en';
   applyLang(lang);
   showPlay();
-  labelStores();
+  labelGames();
   let saved = null;
   try { saved = JSON.parse(fetchStored(STATE_KEY)); } catch (e) {}
   if (WEEK) {
