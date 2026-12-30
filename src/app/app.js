@@ -47,14 +47,19 @@ function init() {
   let saved = null;
   try { saved = JSON.parse(fetchStored(STATE_KEY)); } catch (e) {}
   if (WEEK) {
-    if (saved && saved.w !== WEEK) saved = null;
+    if (saved && saved.w !== WEEK) {
+      stashOtherDay(saved);
+      saved = null;
+    }
   } else if (DAILY) {
     dailyDate = ARCHIVE_DATE || localDate();
-    if (saved && saved.d !== dailyDate) saved = null;
+    if (saved && saved.d !== dailyDate) {
+      stashOtherDay(saved);
+      saved = null;
+    }
   }
   game.load(saved);
   meta = saved && saved.a ? { t: +saved.a.t || now(), d: !!saved.a.d } : { t: now(), d: game.solved };
-  loadHalves();
   const shared = DAILY ? null : sharedPuzzle();
   if (shared && game.active && !game.solved && game.history.length) pendingShared = shared;
   else if (shared) {

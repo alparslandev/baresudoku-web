@@ -14,17 +14,15 @@ function startGame(level) {
   render();
   setTimeout(() => {
     stashHalf();
-    if (!DAILY) putHalf(level, null);
+    if (DAILY && !WEEK && !ARCHIVE_DATE) dailyDate = localDate();
+    dropHalf(level);
     if (WEEK) {
       const puzzle = weeklyPuzzle.slice();
       engine.countSolutions(puzzle, 2);
       game.start(puzzle, Array.from(engine.found), 4);
       game.rating = engine.rate(puzzle);
     } else {
-      if (DAILY) {
-        if (!ARCHIVE_DATE) dailyDate = localDate();
-        engine.seed(dailySeed(dailyDate, level));
-      }
+      if (DAILY) engine.seed(dailySeed(dailyDate, level));
       const puzzle = engine.generate(level);
       game.start(puzzle, engine.solution, level);
       game.rating = engine.rating;

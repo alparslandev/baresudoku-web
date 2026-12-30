@@ -77,7 +77,7 @@ function sharedPuzzle() {
 
 function startShared(shared) {
   stashHalf();
-  putHalf(shared.level, null);
+  dropHalf(shared.level);
   game.start(shared.values, shared.solution, shared.level);
   game.rating = shared.rating;
   meta = { t: now(), d: false };
