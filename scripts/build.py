@@ -18,6 +18,7 @@ import agents
 import facts
 import topics
 import faq
+import google_scope
 from consts import SITE, NAME, AUTHOR, AUTHOR_URL, AUTHOR_LINKS, PERSON_ID, WEBSITE_ID, GAME_ID, WEB_REPO, ANDROID_REPO, ALTERNATIVETO, PLAY_URL, OG_IMAGE, SAME_AS, og_locale
 
 TRACKED_LINKS = {"https://yarisradari.com": "https://yarisradari.com/?utm_source=baresudoku"}
@@ -1012,6 +1013,7 @@ def main():
     fill_site_links(dist, {code: site_links(code, site[code], guides.get(code), daily_codes, solver_codes, print_codes, app_codes) for code in languages})
     check_placeholders(dist)
     agents.stamp_pages(dist, site_pages)
+    print("Google'a acik %d sayfa, kapali %d sayfa" % google_scope.apply(dist, languages))
     print("dist hazir: %d dil sayfasi + %d gunluk sayfa + %d cozucu sayfasi + %d yazdirma sayfasi + gizlilik sayfalari + %d rehber sayfasi (%d dil) + %d konu sayfasi + %d SSS sayfasi, sayfa basina ~%d bayt, web %s, Android %s (%d KB), guncelleme %s" % (len(languages), len(daily_codes), len(solver_codes), len(print_codes), guide_count, len(guides), topic_count, faq_count, total // len(languages), web, version, size, lastmod))
     if i18n.PADDED:
         print("Ingilizce ile doldurulan oyun metinleri: %d dil, anahtarlar %s" % (len(i18n.PADDED), ", ".join(sorted(set(k for keys_ in i18n.PADDED.values() for k in keys_)))))

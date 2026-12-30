@@ -56,8 +56,19 @@ def check_apk_absent():
             assert not re.search(r"\bAPK|\.apk\b|/releases\b", path.read_text()), path
 
 
+def check_google_scope():
+    def hidden(path):
+        return (DIST / path / "index.html").read_text().count('<meta name="googlebot" content="noindex, follow">')
+
+    for path in ("", "tr", "es", "sah", "zh-hans", "solver", "tr/solver", "de/solver", "no-ads", "tr/no-ads", "iphone", "faq", "tr/faq", "faq/app", "ja/techniques/x-wing"):
+        assert hidden(path) == 0, path
+    for path in ("es/solver", "sah/techniques", "zh-hant/daily", "de/faq", "de/faq/app", "sah/privacy"):
+        assert hidden(path) == 1, path
+
+
 def main():
     check_apk_absent()
+    check_google_scope()
     index = ET.parse(DIST / "sitemap.xml").getroot()
     pages = answers = 0
     for entry in index:
